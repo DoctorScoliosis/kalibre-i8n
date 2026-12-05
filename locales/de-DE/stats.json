@@ -43,14 +43,14 @@
   "bests": {
     "race_this": "Rennen diese",
     "empty": "Führen Sie einen Test durch, um einen zu setzen",
-    "stats_summary": "{survived, select, true {{survivedTime}Überlebte} other {}}{wpm}Wpm ·{accuracy}% · {date}"
+    "stats_summary": "{survived, select, true {{survivedTime} überlebt · } other {}}{wpm} WPM · {accuracy} % · {date}"
   },
   "periods": {
     "no_tests": "Keine Prüfungen",
     "tests_count": "{count, plural, one {# Prüfung} other {# Tests}}",
-    "best_accuracy": "Am besten{best} · {accuracy}%",
+    "best_accuracy": "Bestwert {best} · {accuracy} %",
     "daily_goal": "Tagesziel:{target}",
-    "today": "· Heute{amount}{met, select, true { ✓} other {}}",
+    "today": " · heute {amount}{met, select, true { ✓} other {}}",
     "streak": "· Streifen{count, plural, one {#Tag} other {# Tage}}",
     "no_daily_goal": "Kein tägliches Ziel.",
     "set_one": "Satz 1",
@@ -63,7 +63,7 @@
   "games": {
     "no_games": "Noch keine Spiele gespielt. Spiele sind unter Spiele im Menü.",
     "runs_count": "{count, plural, one {# Lauf} other {# Läufe}}",
-    "last": "Zuletzt{date}",
+    "last": "zuletzt {date}",
     "best_run": "Bester Lauf:{summary}",
     "bests_note": "Bests Count läuft nach den aktuellen Regeln jedes Spiels",
     "bests_by_difficulty": "Bests nach Schwierigkeit",
@@ -86,14 +86,14 @@
     "time_on_pad": "Zeit auf dem Pad"
   },
   "numpad_pane": {
-    "lesson_desc": "Unterricht{number}{mastered, select, true {· Gemeistert} other {}}",
-    "till_desc": "Bis · Niveau{level}",
+    "lesson_desc": "Lektion {number}{mastered, select, true { · gemeistert} other {}}",
+    "till_desc": "Kasse · Level {level}",
     "sums_desc": "Summen ·{form}",
     "tenkey_desc": "Zehnschlüssel ·{form} · {limit}",
     "mix": "Eine Mischung",
-    "served_count": "{count}Dienst",
-    "sums_right": "{right}Von{answers}Rechts",
-    "ksph_result": "{ksph}Ksph{aborted, select, true {(Früher beendet)} other {}}"
+    "served_count": "{count} bedient",
+    "sums_right": "{right} von {answers} richtig",
+    "ksph_result": "{ksph} Anschläge/Std.{aborted, select, true { (vorzeitig beendet)} other {}}"
   },
   "headings": {
     "day": "Tag",
@@ -126,7 +126,7 @@
     "score": "Punktzahl"
   },
   "hesitations": {
-    "explain": "Keine Fehler: Tasten, die Sie richtig eingegeben haben, aber nur nach einer Pause von mindestens{factor}X Ihre eigene übliche Lücke zwischen den Tasten (nie unter){minMs}Ms), also werden sie gegen Ihr Tempo gemessen, egal wie schnell Sie tippen. Pausen über{maxS}S zählen als Pause (länger, wenn Sie nach Schlüsseln suchen). Pausen, die immer wieder kommen, werden für das Training vorgeschlagen, wie Fehler.",
+    "explain": "Keine Fehler: Tasten, die Sie richtig getippt haben, aber erst nach einer Pause von mindestens dem {factor}-Fachen Ihres eigenen üblichen Abstands zwischen den Tasten (nie unter {minMs} ms). Sie werden also an Ihrem Tempo gemessen, egal wie schnell Sie tippen. Pausen über {maxS} s zählen als Unterbrechung (länger, wenn Sie nach Tasten suchen). Pausen, die immer wiederkehren, werden wie Fehler fürs Training vorgeschlagen.",
     "empty": "Tests werden von nun an auf Zögern gemessen.",
     "hesitations": "Zögern",
     "per_minute": "Pro Minute",
@@ -145,7 +145,7 @@
     "slowest_pairs": "Langsamste Buchstabenpaare"
   },
   "mistakes": {
-    "errors_summary": "{uncorrected}Nicht korrigiert ·{corrected}Korrigiert ·{capsLock}Mit Verschlusskappen",
+    "errors_summary": "{uncorrected} nicht korrigiert · {corrected} korrigiert · {capsLock} mit Feststelltaste",
     "most_common": "Am häufigsten",
     "all_mistakes": "Alle Fehler",
     "keys": "Schlüssel",
@@ -175,8 +175,8 @@
     "pager_aria": "Historische Seiten",
     "pager_prev": "‹ Früher",
     "pager_next": "Nächster >",
-    "pager_range": "{first}–{last}Von{count}",
-    "page_aria": "Seite{number}"
+    "pager_range": "{first}–{last} von {count}",
+    "page_aria": "Seite {number}"
   },
   "shared": {
     "level": "Höhe",
@@ -185,17 +185,17 @@
     "next": "Nächstens",
     "prev_aria": "Vorherige Seite",
     "next_aria": "Nächste Seite",
-    "page_info": "{current}Von{total}",
-    "xp": "{toLocaleString} / {toLocaleString2}Xp",
-    "ms": "{round}Ms ·{round2}%",
-    "typed": "{round}% · Typisiert{toLocaleString}"
+    "page_info": "{current} von {total}",
+    "xp": "{toLocaleString} / {toLocaleString2} XP",
+    "ms": "{round} ms · {round2} %",
+    "typed": "{round} % · getippt {toLocaleString}"
   },
   "hesitations_pane": {
-    "of": "{round}% · {hesitated}Von{toLocaleString}"
+    "of": "{round} % · {hesitated} von {toLocaleString}"
   },
   "overview_pane": {
     "recent_tests": "Neuere Tests",
-    "group_stats": "{wpm}Wpm ·{accuracy}% · {count, plural, one {# Prüfung} other {# Tests}}"
+    "group_stats": "{wpm} WPM · {accuracy} % · {count, plural, one {# Test} other {# Tests}}"
   },
   "periods_pane": {
     "wpm": "Wpm"
@@ -206,12 +206,12 @@
     "complete_a_couple_of_tests": "Führen Sie ein paar Tests durch, um einen Trend zu sehen.",
     "accuracy": "{value}% Genauigkeit",
     "not_enough_typing": "Zu wenig Tipping",
-    "ms": "{round}Ms",
+    "ms": "{round} ms",
     "keyboard_coloured_by_how_often": "Tastatur gefärbt, wie oft jede Taste beim ersten Mal richtig eingegeben wird. In der folgenden Tabelle sind die gleichen Werte aufgeführt.",
-    "use_the_left_and_right": "{label}Verwenden Sie die linke und rechte Pfeiltaste, um jeden Tag zu lesen.",
+    "use_the_left_and_right": "{label}. Mit den Pfeiltasten links und rechts lesen Sie jeden Tag.",
     "no_typing": "Keine Typisierung",
     "day_tests": "{count, plural, one {# Prüfung} other {# Tests}}",
-    "day_wpm": " · {wpm}Wpm"
+    "day_wpm": " · {wpm} WPM"
   },
   "stats": {
     "sections_label": "Statistikabschnitte"

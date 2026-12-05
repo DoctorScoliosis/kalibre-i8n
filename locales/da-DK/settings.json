@@ -175,9 +175,9 @@
         "cream": "cream",
         "rose": "rose",
         "harbour": "harbour",
-        "contrast": "høj kontrast",
         "nordic": "nordisk",
-        "copper": "kobber"
+        "copper": "kobber",
+        "contrast": "høj kontrast"
       }
     },
     "themeDark": {
@@ -190,10 +190,10 @@
         "forest": "forest",
         "plum": "plum",
         "slate": "slate",
-        "terminal": "terminal",
-        "contrast-night": "høj nattkontrast",
         "cyber": "cyber",
-        "amber": "rav"
+        "amber": "rav",
+        "terminal": "terminal",
+        "contrast-night": "høj nattkontrast"
       }
     },
     "theme": {
@@ -212,17 +212,20 @@
         "forest": "forest",
         "plum": "plum",
         "slate": "slate",
-        "terminal": "terminal",
-        "contrast": "høj kontrast",
-        "contrast-night": "høj nattkontrast",
         "nordic": "nordisk",
         "copper": "kobber",
         "cyber": "cyber",
-        "amber": "rav"
+        "amber": "rav",
+        "terminal": "terminal",
+        "contrast": "høj kontrast",
+        "contrast-night": "høj nattkontrast"
       }
     },
     "customThemes": {
       "label": "dine temaer"
+    },
+    "customVisionProfiles": {
+      "label": "tilpassede synsprofiler"
     },
     "typingFontSize": {
       "label": "skriftstørrelse i skriveområdet",
@@ -452,6 +455,7 @@
     },
     "language": {
       "label": "spratk",
+      "picker_title": "sprogvalg",
       "description": "gränssnittsspratk; last inn igen efter ændring",
       "option": {
         "en-GB": "English (UK)",
@@ -459,8 +463,7 @@
         "zh-CN": "简体中文 (Chinese Simplified)",
         "qps": "pseudo",
         "qps-wide": "pseudo wide"
-      },
-      "picker_title": "sprogvalg"
+      }
     },
     "backupFrequency": {
       "label": "automatiske sikkerhedskopier",
@@ -474,7 +477,7 @@
       }
     },
     "updateCheck": {
-      "label": "søk efter opdateringer",
+      "label": "søg efter opdateringer",
       "description": "hvor ofte kalibre søger efter en ny version; den venter under alle omstændigheder på dig",
       "option": {
         "5min": "hver 5. minut",
@@ -489,6 +492,9 @@
     },
     "libraries": {
       "label": "datasetbibliotek"
+    },
+    "hideIncompatibleDatasets": {
+      "label": "skjul datasæt på andre sprog"
     },
     "wordFilter": {
       "label": "filtrera stötande ord"
@@ -506,7 +512,7 @@
       "label": "sidste besøket"
     },
     "calSeen": {
-      "label": "{companion}s gjenstand Sett"
+      "label": "{companion}s sete ting"
     },
     "calPets": {
       "label": "ganger {companion} klappats"
@@ -527,10 +533,25 @@
       "label": "sist Sett version"
     },
     "updateTold": {
-      "label": "opdatering nevnt"
+      "label": "opdatering nævnt"
     },
     "calArmLifts": {
-      "label": "ganger {companion}s arm lyfts"
+      "label": "antal gange {companion}s arm er blevet løftet"
+    },
+    "calPetsToSleep": {
+      "label": "antal gange {companion} blev klappet i søvn"
+    },
+    "calEarlyWakes": {
+      "label": "antal gange {companion} blev vækket tidligt"
+    },
+    "calOvernightSleep": {
+      "label": "fremskridt for {companion}s nattesøvn"
+    },
+    "calOvernightDone": {
+      "label": "præstation for ledsagers nattesøvn opnået"
+    },
+    "calShutdown": {
+      "label": "nedlukningstilstand for {companion}"
     },
     "restartRun": {
       "label": "sidste start"
@@ -611,26 +632,9 @@
     "numpadConfig": {
       "label": "tiotangentstestets konfiguration"
     },
-    "customVisionProfiles": {
-      "label": "tilpassede synsprofiler"
-    },
-    "hideIncompatibleDatasets": {
-      "label": "skjul datasæt på andre sprog"
-    },
-    "calPetsToSleep": {
-      "label": "antal gange {companion} blev klappet i søvn"
-    },
-    "calEarlyWakes": {
-      "label": "antal gange {companion} blev vækket tidligt"
-    },
-    "calOvernightSleep": {
-      "label": "fremskridt for {companion}s nattesøvn"
-    },
-    "calOvernightDone": {
-      "label": "præstation for ledsagers nattesøvn opnået"
-    },
-    "calShutdown": {
-      "label": "nedlukningstilstand for {companion}"
+    "autoDownloadUpdates": {
+      "label": "download opdateringer automatisk",
+      "description": "nye versioner downloades i baggrunden og venter; kalibre skifter aldrig, før du godkender det. slået fra downloades de kun, når du beder om det"
     }
   },
   "actions": {
@@ -696,16 +700,16 @@
     "sections_label": "inställningssektioner"
   },
   "storage_screen": {
-    "profile_breakdown": "hvad denne profil består af",
-    "downloaded_from_libraries": "downloadet fra biblioteker",
-    "imported_by_you": "importeret af dig",
     "measuring": "måler…",
     "space_used": "pladsforbrug",
     "yes": "ja, {label}",
     "export_first": "eksportér først",
     "kalibre_is_using_of_the": "kalibre bruger {formatSize} af de {formatSize2}, denne browser tillader.",
     "kalibre_is_using_about": "kalibre bruger cirka {formatSize}.",
-    "couldn_t_measure": "kunne ikke måle: {message}"
+    "couldn_t_measure": "kunne ikke måle: {message}",
+    "profile_breakdown": "hvad denne profil består af",
+    "downloaded_from_libraries": "downloadet fra biblioteker",
+    "imported_by_you": "importeret af dig"
   },
   "theme_editor": {
     "sample_of_this_theme": "eksempel på dette temat",
@@ -733,6 +737,7 @@
       "textDim": "nedtonad tekst",
       "accent": "accent",
       "correct": "skrevet tekst",
+      "corrected": "første rettelse",
       "incorrect": "fejl",
       "extra": "ekstra bogstaver",
       "caret": "markør",
@@ -742,8 +747,7 @@
       "heat1": "tangentvärme 1",
       "heat2": "tangentvärme 2",
       "heat3": "tangentvärme 3",
-      "heat4": "tangentvärme 4",
-      "corrected": "første rettelse"
+      "heat4": "tangentvärme 4"
     },
     "sample_correct": "quick brown ",
     "sample_incorrect": "fxo",
@@ -775,6 +779,7 @@
     "training": "trening",
     "accessibility": "tillgänglighet",
     "data": "data",
+    "updates": "opdateringer",
     "manage-data": "administrer data"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "problem",
     "tap_to_preview": "forhåndsvis",
     "reset_to_preset": "nulstil"
+  },
+  "updates_panel": {
+    "available": "v{version} er tilgængelig. den er ikke downloadet, så intet er ændret.",
+    "download": "download v{version}",
+    "downloading": "downloader…",
+    "download_failed": "downloadet blev ikke færdigt. intet er ændret; du kan prøve igen.",
+    "downloaded": "v{version} er downloadet og venter. intet ændres, før du opdaterer.",
+    "held": "v{version} er downloadet på denne enhed, men kalibre kører v{current}, indtil du opdaterer.",
+    "update_refused": "den version er ikke færdig med at downloade, så den kan ikke bruges endnu.",
+    "recovery_heading": "forrige version",
+    "recovery_none": "der er ingen tidligere version gemt på denne enhed, så der er intet at gå tilbage til.",
+    "recovery_reverted": "du gik tilbage til en tidligere version. den nyere er stadig gemt; opdater til den, når du er klar.",
+    "recovery_held": "kalibre kører den version, du sidst godkendte. den nyere venter på din godkendelse ovenfor.",
+    "recovery_unavailable": "kalibre kan ikke nå sin opdateringstjeneste lige nu, så den kan ikke se, om en tidligere version er gemt. genindlæs siden og kig igen."
   }
 }

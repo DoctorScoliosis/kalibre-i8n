@@ -175,9 +175,9 @@
         "cream": "cream",
         "rose": "rose",
         "harbour": "harbour",
-        "contrast": "høy kontrast",
         "nordic": "nordisk",
-        "copper": "kobber"
+        "copper": "kobber",
+        "contrast": "høy kontrast"
       }
     },
     "themeDark": {
@@ -190,10 +190,10 @@
         "forest": "forest",
         "plum": "plum",
         "slate": "slate",
-        "terminal": "terminal",
-        "contrast-night": "høy nattkontrast",
         "cyber": "cyber",
-        "amber": "rav"
+        "amber": "rav",
+        "terminal": "terminal",
+        "contrast-night": "høy nattkontrast"
       }
     },
     "theme": {
@@ -212,17 +212,20 @@
         "forest": "forest",
         "plum": "plum",
         "slate": "slate",
-        "terminal": "terminal",
-        "contrast": "høy kontrast",
-        "contrast-night": "høy nattkontrast",
         "nordic": "nordisk",
         "copper": "kobber",
         "cyber": "cyber",
-        "amber": "rav"
+        "amber": "rav",
+        "terminal": "terminal",
+        "contrast": "høy kontrast",
+        "contrast-night": "høy nattkontrast"
       }
     },
     "customThemes": {
       "label": "dine temaer"
+    },
+    "customVisionProfiles": {
+      "label": "egendefinerte fargesynprofiler"
     },
     "typingFontSize": {
       "label": "textstorlek i skriveområdet",
@@ -452,6 +455,7 @@
     },
     "language": {
       "label": "språk",
+      "picker_title": "språkvelger",
       "description": "grensesnittspråk; last inn på nytt etter endring",
       "option": {
         "en-GB": "English (UK)",
@@ -459,8 +463,7 @@
         "zh-CN": "简体中文 (Chinese Simplified)",
         "qps": "pseudo",
         "qps-wide": "pseudo wide"
-      },
-      "picker_title": "språkvelger"
+      }
     },
     "backupFrequency": {
       "label": "automatiske sikkerhetskopier",
@@ -475,7 +478,7 @@
     },
     "updateCheck": {
       "label": "søk etter oppdateringer",
-      "description": "hvordan ofte kalibre leter etter en ny version; den uppdaterar likevel bare når du ber om det",
+      "description": "hvor ofte kalibre leter etter en ny versjon; den venter uansett på deg",
       "option": {
         "5min": "hver 5. minutt",
         "15min": "var 15:e minutt",
@@ -489,6 +492,9 @@
     },
     "libraries": {
       "label": "datasetbibliotek"
+    },
+    "hideIncompatibleDatasets": {
+      "label": "skjul datasett på andre språk"
     },
     "wordFilter": {
       "label": "filtrer støtende ord"
@@ -506,7 +512,7 @@
       "label": "siste besøket"
     },
     "calSeen": {
-      "label": "{companion}s gjenstand Sett"
+      "label": "{companion}s sette ting"
     },
     "calPets": {
       "label": "ganger {companion} klappats"
@@ -530,7 +536,22 @@
       "label": "oppdatering nevnt"
     },
     "calArmLifts": {
-      "label": "ganger {companion}s arm lyfts"
+      "label": "antall ganger {companion}s arm er løftet"
+    },
+    "calPetsToSleep": {
+      "label": "antall ganger {companion} ble klappet i søvn"
+    },
+    "calEarlyWakes": {
+      "label": "antall ganger {companion} ble vekket tidlig"
+    },
+    "calOvernightSleep": {
+      "label": "fremgang for {companion}s nattesøvn"
+    },
+    "calOvernightDone": {
+      "label": "prestasjon for nattesøvn med ledsager oppnådd"
+    },
+    "calShutdown": {
+      "label": "{companion}s avstengingstilstand"
     },
     "restartRun": {
       "label": "siste start"
@@ -611,26 +632,9 @@
     "numpadConfig": {
       "label": "konfigurasjon for talltastaturtest"
     },
-    "customVisionProfiles": {
-      "label": "egendefinerte fargesynprofiler"
-    },
-    "hideIncompatibleDatasets": {
-      "label": "skjul datasett på andre språk"
-    },
-    "calPetsToSleep": {
-      "label": "antall ganger {companion} ble klappet i søvn"
-    },
-    "calEarlyWakes": {
-      "label": "antall ganger {companion} ble vekket tidlig"
-    },
-    "calOvernightSleep": {
-      "label": "fremgang for {companion}s nattesøvn"
-    },
-    "calOvernightDone": {
-      "label": "prestasjon for nattesøvn med ledsager oppnådd"
-    },
-    "calShutdown": {
-      "label": "{companion}s avslåingstilstand"
+    "autoDownloadUpdates": {
+      "label": "last ned oppdateringer automatisk",
+      "description": "nye versjoner lastes ned i bakgrunnen og venter; kalibre bytter aldri før du godkjenner det. når det er av, lastes de bare ned når du ber om det"
     }
   },
   "actions": {
@@ -733,6 +737,7 @@
       "textDim": "nedtonad tekst",
       "accent": "accent",
       "correct": "skrevet tekst",
+      "corrected": "første retting",
       "incorrect": "feil",
       "extra": "extra bokstaver",
       "caret": "markør",
@@ -742,8 +747,7 @@
       "heat1": "tastevarme 1",
       "heat2": "tastevarme 2",
       "heat3": "tastevarme 3",
-      "heat4": "tastevarme 4",
-      "corrected": "første retting"
+      "heat4": "tastevarme 4"
     },
     "sample_correct": "quick brown ",
     "sample_incorrect": "fxo",
@@ -775,6 +779,7 @@
     "training": "trening",
     "accessibility": "tilgjengelighet",
     "data": "data",
+    "updates": "oppdateringer",
     "manage-data": "administrer data"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "problem",
     "tap_to_preview": "forhåndsvis",
     "reset_to_preset": "tilbakestill"
+  },
+  "updates_panel": {
+    "available": "v{version} er tilgjengelig. den er ikke lastet ned, så ingenting er endret.",
+    "download": "last ned v{version}",
+    "downloading": "laster ned…",
+    "download_failed": "nedlastingen ble ikke ferdig. ingenting er endret; du kan prøve igjen.",
+    "downloaded": "v{version} er lastet ned og venter. ingenting endres før du oppdaterer.",
+    "held": "v{version} er lastet ned på denne enheten, men kalibre kjører v{current} til du oppdaterer.",
+    "update_refused": "den versjonen er ikke ferdig nedlastet, så den kan ikke brukes ennå.",
+    "recovery_heading": "forrige versjon",
+    "recovery_none": "det er ingen tidligere versjon lagret på denne enheten, så det er ingenting å gå tilbake til.",
+    "recovery_reverted": "du gikk tilbake til en tidligere versjon. den nyere er fortsatt lagret; oppdater til den når du er klar.",
+    "recovery_held": "kalibre kjører versjonen du sist godkjente. den nyere venter på godkjenningen din ovenfor.",
+    "recovery_unavailable": "kalibre får ikke kontakt med oppdateringstjenesten akkurat nå, så den kan ikke se om en tidligere versjon er lagret. last inn siden på nytt og se igjen."
   }
 }

@@ -124,9 +124,6 @@
     "keys": {
       "title": "de nye taster hver for sig"
     },
-    "mix": {
-      "title": "de nye taster sammen med resten"
-    },
     "pairs": {
       "title": "tastpar og mønstre"
     },
@@ -135,9 +132,27 @@
     },
     "reaches": {
       "title": "rækkevidde fra udgangsstillingen"
+    },
+    "mix": {
+      "title": "de nye taster sammen med resten"
     }
   },
+  "tiers": {
+    "bronze": "bronze",
+    "silver": "sølv",
+    "gold": "guld",
+    "diamond": "diamant"
+  },
   "ui": {
+    "step_count": "{count, plural, one {# trin} other {# trin}}",
+    "lesson_steps_badge": "{count, plural, one {# trin} other {# trin}}",
+    "result_tier_achieved": "{tier} opnået: {id} {title}",
+    "tier_next_heading": "For at nå {nextTier}, sigt efter:",
+    "tier_diamond_achieved": "★ diamant-perfektion: {id} {title}!",
+    "preview_step_1": "trin 1",
+    "preview_step_2": "trin 2",
+    "preview_all": "alle",
+    "preview_keys_label": "Forhåndsvisning af lektionstaster",
     "the_steps_again": "stegen igen",
     "steps_first": "{count} korte steg først: de nye tastene i mønster, siden med tastene du kan. Siden testet.",
     "steps_title": "De {count} korte stegen med de nye tastene, siden testet",
@@ -217,23 +232,14 @@
     "level_progress": " · lv {level} · {remaining} igen",
     "goal_met": "✓ daglig matl oppnattt · {amount} idag",
     "goal_progress": "daglig matl · {done} av {target} idag",
-    "round_summary": "runda {round}: {wpm} wpm · {accuracy}% — mellemrum for næste runda",
-    "hints_prep": "esc hoppar til testet · mellemrum næste {unit}",
-    "hints_normal": "esc pausa · mellemrum næste {unit}",
     "runner_finish": "avslutt",
     "runner_resume": "fortsæt",
     "runner_paused": "pauset",
     "runner_restart": "start igen ",
     "runner_quit": "avslutt uden å gem ",
-    "step_count": "{count, plural, one {# trin} other {# trin}}",
-    "lesson_steps_badge": "{count, plural, one {# trin} other {# trin}}",
-    "result_tier_achieved": "{tier} opnået: {id} {title}",
-    "tier_next_heading": "For at nå {nextTier}, sigt efter:",
-    "tier_diamond_achieved": "★ diamant-perfektion: {id} {title}!",
-    "preview_step_1": "trin 1",
-    "preview_step_2": "trin 2",
-    "preview_all": "alle",
-    "preview_keys_label": "Forhåndsvisning af lektionstaster"
+    "round_summary": "runda {round}: {wpm} wpm · {accuracy}% — mellemrum for næste runda",
+    "hints_prep": "esc hoppar til testet · mellemrum næste {unit}",
+    "hints_normal": "esc pausa · mellemrum næste {unit}"
   },
   "cal_wardrobe": {
     "whose_wardrobe": "vems garderobe",
@@ -391,7 +397,7 @@
   "learn_till": {
     "till": "kasse",
     "customers_queue_at_your_till": "Kunder står i kø ved din kasse. Hver har betalt med en seddel: regn byttepengene ud, tast dem på det numeriske tastatur og tryk på enter. Kundernes tålmodighed svinder, mens de venter, så hurtig og præcis betjening sender dem videre og bringer den næste frem. Et forkert svar koster tålmodighed, og når tre har forladt butikken, lukker kassen. Byttepengene er altid nøjagtige på øren.",
-    "your_best_customers_served_in": "dit beste: {best} Kunder betjente i en rad",
+    "your_best_customers_served_in": "dit bedste: {best} kunder betjent i træk",
     "no_shifts_yet": "ingen skift ennå",
     "open_the_till": "åpne kassen",
     "the_customer_s_patience": "kundens tålmodighed",
@@ -422,7 +428,7 @@
   },
   "mascot": {
     "open_wardrobe": "{name}: åpne {companion, select, cal {hans} libby {hennes} other {deras}} garderobe",
-    "open_s_wardrobe": "{name}: åpne {name2}s garderobe",
+    "open_s_wardrobe": "{name}: åbn {name2}s garderobe",
     "asleep_label": "{name}, sover: väck {companion, select, cal {honom} libby {henne} other {dem}}",
     "shutdown_label": "{name}, lukket ned: tryk for at genstarte {companion, select, cal {ham} libby {hende} other {dem}}",
     "booting_label": "{name}, starter op",
@@ -556,11 +562,5 @@
       "divide": "divisjon",
       "percent": "prosent"
     }
-  },
-  "tiers": {
-    "bronze": "bronze",
-    "silver": "sølv",
-    "gold": "guld",
-    "diamond": "diamant"
   }
 }

@@ -175,6 +175,8 @@
         "cream": "cream",
         "rose": "rose",
         "harbour": "harbour",
+        "nordic": "nordisk",
+        "copper": "koppar",
         "contrast": "hög kontrast"
       }
     },
@@ -188,6 +190,8 @@
         "forest": "forest",
         "plum": "plum",
         "slate": "slate",
+        "cyber": "cyber",
+        "amber": "bärnsten",
         "terminal": "terminal",
         "contrast-night": "hög nattkontrast"
       }
@@ -208,6 +212,10 @@
         "forest": "forest",
         "plum": "plum",
         "slate": "slate",
+        "nordic": "nordisk",
+        "copper": "koppar",
+        "cyber": "cyber",
+        "amber": "bärnsten",
         "terminal": "terminal",
         "contrast": "hög kontrast",
         "contrast-night": "hög nattkontrast"
@@ -215,6 +223,9 @@
     },
     "customThemes": {
       "label": "dina teman"
+    },
+    "customVisionProfiles": {
+      "label": "anpassade färgseendeprofiler"
     },
     "typingFontSize": {
       "label": "textstorlek i skrivområdet",
@@ -227,11 +238,15 @@
       "label": "skrivtypsnittets vikt",
       "description": "hur fet texten du skriver är",
       "option": {
+        "100": "tunn",
+        "200": "extra lätt",
         "300": "300",
         "400": "400",
         "500": "500",
         "600": "600",
-        "700": "700"
+        "700": "700",
+        "800": "extra fet",
+        "900": "svart"
       }
     },
     "typingLineHeight": {
@@ -440,6 +455,7 @@
     },
     "language": {
       "label": "språk",
+      "picker_title": "språkval",
       "description": "gränssnittsspråk; ladda om efter ändring",
       "option": {
         "en-GB": "English (UK)",
@@ -477,6 +493,9 @@
     "libraries": {
       "label": "datasetbibliotek"
     },
+    "hideIncompatibleDatasets": {
+      "label": "dölj dataset på andra språk"
+    },
     "wordFilter": {
       "label": "filtrera stötande ord"
     },
@@ -493,7 +512,7 @@
       "label": "senaste besöket"
     },
     "calSeen": {
-      "label": "{companion}s föremål sedda"
+      "label": "{companion}s sedda föremål"
     },
     "calPets": {
       "label": "gånger {companion} klappats"
@@ -517,7 +536,22 @@
       "label": "uppdatering nämnd"
     },
     "calArmLifts": {
-      "label": "gånger {companion}s arm lyfts"
+      "label": "antal gånger {companion}s arm har lyfts"
+    },
+    "calPetsToSleep": {
+      "label": "antal gånger {companion} klappades till sömns"
+    },
+    "calEarlyWakes": {
+      "label": "antal gånger {companion} väcktes tidigt"
+    },
+    "calOvernightSleep": {
+      "label": "nattömnsframsteg för {companion}"
+    },
+    "calOvernightDone": {
+      "label": "framsteg för följeslagarens nattsömn uppnått"
+    },
+    "calShutdown": {
+      "label": "avstängningsstatus för {companion}"
     },
     "restartRun": {
       "label": "senaste start"
@@ -597,6 +631,10 @@
     },
     "numpadConfig": {
       "label": "tiotangentstestets konfiguration"
+    },
+    "autoDownloadUpdates": {
+      "label": "ladda ner uppdateringar automatiskt",
+      "description": "nya versioner laddas ner i bakgrunden och väntar; kalibre byter aldrig förrän du godkänner. när det är av laddas de bara ner när du ber om det"
     }
   },
   "actions": {
@@ -668,7 +706,10 @@
     "export_first": "exportera först",
     "kalibre_is_using_of_the": "kalibre använder {formatSize} av de {formatSize2} som den här webbläsaren tillåter.",
     "kalibre_is_using_about": "kalibre använder ungefär {formatSize}.",
-    "couldn_t_measure": "kunde inte mäta: {message}"
+    "couldn_t_measure": "kunde inte mäta: {message}",
+    "profile_breakdown": "vad denna profil består av",
+    "downloaded_from_libraries": "nedladdat från bibliotek",
+    "imported_by_you": "importerat av dig"
   },
   "theme_editor": {
     "sample_of_this_theme": "exempel på det här temat",
@@ -696,6 +737,7 @@
       "textDim": "nedtonad text",
       "accent": "accent",
       "correct": "skriven text",
+      "corrected": "första rättelsen",
       "incorrect": "misstag",
       "extra": "extra bokstäver",
       "caret": "markör",
@@ -736,10 +778,60 @@
     "content": "innehåll",
     "training": "träning",
     "accessibility": "tillgänglighet",
-    "data": "data"
+    "data": "data",
+    "updates": "uppdateringar",
+    "manage-data": "hantera data"
   },
   "stepper": {
     "decrease": "minska {label}",
     "increase": "öka {label}"
+  },
+  "vision_tester": {
+    "open_tester": "testyta & anpassade profiler",
+    "title": "testyta för färgseende",
+    "modes_heading": "synlägen & filter",
+    "current_mode": "aktivt: {name}",
+    "previewing_mode": "förhandsvisar: {name}",
+    "apply": "tillämpa läge",
+    "cancel": "avbryt",
+    "close": "stäng",
+    "custom_profiles": "anpassade profiler",
+    "create_profile": "ny anpassad profil",
+    "edit_profile": "redigera profil",
+    "delete_profile": "ta bort profil",
+    "profile_name": "profilnamn",
+    "export": "exportera profil",
+    "import": "importera profil",
+    "import_error": "importen misslyckades: {reason}",
+    "import_invalid_json": "Ogiltigt JSON-format",
+    "import_invalid_envelope": "Ogiltigt formatkuvert",
+    "import_unsupported_version": "Profilversionen stöds inte: {version}",
+    "imported": "importerade profilen „{name}”",
+    "sample_heading": "interaktivt semantiskt prov",
+    "sample_caption": "Exemplen visar verklig skrivtext, fel, extra bokstäver, diagramlinjer, värmeskalor och statusindikatorer.",
+    "disclaimer": "Justeringarna är till för gränssnittets tillgänglighet och tydlighet. De diagnostiserar eller behandlar inte synfel.",
+    "validation_error": "kan inte spara profil: {reason}",
+    "duplicate_name": "Det finns redan en profil med namnet „{name}”.",
+    "monotonic_hint": "Värmeskalan måste behålla en strikt ordnad luminans.",
+    "monochrome_hint": "Viktiga gränssnittsmarkörer måste förbli särskiljbara.",
+    "status_ok": "bra",
+    "status_warn": "granska",
+    "status_fail": "problem",
+    "tap_to_preview": "förhandsvisa",
+    "reset_to_preset": "återställ"
+  },
+  "updates_panel": {
+    "available": "v{version} är tillgänglig. den har inte laddats ner, så inget har ändrats.",
+    "download": "ladda ner v{version}",
+    "downloading": "laddar ner…",
+    "download_failed": "nedladdningen blev inte klar. inget har ändrats; du kan försöka igen.",
+    "downloaded": "v{version} är nedladdad och väntar. inget ändras förrän du uppdaterar.",
+    "held": "v{version} är nedladdad på den här enheten, men kalibre fortsätter köra v{current} tills du uppdaterar.",
+    "update_refused": "den versionen har inte laddats ner färdigt än, så den kan inte användas ännu.",
+    "recovery_heading": "tidigare version",
+    "recovery_none": "ingen tidigare version finns sparad på den här enheten, så det finns inget att gå tillbaka till.",
+    "recovery_reverted": "du gick tillbaka till en tidigare version. den nyare finns kvar; uppdatera till den när du är redo.",
+    "recovery_held": "kalibre kör den version du senast godkände. den nyare väntar på ditt godkännande ovan.",
+    "recovery_unavailable": "kalibre når inte sin uppdateringstjänst just nu och kan därför inte avgöra om det finns en tidigare version sparad. ladda om sidan och titta igen."
   }
 }

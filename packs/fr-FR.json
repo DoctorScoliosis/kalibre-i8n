@@ -7,9 +7,9 @@
     "fallback": "en-GB",
     "lowercaseDates": true,
     "reviewed": "machine",
-    "revision": 11,
-    "version": "2026-11-23",
-    "changes": "Review status corrected from community to machine: all translations are machine authored"
+    "revision": 12,
+    "version": "2026-12-05",
+    "changes": "Completed all 5,558 messages (machine translation, not native-reviewed); corrected the physical key charm to clé"
   },
   "strings": {
     "about": {
@@ -129,6 +129,9 @@
         "tickled": "chatouiller votre compagnon {count, plural, one {# fois} many {# fois} other {# fois}}",
         "pokedTooMuch": "piquer votre compagnon huit fois de suite rapidement",
         "armLifted": "soulever le bras suspendu sur la page À propos",
+        "petsToSleep": "caressez votre compagnon pour le rendormir {count, plural, one {# fois} many {# fois} other {# fois}}",
+        "earlyWakes": "réveillez votre compagnon peu après son endormissement {count, plural, one {# fois} many {# fois} other {# fois}}",
+        "overnightSleep": "laissez votre compagnon dormir pendant {hours, plural, one {# heure} many {# heures} other {# heures}} la nuit sur la page À propos",
         "quickRestarts": "redémarrer Kalibre {count, plural, one {# fois} many {# fois} other {# fois}} de suite rapidement, en piquant ou chatouillant votre compagnon entre chaque",
         "racesDone": "terminer {count, plural, one {# course} many {# courses} other {# courses}}",
         "raceWins": "gagner une course {difficulty, select, easy {facile } normal {normale } hard {difficile } other {}}{mode, select, sprint {sprint } endurance {endurance } grand_prix {grand prix } other {}} {solo, select, true {seul} false {en réseau} other {}}",
@@ -170,6 +173,9 @@
       "wpm-80": {
         "name": "Vif"
       },
+      "wpm-90": {
+        "name": "quatre-vingt-dix mots"
+      },
       "wpm-100": {
         "name": "Trois chiffres"
       },
@@ -203,6 +209,9 @@
       "words-10k": {
         "name": "Dix mille mots"
       },
+      "words-50k": {
+        "name": "cinquante mille"
+      },
       "words-100k": {
         "name": "Cent mille mots"
       },
@@ -230,6 +239,9 @@
       "sustained-10": {
         "name": "Endurance"
       },
+      "sustained-15": {
+        "name": "quinze minutes"
+      },
       "sustained-20": {
         "name": "La longue durée"
       },
@@ -245,6 +257,9 @@
       "book-finished": {
         "name": "Jusqu'à la dernière page"
       },
+      "books-3": {
+        "name": "trilogie"
+      },
       "books-5": {
         "name": "Ne jamais le poser"
       },
@@ -257,6 +272,9 @@
       "mastered-25": {
         "name": "Réparé"
       },
+      "mastered-50": {
+        "name": "cinquante corrigés"
+      },
       "mastered-100": {
         "name": "Comme neuf"
       },
@@ -268,6 +286,9 @@
       },
       "drills-10": {
         "name": "Exercé"
+      },
+      "drills-25": {
+        "name": "sergent instructeur"
       },
       "drills-100": {
         "name": "C'est en forgeant qu'on devient forgeron"
@@ -359,9 +380,6 @@
       "castle-normal": {
         "name": "Défense des murs"
       },
-      "castle-easy": {
-        "name": "Première brèche"
-      },
       "castle-hard": {
         "name": "Gardien du château"
       },
@@ -380,6 +398,9 @@
       "hard-win": {
         "name": "La manière forte"
       },
+      "castle-easy": {
+        "name": "Première brèche"
+      },
       "space-win": {
         "name": "Coque intacte"
       },
@@ -393,34 +414,44 @@
         "name": "Correcteur en chef"
       },
       "buffet-host": {
-        "name": "Hôte du buffet"
+        "name": "Hôte du buffet",
+        "says": "gardez un buffet Feed ouvert pendant 5 minutes"
       },
       "full-house": {
-        "name": "Complet"
+        "name": "Complet",
+        "says": "servez 50 commandes de buffet dans Feed au total"
       },
       "no-hints": {
-        "name": "Aucun indice nécessaire"
+        "name": "Aucun indice nécessaire",
+        "says": "tenez 3 minutes en mangeur difficile dans Feed sans lui donner un mot avec indice"
       },
       "station-down": {
-        "name": "Station hors service"
+        "name": "Station hors service",
+        "says": "détruisez une station spatiale dans Space"
       },
       "shrapnel-storm": {
-        "name": "Tempête d'éclats"
+        "name": "Tempête d'éclats",
+        "says": "détruisez 3 ennemis avec les éclats d’une mine dans Space"
       },
       "stacked": {
-        "name": "Empilé"
+        "name": "Empilé",
+        "says": "activez deux bonus en même temps dans Space"
       },
       "autopilot-ace": {
-        "name": "As du pilotage automatique"
+        "name": "As du pilotage automatique",
+        "says": "détruisez 10 ennemis avec l’automate dans Space au total"
       },
       "dazed": {
-        "name": "Étourdi et confus"
+        "name": "Étourdi et confus",
+        "says": "étourdissez 25 assaillants dans Castle au total"
       },
       "spoils-of-war": {
-        "name": "Butin de guerre"
+        "name": "Butin de guerre",
+        "says": "utilisez 10 bonus dans Castle au total"
       },
       "clean-sweep": {
-        "name": "Coup de balai"
+        "name": "Coup de balai",
+        "says": "corrigez toutes les erreurs d’un passage Spot sans signaler un mot correct"
       },
       "race-first": {
         "name": "À vos marques"
@@ -539,17 +570,11 @@
       "pets-500": {
         "name": "Inséparables"
       },
-      "pets-1000": {
-        "name": "Dévoué"
-      },
       "pokes-1": {
         "name": "Boop"
       },
       "pokes-100": {
         "name": "Pique, pique, pique"
-      },
-      "poke-fit": {
-        "name": "Ça suffit"
       },
       "tickles-1": {
         "name": "Chatouilleux"
@@ -650,6 +675,12 @@
       "first-try": {
         "name": "Premier essai"
       },
+      "pets-1000": {
+        "name": "Dévoué"
+      },
+      "poke-fit": {
+        "name": "Ça suffit"
+      },
       "restarts-3": {
         "name": "Déjà vu"
       },
@@ -664,6 +695,15 @@
       },
       "word-bomb": {
         "name": "Passage en mode nucléaire"
+      },
+      "sweet-dreams": {
+        "name": "fais de beaux rêves"
+      },
+      "early-wake": {
+        "name": "déjà ?"
+      },
+      "overnight-sleep": {
+        "name": "profondément endormi"
       },
       "achievement_badges": {
         "secret": "secret",
@@ -688,6 +728,38 @@
         "badges": "badges",
         "extras": "extras",
         "sections_label": "sections de réussites"
+      },
+      "siege-breaker": {
+        "name": "briseur de siège",
+        "says": "détruisez 10 catapultes dans Castle au total"
+      },
+      "bomb-disposal": {
+        "name": "démineur",
+        "says": "désamorcez 25 bâtons de dynamite dans Castle au total"
+      },
+      "bucket-brigade": {
+        "name": "chaîne des seaux",
+        "says": "éteignez 25 incendies dans Castle au total"
+      },
+      "giant-killer": {
+        "name": "tueur de géant",
+        "says": "terrassez un géant dans Castle"
+      },
+      "reinforcements": {
+        "name": "renforts",
+        "says": "déployez 100 soldats dans Castle au total"
+      },
+      "king-safe": {
+        "name": "roi en sécurité",
+        "says": "remportez une ascension Castle"
+      },
+      "off-the-wall": {
+        "name": "bas les échelles",
+        "says": "repoussez 20 échelles de la tour dans Castle au total"
+      },
+      "cut-loose": {
+        "name": "cordes coupées",
+        "says": "tranchez 20 grappins dans Castle au total"
       }
     },
     "cards": {
@@ -712,12 +784,19 @@
         "what_your_card_wears": "ce que votre carte porte",
         "colour": "couleur {tokenLabel}",
         "theme_default_colour": "couleur par défaut du thème",
+        "rotate_left": "tourner à gauche",
+        "rotate_right": "tourner à droite",
+        "scale_smaller": "plus petit",
+        "scale_bigger": "plus grand",
         "delete_sticker": "supprimer l'autocollant",
         "sticker_arrows_move_it_and": "autocollant {name} : les flèches le déplacent, [ et ] le tournent, supprimer l'enlève ; sélectionnez-le pour sa couleur et sa taille",
         "selected_sticker_s_colour": "couleur de l'autocollant sélectionné",
+        "blend_into": "fondre dans",
+        "showcase_achievements": "mettre en avant les succès",
         "add_a_sticker": "ajouter un autocollant {name}",
         "a_secret_sticker": "un autocollant secret",
         "a_card_shows_at_most": "une carte affiche au maximum {MAX_SHOWCASE}",
+        "a_card_holds_at_most_stickers": "une carte contient au maximum {max} autocollants",
         "remove_every_sticker": "supprimer tous les autocollants",
         "nothing_to_show_off_yet": "Rien à montrer pour l'instant. Vos réalisations apparaîtront ici au fur et à mesure que vous les obtiendrez.",
         "tabs": {
@@ -1028,7 +1107,8 @@
         "usual_livery_colour": "couleur de livrée habituelle",
         "livery_colour_2": "couleur de livrée",
         "this_is_your_car_on": "Voici votre voiture sur la piste, et pour tous ceux qui courent contre vous. Elle ne porte que des pièces que vous avez gagnées.",
-        "your_race_car": "votre voiture de course"
+        "your_race_car": "votre voiture de course",
+        "open_garage": "ouvrir le garage"
       }
     },
     "chrome": {
@@ -1046,6 +1126,7 @@
       },
       "curtain": {
         "fetching": "récupération des livres et du dictionnaire, une seule fois",
+        "report_problem": "signaler un problème",
         "taking_longer": "cela prend plus de temps que d'habitude…",
         "reload": "recharger",
         "books_downloading": "les livres sont encore en téléchargement. vous pouvez commencer maintenant, ils finiront en arrière-plan.",
@@ -1053,7 +1134,15 @@
         "still_loading": "toujours en cours de chargement. vérifiez votre connexion, puis rechargez. une fois que kalibre est chargé ici, il fonctionne hors ligne.",
         "older_tab": "kalibre est ouvert dans un autre onglet, sur une version plus ancienne. fermez cet onglet et celui-ci continuera.",
         "couldnt_load": "kalibre n'a pas pu se charger. vérifiez votre connexion, puis rechargez.",
-        "browser_too_old": "ce navigateur est trop ancien pour kalibre. une version récente de chrome, edge, firefox ou safari est requise."
+        "browser_too_old": "ce navigateur est trop ancien pour kalibre. une version récente de chrome, edge, firefox ou safari est requise.",
+        "go_back_to_previous": "revenir à la v{version}",
+        "fact_label": "le saviez-vous ?",
+        "fact_category_keyboards": "claviers",
+        "fact_category_typing": "frappe",
+        "fact_category_linguistics": "linguistique",
+        "fact_category_literature": "littérature",
+        "fact_category_features": "kalibre",
+        "fact_category_general": "anecdotes"
       },
       "footer": {
         "shortcuts": "raccourcis clavier",
@@ -1074,6 +1163,13 @@
       "pwa": {
         "ios": "sur iphone et ipad, ajoutez kalibre à votre écran d'accueil (dans safari : partager → ajouter à l'écran d'accueil). il s'ouvre en plein écran et conserve ses données, contrairement à un onglet safari qui peut les perdre après 7 jours sans visite.",
         "generic": "ajoutez kalibre à votre écran d'accueil (menu du navigateur → ajouter à l'écran d'accueil, ou installer). une fois installé, il s'ouvre en plein écran, et le navigateur est plus susceptible de conserver ses données."
+      },
+      "device_gate": {
+        "document_title": "kalibre · écran plus grand requis",
+        "title": "kalibre a besoin d’un écran plus grand",
+        "phone": "les téléphones ne sont pas pris en charge. l’espace de frappe, les outils et les jeux de kalibre nécessitent plus d’espace qu’un téléphone ne peut en offrir.",
+        "platforms": "utilisez un ordinateur, un iPad sous iPadOS ou une tablette Android. l’affichage en mode paysage est particulièrement adapté.",
+        "keyboard": "un clavier physique est recommandé pour les longues séances de frappe, mais il n’est pas obligatoire. les claviers virtuels restent pris en charge sur tablette."
       },
       "misc": {
         "kalibre_about": "kalibre, à propos",
@@ -1115,7 +1211,19 @@
         "badge_in_update": "dans cette mise à jour",
         "badge_current": "actuel",
         "notes_not_yet": "les notes pour cette version s'affichent une fois installée.",
-        "stays_at": "v{current} reste à {link} pendant un certain temps ; ouvrez une sauvegarde là-bas pour continuer à l'utiliser."
+        "stays_at": "v{current} reste à {link} pendant un certain temps ; ouvrez une sauvegarde là-bas pour continuer à l'utiliser.",
+        "changelog_title": "journal des modifications",
+        "view_all_releases": "afficher tout le journal des modifications",
+        "view_latest_only": "afficher uniquement la dernière mise à jour",
+        "historical_releases_count": "{count} {count, plural, one {version précédente} many {versions précédentes} other {versions précédentes}}",
+        "update_ready_unknown": "une mise à jour est prête",
+        "update_available": "v{version} est disponible · télécharger",
+        "updated_elsewhere": "kalibre a été mis à jour dans un autre onglet · recharger",
+        "download_to": "télécharger v{version}",
+        "update_meta_not_downloaded": "taille du téléchargement : ~{size} · elle n’est pas encore téléchargée, et rien ne change tant que vous ne mettez pas à jour.",
+        "update_meta_not_downloaded_unsized": "elle n’est pas encore téléchargée, et rien ne change tant que vous ne mettez pas à jour.",
+        "downloading": "téléchargement…",
+        "download_failed": "le téléchargement ne s’est pas terminé. rien n’a changé."
       },
       "brand": {
         "kanary_preview_build_notice": "avis de version d'aperçu kanary",
@@ -1240,7 +1348,15 @@
         "select_the_details_below_to": "sélectionnez les détails ci-dessous pour les copier",
         "kalibre_couldn_t_start": "kalibre n'a pas pu démarrer",
         "what_you_ve_saved_is": "ce que vous avez enregistré est toujours dans ce navigateur : recommencer n'y touche pas.",
-        "send_details": "si cela continue à se produire, envoyez les détails à {address}."
+        "send_details": "si cela continue à se produire, envoyez les détails à {address}.",
+        "previous_version_available": "la version précédente de kalibre (v{version}) est toujours téléchargée sur cet appareil.",
+        "rollback_keeps_data": "revenir en arrière modifie les fichiers de l’application, pas vos données enregistrées. si l’ancienne version indique que vos données sont plus récentes, restaurez la copie d’avant la mise à jour.",
+        "go_back_to": "revenir à la v{version}",
+        "confirm_go_back_to": "oui, revenir à la v{version}",
+        "going_back": "retour en cours…",
+        "couldn_t_go_back": "impossible de revenir en arrière : {error}",
+        "previous_version_unavailable": "la version précédente n’est plus disponible",
+        "previous_version_missing": "la version précédente de kalibre (v{version}) n’est plus conservée sur cet appareil, il n’y a donc rien à restaurer."
       },
       "update_gate": {
         "carry_on": "continuer",
@@ -1482,6 +1598,10 @@
         "no": "non",
         "saving": "enregistrement…"
       },
+      "hand": {
+        "left": "gauche",
+        "right": "droite"
+      },
       "plural": {
         "test": "{count, plural, one {# test} many {# tests} other {# tests}}",
         "minute": "{count, plural, one {# minute} many {# minutes} other {# minutes}}",
@@ -1499,10 +1619,13 @@
       "modal": {
         "language_reload_title": "changer de langue ?",
         "language_reload_body": "Kalibre redémarre pour changer de langue. Enregistrez d'abord ce que vous êtes en train de faire : un test en cours, un texte que vous écrivez ou des modifications de thème non enregistrées seront perdus.",
-        "close_named": "fermer {title}"
+        "close_named": "fermer {title}",
+        "headerless_accessible_name_required": "Les fenêtres modales sans en-tête nécessitent un nom accessible."
       },
       "translation": {
-        "not_checked_yet": "(pas encore vérifié par un locuteur natif)"
+        "not_checked_yet": "(pas encore vérifié par un locuteur natif)",
+        "progress": "progression de la traduction : {percent} %",
+        "remaining": "{count, plural, one {# message encore en anglais} many {# messages encore en anglais} other {# messages encore en anglais}}"
       },
       "colour_picker": {
         "saturation_and_brightness": "saturation et luminosité",
@@ -1636,11 +1759,7 @@
         "then": "puis",
         "or": "ou"
       },
-      "custom": "personnalisé",
-      "hand": {
-        "left": "gauche",
-        "right": "droite"
-      }
+      "custom": "personnalisé"
     },
     "companions.cal": {
       "lines": {
@@ -1791,6 +1910,22 @@
           "Oh hé ! Cal ici. Les yeux brillants et la touche prête.",
           "Réveillé ! Réveillé. Totalement réveillé. Salut, je suis Cal."
         ],
+        "yawn": [
+          "*bâââillement*… je commence à avoir très sommeil…",
+          "*bâillement* Si douillet… les paupières se font lourdes…",
+          "*bâââillement*… tu fais les meilleures caresses sur la tête…"
+        ],
+        "earlyWake": [
+          "Déjà ? Mais je venais tout juste de me pelotonner…",
+          "Mmh… déjà réveillé ?",
+          "Quoi— ? Mais tu viens de me border !",
+          "Déjà ? J’ai à peine eu le temps de commencer à rêver…"
+        ],
+        "overnightSleep": [
+          "*ronflement*… mmh… toujours profondément endormi… quelle nuit paisible…",
+          "*respiration douce*… sept heures de beaux rêves… zzz…",
+          "Zzz… quelle nuit reposante… endormi comme un loir…"
+        ],
         "pet": [
           "Prrrr…",
           "Mmm, là. Juste là.",
@@ -1833,6 +1968,18 @@
           "Snrk… hé hé hé… zzz",
           "Zzz… pas la… hé hé… touche… zzz"
         ],
+        "laughingFit": [
+          "Bwahaha ! Surcharge ! Dépassement… de tampon… extinction en cours…",
+          "Ahahaha ! Rebond de touche critique ! Redémarrage dans trois, deux… *boum*",
+          "Hahaha ! Trop de chatouilles ! Crash système ! *bzzzt*",
+          "Héhéhé ! Je ne peux plus— hahaha— mes circuits picotent ! Extinction !"
+        ],
+        "reboot": [
+          "*carillon* Système restauré. Faisons comme si ces chatouilles n’avaient jamais existé.",
+          "Bip boop ! Nouveau départ. S’il te plaît, dis-moi que tu as fini de me chatouiller.",
+          "De nouveau en ligne ! Mes touches sont recalibrées et strictement interdites aux chatouilles.",
+          "Ouah. Quelle aventure. Prêt à taper quand tu veux !"
+        ],
         "updateReady": [
           "Pssst : la v{version} est prête. Le rechargement est dans le pied de page, quand tu veux.",
           "Oh, la v{version} vient d'arriver ! Recharge depuis le pied de page quand tu es prêt. Pas de précipitation.",
@@ -1853,6 +2000,30 @@
           "Nouveau dans ma garde-robe : le {item}. Clique droit sur moi, vite !",
           "Est-ce un {item} ? Pour moi ? Clique droit sur moi !"
         ],
+        "newItem_hat": [
+          "Un nouveau chapeau : le {item} ! Fais un clic droit sur moi pour l’essayer.",
+          "Ooh, le {item} ! Les chapeaux, c’est le top. Clic droit sur moi !"
+        ],
+        "newItem_face": [
+          "Un nouveau style de visage : {item} ! Fais un clic droit sur moi pour l’essayer.",
+          "Regarde ces yeux ! {item} ! Clic droit sur moi, vite !"
+        ],
+        "newItem_necklace": [
+          "Un nouveau collier : le {item} ! Fais un clic droit sur moi pour l’essayer.",
+          "Ooh, le {item} ! Trop classe. Clic droit sur moi !"
+        ],
+        "newItem_bracelet": [
+          "Un nouveau bracelet : le {item} ! Fais un clic droit sur moi pour l’essayer.",
+          "Ooh, le {item} pour mon poignet ! Clic droit sur moi !"
+        ],
+        "newItem_pants": [
+          "Un nouveau bas : {item} ! Fais un clic droit sur moi pour l’essayer.",
+          "Ooh, {item} ! Un pantalon tout neuf. Clic droit sur moi !"
+        ],
+        "newItem_background": [
+          "Une nouvelle tuile de fond : {item} ! Fais un clic droit sur moi pour l’essayer.",
+          "Ooh, le fond {item} ! Clic droit sur moi, vite !"
+        ],
         "newItems": [
           "Oh, {count} nouvelles choses à essayer ! Clique droit sur moi.",
           "{count} nouvelles choses dans ma garde-robe ! Clique droit sur moi pour voir."
@@ -1868,6 +2039,26 @@
         "newCardItem": [
           "Nouveau pour ta carte : le {name} ! Ton profil → ta carte.",
           "Oh, le {name}, pour ta carte de profil. Allez, essaie-le !"
+        ],
+        "newCardItem_border": [
+          "Une nouvelle bordure pour votre carte : la {name} ! Affichez votre style !",
+          "Ooh, la bordure {name} ! Allez, essayez-la sur votre carte !"
+        ],
+        "newCardItem_frame": [
+          "Un nouveau cadre photo pour votre carte : le {name} ! Montrez-le fièrement !",
+          "Ooh, le cadre {name} ! Allez, essayez-le sur votre carte !"
+        ],
+        "newCardItem_aura": [
+          "Une nouvelle aura pour votre carte de profil : la {name} ! Brillez de mille feux !",
+          "Ooh, l’aura {name} ! Allez, essayez-la sur votre carte !"
+        ],
+        "newCardItem_backdrop": [
+          "Un nouveau décor pour votre carte : le {name} ! Regardez votre profil.",
+          "Ooh, le décor {name} ! Mettez en scène votre carte !"
+        ],
+        "newCardItem_sticker": [
+          "Un nouvel autocollant pour votre carte : le {name} ! Collez-le !",
+          "Ooh, un autocollant {name} ! Allez, décorez votre carte !"
         ],
         "newCardItems": [
           "{count} nouvelles choses pour ta carte ! Ton profil → ta carte.",
@@ -1888,6 +2079,26 @@
         "newCarPart": [
           "Quelque chose de nouveau pour ta voiture de course : le {name} ! Ton profil → ta carte → garage.",
           "Oh, {name} pour ta voiture. Allez, essaie-le dans le garage !"
+        ],
+        "newCarPart_body": [
+          "Une nouvelle carrosserie pour votre bolide : la {name} ! Au garage !",
+          "Ooh, une nouvelle voiture : la {name} ! Faites un tour au garage !"
+        ],
+        "newCarPart_paint": [
+          "Une nouvelle peinture pour votre voiture : {name} ! Direction le garage.",
+          "Ooh, peinture {name} pour votre voiture ! Essayez-la au garage !"
+        ],
+        "newCarPart_livery": [
+          "Une nouvelle livrée pour votre bolide : {name} ! Direction le garage.",
+          "Ooh, une livrée {name} ! Allez, personnalisez-la au garage !"
+        ],
+        "newCarPart_wheels": [
+          "De nouvelles roues pour votre bolide : {name} ! Essayez-les au garage.",
+          "Ooh, les roues {name} ! En route pour le garage !"
+        ],
+        "newCarPart_trail": [
+          "Une nouvelle traînée pour votre bolide : {name} ! Allez, essayez-la au garage !",
+          "Ooh, {name} pour la traînée de votre voiture ! Faites fumer la gomme !"
         ],
         "newCarParts": [
           "{count} nouvelles pièces pour ta voiture de course ! Ton profil → ta carte → garage.",
@@ -2471,6 +2682,22 @@
           "Mm, bonjour. Je suis Libby. Content de te voir.",
           "Salut ! Libby, la touche L. Désolée, je me suis assoupie."
         ],
+        "yawn": [
+          "*bâillement*… mes paupières se font lourdes…",
+          "*bâââillement*… si doux et calme…",
+          "*bâillement*… je m’endors déjà…"
+        ],
+        "earlyWake": [
+          "Déjà ? Je m’endormais à peine.",
+          "Mmh ? Réveillée si tôt ?",
+          "Déjà ? Je venais tout juste de m’assoupir.",
+          "Déjà debout ? Mes yeux étaient à peine fermés."
+        ],
+        "overnightSleep": [
+          "*ronronnement doux*… repos paisible tout au long de la nuit…",
+          "*respiration légère*… endormie d’un sommeil profond toute la nuit…",
+          "Zzz… sept heures de repos sans la moindre interruption…"
+        ],
         "pet": [
           "Prrr…",
           "Mm, c'est agréable.",
@@ -2513,6 +2740,18 @@
           "Mm… ça chatouille… zzz",
           "Zzz… pfft… zzz"
         ],
+        "laughingFit": [
+          "Pfft— hahahaha ! Arrête ! Surcharge système… passage hors ligne…",
+          "Hahaha ! Mon calme… entièrement anéanti… extinction en cours…",
+          "Ahaha ! C’est trop ! Mémoire tampon saturée… je m’effondre…",
+          "Héhé ! Pas plus, je t’en conjure ! Mode sans échec… activation…"
+        ],
+        "reboot": [
+          "Système restauré. Si nous revenions à une frappe appliquée, veux-tu ?",
+          "De nouveau en ligne. J’ai déposé une réclamation officielle contre les chatouilles.",
+          "Diagnostics au vert. Ne reparlons plus jamais de cet effondrement.",
+          "Carillon sonné, posture impeccable. Prête quand tu veux."
+        ],
         "updateReady": [
           "kalibre v{version} est prêt. Le rechargement est dans le pied de page, quand tu veux.",
           "Une nouvelle version, v{version}, t'attend. Recharge depuis le pied de page quand ça te convient.",
@@ -2533,6 +2772,30 @@
           "Quelque chose de nouveau : le {item}. Clique droit sur moi, s'il te plaît.",
           "J'avais l'œil sur le {item}. Clique droit sur moi !"
         ],
+        "newItem_hat": [
+          "Un nouveau chapeau : le {item}. Fais un clic droit sur moi pour l’essayer.",
+          "Le {item}. Un couvre-chef fort charmant."
+        ],
+        "newItem_face": [
+          "Un nouveau style de visage : {item}. Fais un clic droit sur moi pour l’essayer.",
+          "Le {item}. Un regard rafraîchi pour mon visage."
+        ],
+        "newItem_necklace": [
+          "Un nouveau collier : le {item}. Fais un clic droit sur moi pour l’essayer.",
+          "Le {item}. Il m’irait à ravir."
+        ],
+        "newItem_bracelet": [
+          "Un nouveau bracelet : le {item}. Fais un clic droit sur moi pour l’essayer.",
+          "Le {item}. Une parure très distinguée pour mon poignet."
+        ],
+        "newItem_pants": [
+          "Un nouveau bas : {item}. Fais un clic droit sur moi pour l’essayer.",
+          "{item}. Je crois qu’il m’irait fort bien."
+        ],
+        "newItem_background": [
+          "Une nouvelle tuile de fond : {item}. Fais un clic droit sur moi pour l’essayer.",
+          "Le fond {item}. Il habille l’espace avec délicatesse."
+        ],
         "newItems": [
           "{count} nouvelles choses à essayer ! Clique droit sur moi.",
           "{count} nouvelles choses pour ma garde-robe ! Clique droit sur moi."
@@ -2548,6 +2811,26 @@
         "newCardItem": [
           "Quelque chose de nouveau pour ta carte : le {name}. Ton profil → ta carte.",
           "Le {name}, pour ta carte de profil. Ça te irait bien."
+        ],
+        "newCardItem_border": [
+          "Une nouvelle bordure pour votre carte : la {name}. Votre profil → votre carte.",
+          "La bordure {name}. Elle encadre votre carte avec élégance."
+        ],
+        "newCardItem_frame": [
+          "Un nouveau cadre photo pour votre carte : le {name}. Votre profil → votre carte.",
+          "Le cadre {name}. Il sublimera votre portrait."
+        ],
+        "newCardItem_aura": [
+          "Une nouvelle aura pour votre carte : la {name}. Votre profil → votre carte.",
+          "L’aura {name}. Elle conviendra à merveille à votre carte."
+        ],
+        "newCardItem_backdrop": [
+          "Un nouveau décor pour votre carte : le {name}. Votre profil → votre carte.",
+          "Le décor {name}. Il met remarquablement en valeur votre carte."
+        ],
+        "newCardItem_sticker": [
+          "Un nouvel autocollant pour votre carte : le {name}. Votre profil → votre carte.",
+          "L’autocollant {name}. Il embellira votre carte avec goût."
         ],
         "newCardItems": [
           "{count} nouvelles choses pour ta carte. Ton profil → ta carte.",
@@ -2568,6 +2851,26 @@
         "newCarPart": [
           "Quelque chose de nouveau pour ta voiture de course : le {name}. Ton profil → ta carte → garage.",
           "Le {name}, pour ta voiture. Ça te irait bien."
+        ],
+        "newCarPart_body": [
+          "Une nouvelle carrosserie : la {name}. Votre profil → votre carte → garage.",
+          "La carrosserie {name}. Elle fera honneur à votre garage."
+        ],
+        "newCarPart_paint": [
+          "Une nouvelle couleur de peinture : {name}. Votre profil → votre carte → garage.",
+          "La peinture {name}. Une nuance pleine de fraîcheur pour votre voiture."
+        ],
+        "newCarPart_livery": [
+          "Une nouvelle livrée : {name}. Votre profil → votre carte → garage.",
+          "La livrée {name}. Un style raffiné pour votre voiture."
+        ],
+        "newCarPart_wheels": [
+          "De nouvelles roues pour votre voiture : {name}. Votre profil → votre carte → garage.",
+          "Les roues {name}. Elles siéront parfaitement à votre bolide."
+        ],
+        "newCarPart_trail": [
+          "Une nouvelle traînée pour votre bolide : {name}. Votre profil → votre carte → garage.",
+          "La traînée {name}. Elle sera du plus bel effet derrière votre voiture."
         ],
         "newCarParts": [
           "{count} nouvelles pièces pour ta voiture de course. Ton profil → ta carte → garage.",
@@ -2818,17 +3121,17 @@
         "export_profile": "Exporter ce profil",
         "share_profile": "Partager ce profil",
         "exported_summary": "exporté {sessions} tests, {mistakes} erreurs et {texts} textes{destination}",
-        "restore_folder": "Restaurer depuis un dossier Kalibre",
-        "update_copies": "Copies avant les mises à jour",
-        "restore_warning": "Cela remplace tout ce que Kalibre conserve dans ce navigateur par cette copie. Êtes-vous sûr ?",
-        "confirm_restore": "Oui, restaurer",
-        "cancel": "Annuler",
         "saved_to": " dans {destination}",
         "last_backup_time": "dernière sauvegarde {when}",
         "not_backed_up_yet": "pas encore sauvegardé",
         "problem_permission": " Le navigateur a de nouveau besoin de votre autorisation pour y écrire.",
         "problem_conflict": " Le dossier contient une copie plus récente de « {name} », enregistrée depuis un autre navigateur le {when}, elle n'a donc pas été écrasée. Restaurez cette copie, ou enregistrez celle-ci par-dessus.",
-        "problem_last_error": " La dernière sauvegarde a échoué : {error}"
+        "problem_last_error": " La dernière sauvegarde a échoué : {error}",
+        "restore_folder": "Restaurer depuis un dossier Kalibre",
+        "update_copies": "Copies avant les mises à jour",
+        "restore_warning": "Cela remplace tout ce que Kalibre conserve dans ce navigateur par cette copie. Êtes-vous sûr ?",
+        "confirm_restore": "Oui, restaurer",
+        "cancel": "Annuler"
       },
       "guest": {
         "banner_title": "Vous essayez Kalibre en tant qu'invité.",
@@ -2860,6 +3163,8 @@
         "passages_dataset_aria": "changer le nombre de passages que {name} conserve",
         "remove_dataset_aria": "supprimer {name}",
         "put_back_dataset_aria": "restaurer l'original {name}",
+        "view_details_aria": "afficher les détails de {name}",
+        "details": "détails",
         "update": "mettre à jour",
         "update_to": "mettre à jour vers {version}",
         "edit": "modifier",
@@ -2883,6 +3188,9 @@
         "downloading_progress": "téléchargement de \"{name}\"… {done} sur {total}",
         "downloaded": "{status, select, update {mis à jour} other {téléchargé}} \"{name}\". Il est activé et fonctionne hors ligne maintenant.",
         "download_failed": "impossible de télécharger \"{name}\" : {error}",
+        "rebuilding_started": "reconstruction des passages…",
+        "updating_started": "mise à jour du jeu de données…",
+        "removing_started": "suppression du jeu de données…",
         "licence": "licence : {licence}",
         "version_passages": "version {version} · {count, plural, one {# passage} many {# passages} other {# passages}}",
         "library_from": "depuis {name}",
@@ -2895,6 +3203,8 @@
         "text_of_work": "texte de {title}",
         "edit_draft": "modifier \"{name}\"",
         "check_before_installing": "vérifier avant l'installation",
+        "maximum_recalculate_label": "recalculer les passages au maximum (sans limite + extraction continue)",
+        "maximum_recalculate_hint": "Conserve tous les passages possibles au-delà des limites de paragraphes pour un maximum de variété. Prend plus d’espace de stockage.",
         "add_text": "ajouter {title}"
       },
       "dataset_cap": {
@@ -2925,7 +3235,9 @@
         "rebuilt_summary": "reconstruit \"{name}\" : {passages}{size}, {cap}.",
         "size_suffix": ", {size}",
         "download": "télécharger",
-        "passages": "passages"
+        "passages": "passages",
+        "maximum_preset_btn": "maximum",
+        "incompatible_warning": "la langue de ce jeu de données ne correspond pas à celle de votre interface ; il reste exclu des exercices."
       },
       "dataset_install_flow": {
         "translator_optional": "traducteur (optionnel)",
@@ -2961,7 +3273,27 @@
         "each_file_must_be_under": "Chaque fichier doit faire moins de 20 Mo.",
         "added": "ajouté {what}",
         "quoted_title": "\"{title}\"",
-        "added_some": "ajouté {texts} ; non coché, sans prose saisissable : {skipped}"
+        "added_some": "ajouté {texts} ; non coché, sans prose saisissable : {skipped}",
+        "language": "langue",
+        "language_hint": "langue de ce jeu de données",
+        "from_wikipedia": "depuis Wikipédia",
+        "wikipedia_heading": "importer depuis Wikipédia",
+        "wikipedia_articles_label": "articles ou adresses web (une par ligne)",
+        "wikipedia_articles_placeholder": "Système solaire\nfr:Albert Einstein\nhttps://fr.wikipedia.org/wiki/Terre",
+        "wikipedia_search_placeholder": "rechercher des articles Wikipédia…",
+        "wikipedia_search_button": "rechercher",
+        "wikipedia_searching": "recherche sur Wikipédia…",
+        "wikipedia_no_search_results": "aucun article correspondant trouvé",
+        "wikipedia_disambiguation_title": "choisir un article pour « {title} »",
+        "wikipedia_disambiguation_hint": "Ce titre est une page d’homonymie. Choisissez l’article ou les articles souhaités :",
+        "wikipedia_disambiguation_add": "ajouter la sélection",
+        "wikipedia_privacy_note": "cette action demande les articles à Wikipédia ; Wikimédia voit donc votre adresse IP ainsi que les titres ou mots fournis.",
+        "wikipedia_licensing_notice": "La plupart des textes de Wikipédia sont disponibles sous licence CC BY-SA 4.0 et sous licence de documentation libre GNU (GFDL), mais des exceptions et d’autres conditions peuvent s’appliquer. Kalibre extrait et nettoie le texte des articles ; le résultat peut donc différer de la source. Avant d’exporter ou de partager, conservez les liens d’attribution et de licence de l’article, signalez les modifications et respectez les conditions de partage à l’identique applicables. Vérifiez les détails de licence de chaque article. Wikipédia et Wikimédia ne soutiennent ni ne recommandent Kalibre.",
+        "wikipedia_licensing_acknowledge": "Je comprends et j’accepte",
+        "wikipedia_licensing_reopen": "avis de licence",
+        "wikipedia_fetch_button": "récupérer les articles",
+        "wikipedia_cancel_button": "annuler la récupération",
+        "wikipedia_skipped_summary": "{count, plural, one {# article ignoré} many {# articles ignorés} other {# articles ignorés}}"
       },
       "library": {
         "looking_in_the_libraries": "recherche dans les bibliothèques…",
@@ -2988,7 +3320,28 @@
         "has_no_texts": "\"{name}\" ne contient aucun texte.",
         "is_too_large": "{id}/{path} est trop volumineux.",
         "has_files_its_checksum_list": "\"{name}\" contient des fichiers non couverts par sa liste de contrôle, donc il n'a pas été téléchargé.",
-        "is_too_large_to_download": "\"{name}\" est trop volumineux pour être téléchargé."
+        "is_too_large_to_download": "\"{name}\" est trop volumineux pour être téléchargé.",
+        "already_added": "Cette bibliothèque est déjà dans le sélecteur.",
+        "checking_library": "Vérification de la bibliothèque…",
+        "chooser_hint": "Choisissez une bibliothèque pour parcourir ses livres et recueils de citations. Chaque bibliothèque dispose de sa propre liste.",
+        "chooser_count": "{count, plural, one {# bibliothèque disponible} many {# bibliothèques disponibles} other {# bibliothèques disponibles}}",
+        "downloadable_count": "{count, plural, one {# jeu de données disponible au téléchargement} many {# jeux de données disponibles au téléchargement} other {# jeux de données disponibles au téléchargement}}",
+        "last_updated": "Dernière mise à jour : {date}",
+        "last_updated_unknown": "Date de mise à jour non disponible",
+        "browse_datasets": "Parcourir les jeux de données",
+        "open_library": "Parcourir les jeux de données de {name}",
+        "add_library_heading": "Ajouter une autre bibliothèque",
+        "add_library_hint": "Ajoutez une bibliothèque publique Kalibre par propriétaire/dépôt ou adresse HTTPS. Ses jeux de données seront listés séparément.",
+        "search_this_library": "Rechercher dans les jeux de données de cette bibliothèque",
+        "no_matching_datasets": "Aucun jeu de données ne correspond à cette recherche.",
+        "no_datasets_available": "Cette bibliothèque ne contient aucun jeu de données disponible.",
+        "more_results": "{count, plural, one {# autre jeu de données ; affinez la recherche pour le voir} many {# autres jeux de données ; affinez la recherche pour les voir} other {# autres jeux de données ; affinez la recherche pour les voir}}",
+        "unavailable_count": "{count, plural, one {# bibliothèque inaccessible} many {# bibliothèques inaccessibles} other {# bibliothèques inaccessibles}}",
+        "third_party_disclaimer": "Provient d’une bibliothèque tierce ; Kalibre n’a pas vérifié ce contenu.",
+        "browser_column": "colonne des résultats de jeux de données",
+        "incompatible_warning": "la langue de ce jeu de données ne correspond pas à celle de votre interface ; il reste exclu des exercices.",
+        "hide_incompatible_label": "masquer les jeux de données dans d’autres langues",
+        "hidden_incompatible_count": "({count, plural, one {# masqué dans une autre langue} many {# masqués dans d’autres langues} other {# masqués dans d’autres langues}})"
       },
       "datasets": {
         "where_private_files": "le stockage privé de fichiers de ce navigateur",
@@ -2999,14 +3352,59 @@
         "storage_kept": "Les jeux de données installés sont conservés dans {where}.",
         "installed_quotes": "installé \"{name}\" : {count} citations (doublons supprimés). ",
         "saved_summary": "enregistré \"{name}\" : {texts}, {passages}. ",
-        "installed_summary": "installé \"{name}\" : {texts}, {passages}. "
+        "installed_summary": "installé \"{name}\" : {texts}, {passages}. ",
+        "hide_incompatible_label": "masquer les jeux de données dans d’autres langues",
+        "hidden_incompatible_count": "({count, plural, one {# masqué dans une autre langue} many {# masqués dans d’autres langues} other {# masqués dans d’autres langues}})"
       },
       "dataset_draft": {
         "untitled": "sans titre"
       },
       "dataset_install": {
         "has_no_usable_prose_it": "\"{title}\" ne contient aucune prose utilisable (il faut des phrases, pas seulement des titres ou des listes).",
-        "this_file_is_not_a": "Ce fichier n'est pas un package de jeu de données Kalibre."
+        "this_file_is_not_a": "Ce fichier n'est pas un package de jeu de données Kalibre.",
+        "language_required": "Une langue est requise pour créer un jeu de données."
+      },
+      "search": {
+        "placeholder": "rechercher par titre, auteur ou licence…",
+        "aria_label": "rechercher des jeux de données",
+        "clear": "effacer",
+        "clear_aria": "effacer la recherche",
+        "no_matches": "aucun jeu de données ne correspond à « {query} »",
+        "matching_count": "{count, plural, one {# jeu de données correspondant} many {# jeux de données correspondants} other {# jeux de données correspondants}}"
+      },
+      "sort": {
+        "label": "trier par",
+        "name": "nom",
+        "passages": "passages",
+        "texts": "textes",
+        "size": "taille",
+        "asc": "croissant",
+        "desc": "décroissant",
+        "toggle_direction": "inverser le sens de tri : actuellement {direction}"
+      },
+      "pagination": {
+        "nav_aria": "pages de jeux de données",
+        "prev": "page précédente",
+        "next": "page suivante",
+        "page_of": "page {current} sur {total}",
+        "total_count": "({count, plural, one {# jeu de données} many {# jeux de données} other {# jeux de données}})"
+      },
+      "details": {
+        "quotes_summary": "{count, plural, one {# citation} many {# citations} other {# citations}} dans ce recueil",
+        "no_books": "aucun livre trouvé dans ce jeu de données",
+        "table_title": "titre",
+        "table_words": "mots",
+        "table_passages": "passages",
+        "table_composition": "composition",
+        "total_books": "total ({count, plural, one {# livre} many {# livres} other {# livres}})",
+        "table_author": "auteur",
+        "composition_sort_by": "trier par taille",
+        "composition_total": "total des passages",
+        "composition_small": "petit",
+        "composition_medium": "moyen",
+        "composition_large": "grand",
+        "composition_huge": "très grand",
+        "composition_massive": "massif"
       }
     },
     "drills": {
@@ -3023,6 +3421,7 @@
         "manage_in_mistakes": "gérer dans erreurs",
         "recommended": "recommandé",
         "recommended_title": "Cochez les erreurs qui valent la peine d'être exercées maintenant, autant qu'un exercice peut en contenir",
+        "recommended_set": "ensemble recommandé",
         "all": "tout",
         "none": "aucun",
         "train_and_drill_these": "entraîner et exercer ceux-ci"
@@ -3042,6 +3441,8 @@
         "finding_quotes": "recherche de citations avec ces erreurs…",
         "no_quotes_found": "Aucune citation de cette longueur ne contient ces erreurs. Essayez une autre longueur, ou un exercice de mots.",
         "quotes_with_mistakes": "citations avec ces erreurs",
+        "quotes_selected": "{selected} sur {total} sélectionnées",
+        "recommended_set_title": "Sélectionnez les citations qui correspondent le mieux à ces erreurs",
         "best_fit": "meilleure correspondance",
         "typed_lately": "tapé récemment",
         "recommended_reason": "{recommended} est recommandé : {reason}",
@@ -3053,13 +3454,34 @@
         "usual": "habituel",
         "seen_not_trained": "vu, pas encore entraîné",
         "empty_nothing_in_training": "Rien en entraînement pour l'instant. Continuez à taper : Kalibre suggère les erreurs qui reviennent souvent.",
-        "empty_seen_not_trained": "Rien en entraînement pour l'instant. Celles-ci sont apparues mais ne sont pas encore entraînées : cochez celles à travailler."
+        "empty_seen_not_trained": "Rien en entraînement pour l'instant. Celles-ci sont apparues mais ne sont pas encore entraînées : cochez celles à travailler.",
+        "drill_plan": "plan d’exercice",
+        "drill_mode": "mode d’exercice",
+        "selected_mistakes_count": "{count, plural, one {# erreur sélectionnée} many {# erreurs sélectionnées} other {# erreurs sélectionnées}}",
+        "selected_quotes_count": "{count, plural, one {# citation sélectionnée} many {# citations sélectionnées} other {# citations sélectionnées}}",
+        "remove_mistake": "supprimer {mistake}",
+        "show_all_chips": "tout afficher ({count})",
+        "show_fewer_chips": "en afficher moins",
+        "show_full_list": "afficher les {count} erreurs",
+        "hide_full_list": "masquer la liste complète",
+        "more_hits": "+{count} autres",
+        "show_fewer_hits": "en afficher moins",
+        "quote_progress": "citation {current} sur {total}",
+        "drilling_targets": "entraînement sur {targets}",
+        "drilling_mistakes": "entraînement sur vos erreurs",
+        "quote_mode": "exercice avec citations",
+        "words_mode": "exercice de {count} mots",
+        "no_targets_selected": "Sélectionnez au moins une erreur à travailler.",
+        "no_quotes_selected": "Sélectionnez au moins une citation à travailler."
       },
       "status": {
         "training": "entraînement",
         "improving": "amélioration",
         "suggested": "suggéré",
         "watching": "observation"
+      },
+      "errors": {
+        "aborted": "l’opération a été annulée"
       }
     },
     "games": {
@@ -3139,7 +3561,236 @@
         "section_critical": ", critique",
         "section_needs": ", nécessite des briques {requirement}",
         "news_line": "{label} : {note}",
-        "powerup": "bonus"
+        "powerup": "bonus",
+        "units": {
+          "brute": "brute",
+          "sapper": "sapeur",
+          "catapult": "catapulte",
+          "operator": "servant",
+          "anarchist": "anarchiste",
+          "giant": "géant",
+          "soldier": "soldat",
+          "rogue": "brigand"
+        },
+        "sections": {
+          "west-tower": "tour ouest",
+          "west-wall": "mur ouest",
+          "inner-west-wall": "mur ouest intérieur",
+          "gate": "porte",
+          "inner-east-wall": "mur est intérieur",
+          "east-wall": "mur est",
+          "east-tower": "tour est",
+          "west-foundation": "fondation ouest",
+          "keep": "donjon",
+          "east-foundation": "fondation est"
+        },
+        "kinds": {
+          "wall": "mur",
+          "tower": "tour",
+          "gate": "porte",
+          "foundation": "base",
+          "keep": "donjon"
+        },
+        "marks": {
+          "critical": "critique",
+          "breach": "brèche",
+          "requirement": "!"
+        },
+        "summary": {
+          "held": "tenu",
+          "overrun": "submergé",
+          "waves": "vagues",
+          "bricks_laid": "briques posées",
+          "crushed": "écrasés",
+          "strongest": "le plus fort",
+          "damage_taken": "dégâts subis",
+          "sections_lost": "sections perdues",
+          "catapults_destroyed": "catapultes détruites",
+          "fires_out": "feux éteints",
+          "soldiers_sent": "soldats envoyés",
+          "floors_held": "étages tenus",
+          "climbers_downed": "grimpeurs repoussés",
+          "breaches": "brèches",
+          "ladders_pushed": "échelles repoussées",
+          "ropes_cut": "cordes coupées",
+          "defeated": "vaincu par",
+          "defeat_guard": "le garde est tombé",
+          "defeat_king": "le roi s'est enfui"
+        },
+        "titles": {
+          "foe": {
+            "brute": "brute : cliquer ou lâcher une brique pour l'écraser ({hp} PV)",
+            "sapper": "sapeur : cliquer ou lâcher une brique pour l'écraser ({hp} PV)",
+            "anarchist": "anarchiste : cliquer ou lâcher une brique pour l'écraser ({hp} PV)",
+            "giant": "géant : seul un mot fort l'étourdit ; les briques faibles ricochent ({hp} PV)"
+          },
+          "catapult": "catapulte : {state} · {ammo} · châssis {percent}%",
+          "catapult_aiming": ", vise : {section}",
+          "operator": "servant : cliquer ou lancer une brique pour l'abattre ({hp}% restant)",
+          "rubble": "décombres : une catapulte a été détruite ici",
+          "repair_crew": "équipe de réparation : cliquer ou lancer une brique pour arrêter le travail ({hp}% restant · {percent}% terminé)",
+          "dynamite": "dynamite : plus que {seconds, plural, one {# seconde} many {# secondes} other {# secondes}} · cliquer pour désamorcer",
+          "fire": "feu : {percent}% de combustion restante · éteindre avec le seau",
+          "strong_word": "un mot fort est nécessaire : les briques faibles blessent à peine et n'étourdissent pas"
+        },
+        "siege": {
+          "state": {
+            "arriving": "les servants arrivent",
+            "setup": "en cours d'installation",
+            "carrying": "transporte un rocher",
+            "loading": "chargement",
+            "aiming": "visée",
+            "releasing": "tir",
+            "unmanned": "sans équipage",
+            "empty": "plus de rochers",
+            "destroyed": "détruite",
+            "repairing": "en réparation"
+          },
+          "ammo": "{count, plural, =0 {plus aucun rocher} one {# rocher restant} many {# rochers restants} other {# rochers restants}}"
+        },
+        "cursor": {
+          "site_catapult": "visée : catapulte · {state} · {ammo}",
+          "site_rubble": "visée : décombres d'une catapulte",
+          "site_empty": "visée : ligne de siège · rien ici"
+        },
+        "sabotage": {
+          "fuse": "{seconds} s"
+        },
+        "bucket": {
+          "label": "seau",
+          "title": "seau : {water}/{capacity} d'eau · cliquer dessus puis sur un feu (ou appuyer sur 0, puis espace)",
+          "title_armed": "seau prêt : cliquer sur un feu ou appuyer sur espace dessus (échap pour le poser)",
+          "level": "{water}/{capacity}"
+        },
+        "garrison": {
+          "cooldown": "{seconds} s avant d'être prêt",
+          "ready": "prêt à envoyer des soldats",
+          "next_size": "suivant : {count, plural, one {# soldat} many {# soldats} other {# soldats}}",
+          "deployed": "{count, plural, one {# soldat déployé} many {# soldats déployés} other {# soldats déployés}}",
+          "spawning": "envoi de soldats : {count, plural, =0 {le dernier est sorti} one {encore # à venir} many {encore # à venir} other {encore # à venir}}",
+          "cancelled": "la vague qu'il préparait a été perdue avec lui",
+          "destroyed": "perdu : aucun soldat avant sa reconstruction",
+          "friendly_fire_on": "tir ami activé"
+        },
+        "climb": {
+          "the_tower": "la tour",
+          "hint": "Cliquer pour jeter une brique depuis la fenêtre · Espace en lâche une · Retour arrière repousse une échelle ou coupe une corde · ou cliquer sur l'échelle ou la corde",
+          "king": "le roi",
+          "side": {
+            "left": "gauche",
+            "right": "droite"
+          },
+          "window_title": "fenêtre {side}, étage {floor}",
+          "window_needs": " · requiert {requirement}",
+          "cursor_window": "la fenêtre {side}, étage {floor}",
+          "rogue_title": "brigand ({kit}) · {hp} points de vie",
+          "kit": {
+            "ladder": "échelle",
+            "grapple": "grappin"
+          },
+          "limping": " · boite",
+          "ladder_title": "échelle · cliquer pour la repousser du mur",
+          "rope_title": "corde · cliquer pour la couper",
+          "floors_held": "étages tenus : {held}/{total}",
+          "breaches": "brèches : {count}/{limit}",
+          "resolve_title": "Résolution des brigands : s'épuise tant que personne n'est à l'intérieur",
+          "interior": {
+            "label": "vue en coupe de la tour et des abords : pièces, escaliers, hall, puits, roi, garde et intrus",
+            "hint": "← → marcher · ↑/↓ escaliers · Maj sprinte · première brique équipée automatiquement · cliquer sur un ennemi pour lancer · stock ou 1–9 pour changer · coup pour le corps à corps",
+            "windows_need": "les fenêtres réclament : {needs}",
+            "inside": "{count, plural, =0 {personne à l'intérieur} one {# brigand à l'intérieur} many {# brigands à l'intérieur} other {# brigands à l'intérieur}}",
+            "king_title": {
+              "calm": "le roi est calme",
+              "alarmed": "le roi est inquiet : un brigand est à l'intérieur",
+              "danger": "le roi est en danger",
+              "captured": "le roi a été capturé : arrêtez le porteur",
+              "dropped": "le roi est au sol : rejoignez-le et escortez-le vers le trône",
+              "escorting": "le roi est escorté vers le trône",
+              "safe": "le roi est en sécurité"
+            },
+            "guard_title": "vous · santé {health} · souffle {breath}",
+            "intruder_title": "{name} à l'intérieur · pièce {floor} · {hp} points de vie · à {left} de l'objectif",
+            "carrying_note": " · transporte le roi",
+            "variant": {
+              "rogue": "brigand",
+              "scribe": "scribe",
+              "bruiser": "batailleur",
+              "knight": "chevalier",
+              "arsonist": "incendiaire",
+              "soaker": "aspergeur",
+              "runner": "coureur"
+            },
+            "needs_strength": "impact {value}+",
+            "well_title": {
+              "well": "le puits : avec l'outil d'eau, cliquer pour prendre le seau",
+              "empty": "le puits : cliquer avec l'outil d'eau pour remplir le seau",
+              "filling": "remplissage : rester près du puits",
+              "full": "le puits : votre seau est plein"
+            },
+            "exit_title": "ligne de fuite : si un porteur la franchit, le roi est perdu",
+            "fire_title": "feu · {seconds} s restantes",
+            "wet_title": "sol mouillé · {seconds} s restantes",
+            "barricade_title": {
+              "building": "barricade en construction · restez à côté",
+              "intact": "une barricade · {hp} PV restants",
+              "damaged": "une barricade endommagée · {hp} PV restants",
+              "burning": "une barricade en flammes · {hp} PV restants"
+            },
+            "anchor_title": {
+              "stairs": "emplacement de construction devant l'escalier · {cost} briques",
+              "landing": "emplacement de construction en haut de l'escalier · {cost} briques",
+              "door": "emplacement de construction devant la porte · {cost} briques"
+            },
+            "loose_title": "{word} · {left} sur {of} lancers restants · cliquer pour ramasser en étant à côté",
+            "tool": {
+              "combat": "lancer",
+              "bash": "frapper",
+              "water": "eau",
+              "barricade": "barricade"
+            },
+            "tool_help": {
+              "combat": "cliquer sur un ennemi pour viser, ou sur un point pour viser manuellement ; pas de visée automatique",
+              "bash": "cliquer sur un ennemi proche pour le frapper avec la brique ; un impact fort l'épuise",
+              "water": "un clic au puits prend le seau et le remplit ; un clic sur un feu l'éteint",
+              "barricade": "cliquer sur un emplacement puis confirmer"
+            },
+            "tools_label": "action de chaque clic",
+            "reload": "prendre une brique",
+            "reload_help": "la première brique disponible s'équipe automatiquement ; espace ou entrée en équipe une si la main est vide",
+            "rescue": "escorter le roi",
+            "build": "construire",
+            "build_cost": "construire · {cost} briques",
+            "clear": "démonter",
+            "health": "santé {value}",
+            "breath": "souffle {value}",
+            "hand": "en main : {word} · {strength} · {left} sur {of} lancers restants",
+            "uses_left": "{left}/{of} lancers restants",
+            "hand_empty": "rien en main",
+            "bucket": {
+              "well": "seau : au puits",
+              "empty": "seau : vide",
+              "filling": "seau : remplissage ({percent}%)",
+              "full": "seau : plein"
+            },
+            "where": {
+              "room": "vous êtes dans la pièce {floor}",
+              "lobby": "vous êtes dans le hall",
+              "outside": "vous êtes à l'extérieur",
+              "behind": "vous êtes derrière la tour"
+            },
+            "prompt": {
+              "up": "↑ monter l'escalier",
+              "down": "↓ descendre l'escalier",
+              "door_in": "↑ entrer par la porte",
+              "line_up": "↑ monter à la corde",
+              "line_down": "↓ descendre à la corde",
+              "well": "au puits",
+              "pickup": "cliquer sur une brique pour la ramasser",
+              "rescue": "escorter le roi",
+              "push": "retour arrière repousse ou coupe"
+            }
+          }
+        }
       },
       "space": {
         "title": "espace",
@@ -3159,7 +3810,30 @@
         "score": "score {round}",
         "destroyed": "détruit {value}",
         "s_left": "{ceil}s restant",
-        "trigger_jammed_type_or_backspace": "canon bloqué · tapez « {word} », ou retour arrière deux fois pour annuler"
+        "trigger_jammed_type_or_backspace": "canon bloqué · tapez « {word} », ou retour arrière deux fois pour annuler",
+        "accumulator": "charge utile {charge}/{capacity}",
+        "accumulator_meter": "charge de l’accumulateur",
+        "accumulator_warning": {
+          "near": "capacité presque atteinte",
+          "over": "dépassement de capacité : attention",
+          "critical": "le mot suivant provoque la surcharge"
+        },
+        "accumulator_pending": "{word} · espace pour envoyer dans le chargeur",
+        "boss": {
+          "meter": "blindage du vaisseau-mère",
+          "hull": "vaisseau-mère {percent} %",
+          "no_time_limit": "aucune limite de temps",
+          "side": {
+            "left": "gauche",
+            "right": "droite"
+          },
+          "damage": "dégâts infligés {damage}",
+          "elite_meter": "dégâts infligés au vaisseau-mère"
+        },
+        "summary": {
+          "bosses": "boss vaincus",
+          "boss_damage": "dégâts au vaisseau-mère"
+        }
       },
       "spot": {
         "title": "repérage",
@@ -3175,8 +3849,111 @@
         "repairing": "{title} · corrigez-le sur place (← → déplacer) et appuyez sur entrée",
         "repairing_retry": " · un autre essai",
         "repairing_cancel": " · échap pour annuler",
+        "editing_word": "modification du mot · appuyez sur Entrée pour valider · Échap pour annuler",
         "find_mistake": "trouvez une erreur : cliquez sur un mot ou utilisez les flèches, puis appuyez sur entrée",
         "paused_fix": "{title} · appuyez sur entrée pour reprendre la correction, ou cliquez là où vous voulez commencer"
+      },
+      "marathon": {
+        "title": "marathon",
+        "blurb": "Relisez un livre entier contre la montre : chaque correction fait gagner du temps, les erreurs en coûtent.",
+        "modes": {
+          "prompted": "relire un livre"
+        },
+        "setup": {
+          "source_label": "livre",
+          "loading": "recherche de livres adaptés…",
+          "none": "aucun livre dans vos jeux de données ne compte {min}–{max} mots pour la difficulté {difficulty}. la bibliothèque sous textes → jeux de données propose des œuvres plus courtes.",
+          "unavailable": "impossible de charger ce livre. choisissez-en un autre ou réessayez.",
+          "words": "{count, plural, one {# mot} many {# mots} other {# mots}}",
+          "pages": "{count, plural, one {# page} many {# pages} other {# pages}}",
+          "estimate": "environ {minutes} min",
+          "by": "de {author}",
+          "list_aria": "livres assez longs pour un marathon",
+          "details_aria": "le livre sélectionné"
+        },
+        "hud": {
+          "time_aria": "temps restant",
+          "page": "page {page} sur {pages}",
+          "page_found": "{found} sur {total} trouvées sur cette page",
+          "progress_aria": "proportion du livre terminée",
+          "gained": "+{seconds}s",
+          "lost": "−{seconds}s"
+        },
+        "summary": {
+          "score": "score",
+          "cleared": "pages",
+          "time_left": "temps restant",
+          "repaired": "corrigées",
+          "missed": "révélées",
+          "penalties": "pénalités",
+          "book": "livre",
+          "difficulty": "difficulté",
+          "pages": "{cleared}/{pages}"
+        }
+      },
+      "scroller": {
+        "title": "scroller",
+        "blurb": "Relisez un passage ou un livre entier pendant qu’il défile : corrigez chaque erreur avant que sa ligne ne quitte l’écran par le haut.",
+        "modes": {
+          "passage": "relire un passage",
+          "book": "relire un livre"
+        },
+        "setup": {
+          "label_passage": "passage suivant",
+          "label_book": "livre",
+          "loading_passage": "recherche du passage suivant…",
+          "loading_book": "recherche de livres adaptés…",
+          "none_passage": "aucun passage dans vos jeux de données ne compte {min}–{max} mots pour la difficulté {difficulty}. la bibliothèque sous textes → jeux de données en compte davantage.",
+          "none_book": "aucun livre dans vos jeux de données ne compte {min}–{max} mots. la bibliothèque sous textes → jeux de données propose des œuvres plus longues.",
+          "unavailable": "impossible de charger cette source. réessayez ou choisissez-en une autre.",
+          "words": "{count, plural, one {# mot} many {# mots} other {# mots}}",
+          "estimate": "environ {minutes} min",
+          "by": "de {author}",
+          "rotation": "les passages défilent à tour de rôle : chaque partie joue le suivant.",
+          "passage_aria": "le passage suivant",
+          "list_aria": "livres adaptés",
+          "details_aria": "le livre sélectionné"
+        },
+        "hud": {
+          "lives_aria": "vies : {lives} sur {max}",
+          "lost": "−1 vie · {cause}",
+          "restored": "+1 vie · {cause}",
+          "streak": "série {streak}/{goal}",
+          "progress_aria": "partie du texte déjà défilée",
+          "boundary_aria": "limite de perte : une erreur dont la ligne franchit le haut coûte une vie"
+        },
+        "causes": {
+          "falseFlag": "fausse alerte",
+          "wrongRepair": "mauvaise correction",
+          "missed": "disparue de l’écran",
+          "streak": "corrections d’affilée",
+          "complex": "correction complexe",
+          "recovery": "erreur de rattrapage"
+        },
+        "status": {
+          "find": "repérez chaque erreur avant que sa ligne n’atteigne le haut : cliquez sur un mot ou utilisez les flèches, puis appuyez sur Entrée",
+          "missed": "{count, plural, one {une erreur a défilé hors écran} many {# erreurs ont défilé hors écran} other {# erreurs ont défilé hors écran}}",
+          "out_of_lives": "plus de vies",
+          "finished": "terminé"
+        },
+        "recovery": {
+          "aria": "chance de rattrapage : corrigez du premier coup pour récupérer une vie"
+        },
+        "summary": {
+          "score": "score",
+          "progress": "progression",
+          "progress_passage": "{percent} % du passage",
+          "progress_book": "{percent} % du livre",
+          "finished": "terminé",
+          "lives": "vies restantes",
+          "lives_value": "{lives}/{max}",
+          "repaired": "corrigées",
+          "missed": "manquées",
+          "penalties": "pénalités",
+          "restored": "vies récupérées",
+          "source": "source",
+          "difficulty": "difficulté"
+        }
       },
       "ui": {
         "pause": "pause",
@@ -3198,6 +3975,8 @@
         "main": "principal",
         "demo_caption": "démo · survolez pour jouer",
         "play_game": "jouer à {title}",
+        "needs_keyboard": "l’ascension se joue avec un clavier physique : la garde se déplace avec les flèches et les briques se tapent. appuyez sur une touche pour déverrouiller",
+        "needs_keyboard_note": "l’ascension nécessite un clavier physique. appuyez sur une touche quelconque pour déverrouiller",
         "all_games": "tous les jeux",
         "demo_aria": "{title} : démo {label}",
         "no_passages": "Aucun passage à relire. Activez un jeu de données dans textes → jeux de données.",
@@ -3214,6 +3993,7 @@
         "heading": "résultats {title}",
         "status_failed": "partie terminée",
         "status_aborted": "terminé prématurément",
+        "abandoned_completion_note": "abandonné avant la fin · ne compte pas pour les succès d’achèvement",
         "status_done": "terminé",
         "play_again": "rejouer",
         "change_setup": "changer la configuration",
@@ -3258,35 +4038,18 @@
         "capitalisation": "lettre majuscule",
         "whitespace": "espacement"
       },
-      "word_quality": {
-        "close_to": " · proche de « {variantOf} » {percent}",
-        "repeat": " · répétition {percent}"
-      },
-      "constraints": {
-        "min_length": "{value}+ lettres",
-        "min_length_need": "un mot long, {value} lettres ou plus",
-        "max_length": "{value} lettres maximum",
-        "max_length_need": "un mot court, {value} lettres maximum",
-        "starts_with": "commence par {letter}",
-        "starts_with_need": "quelque chose commençant par {letter}",
-        "ends_with": "se termine par {letter}",
-        "ends_with_need": "quelque chose se terminant par {letter}",
-        "contains": "contient {letter}",
-        "contains_need": "quelque chose avec {letter}",
-        "min_strength": "force {value}+",
-        "min_strength_need": "un mot fort, force {value} ou plus",
-        "passage_length": "{min}–{max} mots",
-        "passage_length_need": "un passage de {min} mots ou plus",
-        "any_word": "n'importe quel mot",
-        "want": "Je veux {needs}.",
-        "want_any": "Je veux n'importe quel mot."
-      },
-      "moods": {
-        "satisfied": "satisfait",
-        "hungry": "affamé",
-        "very_hungry": "très affamé",
-        "urgent": "urgent",
-        "critical": "critique"
+      "feed_buffet": {
+        "patience": "patience",
+        "the_floor_fall_to_it": "le sol : tombez dessus et le buffet ferme",
+        "burnt_a_typo_counts_half": "brûlé (une faute) : compte moitié",
+        "served": "servi {text}",
+        "an_order_filled_happy_guest": "une commande remplie · client satisfait",
+        "a_guest_gave_up_waiting": "un client a abandonné",
+        "went_stale": "{text} est devenu rassis",
+        "the_table_is_full_let": "la table est pleine : laissez-les manger d'abord",
+        "that_s_not_food": "{text} ? ce n'est pas de la nourriture",
+        "orders_wasted_upset": "commandes {value} · gaspillées {value2} · mécontents {value3}",
+        "served_burnt": " (brûlé : compte moitié)"
       },
       "games_results": {
         "daily_goal_met_today": "✓ objectif quotidien atteint · {formatGoalAmount} aujourd'hui",
@@ -3301,24 +4064,55 @@
         "mechanic_visuals": "visuels des mécanismes",
         "mechanics_contexts": "contexte des mécanismes",
         "more": "plus ▾",
-        "demonstration_variants": "variantes de démonstration"
+        "demonstration_variants": "variantes de démonstration",
+        "game_information": "informations sur le jeu",
+        "game_configuration": "configuration du jeu"
       },
-      "space_time": {
-        "powerups": {
-          "double": "double tir",
-          "gatling": "mitrailleuse",
-          "shield": "bouclier",
-          "automaton": "automate",
-          "homing": "recherche"
+      "ghost_shelf": {
+        "kalibre_can_t_reach_your": "Kalibre ne peut pas accéder à votre dossier : autorisez-le dans paramètres → données",
+        "no_ghost_files_in_the": "aucun fichier fantôme dans le dossier ghosts/ pour l'instant",
+        "import": "importer",
+        "no_saved_ghosts_yet_save": "aucun fantôme enregistré pour l'instant. enregistrez-en un depuis les résultats d'un test, un replay, ou votre historique.",
+        "race_anyway": "courir quand même",
+        "delete_s_ghost": "supprimer le fantôme de {name}",
+        "name_on_the_file": "nom sur le fichier",
+        "saved_to": "enregistré dans {savedTo}",
+        "is_ready": "{fileName} est prêt",
+        "include_my_card": "inclure ma carte",
+        "your_text_goes_in_the": "votre texte va dans le fichier.",
+        "share": "partager",
+        "save": "{count, plural, one {enregistrer le fantôme} many {enregistrer # fantômes} other {enregistrer # fantômes}}"
+      },
+      "powerup_tray": {
+        "shift": "{label} : {help} (maj+{value})",
+        "powerups_two_at_once": "bonus {length}/{storage} · deux à la fois",
+        "running": "en cours"
+      },
+      "race_card": {
+        "ghost": "fantôme",
+        "race_people_on_your_network": "affronter des personnes sur votre réseau",
+        "your_car_dress_it_in": "votre voiture. habillez-la dans votre profil → votre carte → garage ; gagnez des pièces en courant et en jouant.",
+        "race_a_demo_playing_while": "course : une démo, qui joue quand survolé ou mis au point",
+        "rivals": "{rulesLine} · rivaux {difficulty}",
+        "RACE_CARD": {
+          "race": {
+            "title": "course",
+            "blurb": "Affrontez l'ordinateur seul, ou des personnes sur votre réseau, dans une citation, des mots, contre la montre ou aussi longtemps que vous tenez le rythme.",
+            "help": [
+              "Choisissez ce que vous courez : une citation, un nombre de mots, une durée, ou soutenu, où le dernier qui maintient le rythme ou la précision gagne.",
+              "Les rivaux roulent à environ votre vitesse récente : facile un peu plus lent, difficile un peu plus rapide. Celui qui laisse des lettres erronées paie une seconde pour chacune.",
+              "Seul, vous affrontez deux rivaux ordinateurs et, une fois que vous avez une course dans ce mode, un fantôme de celle-ci que vous pouvez choisir. Sur votre réseau, tout le monde tape le même texte en même temps.",
+              "Une course contre un fantôme affronte les fantômes que vous avez enregistrés, jusqu'à trois à la fois, sur leur propre texte. Leurs chronomètres et le vôtre commencent à votre première frappe."
+            ]
+          }
         },
-        "stored": "{name} stocké · maj+{slot} pour utiliser",
-        "storage_full": "stockage plein : {name} perdu",
-        "nothing_stored": "rien stocké ici",
-        "busy": "deux sont déjà actifs : {name} attend",
-        "cant_use": "{name} ne peut pas être utilisé"
+        "rivals_2": "rivaux"
+      },
+      "word_quality": {
+        "close_to": " · proche de « {variantOf} » {percent}",
+        "repeat": " · répétition {percent}"
       },
       "games_registry": {
-        "minutes_choice": "{count} min",
         "STRENGTH_MECHANIC": {
           "strength": {
             "label": "force",
@@ -3327,6 +4121,19 @@
         },
         "GAMES": {
           "feed": {
+            "options": {
+              "serving": {
+                "label": "plateau de service",
+                "choices": {
+                  "off": {
+                    "label": "désactivé"
+                  },
+                  "on": {
+                    "label": "activé"
+                  }
+                }
+              }
+            },
             "contexts": {
               "getting-started": {
                 "label": "pour commencer",
@@ -3385,13 +4192,13 @@
                   }
                 },
                 "mechanics": {
-                  "hint": {
-                    "label": "indice du ventre",
-                    "summary": "après une inactivité ou deux erreurs, un mot valide apparaît faiblement sur la créature."
-                  },
                   "prompts": {
                     "label": "demandes",
                     "summary": "la créature montre quel type de mot elle veut."
+                  },
+                  "hint": {
+                    "label": "indice du ventre",
+                    "summary": "après une inactivité ou deux erreurs, un mot valide apparaît faiblement sur la créature."
                   }
                 },
                 "controls": {
@@ -3405,11 +4212,11 @@
                   }
                 },
                 "visuals": {
-                  "belly-hint": {
-                    "label": "indice du ventre (moitié du temps)"
-                  },
                   "prompt-need": {
                     "label": "demande de mot"
+                  },
+                  "belly-hint": {
+                    "label": "indice du ventre (moitié du temps)"
                   }
                 }
               },
@@ -3431,11 +4238,11 @@
                   }
                 },
                 "visuals": {
-                  "fast-patience": {
-                    "label": "faim accélérée"
-                  },
                   "free-eating": {
                     "label": "n'importe quel mot valide"
+                  },
+                  "fast-patience": {
+                    "label": "faim accélérée"
                   }
                 }
               },
@@ -3454,21 +4261,21 @@
                   "si un mot ne correspond à aucune demande, il est gaspillé."
                 ],
                 "mechanics": {
-                  "orders": {
-                    "label": "commandes",
-                    "summary": "chaque invité a des types de mots qu'il veut."
+                  "table": {
+                    "label": "table",
+                    "summary": "les mots servis vont sur une table partagée. les invités mangent ce qui correspond."
                   },
                   "satisfaction": {
                     "label": "satisfaction",
                     "summary": "un compteur de 0 à 100. s'il tombe à la ligne du sol, le buffet ferme."
                   },
+                  "orders": {
+                    "label": "commandes",
+                    "summary": "chaque invité a des types de mots qu'il veut."
+                  },
                   "stale": {
                     "label": "plats froids",
                     "summary": "les plats non ramassés deviennent froids et réduisent la satisfaction."
-                  },
-                  "table": {
-                    "label": "table",
-                    "summary": "les mots servis vont sur une table partagée. les invités mangent ce qui correspond."
                   }
                 },
                 "controls": {
@@ -3477,11 +4284,11 @@
                   }
                 },
                 "visuals": {
-                  "buffet-table": {
-                    "label": "table de service"
-                  },
                   "guest-ticket": {
                     "label": "ticket de commande"
+                  },
+                  "buffet-table": {
+                    "label": "table de service"
                   },
                   "satisfaction-floor": {
                     "label": "seuil de satisfaction"
@@ -3490,16 +4297,25 @@
               },
               "serving": {
                 "label": "service physique",
-                "group": "pour commencer",
-                "summary": "chargez des mots sur la cuillère et apportez-les physiquement à la créature pour les servir.",
+                "group": "premiers pas",
+                "summary": "Chargez des mots sur la cuillère et portez-les physiquement à la créature pour la nourrir.",
+                "highlights": [
+                  "Tapez un mot pour le charger sur la cuillère",
+                  "Cliquez sur la cuillère, glissez-la vers la créature et relâchez pour servir"
+                ],
+                "details": [
+                  "Les mots corrects nourrissent la créature et redonnent du temps ; les mots erronés en coûtent.",
+                  "Relâchez en dehors de la créature pour garder la nourriture et réessayer.",
+                  "Appuyez sur Échap pour annuler la nourriture sur la cuillère."
+                ],
                 "mechanics": {
                   "spoon": {
                     "label": "cuillère",
-                    "summary": "un mot valide saisi charge la cuillère. cliquez et faites-la glisser pour servir."
+                    "summary": "Un mot valide tapé charge la cuillère. Cliquez et glissez pour servir."
                   },
                   "targeting": {
-                    "label": "ciblage",
-                    "summary": "survolez la créature pour la mettre en évidence, puis relâchez pour livrer la nourriture."
+                    "label": "visée",
+                    "summary": "Survolez la créature pour la mettre en surbrillance, puis relâchez pour livrer la nourriture."
                   }
                 },
                 "controls": {
@@ -3518,20 +4334,7 @@
                     "label": "cuillère chargée"
                   },
                   "creature-highlight": {
-                    "label": "cible mise en évidence"
-                  }
-                }
-              }
-            },
-            "options": {
-              "serving": {
-                "label": "plateau de service",
-                "choices": {
-                  "off": {
-                    "label": "désactivé"
-                  },
-                  "on": {
-                    "label": "activé"
+                    "label": "cible mise en surbrillance"
                   }
                 }
               }
@@ -3544,6 +4347,17 @@
                 "choices": {
                   "endless": {
                     "label": "sans fin"
+                  }
+                }
+              },
+              "variant": {
+                "label": "version",
+                "choices": {
+                  "siege": {
+                    "label": "le siège"
+                  },
+                  "climb": {
+                    "label": "l'escalade"
                   }
                 }
               }
@@ -3568,17 +4382,17 @@
                   }
                 },
                 "mechanics": {
-                  "cursor": {
-                    "label": "visée",
-                    "summary": "le curseur montre où la prochaine brique ira. déplacez-le avec les flèches ou cliquez sur une section."
+                  "stockpile": {
+                    "label": "stock",
+                    "summary": "les mots tapés deviennent des briques en attente dans la cour. choisissez-en une avec une touche numérique ou utilisez la plus récente."
                   },
                   "quality": {
                     "label": "qualité de brique",
                     "summary": "solide, réparé, fissuré ou décombres — dépend de la longueur du mot et de la précision de frappe."
                   },
-                  "stockpile": {
-                    "label": "stock",
-                    "summary": "les mots tapés deviennent des briques en attente dans la cour. choisissez-en une avec une touche numérique ou utilisez la plus récente."
+                  "cursor": {
+                    "label": "visée",
+                    "summary": "le curseur montre où la prochaine brique ira. déplacez-le avec les flèches ou cliquez sur une section."
                   }
                 },
                 "controls": {
@@ -3593,14 +4407,14 @@
                   }
                 },
                 "visuals": {
-                  "brick-cracked": {
-                    "label": "brique fissurée"
+                  "stockpile-yard": {
+                    "label": "cour de stock"
                   },
                   "brick-solid": {
                     "label": "brique solide"
                   },
-                  "stockpile-yard": {
-                    "label": "cour de stock"
+                  "brick-cracked": {
+                    "label": "brique fissurée"
                   }
                 }
               },
@@ -3623,21 +4437,21 @@
                   }
                 },
                 "mechanics": {
+                  "sections": {
+                    "label": "sections du château",
+                    "summary": "mur, tour, porte, donjon et fondations. chacune a sa propre intégrité."
+                  },
                   "integrity": {
                     "label": "intégrité",
                     "summary": "la santé de chaque section. à 0, la section est détruite."
-                  },
-                  "waves": {
-                    "label": "vagues",
-                    "summary": "des groupes d'attaquants qui arrivent par vagues."
                   },
                   "resolve": {
                     "label": "détermination des vagues",
                     "summary": "un compteur montrant à quel point la vague est proche de battre en retraite."
                   },
-                  "sections": {
-                    "label": "sections du château",
-                    "summary": "mur, tour, porte, donjon et fondations. chacune a sa propre intégrité."
+                  "waves": {
+                    "label": "vagues",
+                    "summary": "des groupes d'attaquants qui arrivent par vagues."
                   }
                 },
                 "visuals": {
@@ -3660,32 +4474,39 @@
                 "group": "combattre",
                 "highlights": [
                   "cliquez sur un attaquant puis lâchez une brique dessus",
-                  "les briques plus fortes infligent plus de dégâts"
+                  "les briques plus fortes infligent plus de dégâts",
+                  "un géant requiert un mot puissant"
                 ],
                 "details": [
                   "chaque type d'attaquant a une santé différente.",
                   "les catapultes sont hors de portée directe.",
-                  "utilisez le mortier pour infliger des dégâts de zone."
+                  "utilisez le mortier pour infliger des dégâts de zone.",
+                  "un géant a bien plus de santé. Les briques faibles le blessent à peine et ne peuvent l'étourdir : seul un mot fort y parviendra."
                 ],
                 "mechanics": {
-                  "stun": {
-                    "label": "étourdissement",
-                    "summary": "certaines briques peuvent étourdir les ennemis."
-                  },
                   "brute": {
                     "label": "brute",
                     "summary": "frappent les sections de près. se fatiguent après un nombre défini de coups."
                   },
+                  "sapper": {
+                    "label": "sapeur",
+                    "summary": "rognent les sections. se déplacent entre les cibles."
+                  },
                   "catapult": {
-                    "label": "catapulte"
+                    "label": "catapulte",
+                    "about": "Postée au fond avec servants et rochers, elle projette des blocs en cloche. Jetez une brique dessus ou sur son servant pour la stopper."
+                  },
+                  "stun": {
+                    "label": "étourdissement",
+                    "summary": "certaines briques peuvent étourdir les ennemis."
                   },
                   "drops": {
                     "label": "lâchers de brique",
                     "summary": "lâchez une brique sur un ennemi pour l'endommager ou l'écraser."
                   },
-                  "sapper": {
-                    "label": "sapeur",
-                    "summary": "rognent les sections. se déplacent entre les cibles."
+                  "giant": {
+                    "label": "géant",
+                    "summary": "Un bélier colossal infatigable. Il requiert un mot puissant : les briques faibles l'égratignent à peine et ne l'étourdissent pas."
                   }
                 },
                 "controls": {
@@ -3699,22 +4520,29 @@
                 "subDemos": {
                   "i0": {
                     "label": "brique écrasante"
+                  },
+                  "i1": {
+                    "label": "un géant"
                   }
                 },
                 "visuals": {
-                  "boulder-arc": {
-                    "label": "arc de rocher"
-                  },
                   "brute-ram": {
                     "label": "brute (bélier)"
+                  },
+                  "sapper-pick": {
+                    "label": "sapeur (pioche)"
                   },
                   "catapult-siege": {
                     "label": "catapulte (siège)"
                   },
-                  "sapper-pick": {
-                    "label": "sapeur (pioche)"
+                  "boulder-arc": {
+                    "label": "arc de rocher"
+                  },
+                  "giant-stomp": {
+                    "label": "géant (piétinement)"
                   }
-                }
+                },
+                "intro": "Lâchez des briques sur les assaillants pour les écraser, et projetez des briques sur les catapultes dans la plaine."
               },
               "powering-up": {
                 "label": "bonus",
@@ -3771,6 +4599,239 @@
                     "label": "réparation de terrain"
                   }
                 }
+              },
+              "siege": {
+                "label": "siège",
+                "group": "siège",
+                "summary": "Les catapultes et leurs servants opèrent au fond du champ de bataille. Abattez les servants, brisez l'affût ou attendez l'épuisement des rochers.",
+                "highlights": [
+                  "Les servants chargent les rochers dans la catapulte : surveillez la trajectoire",
+                  "Lancez une brique sur le servant ou l'affût : cliquez ou levez le curseur et pressez Maj+Entrée"
+                ],
+                "details": [
+                  "Chaque catapulte dispose d'un servant et d'un tas de rochers. Le servant porte un rocher, charge, vise et tire.",
+                  "Abattez le servant et la catapulte s'immobilise. Un rocher déjà en place le reste, mais personne ne peut le lancer.",
+                  "Un coup franc porté à l'affût pendant la visée fait chuter le rocher. Brisez l'affût pour le réduire en décombres.",
+                  "Des vagues ultérieures peuvent dépêcher une équipe pour réparer les décombres. Stoppez-la pour laisser le tas en ruines."
+                ],
+                "mechanics": {
+                  "crew": {
+                    "label": "servants",
+                    "summary": "Transportent les blocs du tas à la cuillère. Neutralisez-les pour neutraliser l'engin."
+                  },
+                  "rocks": {
+                    "label": "rochers",
+                    "summary": "Chaque catapulte démarre avec un stock limité. Un rocher est consommé à chaque chargement."
+                  },
+                  "interrupt": {
+                    "label": "interruption",
+                    "summary": "Un choc puissant sur l'affût pendant la visée fait choir le rocher."
+                  },
+                  "rubble": {
+                    "label": "décombres",
+                    "summary": "Une catapulte brisée laisse des ruines. Une équipe de réparation peut tenter de la rebâtir."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "monter vers la ligne de siège"
+                  },
+                  "i1": {
+                    "action": "lancer une brique sur le servant, puis sur l'affût"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "cycle de catapulte"
+                  },
+                  "i1": {
+                    "label": "interrompre un tir"
+                  }
+                },
+                "visuals": {
+                  "catapult-crew": {
+                    "label": "catapulte et servants"
+                  },
+                  "rock-pile": {
+                    "label": "tas de rochers"
+                  },
+                  "rubble-heap": {
+                    "label": "amas de décombres"
+                  },
+                  "repair-crew": {
+                    "label": "équipe de réparation"
+                  }
+                }
+              },
+              "sabotage": {
+                "label": "sabotage",
+                "group": "sabotage",
+                "summary": "Les anarchistes posent de la dynamite et jettent des torches. Désamorcez la dynamite, éteignez les incendies ou abattez l'anarchiste.",
+                "highlights": [
+                  "La dynamite a une mèche allumée : cliquez ou pressez Retour arrière sur sa section",
+                  "Tout mot remplit le seau : préparez-le et versez sur un incendie"
+                ],
+                "details": [
+                  "La dynamite brûle par sa mèche sur le mur. Désamorcez-la en cliquant ou par Retour arrière sur sa section avant l'explosion.",
+                  "Le feu se propage et dégrade continuellement les murs. Une section qui s'effondre emporte ses flammes avec elle.",
+                  "Tout mot tapé remplit le seau selon sa force de brique. Pressez 0 avec une brique choisie, ou cliquez la brique puis le seau. Pressez 0 à vide pour verser.",
+                  "tout mot tapé remplit le seau selon sa force de brique. Pressez 0 avec des briques sélectionnées, ou cliquez sur une brique puis sur le seau. Pressez 0 à vide ou cliquez sur le seau puis sur une section en flammes pour verser. Échap le pose."
+                ],
+                "mechanics": {
+                  "anarchist": {
+                    "label": "anarchiste",
+                    "summary": "Pose de la dynamite ou lance des torches coup sur coup. Abattez-le pour couper court à ses méfaits."
+                  },
+                  "dynamite": {
+                    "label": "dynamite",
+                    "summary": "Mèche allumée sur un mur ou une tour. Dévaste la section, ses voisines et ce qui se trouve au pied."
+                  },
+                  "fire": {
+                    "label": "feu",
+                    "summary": "Brûle une base ou le donjon, et peut se propager aux sections voisines en difficulté supérieure."
+                  },
+                  "bucket": {
+                    "label": "seau",
+                    "summary": "Tout mot le remplit selon sa force. Un déversement éteint un incendie."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "désamorcer la dynamite sur la section"
+                  },
+                  "i1": {
+                    "action": "remplir le seau ou le préparer à verser"
+                  },
+                  "i2": {
+                    "action": "verser sur la section en flammes"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "dynamite"
+                  },
+                  "i1": {
+                    "label": "lutte contre l'incendie"
+                  }
+                },
+                "visuals": {
+                  "dynamite-fuse": {
+                    "label": "dynamite et mèche"
+                  },
+                  "fire-flame": {
+                    "label": "feu"
+                  },
+                  "water-bucket": {
+                    "label": "seau d'eau"
+                  }
+                }
+              },
+              "defence": {
+                "label": "défense",
+                "group": "défense",
+                "summary": "Les deux bases dépêchent des vagues de soldats pour défendre les murs. Préservez-les et prenez garde au tir ami.",
+                "highlights": [
+                  "Les soldats sortent des fondations et occupent les assaillants au corps à corps",
+                  "Préservez les fondations pour envoyer des renforts de plus en plus nombreux"
+                ],
+                "details": [
+                  "Les deux bases sont les fondations situées derrière la porte. Chacune effectue un décompte, se tient prête et déploie des soldats à l'arrivée d'ennemis.",
+                  "Les soldats s'avancent vers la brute, le sapeur ou l'anarchiste le plus proche et l'attaquent. Les ennemis occupés frappent les soldats au lieu des remparts.",
+                  "Une base perdue pendant son décompte annule sa vague. Une base détruite en plein déploiement achève les troupes déjà envoyées.",
+                  "En mode difficile, les briques lâchées blessent aussi les soldats alliés au pied du mur. Les soldats rentrent quand l'ennemi reflue."
+                ],
+                "mechanics": {
+                  "bases": {
+                    "label": "bases des fondations",
+                    "summary": "Rassemble des troupes et déploie des vagues de soutien face à l'ennemi."
+                  },
+                  "soldiers": {
+                    "label": "soldats",
+                    "summary": "Combattent brutes et sapeurs pour soulager la pression sur les murailles."
+                  },
+                  "friendly_fire": {
+                    "label": "tir ami",
+                    "summary": "En difficile seulement : les briques tombées blessent les soldats alliés proches de la cible."
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "déploiement de soldats"
+                  },
+                  "i1": {
+                    "label": "dévier les ennemis"
+                  }
+                },
+                "visuals": {
+                  "base-ring": {
+                    "label": "base et son anneau"
+                  },
+                  "soldier-helmet": {
+                    "label": "soldat"
+                  }
+                }
+              },
+              "climb": {
+                "label": "l'escalade",
+                "group": "l'escalade",
+                "summary": "Des brigands dressent des échelles et lancent des grappins pour grimper vers le roi. Parcourez les pièces, visez avec chaque brique et protégez la couronne.",
+                "highlights": [
+                  "La tour en coupe : observez les brigands entrer par les fenêtres et poursuivez le ravisseur",
+                  "Déplacez-vous vous-même : montez l'escalier, sortez puiser de l'eau. Chaque brique est visée à la main"
+                ],
+                "details": [
+                  "La tour compte plusieurs pièces étagées, un hall d'entrée avec porte vers l'extérieur et le roi sur son trône au sommet. Un brigand entré par une fenêtre gagne l'escalier.",
+                  "Si un brigand atteint le roi, il l'empoigne et redescend vers la porte. Arrêtez-le à coups de briques : en tombant, il lâche le roi et vous devez le rejoindre pour le sécuriser.",
+                  "Les briques se jettent à la main : espace en prend une, un clic la lance vers le curseur. Les scribes réclament des mots longs, les batailleurs des coups puissants, les chevaliers les deux ; les incendiaires mettent le feu et les aspergeurs trempent le sol."
+                ],
+                "mechanics": {
+                  "floors": {
+                    "label": "étages",
+                    "summary": "Les brigands escaladent la pièce inférieure encore debout. Si l'un gagne le haut de son escalier, il s'empare de la pièce pour de bon."
+                  },
+                  "ladders": {
+                    "label": "échelles",
+                    "summary": "Bâties au pied de la tour puis hissées. Repoussez-les pour faire chuter le grimpeur."
+                  },
+                  "grapples": {
+                    "label": "grappins",
+                    "summary": "Un crochet lancé au rebord. Coupez la corde pour faire choir l'assaillant."
+                  },
+                  "impacts": {
+                    "label": "impacts",
+                    "summary": "Une brique frappe selon la longueur de son mot et sa vitesse ; toucher la tête fait bien plus de dégâts."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "marcher (Maj sprinte) ; haut et bas prennent escaliers, portes et échelles"
+                  },
+                  "i1": {
+                    "action": "espace ou Entrée prend une brique ; clic lance vers le pointeur"
+                  },
+                  "i2": {
+                    "action": "retour arrière repousse l'échelle ou coupe la corde à la fenêtre proche"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "repousser les échelles"
+                  },
+                  "i1": {
+                    "label": "couper les cordes"
+                  },
+                  "i2": {
+                    "label": "chute d'un étage"
+                  }
+                },
+                "visuals": {
+                  "climb-tower": {
+                    "label": "la tour"
+                  },
+                  "climb-rogue": {
+                    "label": "brigand"
+                  }
+                }
               }
             }
           },
@@ -3787,6 +4848,17 @@
                   },
                   "i2": {
                     "label": "2 min"
+                  }
+                }
+              },
+              "variant": {
+                "label": "variante",
+                "choices": {
+                  "standard": {
+                    "label": "standard"
+                  },
+                  "elite": {
+                    "label": "élite"
                   }
                 }
               }
@@ -3988,7 +5060,8 @@
                 "summary": "les ennemis détruits lâchent des bonus. attrapez-les, stockez-les, et activez-les.",
                 "highlights": [
                   "attrapez un bonus flottant pour le stocker",
-                  "activez avec maj+1-3 ou cliquez sur un emplacement"
+                  "activez avec maj+1-3 ou cliquez sur un emplacement",
+                  "l'accumulateur est un bonus qui concentre les mots en un seul tir : espace ajoute un mot, espace à vide le libère"
                 ],
                 "details": [
                   "jusqu'à trois bonus peuvent être stockés. deux kinds peuvent être actifs à la fois.",
@@ -3996,7 +5069,8 @@
                   "gatling : chaque lettre tapée tire un projectile instantané.",
                   "bouclier : une barrière absorbe les impacts pour le vaisseau.",
                   "automate : sélectionne automatiquement le meilleur tir pour la plus grande menace.",
-                  "recherche : les mots tirés se dirigent vers les cibles."
+                  "recherche : les mots tirés se dirigent vers les cibles.",
+                  "l'accumulateur ne se cumule pas et n'a pas de compte à rebours. Il ne tire jamais de lui-même : au-delà de sa limite, le vaisseau surcharge, détruit les ennemis proches et la partie prend fin. Une faute terminée par espace est retenue jusqu'à correction ; Entrée la tire telle quelle."
                 ],
                 "mechanics": {
                   "double": {
@@ -4018,6 +5092,10 @@
                   "homing": {
                     "label": "recherche",
                     "summary": "les mots tirés se dirigent dynamiquement vers les cibles."
+                  },
+                  "accumulator": {
+                    "label": "accumulateur",
+                    "summary": "Les mots terminés par espace chargent un projectile ; appuyer sur espace sans mot libère un tir unique dévastateur."
                   }
                 },
                 "controls": {
@@ -4029,6 +5107,9 @@
                   },
                   "i2": {
                     "action": "activer l'emplacement de bonus 3"
+                  },
+                  "i3": {
+                    "action": "ajouter un mot à la charge, ou la libérer sans rien taper"
                   }
                 },
                 "visuals": {
@@ -4046,6 +5127,93 @@
                   },
                   "powerup-homing": {
                     "label": "recherche de cible"
+                  },
+                  "powerup-accumulator": {
+                    "label": "jauge d'accumulateur"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "accumulateur"
+                  },
+                  "i1": {
+                    "label": "surcharge"
+                  }
+                }
+              },
+              "boss": {
+                "label": "le vaisseau mère",
+                "group": "le vaisseau mère",
+                "summary": "Un immense vaisseau mère fait son apparition avec sa propre exigence de mots, deux mitrailleuses, des chasseurs et des mines. Abattez-le pour triompher.",
+                "highlights": [
+                  "Le vaisseau mère n'accepte que les mots conformes à son exigence courante, qui change toutes les quelques secondes",
+                  "Ses deux mitrailleuses prennent n'importe quel mot : détruisez-en une pour supprimer la moitié des tirs",
+                  "Une partie chronométrée s'achève sur le vaisseau mère final : battez-le pour gagner sans limite de temps",
+                  "Une partie élite ne permet pas d'abattre le vaisseau mère : survivez et vos dégâts constitueront votre score",
+                  "Une mitrailleuse détruite est reconstruite après un répit, signalée par un décompte visible"
+                ],
+                "details": [
+                  "En mode sans fin, un vaisseau mère surgit après plusieurs vagues ordinaires et la partie reprend son cours quand il tombe. Chacun est plus résistant que le précédent.",
+                  "En mode chronométré, il n'y a qu'un vaisseau mère lorsque le temps expire. Vous gagnez en le terrassant ; être détruit entraîne la défaite.",
+                  "L'insigne au-dessus du vaisseau indique son exigence actuelle. Lors d'un changement, l'ancienne exigence reste valable un court instant pour valider les tirs en vol.",
+                  "Les balles de mitrailleuse n'ont pas de lettres et ne peuvent être détruites : esquivez-les. Un bouclier absorbe une rafale entière en un seul impact.",
+                  "Les chasseurs sillonnent la zone et esquivent vos tirs, mais pas les explosions. Ils n'éperonnent jamais et n'ont pas d'exigence.",
+                  "La bombe de mots blesse peu le vaisseau mère et ses tourelles, mais élimine missiles, balles et chasseurs. La charge de l'accumulateur ignore les exigences.",
+                  "Tant que le vaisseau mère est là, seuls les astéroïdes apparaissent d'eux-mêmes. Les capsules de secours continuent d'arriver.",
+                  "Une partie élite débute avec le vaisseau mère déjà sur place et dure le même temps à chaque difficulté. Tenir jusqu'au bout valide le défi.",
+                  "La jauge près de votre vaisseau compte les dégâts infligés, non la santé restante, et ne se remplit jamais totalement.",
+                  "Une mitrailleuse détruite reste inactive un temps puis montre un compte à rebours de 15 secondes avant de rouvrir le feu. Les niveaux élevés réparent plus vite."
+                ],
+                "mechanics": {
+                  "mothership": {
+                    "label": "vaisseau mère",
+                    "summary": "Un vaisseau titanesque à la santé limitée, représentée par une jauge près de la vôtre."
+                  },
+                  "requirements": {
+                    "label": "exigence changeante",
+                    "summary": "Le mot recherché change toutes les quelques secondes, encore plus vite en difficulté élevée."
+                  },
+                  "gatlings": {
+                    "label": "mitrailleuses",
+                    "summary": "Deux canons qui balayent l'espace de rafales. Une fois détruites, elles cessent de tirer."
+                  },
+                  "dogfighters": {
+                    "label": "chasseurs d'escarmouche",
+                    "summary": "Petits vaisseaux sans lettres qui virent, esquivent les tirs et tirent de courtes salves."
+                  },
+                  "milestones": {
+                    "label": "jalons",
+                    "summary": "Les parties sans fin croisent un vaisseau mère toutes les quelques vagues ; les contre-la-montre s'achèvent dessus."
+                  },
+                  "elite": {
+                    "label": "partie élite",
+                    "summary": "Le vaisseau mère est indestructible. Survivez jusqu'à la fin du temps ; les dégâts sont votre score."
+                  },
+                  "regeneration": {
+                    "label": "reconstruction de mitrailleuse",
+                    "summary": "Une mitrailleuse détruite réapparaît après une pause et un décompte visible."
+                  }
+                },
+                "visuals": {
+                  "mothership-hull": {
+                    "label": "vaisseau mère et jauge de coque"
+                  },
+                  "boss-gatling": {
+                    "label": "rafale de mitrailleuse"
+                  },
+                  "elite-meter": {
+                    "label": "jauge de dégâts infligés"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "vaisseau mère"
+                  },
+                  "i1": {
+                    "label": "mitrailleuses"
+                  },
+                  "i2": {
+                    "label": "partie élite"
                   }
                 }
               }
@@ -4274,74 +5442,314 @@
                 }
               }
             }
-          }
-        }
-      },
-      "feed_buffet": {
-        "patience": "patience",
-        "the_floor_fall_to_it": "le sol : tombez dessus et le buffet ferme",
-        "burnt_a_typo_counts_half": "brûlé (une faute) : compte moitié",
-        "served": "servi {text}",
-        "an_order_filled_happy_guest": "une commande remplie · client satisfait",
-        "a_guest_gave_up_waiting": "un client a abandonné",
-        "went_stale": "{text} est devenu rassis",
-        "the_table_is_full_let": "la table est pleine : laissez-les manger d'abord",
-        "that_s_not_food": "{text} ? ce n'est pas de la nourriture",
-        "orders_wasted_upset": "commandes {value} · gaspillées {value2} · mécontents {value3}",
-        "served_burnt": " (brûlé : compte moitié)"
-      },
-      "powerup_tray": {
-        "shift": "{label} : {help} (maj+{value})",
-        "powerups_two_at_once": "bonus {length}/{storage} · deux à la fois"
-      },
-      "race_card": {
-        "ghost": "fantôme",
-        "race_people_on_your_network": "affronter des personnes sur votre réseau",
-        "your_car_dress_it_in": "votre voiture. habillez-la dans votre profil → votre carte → garage ; gagnez des pièces en courant et en jouant.",
-        "race_a_demo_playing_while": "course : une démo, qui joue quand survolé ou mis au point",
-        "RACE_CARD": {
-          "race": {
-            "title": "course",
-            "blurb": "Affrontez l'ordinateur seul, ou des personnes sur votre réseau, dans une citation, des mots, contre la montre ou aussi longtemps que vous tenez le rythme.",
+          },
+          "marathon": {
             "help": [
-              "Choisissez ce que vous courez : une citation, un nombre de mots, une durée, ou soutenu, où le dernier qui maintient le rythme ou la précision gagne.",
-              "Les rivaux roulent à environ votre vitesse récente : facile un peu plus lent, difficile un peu plus rapide. Celui qui laisse des lettres erronées paie une seconde pour chacune.",
-              "Seul, vous affrontez deux rivaux ordinateurs et, une fois que vous avez une course dans ce mode, un fantôme de celle-ci que vous pouvez choisir. Sur votre réseau, tout le monde tape le même texte en même temps.",
-              "Une course contre un fantôme affronte les fantômes que vous avez enregistrés, jusqu'à trois à la fois, sur leur propre texte. Leurs chronomètres et le vôtre commencent à votre première frappe."
-            ]
+              "Un livre entier, page par page. Trouvez chaque faute insérée (cliquez sur un mot ou utilisez les flèches, puis Entrée) et corrigez-la sur place.",
+              "Chaque correction rapporte du temps et chaque fausse alerte ou erreur en coûte. Quand l'horloge atteint zéro, la partie s'achève.",
+              "Une page est validée lorsque toutes ses fautes sont corrigées ou révélées ; franchissez la dernière page avec du temps restant pour l'emporter."
+            ],
+            "contexts": {
+              "getting-started": {
+                "label": "premiers pas",
+                "group": "premiers pas",
+                "summary": "Relisez un livre entier de votre bibliothèque, page par page, avant la fin du temps imparti.",
+                "highlights": [
+                  "Choisissez un livre entre le minimum de la difficulté et 5 000 mots",
+                  "Chaque page se termine lorsque toutes ses fautes sont corrigées ou révélées"
+                ],
+                "details": [
+                  "Les livres proviennent de vos corpus activés ; le texte intégral est téléchargé une seule fois et conservé.",
+                  "Aucun saut n'est permis : une page reste affichée jusqu'à la résolution de toutes ses fautes.",
+                  "Quitter prématurément compte comme une défaite."
+                ],
+                "mechanics": {
+                  "pages": {
+                    "label": "pages",
+                    "summary": "Environ 150 mots par page, avec une faute tous les 50, 40 ou 30 mots selon la difficulté."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "passer d'un mot à l'autre"
+                  },
+                  "i1": {
+                    "action": "signaler le mot sélectionné ou valider la correction"
+                  }
+                },
+                "visuals": {
+                  "page-progress": {
+                    "label": "progression de page"
+                  },
+                  "time-bank": {
+                    "label": "banque de temps"
+                  }
+                }
+              },
+              "time-bank": {
+                "label": "banque de temps",
+                "group": "survie",
+                "summary": "L'horloge ne tourne que pendant le jeu. Les corrections ajoutent du temps, les fautes en retirent, et zéro met immédiatement fin à la partie.",
+                "highlights": [
+                  "Une correction rapporte 48, 34 ou 29 secondes selon la difficulté",
+                  "Une fausse alerte ou une mauvaise correction retire du temps"
+                ],
+                "details": [
+                  "Facile commence à 4 minutes, normal à 3 et difficile à 2 ; la réserve peut contenir au maximum 7, 5 ou 4 minutes.",
+                  "Deux essais manqués révèlent la solution : la page peut avancer, mais cela compte comme un échec.",
+                  "Sélectionner des mots et déplacer le curseur ne coûte jamais de temps."
+                ],
+                "mechanics": {
+                  "reward": {
+                    "label": "corrections",
+                    "summary": "Chaque réparation ajoute du temps, dans la limite de la réserve."
+                  },
+                  "penalty": {
+                    "label": "fautes",
+                    "summary": "Une fausse alerte coûte 4, 9 ou 12 secondes ; une mauvaise correction 5, 12 ou 15."
+                  }
+                },
+                "visuals": {
+                  "time-gain": {
+                    "label": "temps gagné"
+                  },
+                  "time-loss": {
+                    "label": "temps perdu"
+                  }
+                }
+              },
+              "scoring": {
+                "label": "score",
+                "group": "survie",
+                "summary": "Le score est sur 1000 : il mesure la propreté de vos corrections et le temps restant.",
+                "highlights": [
+                  "80 % pour les corrections sur le total des fautes, fausses alertes et mauvaises tentatives",
+                  "20 % pour le temps restant à la fin"
+                ],
+                "details": [
+                  "Une partie parfaite terminée avec une réserve pleine rapporte 1000 points.",
+                  "Les solutions révélées comptent comme des échecs, pas comme des corrections.",
+                  "Si le temps s'épuise, le score ne comptabilise que la portion du livre terminée."
+                ],
+                "mechanics": {
+                  "quality": {
+                    "label": "qualité",
+                    "summary": "Corrections divisées par les fautes insérées, fausses alertes et mauvaises tentatives."
+                  },
+                  "time": {
+                    "label": "temps",
+                    "summary": "Temps restant au-delà de la réserve ; nul si la partie échoue."
+                  }
+                },
+                "visuals": {
+                  "final-score": {
+                    "label": "score final"
+                  }
+                }
+              }
+            }
+          },
+          "scroller": {
+            "help": [
+              "Relisez un passage ou un livre entier pendant qu'il défile vers le haut. Trouvez chaque faute (cliquez sur un mot ou utilisez les flèches, puis Entrée) et corrigez-la avant que sa ligne ne franchisse la ligne supérieure.",
+              "Vous avez cinq vies. Une fausse alerte, une mauvaise correction ou une faute qui s'échappe coûte une vie chacune.",
+              "Les vies se regagnent grâce à des séries de réussites, des corrections complexes ou des fautes de récupération lumineuses, une à une."
+            ],
+            "contexts": {
+              "getting-started": {
+                "label": "premiers pas",
+                "group": "premiers pas",
+                "summary": "Relisez un passage ou un livre entier pendant son ascension et corrigez chaque faute avant que sa ligne ne sorte en haut.",
+                "highlights": [
+                  "Une faute non résolue qui franchit la ligne supérieure coûte une vie",
+                  "Vous avez cinq vies et la partie s'achève dès qu'elles sont épuisées"
+                ],
+                "details": [
+                  "Il n'y a pas de chronomètre : le texte défile à vitesse constante selon la difficulté et s'arrête en pause.",
+                  "Sélectionnez un mot et appuyez sur Entrée pour le signaler, puis corrigez-le sur place.",
+                  "Quitter la partie prématurément compte comme une défaite."
+                ],
+                "mechanics": {
+                  "scrolling": {
+                    "label": "défilement",
+                    "summary": "Chaque ligne reste affichée la même durée, quelle que soit la taille de la fenêtre."
+                  },
+                  "boundary": {
+                    "label": "ligne supérieure",
+                    "summary": "Une faute non résolue qui franchit la ligne est définitivement perdue."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "passer d'un mot à l'autre"
+                  },
+                  "i1": {
+                    "action": "passer d'une ligne à l'autre"
+                  },
+                  "i2": {
+                    "action": "signaler le mot sélectionné ou valider la correction"
+                  }
+                },
+                "visuals": {
+                  "boundary": {
+                    "label": "ligne supérieure"
+                  },
+                  "lives": {
+                    "label": "vies"
+                  }
+                }
+              },
+              "lives-and-recovery": {
+                "label": "vies et récupération",
+                "group": "survie",
+                "summary": "Vous disposez de cinq vies. Chacune peut être récupérée, mais jamais plus d'une par correction.",
+                "highlights": [
+                  "Fausse alerte, mauvaise correction ou faute envolée coûtent chacune une vie",
+                  "Dix corrections consécutives, une correction complexe ou une faute de récupération rendent une vie"
+                ],
+                "details": [
+                  "Une faute de récupération brille. Corrigez-la du premier coup pour gagner une vie ; un premier essai manqué annule l'opportunité.",
+                  "Toute vie perdue réinitialise la série de corrections.",
+                  "Deux essais manqués révèlent la réponse ; cette faute ne retirera plus de vie en quittant l'écran."
+                ],
+                "mechanics": {
+                  "lives": {
+                    "label": "vies",
+                    "summary": "Cinq au maximum. Zéro met immédiatement fin à la partie."
+                  },
+                  "streak": {
+                    "label": "série",
+                    "summary": "Dix corrections d'affilée rendent une vie si vous en avez moins de cinq."
+                  },
+                  "complex": {
+                    "label": "corrections complexes",
+                    "summary": "Une faute nécessitant plusieurs modifications pour être résolue rapporte une vie."
+                  },
+                  "recovery": {
+                    "label": "fautes de récupération",
+                    "summary": "Rares et lumineuses : corrigez-en une du premier coup pour gagner une vie."
+                  }
+                },
+                "visuals": {
+                  "life-pips": {
+                    "label": "points de vie"
+                  },
+                  "recovery-aura": {
+                    "label": "lueur de récupération"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "opportunité de récupération"
+                  }
+                }
+              },
+              "passages-and-books": {
+                "label": "passages et livres",
+                "group": "jeu",
+                "summary": "Le mode passage joue un extrait ; le mode livre parcourt un ouvrage entier du début à la fin.",
+                "highlights": [
+                  "Les passages se succèdent à tour de rôle à chaque partie",
+                  "Les livres sont choisis parmi ceux adaptés à la difficulté"
+                ],
+                "details": [
+                  "Un passage est un texte authentique dans son ordre d'origine, choisi selon la difficulté.",
+                  "Un livre est téléchargé une seule fois et joué du premier jusqu'au dernier mot.",
+                  "Un livre devenu incompatible n'est pas remplacé en cours de route."
+                ],
+                "mechanics": {
+                  "passages": {
+                    "label": "passages",
+                    "summary": "Ni choix ni saut : le suivant à son tour."
+                  },
+                  "books": {
+                    "label": "livres",
+                    "summary": "Une longue session : un livre entier, pendant une heure ou plus."
+                  }
+                },
+                "visuals": {
+                  "source": {
+                    "label": "source"
+                  }
+                }
+              },
+              "scoring": {
+                "label": "score",
+                "group": "survie",
+                "summary": "Le score est sur 1000 : il dépend de la justesse de vos corrections et des vies conservées.",
+                "highlights": [
+                  "80 % pour les corrections sur les fautes rencontrées, fausses alertes et échecs, pondéré par la distance",
+                  "20 % pour les vies restantes à la fin"
+                ],
+                "details": [
+                  "Terminer l'intégralité du texte donne la valeur maximale ; échouer ne compte que le trajet parcouru sans bonus de vies.",
+                  "Les réponses révélées et les fautes perdues ne comptent jamais comme des réparations.",
+                  "Il n'y a aucun multiplicateur."
+                ],
+                "mechanics": {
+                  "quality": {
+                    "label": "qualité",
+                    "summary": "Corrections divisées par les fautes rencontrées, fausses alertes et tentatives manquées."
+                  },
+                  "lives": {
+                    "label": "vies",
+                    "summary": "Vies restantes par rapport à cinq ; zéro en cas d'échec."
+                  }
+                },
+                "visuals": {
+                  "final-score": {
+                    "label": "score final"
+                  }
+                }
+              }
+            }
           }
         },
-        "rivals": "{rulesLine} · rivaux {difficulty}",
-        "rivals_2": "rivaux"
+        "minutes_choice": "{count} min"
       },
-      "ghost_shelf": {
-        "kalibre_can_t_reach_your": "Kalibre ne peut pas accéder à votre dossier : autorisez-le dans paramètres → données",
-        "no_ghost_files_in_the": "aucun fichier fantôme dans le dossier ghosts/ pour l'instant",
-        "is_ready": "{fileName} est prêt",
-        "import": "importer",
-        "delete_s_ghost": "supprimer le fantôme de {name}",
-        "include_my_card": "inclure ma carte",
-        "name_on_the_file": "nom sur le fichier",
-        "no_saved_ghosts_yet_save": "aucun fantôme enregistré pour l'instant. enregistrez-en un depuis les résultats d'un test, un replay, ou votre historique.",
-        "race_anyway": "courir quand même",
-        "save": "{count, plural, one {enregistrer le fantôme} many {enregistrer # fantômes} other {enregistrer # fantômes}}",
-        "saved_to": "enregistré dans {savedTo}",
-        "share": "partager",
-        "your_text_goes_in_the": "votre texte va dans le fichier."
+      "space_time": {
+        "powerups": {
+          "double": "double tir",
+          "gatling": "mitrailleuse",
+          "shield": "bouclier",
+          "automaton": "automate",
+          "homing": "recherche",
+          "accumulator": "accumulateur"
+        },
+        "stored": "{name} stocké · maj+{slot} pour utiliser",
+        "storage_full": "stockage plein : {name} perdu",
+        "nothing_stored": "rien stocké ici",
+        "busy": "deux sont déjà actifs : {name} attend",
+        "cant_use": "{name} ne peut pas être utilisé",
+        "on": "{name} actif",
+        "stacked": "{name} cumulé",
+        "running": "{name} est déjà actif"
       },
-      "castle_notes": {
-        "solid": "solide",
-        "patched": "réparé",
-        "cracked": "fissuré",
-        "mortar": "mortier",
-        "rubble": "décombres",
-        "stockpile_full": "stock plein",
-        "no_bricks_yet": "aucune brique pour l'instant",
-        "already_solid": "déjà solide",
-        "wrong_kind_of_brick": "mauvais type de brique",
-        "nobody_to_drop_it_on": "personne sur qui la lâcher",
-        "two_are_running_already": "deux sont déjà en cours",
-        "nothing_stored_there": "rien stocké ici"
+      "constraints": {
+        "min_length": "{value}+ lettres",
+        "min_length_need": "un mot long, {value} lettres ou plus",
+        "max_length": "{value} lettres maximum",
+        "max_length_need": "un mot court, {value} lettres maximum",
+        "starts_with": "commence par {letter}",
+        "starts_with_need": "quelque chose commençant par {letter}",
+        "ends_with": "se termine par {letter}",
+        "ends_with_need": "quelque chose se terminant par {letter}",
+        "contains": "contient {letter}",
+        "contains_need": "quelque chose avec {letter}",
+        "min_strength": "force {value}+",
+        "min_strength_need": "un mot fort, force {value} ou plus",
+        "passage_length": "{min}–{max} mots",
+        "passage_length_need": "un passage de {min} mots ou plus",
+        "any_word": "n'importe quel mot",
+        "want": "Je veux {needs}.",
+        "want_any": "Je veux n'importe quel mot."
+      },
+      "moods": {
+        "satisfied": "satisfait",
+        "hungry": "affamé",
+        "very_hungry": "très affamé",
+        "urgent": "urgent",
+        "critical": "critique"
       },
       "space_ui": {
         "shot": {
@@ -4371,22 +5779,167 @@
           "bomb": "bombe !",
           "bomb_not_ready": "la bombe n'est pas encore chargée",
           "gatling": "tir rapide · {word}",
-          "shield_absorb": "le bouclier a absorbé le coup de {source} !"
+          "shield_absorb": "le bouclier a absorbé le coup de {source} !",
+          "accumulated": "{word} · ajouté à la charge, +{power}",
+          "held_typo": "{word} · faute en attente : corrigez-la, ou Entrée la tire telle quelle",
+          "pending": "{word} · corrigé : un nouvel appui sur espace l’envoie au chargeur",
+          "routed": "{word} · envoyé au chargeur",
+          "released": "charge libérée · {power} dégâts",
+          "nothing_charged": "rien de chargé pour l’instant : tapez d’abord un mot",
+          "overload": "surcharge !",
+          "boss_incoming": "le vaisseau-mère approche",
+          "boss_requirement": "le vaisseau-mère exige désormais {requirement}",
+          "boss_gatling_down": "gatling {side} détruite",
+          "boss_defeated": "le vaisseau-mère est abattu",
+          "dogfighter_down": "chasseur abattu",
+          "boss_gatling_rebuilding": "la gatling {side} se reconstruit",
+          "boss_gatling_back": "la gatling {side} est de retour",
+          "boss_survived": "temps écoulé : vous avez tenu tête au vaisseau-mère"
         },
         "powerup_help": {
           "double": "chaque tir tire deux fois",
           "gatling": "chaque lettre tire un projectile",
           "shield": "absorbe quelques coups pour vous",
           "automaton": "le tir choisit la meilleure cible pour la plus grande menace",
-          "homing": "les mots tirés se dirigent vers les ennemis"
+          "homing": "les mots tirés se dirigent vers les ennemis",
+          "accumulator": "espace ajoute un mot à la charge · espace sans mot tapé la libère"
         },
         "powerup_label": {
           "double": "double",
           "gatling": "gatling",
           "shield": "bouclier",
           "automaton": "automaton",
-          "homing": "recherche"
+          "homing": "recherche",
+          "accumulator": "accumulateur"
         }
+      },
+      "castle_notes": {
+        "solid": "solide",
+        "patched": "réparé",
+        "cracked": "fissuré",
+        "mortar": "mortier",
+        "rubble": "décombres",
+        "stockpile_full": "stock plein",
+        "no_bricks_yet": "aucune brique pour l'instant",
+        "already_solid": "déjà solide",
+        "wrong_kind_of_brick": "mauvais type de brique",
+        "nobody_to_drop_it_on": "personne sur qui la lâcher",
+        "bash_no_target": "aucun ennemi assez proche pour frapper",
+        "two_are_running_already": "deux sont déjà en cours",
+        "nothing_stored_there": "rien stocké ici",
+        "crushed": {
+          "brute": "a écrasé une brute",
+          "sapper": "a écrasé un sapeur",
+          "catapult": "a brisé une catapulte",
+          "operator": "a abattu un servant",
+          "anarchist": "a écrasé un anarchiste",
+          "giant": "a abattu un géant",
+          "rogue": "a abattu un brigand"
+        },
+        "hit": {
+          "brute": "a touché une brute",
+          "sapper": "a touché un sapeur",
+          "catapult": "a touché une catapulte",
+          "operator": "a touché un servant",
+          "anarchist": "a touché un anarchiste",
+          "giant": "a touché un géant",
+          "rogue": "a touché un brigand"
+        },
+        "hit_stunned": {
+          "brute": "a touché une brute · étourdie",
+          "sapper": "a touché un sapeur · étourdi",
+          "catapult": "a touché une catapulte · étourdie",
+          "operator": "a touché un servant · étourdi",
+          "anarchist": "a touché un anarchiste · étourdi",
+          "giant": "a touché un géant · étourdi",
+          "rogue": "a touché un brigand · étourdi"
+        },
+        "dropped_stored": {
+          "brute": "la brute a lâché {label} · maj+{slot} pour utiliser",
+          "sapper": "le sapeur a lâché {label} · maj+{slot} pour utiliser",
+          "catapult": "la catapulte a lâché {label} · maj+{slot} pour utiliser",
+          "operator": "le servant a lâché {label} · maj+{slot} pour utiliser",
+          "anarchist": "l'anarchiste a lâché {label} · maj+{slot} pour utiliser",
+          "giant": "le géant a lâché {label} · maj+{slot} pour utiliser",
+          "rogue": "le brigand a lâché {label} · maj+{slot} pour utiliser"
+        },
+        "dropped_full": {
+          "brute": "la brute a lâché {label}, mais le stockage est plein",
+          "sapper": "le sapeur a lâché {label}, mais le stockage est plein",
+          "catapult": "la catapulte a lâché {label}, mais le stockage est plein",
+          "operator": "le servant a lâché {label}, mais le stockage est plein",
+          "anarchist": "l'anarchiste a lâché {label}, mais le stockage est plein",
+          "giant": "le géant a lâché {label}, mais le stockage est plein",
+          "rogue": "le brigand a lâché {label}, mais le stockage est plein"
+        },
+        "laid_many": "{count, plural, one {# brique} many {# briques} other {# briques}}",
+        "powerup_on": "actif",
+        "powerup_stacked": "cumulé",
+        "attackers_stunned": "{count, plural, one {# assaillant étourdi} many {# assaillants étourdis} other {# assaillants étourdis}}",
+        "section_mended": "{section} réparée",
+        "shot_interrupted": "tir interrompu",
+        "cannot_build": "rien à construire ici dehors",
+        "alert": {
+          "catapult_destroyed": "une catapulte a été détruite",
+          "repair_crew": "une équipe se dirige vers les décombres",
+          "repair_done": "une catapulte a été reconstruite",
+          "repair_failed": "l'équipe de réparation a été vaincue : les décombres restent",
+          "dynamite_placed": "dynamite posée à : {section}",
+          "fire_started": "feu à : {section}",
+          "critical_danger": "la {section} est en danger",
+          "base_ready": "la {section} est prête à envoyer des soldats",
+          "breach": "un brigand est à l'intérieur",
+          "floor_lost": "un étage est tombé",
+          "king_in_danger": "le roi est en danger",
+          "king_captured": "le roi a été capturé : arrêtez le porteur",
+          "king_dropped": "le roi est au sol : rejoignez-le",
+          "king_escorting": "vous avez le roi : escortez-le vers le trône",
+          "king_safe": "le roi est en sécurité",
+          "blaze": "incendie dans la pièce {floor}"
+        },
+        "dynamite_disarmed": "dynamite désamorcée",
+        "water_filled": "+{added} d'eau · {water}/{capacity}",
+        "water_overflow": "+{added} d'eau · {lost} renversée · {water}/{capacity}",
+        "not_enough_water": "le seau nécessite {cost} d'eau pour verser",
+        "nothing_burning": "rien ne brûle ici",
+        "water_poured": "feu éteint",
+        "bucket_armed": "seau prêt · espace verse sur une section en feu",
+        "ladder_pushed": "échelle repoussée du mur",
+        "ladder_broken": "échelle brisée",
+        "grapple_cut": "grappin coupé",
+        "knocked_down": "renversé",
+        "brick_missed": "manqué",
+        "out_of_reach": "hors de portée",
+        "nothing_to_push": "rien à repousser ou à couper ici",
+        "resisted": "a résisté : mot ou force insuffisant",
+        "reloaded": "une brique en main",
+        "already_holding": "vous tenez déjà une brique",
+        "empty_handed": "rien en main : espace ou entrée prend une brique",
+        "cannot_throw_now": "pas maintenant",
+        "picked_up": "ramassé",
+        "nothing_to_pick_up": "aucune brique ici",
+        "too_far": "trop loin : approchez-vous",
+        "no_stairs_here": "pas d'escalier, de porte ni d'échelle ici",
+        "fell_from_line": "tombé de la corde",
+        "slipped": "a glissé sur le sol mouillé",
+        "no_bucket": "prenez d'abord le seau au puits",
+        "bucket_taken": "seau pris : cliquer à nouveau sur le puits pour le remplir",
+        "bucket_empty": "le seau est vide : remplissez-le au puits",
+        "bucket_full": "le seau est plein",
+        "bucket_filled": "seau plein : apportez-le au feu",
+        "filling": "remplissage : rester près du puits",
+        "filling_stopped": "remplissage interrompu : l'eau est perdue",
+        "doused": "feu éteint",
+        "nothing_to_pour_on": "rien ne brûle ici",
+        "no_anchor_there": "aucun emplacement de construction ici",
+        "barricade_started": "construction en cours : restez à côté",
+        "barricade_built": "barricade construite",
+        "barricade_broken": "une barricade s'est brisée",
+        "barricade_cleared": "barricade démontée",
+        "not_enough_bricks": "pas assez de briques dans la réserve",
+        "king_escorting": "escorte du roi vers le trône",
+        "king_secured": "le roi est en sécurité",
+        "king_needs_no_help": "le roi n'a pas besoin d'aide"
       }
     },
     "learn": {
@@ -4515,11 +6068,35 @@
         "keys": {
           "title": "les nouvelles touches seules"
         },
+        "pairs": {
+          "title": "paires de touches et combinaisons"
+        },
+        "vowels": {
+          "title": "voyelles et lettres fréquentes"
+        },
+        "reaches": {
+          "title": "extensions depuis la rangée de base"
+        },
         "mix": {
           "title": "les nouvelles touches avec les autres"
         }
       },
+      "tiers": {
+        "bronze": "bronze",
+        "silver": "argent",
+        "gold": "or",
+        "diamond": "diamant"
+      },
       "ui": {
+        "step_count": "{count, plural, one {# étape} many {# étapes} other {# étapes}}",
+        "lesson_steps_badge": "{count, plural, one {# étape} many {# étapes} other {# étapes}}",
+        "result_tier_achieved": "{tier} atteint : {id} {title}",
+        "tier_next_heading": "Pour atteindre {nextTier}, visez :",
+        "tier_diamond_achieved": "★ perfection diamant : {id} {title} !",
+        "preview_step_1": "étape 1",
+        "preview_step_2": "étape 2",
+        "preview_all": "tout",
+        "preview_keys_label": "Aperçu des touches de la leçon",
         "the_steps_again": "les étapes à nouveau",
         "steps_first": "{count} courtes étapes d'abord : les nouvelles touches en motifs, puis avec les touches que tu connais. Ensuite le test.",
         "steps_title": "Les {count} courtes étapes sur les nouvelles touches, puis le test",
@@ -4633,6 +6210,10 @@
         "diagram_label": "clavier : les touches de la leçon {id}",
         "new_keys_fingers": " · {fingers}",
         "list_separator": ", "
+      },
+      "key_coach": {
+        "other_hand": "vous avez atteint {key} avec l'autre main : gardez-le sur votre main {hand}",
+        "wrong_finger": "vous avez tapé {typed} pour {key} : utilisez le doigt indiqué, ne changez pas"
       },
       "learn_numpad_run": {
         "num_lock_is_off_the": "verrouillage numérique désactivé : le pavé envoie des flèches. Appuie sur verrouillage numérique sur le pavé.",
@@ -4792,7 +6373,10 @@
       "mascot": {
         "open_wardrobe": "{name} : ouvrir {companion, select, cal {sa} libby {sa} other {sa}} garde-robe",
         "open_s_wardrobe": "{name} : ouvrir la garde-robe de {name2}",
-        "asleep_label": "{name}, endormi : réveiller {companion, select, cal {le} libby {la} other {le/la}}"
+        "asleep_label": "{name}, endormi : réveiller {companion, select, cal {le} libby {la} other {le/la}}",
+        "shutdown_label": "{name}, éteint : appuyez pour {companion, select, cal {le} libby {la} other {le}} redémarrer",
+        "booting_label": "{name}, démarrage en cours…",
+        "dismiss_message": "activer pour fermer ce message"
       },
       "numpad_tape": {
         "entries": "entrées",
@@ -4922,10 +6506,6 @@
           "divide": "division",
           "percent": "pourcentages"
         }
-      },
-      "key_coach": {
-        "other_hand": "vous avez atteint {key} avec l'autre main : gardez-le sur votre main {hand}",
-        "wrong_finger": "vous avez tapé {typed} pour {key} : utilisez le doigt indiqué, ne changez pas"
       }
     },
     "mistakes": {
@@ -4996,6 +6576,12 @@
         "drill": "exercice",
         "drill_aria": "exercice {mistake}",
         "drill_all": "exercer mes erreurs d'entraînement",
+        "train_selected": "travailler la sélection",
+        "train_all": "tout travailler",
+        "select_mistake": "sélectionner {mistake}",
+        "select_all": "tout sélectionner",
+        "view_trend": "voir la tendance pour {mistake}",
+        "view_trend_title": "Examiner la tendance pour {mistake}",
         "stop": "arrêter",
         "stop_aria": "arrêter l'entraînement {mistake}",
         "export": "exporter ",
@@ -5024,7 +6610,8 @@
         "pager_aria": "pages du tableau des erreurs",
         "no_qualifiers_mistakes": "Aucune erreur {qualifiers}{inSection, select, true { dans {section}} other {}} pour l'instant.",
         "no_in_section": "Aucune erreur dans {section} pour l'instant.",
-        "training_words_note": "{count, plural, one {# mot} many {# mots} other {# mots}} avec des erreurs cohérentes en entraînement."
+        "training_words_note": "{count, plural, one {# mot} many {# mots} other {# mots}} avec des erreurs cohérentes en entraînement.",
+        "selected_count": "{count, plural, one {# sélectionné} many {# sélectionnés} other {# sélectionnés}}"
       },
       "mistake_map": {
         "mistakes_click_to_isolate": "{label} erreurs — cliquez pour isoler",
@@ -5041,7 +6628,24 @@
         "rate_over_tests": "taux d'erreur {from} → {to} sur {count, plural, one {# test} many {# tests} other {# tests}}",
         "mark_label": "{mistake} : {rate} du temps",
         "started_at": "{summary} · entraînement commencé à {rate}",
-        "keyboard_label": "Clavier avec {count, plural, one {# erreur} many {# erreurs} other {# erreurs}} dessinées dessus. La liste ci-dessous contient les mêmes erreurs."
+        "keyboard_label": "Clavier avec {count, plural, one {# erreur} many {# erreurs} other {# erreurs}} dessinées dessus. La liste ci-dessous contient les mêmes erreurs.",
+        "key_with_mistakes": "{key} ({count, plural, one {# erreur} many {# erreurs} other {# erreurs}}) – cliquer pour isoler",
+        "key_no_mistakes": "{key} (aucune erreur enregistrée)",
+        "key_isolated": "touche {key}",
+        "key_isolated_summary": "{count, plural, one {# erreur} many {# erreurs} other {# erreurs}} sur ou dérivant vers cette touche",
+        "show_all_keys": "afficher toutes les touches",
+        "show_all_keys_aria": "effacer l’isolement et afficher toutes les erreurs",
+        "no_key_mistakes": "Aucune erreur enregistrée pour {key}.",
+        "no_words_for_key": "Aucun mot ni espace enregistré pour {key}.",
+        "illustrates_mistake": "dans {mistake}",
+        "rel_outgoing": "voulu {expected} → frappé {typed}",
+        "rel_incoming": "dérive depuis {expected}",
+        "rel_missed": "manqué",
+        "rel_extra": "supplémentaire",
+        "rel_shift": "maj",
+        "rel_swapped": "inversé avec {other}",
+        "rel_persistent": "persistant",
+        "space_key_name": "espace"
       },
       "mistakes": {
         "actions": "actions",
@@ -5105,6 +6709,22 @@
         "hesitation_before": "pause avant {expected}",
         "hesitation": "hésitation",
         "tricky": "délicat : {expected}"
+      },
+      "trend_detail": {
+        "trend_title": "{mistake} · tendance du taux d’erreur",
+        "table_caption": "Historique des tests et taux d’erreur pour {mistake}",
+        "test_column_date": "date",
+        "test_column_source": "test",
+        "test_column_exposures": "frappé",
+        "test_column_errors": "erreurs",
+        "test_column_rate": "taux d’erreur",
+        "point_info": "{date} · {source} · {errors} sur {exposures} erreurs ({rate})",
+        "started_baseline": "commencé à {rate}",
+        "goal_improving": "en progrès ({rate})",
+        "goal_mastered": "maîtrisé ({rate})",
+        "zoom": "zoom",
+        "no_data": "pas encore assez d’historique de tests avec cette erreur",
+        "test_source_default": "test"
       }
     },
     "profiles": {
@@ -5187,6 +6807,20 @@
         "status_aria": "statut : {status}",
         "saving": "enregistrement…"
       },
+      "menu": {
+        "editing": "modification",
+        "you": "vous",
+        "locked": "verrouillé",
+        "edit": "modifier",
+        "open": "ouvrir",
+        "new_profile": "nouveau profil",
+        "creating": "création",
+        "add_one": "en ajouter un"
+      },
+      "drop": {
+        "one_at_a_time": "déposez un seul fichier de profil à la fois",
+        "not_profile_file": "ceci n'est pas un fichier de profil : ils se terminent par {extension}"
+      },
       "profile_edit_panel": {
         "save_name": "enregistrer le nom",
         "passwords_need_a_secure_connection": "Les mots de passe nécessitent une connexion sécurisée (https:// ou localhost), donc ils ne sont pas disponibles ici.",
@@ -5244,7 +6878,16 @@
         "shrinking": "réduction…",
         "change_picture": "changer l'image",
         "add_a_picture": "ajouter une image",
-        "optional_shrunk_to_a_small": "Optionnel. Réduit en un petit carré et conservé dans ce navigateur."
+        "optional_shrunk_to_a_small": "Optionnel. Réduit en un petit carré et conservé dans ce navigateur.",
+        "take_photo": "prendre une photo",
+        "capture_photo": "capturer",
+        "retake_photo": "reprendre",
+        "use_photo": "utiliser la photo",
+        "camera_preview": "aperçu de l’appareil photo",
+        "camera_not_available": "L’appareil photo n’est pas disponible dans ce navigateur.",
+        "camera_permission_denied": "L’accès à l’appareil photo a été refusé.",
+        "camera_not_found": "Aucun appareil photo trouvé sur cet appareil.",
+        "camera_error": "Impossible d’accéder à l’appareil photo."
       },
       "profile_import": {
         "import_a_profile_file": "importer un fichier de profil",
@@ -5360,6 +7003,7 @@
         "auto_accept_yes": "oui, les ajouter automatiquement",
         "language_detail": {
           "en-US": "orthographe adaptée",
+          "fr-FR": "Français (France)",
           "zh-CN": "Chinois simplifié"
         }
       },
@@ -5400,20 +7044,6 @@
         "email": "Cela ressemble à une adresse e-mail. Utilisez plutôt un pseudonyme.",
         "phone": "Cela ressemble à un numéro de téléphone. Utilisez plutôt un pseudonyme.",
         "blocked": "Ce nom contient un mot que Kalibre exclut. Essayez un autre."
-      },
-      "menu": {
-        "editing": "modification",
-        "you": "vous",
-        "locked": "verrouillé",
-        "edit": "modifier",
-        "open": "ouvrir",
-        "new_profile": "nouveau profil",
-        "creating": "création",
-        "add_one": "en ajouter un"
-      },
-      "drop": {
-        "one_at_a_time": "déposez un seul fichier de profil à la fois",
-        "not_profile_file": "ceci n'est pas un fichier de profil : ils se terminent par {extension}"
       }
     },
     "quests": {
@@ -5640,6 +7270,9 @@
         "mode_sustained": "soutenu",
         "ghost_off": "pas de fantôme",
         "ghost_wpm": "{wpm} mots/min",
+        "ghost_pace_survived": "{wpm} mpm · {time} survécu",
+        "ghost_accuracy_survived": "{accuracy} · {time} survécu",
+        "ghost_survived": "{time} survécu",
         "ghost_when": " · {date}",
         "ghost_best": "votre meilleur",
         "ghost_last": "votre dernière course",
@@ -5956,6 +7589,8 @@
             "cream": "crème",
             "rose": "rose",
             "harbour": "port",
+            "nordic": "nordique",
+            "copper": "cuivre",
             "contrast": "contraste élevé"
           }
         },
@@ -5969,6 +7604,8 @@
             "forest": "forêt",
             "plum": "prune",
             "slate": "ardoise",
+            "cyber": "cyber",
+            "amber": "ambre",
             "terminal": "terminal",
             "contrast-night": "contraste élevé nuit"
           }
@@ -5989,6 +7626,10 @@
             "forest": "forêt",
             "plum": "prune",
             "slate": "ardoise",
+            "nordic": "nordique",
+            "copper": "cuivre",
+            "cyber": "cyber",
+            "amber": "ambre",
             "terminal": "terminal",
             "contrast": "contraste élevé",
             "contrast-night": "contraste élevé nuit"
@@ -5996,6 +7637,9 @@
         },
         "customThemes": {
           "label": "vos thèmes"
+        },
+        "customVisionProfiles": {
+          "label": "profils de vision personnalisés"
         },
         "typingFontSize": {
           "label": "taille du texte de frappe",
@@ -6008,11 +7652,15 @@
           "label": "épaisseur de la police de frappe",
           "description": "à quel point le texte de frappe est en gras",
           "option": {
+            "100": "très fin",
+            "200": "extra fin",
             "300": "300",
             "400": "400",
             "500": "500",
             "600": "600",
-            "700": "700"
+            "700": "700",
+            "800": "extra gras",
+            "900": "ultra gras"
           }
         },
         "typingLineHeight": {
@@ -6221,6 +7869,7 @@
         },
         "language": {
           "label": "langue",
+          "picker_title": "choix de la langue",
           "description": "langue de l'interface ; rechargez après avoir changé",
           "option": {
             "en-GB": "Anglais (Royaume-Uni)",
@@ -6257,6 +7906,9 @@
         },
         "libraries": {
           "label": "bibliothèques de jeux de données"
+        },
+        "hideIncompatibleDatasets": {
+          "label": "masquer les jeux de données dans d’autres langues"
         },
         "wordFilter": {
           "label": "filtrer les mots offensants"
@@ -6299,6 +7951,21 @@
         },
         "calArmLifts": {
           "label": "nombre de fois où le bras de {companion} a été levé"
+        },
+        "calPetsToSleep": {
+          "label": "nombre de fois où {companion} a été rendormi par des caresses"
+        },
+        "calEarlyWakes": {
+          "label": "nombre de fois où {companion} a été réveillé tôt"
+        },
+        "calOvernightSleep": {
+          "label": "progression du sommeil nocturne de {companion}"
+        },
+        "calOvernightDone": {
+          "label": "succès de sommeil nocturne du compagnon obtenu"
+        },
+        "calShutdown": {
+          "label": "état d’extinction de {companion}"
         },
         "restartRun": {
           "label": "dernier démarrage"
@@ -6378,6 +8045,10 @@
         },
         "numpadConfig": {
           "label": "configuration du test du pavé numérique"
+        },
+        "autoDownloadUpdates": {
+          "label": "télécharger automatiquement les mises à jour",
+          "description": "les nouvelles versions se téléchargent en arrière-plan et attendent ; kalibre ne change jamais de version sans votre accord. désactivé, elles ne se téléchargent que sur demande"
         }
       },
       "actions": {
@@ -6449,7 +8120,10 @@
         "export_first": "exporter d'abord",
         "kalibre_is_using_of_the": "Kalibre utilise {formatSize} des {formatSize2} que ce navigateur lui permet.",
         "kalibre_is_using_about": "Kalibre utilise environ {formatSize}.",
-        "couldn_t_measure": "impossible de mesurer : {message}"
+        "couldn_t_measure": "impossible de mesurer : {message}",
+        "profile_breakdown": "composition de ce profil",
+        "downloaded_from_libraries": "téléchargé depuis les bibliothèques",
+        "imported_by_you": "importé par vous"
       },
       "theme_editor": {
         "sample_of_this_theme": "exemple de ce thème",
@@ -6477,6 +8151,7 @@
           "textDim": "texte atténué",
           "accent": "accent",
           "correct": "texte tapé",
+          "corrected": "première correction",
           "incorrect": "erreurs",
           "extra": "lettres supplémentaires",
           "caret": "curseur",
@@ -6517,11 +8192,61 @@
         "content": "contenu",
         "training": "entraînement",
         "accessibility": "accessibilité",
-        "data": "données"
+        "data": "données",
+        "updates": "mises à jour",
+        "manage-data": "gérer les données"
       },
       "stepper": {
         "decrease": "diminuer {label}",
         "increase": "augmenter {label}"
+      },
+      "vision_tester": {
+        "open_tester": "surface de test & profils personnalisés",
+        "title": "surface de test de la vision des couleurs",
+        "modes_heading": "modes de vision & filtres",
+        "current_mode": "actif : {name}",
+        "previewing_mode": "aperçu : {name}",
+        "apply": "appliquer le mode",
+        "cancel": "annuler",
+        "close": "fermer",
+        "custom_profiles": "profils personnalisés",
+        "create_profile": "nouveau profil personnalisé",
+        "edit_profile": "modifier le profil",
+        "delete_profile": "supprimer le profil",
+        "profile_name": "nom du profil",
+        "export": "exporter le profil",
+        "import": "importer un profil",
+        "import_error": "échec de l’importation : {reason}",
+        "import_invalid_json": "Format JSON non valide",
+        "import_invalid_envelope": "Enveloppe de format non valide",
+        "import_unsupported_version": "Version de profil non prise en charge : {version}",
+        "imported": "profil « {name} » importé",
+        "sample_heading": "échantillon sémantique en direct",
+        "sample_caption": "Les échantillons reflètent la frappe réelle, les erreurs, les lettres en trop, les lignes de graphique, les échelles thermiques et les indicateurs d’état.",
+        "disclaimer": "Les ajustements visent l’accessibilité et la lisibilité de l’interface. Ils ne constituent pas un diagnostic médical.",
+        "validation_error": "impossible d’enregistrer le profil : {reason}",
+        "duplicate_name": "Un profil nommé « {name} » existe déjà.",
+        "monotonic_hint": "L’échelle thermique doit conserver une luminance strictement ordonnée.",
+        "monochrome_hint": "Les éléments essentiels de l’interface doivent rester distincts.",
+        "status_ok": "correct",
+        "status_warn": "à vérifier",
+        "status_fail": "problème",
+        "tap_to_preview": "aperçu",
+        "reset_to_preset": "réinitialiser"
+      },
+      "updates_panel": {
+        "available": "v{version} est disponible. elle n’a pas été téléchargée, donc rien n’a changé.",
+        "download": "télécharger v{version}",
+        "downloading": "téléchargement…",
+        "download_failed": "le téléchargement ne s’est pas terminé. rien n’a changé ; vous pouvez réessayer.",
+        "downloaded": "v{version} est téléchargée et attend. rien ne change tant que vous ne mettez pas à jour.",
+        "held": "v{version} est téléchargée sur cet appareil, mais kalibre continue d’utiliser v{current} jusqu’à ce que vous mettiez à jour.",
+        "update_refused": "cette version n’a pas fini de se télécharger, elle ne peut donc pas encore être utilisée.",
+        "recovery_heading": "version précédente",
+        "recovery_none": "aucune version antérieure n’est conservée sur cet appareil, il n’y a donc rien à restaurer.",
+        "recovery_reverted": "vous êtes revenu à une version antérieure. la plus récente est toujours conservée ; passez-y quand vous serez prêt.",
+        "recovery_held": "kalibre utilise la dernière version que vous avez approuvée. la plus récente attend votre accord ci-dessus.",
+        "recovery_unavailable": "kalibre ne parvient pas à joindre son agent de mise à jour pour le moment, il ne peut donc pas savoir si une version antérieure est conservée. rechargez la page et regardez à nouveau."
       }
     },
     "stats": {
@@ -6610,6 +8335,46 @@
         "lessons_mastered": "leçons maîtrisées",
         "sums_right": "calculs justes",
         "time_on_pad": "temps sur le pavé"
+      },
+      "numpad_pane": {
+        "lesson_desc": "leçon {number}{mastered, select, true { · maîtrisée} other {}}",
+        "till_desc": "caisse · niveau {level}",
+        "sums_desc": "calculs · {form}",
+        "tenkey_desc": "pavé numérique · {form} · {limit}",
+        "mix": "un mélange",
+        "served_count": "{count} servis",
+        "sums_right": "{right} sur {answers} corrects",
+        "ksph_result": "{ksph} fph{aborted, select, true { (interrompu)} other {}}"
+      },
+      "headings": {
+        "day": "jour",
+        "tests": "tests",
+        "time": "temps",
+        "wpm": "mpm",
+        "best": "meilleur",
+        "accuracy": "précision",
+        "goal": "objectif",
+        "when": "quand",
+        "source": "source",
+        "xp": "xp",
+        "share": "part",
+        "entries": "saisies",
+        "length": "durée",
+        "ksph": "fph",
+        "kind": "type",
+        "right": "corrects",
+        "average_time": "temps moyen",
+        "what": "quoi",
+        "result": "résultat",
+        "date": "date",
+        "ghost": "fantôme",
+        "actions": "actions",
+        "test": "test",
+        "game": "jeu",
+        "mode": "mode",
+        "difficulty": "difficulté",
+        "outcome": "résultat",
+        "score": "score"
       },
       "hesitations": {
         "explain": "Pas des erreurs : touches que vous avez tapées correctement, mais seulement après une pause d'au moins {factor}× votre intervalle habituel entre les touches (jamais en dessous de {minMs} ms), donc elles sont mesurées par rapport à votre rythme, quel que soit votre vitesse de frappe. Les pauses de plus de {maxS} s comptent comme une interruption (plus longtemps si vous tapez en cherchant les touches). Les pauses qui reviennent souvent sont suggérées pour l'entraînement, comme les erreurs.",
@@ -6701,46 +8466,6 @@
       },
       "stats": {
         "sections_label": "sections de statistiques"
-      },
-      "numpad_pane": {
-        "lesson_desc": "leçon {number}{mastered, select, true { · maîtrisée} other {}}",
-        "till_desc": "caisse · niveau {level}",
-        "sums_desc": "calculs · {form}",
-        "tenkey_desc": "pavé numérique · {form} · {limit}",
-        "mix": "un mélange",
-        "served_count": "{count} servis",
-        "sums_right": "{right} sur {answers} corrects",
-        "ksph_result": "{ksph} fph{aborted, select, true { (interrompu)} other {}}"
-      },
-      "headings": {
-        "day": "jour",
-        "tests": "tests",
-        "time": "temps",
-        "wpm": "mpm",
-        "best": "meilleur",
-        "accuracy": "précision",
-        "goal": "objectif",
-        "when": "quand",
-        "source": "source",
-        "xp": "xp",
-        "share": "part",
-        "entries": "saisies",
-        "length": "durée",
-        "ksph": "fph",
-        "kind": "type",
-        "right": "corrects",
-        "average_time": "temps moyen",
-        "what": "quoi",
-        "result": "résultat",
-        "date": "date",
-        "ghost": "fantôme",
-        "actions": "actions",
-        "test": "test",
-        "game": "jeu",
-        "mode": "mode",
-        "difficulty": "difficulté",
-        "outcome": "résultat",
-        "score": "score"
       }
     },
     "texts": {
@@ -6804,7 +8529,12 @@
         "deleted": "citation supprimée",
         "unknown": "— inconnu",
         "too_short": " · trop courte pour les tests ({min}+ caractères)",
-        "empty": "Ajoutez des citations que vous aimez ; elles apparaissent dans les tests de citations et mixtes. Des collections comme un fichier quotes.json peuvent être installées sous jeux de données."
+        "empty": "Ajoutez des citations que vous aimez ; elles apparaissent dans les tests de citations et mixtes. Des collections comme un fichier quotes.json peuvent être installées sous jeux de données.",
+        "options_aria": "options de citation",
+        "previous_page": "précédent",
+        "next_page": "suivant",
+        "page_status": "page {page} sur {pages}",
+        "pagination_aria": "pages de mes citations"
       },
       "github_import": {
         "github_s_limit_for_downloads": "La limite de GitHub pour les téléchargements sans connexion a été atteinte. Réessayez dans une heure.",
@@ -6815,6 +8545,21 @@
         "the_files_couldn_t_be": "Les fichiers n'ont pas pu être téléchargés.",
         "listing_files": "inventaire des fichiers…",
         "downloading_progress": "téléchargement de {current} sur {total}…"
+      },
+      "wikipedia_import": {
+        "checking_wikipedia": "vérification de wikipedia…",
+        "downloading_progress": "récupération de {title} ({current} sur {total})…",
+        "rate_limited": "Wikipedia limite les requêtes. Mise en pause…",
+        "server_lagged": "Les serveurs de Wikipedia sont occupés. Mise en pause…",
+        "request_failed": "Wikipedia a répondu avec {status}.",
+        "network_error": "Impossible de joindre Wikipedia. Vérifiez votre connexion.",
+        "no_articles_found": "Aucun article Wikipedia correspondant n’a été trouvé.",
+        "no_prose_in_article": "« {title} » ne contient aucun paragraphe de texte exploitable.",
+        "disambiguation_detected": "« {title} » est une page d’homonymie.",
+        "cancelled": "Importation annulée.",
+        "unsupported_edition": "L’édition Wikipedia « {wiki} » n’est pas prise en charge.",
+        "mixed_editions_declined": "Un jeu de données ne peut pas mélanger différentes éditions de Wikipedia. « {current} » ne peut pas être combiné avec « {incoming} ».",
+        "export_blocked_licence": "Exportation bloquée : ce jeu de données contient du contenu Wikipedia dont les conditions de licence ne sont pas résolues ou incomplètes. Vérifiez les détails de licence sur chaque article avant de redistribuer."
       },
       "importers": {
         "doesn_t_look_like_a": "{name} ne ressemble pas à un fichier texte.",
@@ -6842,6 +8587,7 @@
         "dim_text": "texte atténué",
         "accent": "accent",
         "typed_text": "texte tapé",
+        "corrected": "première correction",
         "mistakes": "erreurs",
         "extra_letters": "lettres supplémentaires",
         "caret": "curseur"
@@ -7000,6 +8746,18 @@
         },
         "contrast-night": {
           "name": "contraste élevé nuit"
+        },
+        "nordic": {
+          "name": "nordique"
+        },
+        "copper": {
+          "name": "cuivre"
+        },
+        "cyber": {
+          "name": "cyber"
+        },
+        "amber": {
+          "name": "ambre"
         }
       },
       "checks": {
@@ -7008,6 +8766,7 @@
         "textDim_bg": "texte atténué sur la page",
         "textDim_surface": "texte atténué sur les panneaux",
         "correct_bg": "texte tapé",
+        "corrected_bg": "première correction",
         "incorrect_bg": "erreurs",
         "correct_textDim": "le texte tapé se distingue du texte encore à taper",
         "accent_bg": "accent",
@@ -7440,7 +9199,7 @@
         "name": "note"
       },
       "heart-key": {
-        "name": "touche"
+        "name": "clé"
       },
       "heart-paw": {
         "name": "patte"

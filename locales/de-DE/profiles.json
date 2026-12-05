@@ -1,8 +1,8 @@
 {
   "lock": {
-    "password_for": "Passwort für{name}",
-    "switch_user": "{name}Schalterbenutzer.",
-    "is_locked": "{name}Ist verriegelt",
+    "password_for": "Passwort für {name}",
+    "switch_user": "{name}. Benutzer wechseln.",
+    "is_locked": "{name} ist gesperrt",
     "password": "Passwort",
     "waiting_for_your_passkey": "Warten auf Ihren Passkey...",
     "that_passkey_couldn_t_be": "Dieser Passkey konnte nicht überprüft werden. Verwenden Sie stattdessen das Passwort.",
@@ -18,19 +18,19 @@
     "unlock_passkey": "Entsperren mit einem Passkey"
   },
   "delete": {
-    "warning": "Löschung{name}\" Entfernt seine Einstellungen, Geschichte, Fehler, gespeicherte Texte und Ebene aus diesem Browser. \" Es kann nicht rückgängig gemacht werden.",
+    "warning": "Wenn Sie „{name}“ löschen, werden Einstellungen, Verlauf, Fehler, gespeicherte Texte und Level aus diesem Browser entfernt. Das lässt sich nicht rückgängig machen.",
     "last_step": "Letzter Schritt: \"{name}„Wird jetzt gelöscht."
   },
   "guest": {
-    "saved_banner": "Gerettet: das ist{name}Jetzt, mit allem, was du als Gast gemacht hast. Ein Passwort und Backups können in den Profileinstellungen eingerichtet werden."
+    "saved_banner": "Gespeichert: Das ist jetzt „{name}“, mit allem, was Sie als Gast getan haben. Ein Passwort und Backups lassen sich in den Profileinstellungen einrichten."
   },
   "import": {
-    "imported": "Eingeführt{name}\" ",
+    "imported": "„{name}“ importiert ",
     "open_it": "Öffnen"
   },
   "restore": {
     "in_folder": "In „{name}”: ",
-    "open_profile": "Offen{name}”"
+    "open_profile": "„{name}“ öffnen"
   },
   "folder_restore": {
     "pick_the_folder_kalibre_saved": "Wählen Sie den Ordner Kalibre gespeichert. Es hat eine kalibre.json-Datei (ältere Backups sind nur .kalibre-Profildateien, die auch funktionieren).",
@@ -41,8 +41,8 @@
     "pick_another_folder": "Wählen Sie einen anderen Ordner",
     "tick_something_to_restore_first": "Ticken Sie etwas, um zuerst wiederherzustellen.",
     "restoring": "Wiederherstellung ...",
-    "restoring_of": "Wiederherstellung ...{done}Von{total}",
-    "restored": "Wiederhergestellt{join}.",
+    "restoring_of": "Wiederherstellung … {done} von {total}",
+    "restored": "{join} wiederhergestellt.",
     "nothing_was_restored": "Nichts wurde wiederhergestellt.",
     "things_saved": "{count, plural, one {#Sache} other {# Dinge}}Kaliber gespeichert.",
     "title": "Wiederherstellen aus einem Kalibre-Ordner",
@@ -68,11 +68,11 @@
     "load_a_profile_file_added": "Laden Sie eine Profildatei, die neben den anderen hinzugefügt wird (nichts wird überschrieben)",
     "load_profile": "Lastprofil",
     "profile_options": "Profiloptionen",
-    "level": "Höhe{curLevel}",
-    "xp_remaining": "{remaining}XP bleiben",
-    "xp_remaining_to_level": "{remaining}XP verbleibend auf Niveau{value}",
+    "level": "Level {curLevel}",
+    "xp_remaining": "noch {remaining} XP",
+    "xp_remaining_to_level": "noch {remaining} XP bis Level {value}",
     "guest": "Gast",
-    "aria_level": ", Ebene{level}, {into}Von{needed}XP zum nächsten",
+    "aria_level": ", Level {level}, {into} von {needed} XP bis zum nächsten",
     "aria_locked": ", Gesperrt mit einem Passwort",
     "aria_label": "Profil:{name}{level}{locked}{status}. Profiloptionen.",
     "status_aria": "Status:{status}",
@@ -90,7 +90,7 @@
   },
   "drop": {
     "one_at_a_time": "Eine Profildatei auf einmal ablegen",
-    "not_profile_file": "Das ist keine Profildatei: Sie enden in{extension}"
+    "not_profile_file": "Das ist keine Profildatei: Profildateien enden auf {extension}"
   },
   "profile_edit_panel": {
     "save_name": "Save name",
@@ -111,10 +111,10 @@
     "this_browser_can_t_use": "Dieser Browser kann hier keine Passkeys verwenden (sie benötigen https:// oder localhost).",
     "set_a_password_first_then": "Legen Sie zuerst ein Passwort fest und fügen Sie dann einen Passkey hinzu, um ihn mit Touch ID, Windows Hello, einem Telefon oder einem Sicherheitsschlüssel zu entsperren.",
     "rename": "Umbenennung",
-    "rename_passkey": "Umbenennung passkey{label}",
-    "added": "Zugesetzt{format}",
-    "for": "Für{rpId}",
-    "remove_passkey_added": "Passschlüssel entfernen{label}, Zugesetzt{format}",
+    "rename_passkey": "Passkey {label} umbenennen",
+    "added": "hinzugefügt {format}",
+    "for": "für {rpId}",
+    "remove_passkey_added": "Passkey {label} entfernen, hinzugefügt {format}",
     "passkey_removed": "Passschlüssel entfernt",
     "no_passkeys_yet_a_passkey": "Noch keine Passkeys. Ein Passkey entsperrt dieses Profil, ohne das Passwort einzugeben.",
     "add_a_passkey": "Hinzufügen eines Passkeys",
@@ -123,7 +123,7 @@
     "preparing_the_file": "Vorbereitung der Akte...",
     "the_only_profile_can_t": "Das einzige Profil kann nicht gelöscht werden",
     "delete_this_profile": "Löschen Sie dieses Profil",
-    "step_of": "Schritt{value}Von{length}",
+    "step_of": "Schritt {value} von {length}",
     "export_it_first": "Exportieren Sie es zuerst",
     "type_the_profile_name_exactly": "Geben Sie den Profilnamen genau ein, um ihn zu bestätigen.",
     "use_a_passkey": "Verwenden Sie einen Passkey",
@@ -141,7 +141,7 @@
     "an_export_is_a_compressed": "Ein Export ist eine komprimierte .kalibre-Profildatei mit der Historie dieses Profils. Sein passwort und passschlüssel kommen als schlösser daher, aber komprimiert ist nicht verschlüsselt, also halten sie es irgendwo privat.",
     "removes_passkeys": "Dies entfernt auch{count, plural, one {Seinen Passkey} other {Seine # Passkeys}}.",
     "current_password": "Aktuelles Passwort",
-    "new_password": "Neues Passwort{MIN_PASSWORD_LENGTH}+)",
+    "new_password": "neues Passwort ({MIN_PASSWORD_LENGTH}+)",
     "repeat_it": "Wiederholen",
     "type_its_name": "Name des Unternehmens"
   },
@@ -149,7 +149,16 @@
     "shrinking": "Schrumpfen...",
     "change_picture": "Änderungsbild",
     "add_a_picture": "Hinzufügen eines Bildes",
-    "optional_shrunk_to_a_small": "Fakultativ Schrumpfte auf ein kleines Quadrat und blieb in diesem Browser."
+    "optional_shrunk_to_a_small": "Fakultativ Schrumpfte auf ein kleines Quadrat und blieb in diesem Browser.",
+    "take_photo": "Foto aufnehmen",
+    "capture_photo": "aufnehmen",
+    "retake_photo": "wiederholen",
+    "use_photo": "Foto verwenden",
+    "camera_preview": "Kameravorschau",
+    "camera_not_available": "Kamera ist in diesem Browser nicht verfügbar.",
+    "camera_permission_denied": "Kamerazugriff wurde verweigert.",
+    "camera_not_found": "Keine Kamera auf diesem Gerät gefunden.",
+    "camera_error": "Zugriff auf die Kamera fehlgeschlagen."
   },
   "profile_import": {
     "import_a_profile_file": "Importieren einer Profildatei",
@@ -158,7 +167,7 @@
   "profile_new_panel": {
     "e_g_guest": "Z. B. Gast",
     "creating": "Schaffung...",
-    "a_picture_and_password_can": "{NAME_HINT}Ein Bild und ein Passwort können in den Profileinstellungen hinzugefügt werden.",
+    "a_picture_and_password_can": "{NAME_HINT} Ein Bild und ein Passwort lassen sich in den Profileinstellungen hinzufügen.",
     "create_and_open": "Erstellen und Öffnen",
     "or_try_as_a_guest": "Oder versuchen Sie es als Gast",
     "a_profile_to_try_things": "Ein profil, um dinge auszuprobieren, ohne setup; speichern sie seinen fortschritt später, um es zu behalten."
@@ -168,7 +177,7 @@
     "just_try_it_as_a": "Versuchen Sie es einfach als Gast",
     "start_typing_now_with_the": "Tippen Sie jetzt mit den Standardeinstellungen ein; Speichern Sie Ihren Fortschritt später, wenn Sie ihn beibehalten möchten",
     "set_up_kalibre": "Aufbau von Kalibre",
-    "progress": "{current}Von{total}",
+    "progress": "{current} von {total}",
     "progress_keys": "· Enter to continue · esc to skip",
     "keep_an_automatic_backup_in": "Führen Sie ein automatisches Backup in einem Ordner auf diesem Computer? (Der Browser kann seinen eigenen Speicher löschen)",
     "save_a_backup_of_this": "Speichern Sie ein Backup dieses Profils zu „{name}„Jetzt?",
@@ -292,7 +301,7 @@
   },
   "password_utils": {
     "passwords_need_a_secure_connection": "Passwörter benötigen eine sichere Verbindung (https:// oder localhost).",
-    "use_at_least_characters": "Verwenden Sie mindestens{MIN_PASSWORD_LENGTH}Zeichen.",
+    "use_at_least_characters": "Verwenden Sie mindestens {MIN_PASSWORD_LENGTH} Zeichen.",
     "this_profile_is_locked_and": "Dieses Profil ist gesperrt und Passwörter benötigen eine sichere Verbindung (https:// oder localhost)."
   },
   "profile_export_v2": {
