@@ -102,7 +102,15 @@
     "changelog_title": "更新日志",
     "view_all_releases": "查看完整更新日志",
     "view_latest_only": "仅查看最新更新",
-    "historical_releases_count": "{count, plural, other {更早的 # 个版本}}"
+    "historical_releases_count": "{count, plural, other {更早的 # 个版本}}",
+    "update_ready_unknown": "有更新已准备就绪",
+    "update_available": "v{version} 可用 · 下载",
+    "updated_elsewhere": "kalibre 已在另一个标签页中更新 · 重新加载",
+    "download_to": "下载 v{version}",
+    "update_meta_not_downloaded": "下载大小：~{size} · 尚未下载，在你更新之前不会有任何变化。",
+    "update_meta_not_downloaded_unsized": "尚未下载，在你更新之前不会有任何变化。",
+    "downloading": "正在下载……",
+    "download_failed": "下载未完成。没有任何变化。"
   },
   "brand": {
     "kanary_preview_build_notice": "kanary 预览版通知",
@@ -234,7 +242,8 @@
     "confirm_go_back_to": "确认，返回到 v{version}",
     "going_back": "正在回退……",
     "couldn_t_go_back": "无法回退：{error}",
-    "previous_version_unavailable": "上一版本已不可用"
+    "previous_version_unavailable": "上一版本已不可用",
+    "previous_version_missing": "此设备上已不再保存 kalibre 的上一版本（v{version}），因此无法回退。"
   },
   "update_gate": {
     "carry_on": "继续",

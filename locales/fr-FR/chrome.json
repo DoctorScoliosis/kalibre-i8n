@@ -102,7 +102,15 @@
     "changelog_title": "journal des modifications",
     "view_all_releases": "afficher tout le journal des modifications",
     "view_latest_only": "afficher uniquement la dernière mise à jour",
-    "historical_releases_count": "{count} {count, plural, one {version précédente} many {versions précédentes} other {versions précédentes}}"
+    "historical_releases_count": "{count} {count, plural, one {version précédente} many {versions précédentes} other {versions précédentes}}",
+    "update_ready_unknown": "une mise à jour est prête",
+    "update_available": "v{version} est disponible · télécharger",
+    "updated_elsewhere": "kalibre a été mis à jour dans un autre onglet · recharger",
+    "download_to": "télécharger v{version}",
+    "update_meta_not_downloaded": "taille du téléchargement : ~{size} · elle n’est pas encore téléchargée, et rien ne change tant que vous ne mettez pas à jour.",
+    "update_meta_not_downloaded_unsized": "elle n’est pas encore téléchargée, et rien ne change tant que vous ne mettez pas à jour.",
+    "downloading": "téléchargement…",
+    "download_failed": "le téléchargement ne s’est pas terminé. rien n’a changé."
   },
   "brand": {
     "kanary_preview_build_notice": "avis de version d'aperçu kanary",
@@ -234,7 +242,8 @@
     "confirm_go_back_to": "oui, revenir à la v{version}",
     "going_back": "retour en cours…",
     "couldn_t_go_back": "impossible de revenir en arrière : {error}",
-    "previous_version_unavailable": "la version précédente n’est plus disponible"
+    "previous_version_unavailable": "la version précédente n’est plus disponible",
+    "previous_version_missing": "la version précédente de kalibre (v{version}) n’est plus conservée sur cet appareil, il n’y a donc rien à restaurer."
   },
   "update_gate": {
     "carry_on": "continuer",

@@ -631,6 +631,10 @@
     },
     "numpadConfig": {
       "label": "configurazione del test a dieci tasti"
+    },
+    "autoDownloadUpdates": {
+      "label": "scarica automaticamente gli aggiornamenti",
+      "description": "le nuove versioni si scaricano in background e aspettano; kalibre non cambia mai finché non approvi. se è disattivato, si scaricano solo quando lo chiedi"
     }
   },
   "actions": {
@@ -775,6 +779,7 @@
     "training": "allenamento",
     "accessibility": "accessibilità",
     "data": "dati",
+    "updates": "aggiornamenti",
     "manage-data": "gestisci dati"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "problema",
     "tap_to_preview": "anteprima",
     "reset_to_preset": "ripristina"
+  },
+  "updates_panel": {
+    "available": "v{version} è disponibile. non è stata scaricata, quindi non è cambiato nulla.",
+    "download": "scarica v{version}",
+    "downloading": "download in corso…",
+    "download_failed": "il download non è stato completato. non è cambiato nulla; puoi riprovare.",
+    "downloaded": "v{version} è stata scaricata e resta in attesa. non cambia nulla finché non aggiorni.",
+    "held": "v{version} è scaricata su questo dispositivo, ma kalibre continua a usare v{current} finché non aggiorni.",
+    "update_refused": "quella versione non ha finito di scaricarsi, quindi non può ancora essere usata.",
+    "recovery_heading": "versione precedente",
+    "recovery_none": "su questo dispositivo non è salvata nessuna versione precedente, quindi non c’è nulla a cui tornare.",
+    "recovery_reverted": "sei tornato a una versione precedente. quella più recente è ancora salvata; aggiorna quando vuoi.",
+    "recovery_held": "kalibre sta usando l’ultima versione che hai approvato. quella più recente aspetta la tua approvazione qui sopra.",
+    "recovery_unavailable": "kalibre non riesce a raggiungere il suo servizio di aggiornamento in questo momento, quindi non sa se è salvata una versione precedente. ricarica la pagina e riprova a controllare."
   }
 }

@@ -13,6 +13,7 @@
   },
   "curtain": {
     "fetching": "henter bøgerne og ordbogen, kun denne ene gang",
+    "report_problem": "rapportér et problem",
     "taking_longer": "dette tager længere tid end normalt…",
     "reload": "genindlæs",
     "books_downloading": "bøgerne bliver stadig downloadet. du kan starte nu, og de bliver færdige i baggrunden.",
@@ -21,7 +22,6 @@
     "older_tab": "kalibre er åben i en anden fane, på en ældre version. luk den fane, så fortsætter denne.",
     "couldnt_load": "kalibre kunne ikke indlæses. kontrollér din forbindelse, og genindlæs.",
     "browser_too_old": "denne browser er for gammel til kalibre. en nyere version af Chrome, Edge, Firefox eller Safari fungerer.",
-    "report_problem": "rapportér et problem",
     "go_back_to_previous": "gå tilbage til v{version}",
     "fact_label": "vidste du det?",
     "fact_category_keyboards": "tastaturer",
@@ -50,6 +50,13 @@
   "pwa": {
     "ios": "På iPhone og iPad kan du føje kalibre til din hjemmeskærm (i Safari: del → føj til hjemmeskærm). Det åbner i fuldskærm og beholder sine data, mens en Safari-fane kan miste dem efter 7 dage uden besøg.",
     "generic": "Føj kalibre til din hjemmeskærm (browserens menu → føj til hjemmeskærm, eller installer). Når det er installeret, åbner det i fuldskærm, og browseren er bedre til at beholde dine data."
+  },
+  "device_gate": {
+    "document_title": "kalibre · større skærm påkrævet",
+    "title": "kalibre kræver en større skærm",
+    "phone": "mobiltelefoner understøttes ikke. kalibres skriveflade, værktøjer og spil kræver mere plads, end en telefon kan tilbyde.",
+    "platforms": "brug en computer, en iPad med iPadOS eller en Android-tablet. en liggende visning passer bedst.",
+    "keyboard": "et fysisk tastatur anbefales til længere skrivesessioner, men er ikke påkrævet. skærmtastaturer understøttes fortsat på tablets."
   },
   "misc": {
     "kalibre_about": "kalibre, om",
@@ -95,7 +102,15 @@
     "changelog_title": "ændringslog",
     "view_all_releases": "se hele ændringsloggen",
     "view_latest_only": "se kun seneste opdatering",
-    "historical_releases_count": "{count} tidligere {count, plural, one {udgivelse} other {udgivelser}}"
+    "historical_releases_count": "{count} tidligere {count, plural, one {udgivelse} other {udgivelser}}",
+    "update_ready_unknown": "en opdatering er klar",
+    "update_available": "v{version} er tilgængelig · download",
+    "updated_elsewhere": "kalibre blev opdateret i en anden fane · genindlæs",
+    "download_to": "download v{version}",
+    "update_meta_not_downloaded": "downloadstørrelse: ~{size} · den er ikke downloadet endnu, og intet ændres, før du opdaterer.",
+    "update_meta_not_downloaded_unsized": "den er ikke downloadet endnu, og intet ændres, før du opdaterer.",
+    "downloading": "downloader…",
+    "download_failed": "downloadet blev ikke færdigt. intet er ændret."
   },
   "brand": {
     "kanary_preview_build_notice": "meddelelse om Kanary-forhåndsvisningsversion",
@@ -227,7 +242,8 @@
     "confirm_go_back_to": "ja, gå tilbage til v{version}",
     "going_back": "går tilbage…",
     "couldn_t_go_back": "kunne ikke gå tilbage: {error}",
-    "previous_version_unavailable": "den forrige version er ikke længere tilgængelig"
+    "previous_version_unavailable": "den forrige version er ikke længere tilgængelig",
+    "previous_version_missing": "den forrige kalibre-version (v{version}) er ikke længere gemt på denne enhed, så der er intet at gå tilbage til."
   },
   "update_gate": {
     "carry_on": "fortsæt",
@@ -258,12 +274,5 @@
       "offline": "offline",
       "self-hosted": "selvhostet"
     }
-  },
-  "device_gate": {
-    "document_title": "kalibre · større skærm påkrævet",
-    "title": "kalibre kræver en større skærm",
-    "phone": "mobiltelefoner understøttes ikke. kalibres skriveflade, værktøjer og spil kræver mere plads, end en telefon kan tilbyde.",
-    "platforms": "brug en computer, en iPad med iPadOS eller en Android-tablet. en liggende visning passer bedst.",
-    "keyboard": "et fysisk tastatur anbefales til længere skrivesessioner, men er ikke påkrævet. skærmtastaturer understøttes fortsat på tablets."
   }
 }

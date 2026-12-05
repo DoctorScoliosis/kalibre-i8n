@@ -102,7 +102,15 @@
     "changelog_title": "wijzigingslogboek",
     "view_all_releases": "volledig wijzigingslogboek bekijken",
     "view_latest_only": "alleen de nieuwste update bekijken",
-    "historical_releases_count": "{count} eerdere {count, plural, one {versie} other {versies}}"
+    "historical_releases_count": "{count} eerdere {count, plural, one {versie} other {versies}}",
+    "update_ready_unknown": "er staat een update klaar",
+    "update_available": "v{version} is beschikbaar · downloaden",
+    "updated_elsewhere": "kalibre is in een ander tabblad bijgewerkt · opnieuw laden",
+    "download_to": "v{version} downloaden",
+    "update_meta_not_downloaded": "downloadgrootte: ~{size} · de update is nog niet gedownload, en er verandert niets totdat je bijwerkt.",
+    "update_meta_not_downloaded_unsized": "de update is nog niet gedownload, en er verandert niets totdat je bijwerkt.",
+    "downloading": "downloaden…",
+    "download_failed": "de download is niet voltooid. er is niets veranderd."
   },
   "brand": {
     "kanary_preview_build_notice": "melding over kanary-previewbuild",
@@ -234,7 +242,8 @@
     "confirm_go_back_to": "ja, terugkeren naar v{version}",
     "going_back": "terugkeren…",
     "couldn_t_go_back": "kon niet terugkeren: {error}",
-    "previous_version_unavailable": "de vorige versie is niet meer beschikbaar"
+    "previous_version_unavailable": "de vorige versie is niet meer beschikbaar",
+    "previous_version_missing": "de vorige versie van kalibre (v{version}) staat niet meer op dit apparaat, dus er is niets om naar terug te gaan."
   },
   "update_gate": {
     "carry_on": "doorgaan",

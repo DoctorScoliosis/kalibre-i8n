@@ -102,7 +102,15 @@
     "changelog_title": "Änderungsprotokoll",
     "view_all_releases": "vollständiges Änderungsprotokoll anzeigen",
     "view_latest_only": "nur das neueste Update anzeigen",
-    "historical_releases_count": "{count} frühere {count, plural, one {Version} other {Versionen}}"
+    "historical_releases_count": "{count} frühere {count, plural, one {Version} other {Versionen}}",
+    "update_ready_unknown": "ein Update ist bereit",
+    "update_available": "v{version} ist verfügbar · herunterladen",
+    "updated_elsewhere": "kalibre wurde in einem anderen Tab aktualisiert · neu laden",
+    "download_to": "v{version} herunterladen",
+    "update_meta_not_downloaded": "Downloadgröße: ~{size} · Es ist noch nicht heruntergeladen, und nichts ändert sich, bis Sie aktualisieren.",
+    "update_meta_not_downloaded_unsized": "Es ist noch nicht heruntergeladen, und nichts ändert sich, bis Sie aktualisieren.",
+    "downloading": "wird heruntergeladen…",
+    "download_failed": "Der Download wurde nicht abgeschlossen. Es hat sich nichts geändert."
   },
   "brand": {
     "kanary_preview_build_notice": "Kanary Preview Build Benachrichtigung",
@@ -234,7 +242,8 @@
     "confirm_go_back_to": "Ja, zurück zu v{version}",
     "going_back": "zurückkehren…",
     "couldn_t_go_back": "Zurückgehen fehlgeschlagen: {error}",
-    "previous_version_unavailable": "die vorherige Version ist nicht mehr verfügbar"
+    "previous_version_unavailable": "die vorherige Version ist nicht mehr verfügbar",
+    "previous_version_missing": "Die vorherige kalibre-Version (v{version}) ist nicht mehr auf diesem Gerät gespeichert, deshalb gibt es nichts, wozu Sie zurückkehren könnten."
   },
   "update_gate": {
     "carry_on": "Weiterführen",

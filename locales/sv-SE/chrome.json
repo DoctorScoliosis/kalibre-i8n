@@ -102,7 +102,15 @@
     "changelog_title": "ändringslogg",
     "view_all_releases": "visa hela ändringsloggen",
     "view_latest_only": "visa endast senaste uppdateringen",
-    "historical_releases_count": "{count} tidigare {count, plural, one {version} other {versioner}}"
+    "historical_releases_count": "{count} tidigare {count, plural, one {version} other {versioner}}",
+    "update_ready_unknown": "en uppdatering är redo",
+    "update_available": "v{version} är tillgänglig · ladda ner",
+    "updated_elsewhere": "kalibre uppdaterades i en annan flik · ladda om",
+    "download_to": "ladda ner v{version}",
+    "update_meta_not_downloaded": "nedladdningsstorlek: ~{size} · den är inte nedladdad än, och inget ändras förrän du uppdaterar.",
+    "update_meta_not_downloaded_unsized": "den är inte nedladdad än, och inget ändras förrän du uppdaterar.",
+    "downloading": "laddar ner…",
+    "download_failed": "nedladdningen blev inte klar. inget har ändrats."
   },
   "brand": {
     "kanary_preview_build_notice": "meddelande om kanary-förhandsversion",
@@ -234,7 +242,8 @@
     "confirm_go_back_to": "ja, gå tillbaka till v{version}",
     "going_back": "går tillbaka…",
     "couldn_t_go_back": "kunde inte gå tillbaka: {error}",
-    "previous_version_unavailable": "den tidigare versionen är inte längre tillgänglig"
+    "previous_version_unavailable": "den tidigare versionen är inte längre tillgänglig",
+    "previous_version_missing": "den tidigare kalibre-versionen (v{version}) finns inte längre kvar på den här enheten, så det finns inget att gå tillbaka till."
   },
   "update_gate": {
     "carry_on": "fortsätt",

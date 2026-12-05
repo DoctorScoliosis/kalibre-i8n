@@ -631,6 +631,10 @@
     },
     "numpadConfig": {
       "label": "tiotangentstestets konfiguration"
+    },
+    "autoDownloadUpdates": {
+      "label": "ladda ner uppdateringar automatiskt",
+      "description": "nya versioner laddas ner i bakgrunden och väntar; kalibre byter aldrig förrän du godkänner. när det är av laddas de bara ner när du ber om det"
     }
   },
   "actions": {
@@ -775,6 +779,7 @@
     "training": "träning",
     "accessibility": "tillgänglighet",
     "data": "data",
+    "updates": "uppdateringar",
     "manage-data": "hantera data"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "problem",
     "tap_to_preview": "förhandsvisa",
     "reset_to_preset": "återställ"
+  },
+  "updates_panel": {
+    "available": "v{version} är tillgänglig. den har inte laddats ner, så inget har ändrats.",
+    "download": "ladda ner v{version}",
+    "downloading": "laddar ner…",
+    "download_failed": "nedladdningen blev inte klar. inget har ändrats; du kan försöka igen.",
+    "downloaded": "v{version} är nedladdad och väntar. inget ändras förrän du uppdaterar.",
+    "held": "v{version} är nedladdad på den här enheten, men kalibre fortsätter köra v{current} tills du uppdaterar.",
+    "update_refused": "den versionen har inte laddats ner färdigt än, så den kan inte användas ännu.",
+    "recovery_heading": "tidigare version",
+    "recovery_none": "ingen tidigare version finns sparad på den här enheten, så det finns inget att gå tillbaka till.",
+    "recovery_reverted": "du gick tillbaka till en tidigare version. den nyare finns kvar; uppdatera till den när du är redo.",
+    "recovery_held": "kalibre kör den version du senast godkände. den nyare väntar på ditt godkännande ovan.",
+    "recovery_unavailable": "kalibre når inte sin uppdateringstjänst just nu och kan därför inte avgöra om det finns en tidigare version sparad. ladda om sidan och titta igen."
   }
 }

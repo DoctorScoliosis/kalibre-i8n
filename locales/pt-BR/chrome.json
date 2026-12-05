@@ -102,7 +102,15 @@
     "changelog_title": "registro de alterações",
     "view_all_releases": "ver registro de alterações completo",
     "view_latest_only": "ver apenas a atualização mais recente",
-    "historical_releases_count": "{count} {count, plural, one {versão anterior} many {versões anteriores} other {versões anteriores}}"
+    "historical_releases_count": "{count} {count, plural, one {versão anterior} many {versões anteriores} other {versões anteriores}}",
+    "update_ready_unknown": "uma atualização está pronta",
+    "update_available": "v{version} está disponível · baixar",
+    "updated_elsewhere": "o kalibre foi atualizado em outra aba · recarregar",
+    "download_to": "baixar v{version}",
+    "update_meta_not_downloaded": "tamanho do download: ~{size} · ela ainda não foi baixada, e nada muda até você atualizar.",
+    "update_meta_not_downloaded_unsized": "ela ainda não foi baixada, e nada muda até você atualizar.",
+    "downloading": "baixando…",
+    "download_failed": "o download não terminou. nada mudou."
   },
   "brand": {
     "kanary_preview_build_notice": "aviso da versão de prévia do kanary",
@@ -234,7 +242,8 @@
     "confirm_go_back_to": "sim, voltar para a v{version}",
     "going_back": "voltando…",
     "couldn_t_go_back": "não foi possível voltar: {error}",
-    "previous_version_unavailable": "a versão anterior não está mais disponível"
+    "previous_version_unavailable": "a versão anterior não está mais disponível",
+    "previous_version_missing": "a versão anterior do kalibre (v{version}) não está mais guardada neste dispositivo, então não há nada para onde voltar."
   },
   "update_gate": {
     "carry_on": "continuar",

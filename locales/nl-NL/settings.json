@@ -631,6 +631,10 @@
     },
     "numpadConfig": {
       "label": "instellingen tien-toetsentest"
+    },
+    "autoDownloadUpdates": {
+      "label": "updates automatisch downloaden",
+      "description": "nieuwe versies worden op de achtergrond gedownload en wachten af; kalibre schakelt nooit over voordat jij het goedkeurt. als dit uit staat, worden ze alleen gedownload als jij erom vraagt"
     }
   },
   "actions": {
@@ -775,6 +779,7 @@
     "training": "training",
     "accessibility": "toegankelijkheid",
     "data": "gegevens",
+    "updates": "updates",
     "manage-data": "gegevens beheren"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "probleem",
     "tap_to_preview": "voorbeeld",
     "reset_to_preset": "herstellen"
+  },
+  "updates_panel": {
+    "available": "v{version} is beschikbaar. de versie is niet gedownload, dus er is niets veranderd.",
+    "download": "v{version} downloaden",
+    "downloading": "downloaden…",
+    "download_failed": "de download is niet voltooid. er is niets veranderd; je kunt het opnieuw proberen.",
+    "downloaded": "v{version} is gedownload en wacht. er verandert niets totdat je bijwerkt.",
+    "held": "v{version} is op dit apparaat gedownload, maar kalibre blijft v{current} gebruiken totdat je bijwerkt.",
+    "update_refused": "die versie is nog niet klaar met downloaden, dus ze kan nog niet worden gebruikt.",
+    "recovery_heading": "vorige versie",
+    "recovery_none": "er staat geen eerdere versie op dit apparaat, dus er is niets om naar terug te gaan.",
+    "recovery_reverted": "je bent teruggegaan naar een eerdere versie. de nieuwere staat er nog; werk bij wanneer je er klaar voor bent.",
+    "recovery_held": "kalibre draait de versie die je het laatst hebt goedgekeurd. de nieuwere wacht hierboven op je goedkeuring.",
+    "recovery_unavailable": "kalibre kan de updateservice nu niet bereiken en kan dus niet zien of er een eerdere versie is opgeslagen. laad de pagina opnieuw en kijk nog eens."
   }
 }

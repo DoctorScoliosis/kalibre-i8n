@@ -631,6 +631,10 @@
     },
     "numpadConfig": {
       "label": "十键测试设置"
+    },
+    "autoDownloadUpdates": {
+      "label": "自动下载更新",
+      "description": "新版本会在后台下载并等待；在你批准之前，kalibre 不会切换版本。关闭后，只有在你要求时才会下载"
     }
   },
   "actions": {
@@ -775,6 +779,7 @@
     "training": "训练",
     "accessibility": "无障碍",
     "data": "数据",
+    "updates": "更新",
     "manage-data": "管理数据"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "异常",
     "tap_to_preview": "预览",
     "reset_to_preset": "重置"
+  },
+  "updates_panel": {
+    "available": "v{version} 可用。它尚未下载，因此没有任何变化。",
+    "download": "下载 v{version}",
+    "downloading": "正在下载……",
+    "download_failed": "下载未完成。没有任何变化；你可以再试一次。",
+    "downloaded": "v{version} 已下载并在等待。在你更新之前不会有任何变化。",
+    "held": "v{version} 已下载到此设备，但在你更新之前，kalibre 会继续运行 v{current}。",
+    "update_refused": "该版本尚未下载完成，因此暂时无法使用。",
+    "recovery_heading": "上一版本",
+    "recovery_none": "此设备上没有保存更早的版本，因此无法回退。",
+    "recovery_reverted": "你已回退到更早的版本。较新的版本仍然保存着；准备好后再更新到它。",
+    "recovery_held": "kalibre 正在运行你上次批准的版本。较新的版本在等待你在上方批准。",
+    "recovery_unavailable": "kalibre 目前无法连接其更新服务，因此无法判断是否保存了更早的版本。请重新加载页面后再查看。"
   }
 }

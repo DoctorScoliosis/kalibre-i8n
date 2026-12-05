@@ -631,6 +631,10 @@
     },
     "numpadConfig": {
       "label": "configuration du test du pavé numérique"
+    },
+    "autoDownloadUpdates": {
+      "label": "télécharger automatiquement les mises à jour",
+      "description": "les nouvelles versions se téléchargent en arrière-plan et attendent ; kalibre ne change jamais de version sans votre accord. désactivé, elles ne se téléchargent que sur demande"
     }
   },
   "actions": {
@@ -775,6 +779,7 @@
     "training": "entraînement",
     "accessibility": "accessibilité",
     "data": "données",
+    "updates": "mises à jour",
     "manage-data": "gérer les données"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "problème",
     "tap_to_preview": "aperçu",
     "reset_to_preset": "réinitialiser"
+  },
+  "updates_panel": {
+    "available": "v{version} est disponible. elle n’a pas été téléchargée, donc rien n’a changé.",
+    "download": "télécharger v{version}",
+    "downloading": "téléchargement…",
+    "download_failed": "le téléchargement ne s’est pas terminé. rien n’a changé ; vous pouvez réessayer.",
+    "downloaded": "v{version} est téléchargée et attend. rien ne change tant que vous ne mettez pas à jour.",
+    "held": "v{version} est téléchargée sur cet appareil, mais kalibre continue d’utiliser v{current} jusqu’à ce que vous mettiez à jour.",
+    "update_refused": "cette version n’a pas fini de se télécharger, elle ne peut donc pas encore être utilisée.",
+    "recovery_heading": "version précédente",
+    "recovery_none": "aucune version antérieure n’est conservée sur cet appareil, il n’y a donc rien à restaurer.",
+    "recovery_reverted": "vous êtes revenu à une version antérieure. la plus récente est toujours conservée ; passez-y quand vous serez prêt.",
+    "recovery_held": "kalibre utilise la dernière version que vous avez approuvée. la plus récente attend votre accord ci-dessus.",
+    "recovery_unavailable": "kalibre ne parvient pas à joindre son agent de mise à jour pour le moment, il ne peut donc pas savoir si une version antérieure est conservée. rechargez la page et regardez à nouveau."
   }
 }

@@ -631,6 +631,10 @@
     },
     "numpadConfig": {
       "label": "configuração do teste de dez teclas"
+    },
+    "autoDownloadUpdates": {
+      "label": "baixar atualizações automaticamente",
+      "description": "as versões novas são baixadas em segundo plano e ficam esperando; o kalibre nunca troca de versão até você aprovar. desativado, elas só são baixadas quando você pede"
     }
   },
   "actions": {
@@ -775,6 +779,7 @@
     "training": "treinamento",
     "accessibility": "acessibilidade",
     "data": "dados",
+    "updates": "atualizações",
     "manage-data": "gerenciar dados"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "problema",
     "tap_to_preview": "prévia",
     "reset_to_preset": "redefinir"
+  },
+  "updates_panel": {
+    "available": "v{version} está disponível. ela não foi baixada, então nada mudou.",
+    "download": "baixar v{version}",
+    "downloading": "baixando…",
+    "download_failed": "o download não terminou. nada mudou; você pode tentar de novo.",
+    "downloaded": "v{version} foi baixada e está esperando. nada muda até você atualizar.",
+    "held": "v{version} está baixada neste dispositivo, mas o kalibre continua usando a v{current} até você atualizar.",
+    "update_refused": "essa versão ainda não terminou de baixar, então não pode ser usada por enquanto.",
+    "recovery_heading": "versão anterior",
+    "recovery_none": "nenhuma versão anterior está guardada neste dispositivo, então não há nada para onde voltar.",
+    "recovery_reverted": "você voltou para uma versão anterior. a mais nova continua guardada; atualize para ela quando estiver pronto.",
+    "recovery_held": "o kalibre está usando a última versão que você aprovou. a mais nova espera sua aprovação logo acima.",
+    "recovery_unavailable": "o kalibre não consegue falar com o serviço de atualização agora, então não sabe se há uma versão anterior guardada. recarregue a página e confira de novo."
   }
 }

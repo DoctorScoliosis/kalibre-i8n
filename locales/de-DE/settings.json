@@ -631,6 +631,10 @@
     },
     "numpadConfig": {
       "label": "Zehn-Schlüssel-Testaufbau"
+    },
+    "autoDownloadUpdates": {
+      "label": "Updates automatisch herunterladen",
+      "description": "Neue Versionen werden im Hintergrund heruntergeladen und warten; kalibre wechselt nie, bevor Sie zustimmen. Ist die Option aus, werden sie nur auf Ihre Anfrage heruntergeladen."
     }
   },
   "actions": {
@@ -775,6 +779,7 @@
     "training": "Ausbildung",
     "accessibility": "Zugänglichkeit",
     "data": "Daten",
+    "updates": "Updates",
     "manage-data": "Daten verwalten"
   },
   "stepper": {
@@ -814,5 +819,19 @@
     "status_fail": "Problem",
     "tap_to_preview": "Vorschau",
     "reset_to_preset": "zurücksetzen"
+  },
+  "updates_panel": {
+    "available": "v{version} ist verfügbar. Es wurde noch nicht heruntergeladen, daher hat sich nichts geändert.",
+    "download": "v{version} herunterladen",
+    "downloading": "wird heruntergeladen…",
+    "download_failed": "Der Download wurde nicht abgeschlossen. Es hat sich nichts geändert; Sie können es erneut versuchen.",
+    "downloaded": "v{version} ist heruntergeladen und wartet. Nichts ändert sich, bis Sie aktualisieren.",
+    "held": "v{version} ist auf diesem Gerät heruntergeladen, aber kalibre läuft weiter mit v{current}, bis Sie aktualisieren.",
+    "update_refused": "Diese Version wurde noch nicht fertig heruntergeladen und kann deshalb noch nicht verwendet werden.",
+    "recovery_heading": "vorherige Version",
+    "recovery_none": "Auf diesem Gerät ist keine frühere Version gespeichert, deshalb gibt es nichts, wozu Sie zurückkehren könnten.",
+    "recovery_reverted": "Sie sind zu einer früheren Version zurückgekehrt. Die neuere ist weiterhin gespeichert; aktualisieren Sie darauf, wenn Sie bereit sind.",
+    "recovery_held": "kalibre läuft mit der Version, die Sie zuletzt bestätigt haben. Die neuere wartet oben auf Ihre Bestätigung.",
+    "recovery_unavailable": "kalibre erreicht seinen Update-Worker gerade nicht und kann daher nicht feststellen, ob eine frühere Version gespeichert ist. Laden Sie die Seite neu und schauen Sie noch einmal nach."
   }
 }
