@@ -80,6 +80,9 @@
     "tickled": "Kitzeln Sie Ihren Begleiter {count, plural, one {# Uhrzeit} other {# Zeiten}}",
     "pokedTooMuch": "Streiche deinen Begleiter achtmal in schneller Folge",
     "armLifted": "Heben Sie den hängenden Arm auf der über Seite",
+    "petsToSleep": "streicheln Sie Ihren Begleiter {count, plural, one {# Mal} other {# Mal}} in den Schlaf",
+    "earlyWakes": "wecken Sie Ihren Begleiter kurz nach dem Einschlafen {count, plural, one {# Mal} other {# Mal}} auf",
+    "overnightSleep": "lassen Sie Ihren Begleiter über Nacht auf der Über-Seite für {hours, plural, one {# Stunde} other {# Stunden}} schlafen",
     "quickRestarts": "Neustart KalibreZ {count, plural, one {# Uhrzeit} other {# Zeiten}} In kurzer folge stoßen oder kitzeln sie ihren begleiter dazwischen.",
     "racesDone": "Ende {count, plural, one {# Rennen} other {# Rennen}}",
     "raceWins": "Gewinnen a {difficulty, select, easy {Leicht} normal {Normal} hard {Hart} other {}}{mode, select, sprint {Sprint} endurance {Dauerhalt} grand_prix {Grand Prix} other {}} Rennen {solo, select, true {Auf eigene Faust} false {In Ihrem Netzwerk} other {}}",
@@ -121,6 +124,9 @@
   "wpm-80": {
     "name": "Schnell"
   },
+  "wpm-90": {
+    "name": "neunzig Wörter"
+  },
   "wpm-100": {
     "name": "Dreistellig"
   },
@@ -154,6 +160,9 @@
   "words-10k": {
     "name": "Zehntausend Worte"
   },
+  "words-50k": {
+    "name": "fünfzigtausend"
+  },
   "words-100k": {
     "name": "Hunderttausend Worte"
   },
@@ -181,6 +190,9 @@
   "sustained-10": {
     "name": "Ausdauer"
   },
+  "sustained-15": {
+    "name": "fünfzehn Minuten"
+  },
   "sustained-20": {
     "name": "Langstrecke"
   },
@@ -196,6 +208,9 @@
   "book-finished": {
     "name": "Bis zur letzten Seite"
   },
+  "books-3": {
+    "name": "Trilogie"
+  },
   "books-5": {
     "name": "Niemals hinlegen"
   },
@@ -208,6 +223,9 @@
   "mastered-25": {
     "name": "Gemästet"
   },
+  "mastered-50": {
+    "name": "fünfzig gemeistert"
+  },
   "mastered-100": {
     "name": "Gut wie neu"
   },
@@ -219,6 +237,9 @@
   },
   "drills-10": {
     "name": "Gebohrt"
+  },
+  "drills-25": {
+    "name": "Drill-Sergeant"
   },
   "drills-100": {
     "name": "Praxis macht"
@@ -344,34 +365,44 @@
     "name": "Hauptkorrekturleser"
   },
   "buffet-host": {
-    "name": "Buffet-Host"
+    "name": "Buffet-Host",
+    "says": "halten Sie ein Feed-Büfett 5 Minuten lang geöffnet"
   },
   "full-house": {
-    "name": "Volles Haus"
+    "name": "Volles Haus",
+    "says": "erfüllen Sie insgesamt 50 Büfett-Bestellungen in Feed"
   },
   "no-hints": {
-    "name": "Keine Hinweise nötig"
+    "name": "Keine Hinweise nötig",
+    "says": "überstehen Sie 3 Minuten als heikler Esser in Feed, ohne ihm ein angedeutetes Wort zu füttern"
   },
   "station-down": {
-    "name": "Station nach unten"
+    "name": "Station nach unten",
+    "says": "zerstören Sie eine Raumstation in Space"
   },
   "shrapnel-storm": {
-    "name": "Splittersturm"
+    "name": "Splittersturm",
+    "says": "zerstören Sie 3 Gegner mit dem Schrapnell einer Landmine in Space"
   },
   "stacked": {
-    "name": "Gestapelt"
+    "name": "Gestapelt",
+    "says": "nutzen Sie zwei Powerups gleichzeitig in Space"
   },
   "autopilot-ace": {
-    "name": "Autopilot-Ace"
+    "name": "Autopilot-Ace",
+    "says": "zerstören Sie insgesamt 10 Gegner mit dem Automaten in Space"
   },
   "dazed": {
-    "name": "Benommen und verwirrt"
+    "name": "Benommen und verwirrt",
+    "says": "betäuben Sie insgesamt 25 Angreifer in Castle"
   },
   "spoils-of-war": {
-    "name": "Kriegsbeute"
+    "name": "Kriegsbeute",
+    "says": "nutzen Sie insgesamt 10 Powerups in Castle"
   },
   "clean-sweep": {
-    "name": "Sauberer Sweep"
+    "name": "Sauberer Sweep",
+    "says": "korrigieren Sie jeden Fehler in einer Spot-Passage, ohne ein korrektes Wort zu markieren"
   },
   "race-first": {
     "name": "Auf deinen Marken"
@@ -616,6 +647,15 @@
   "word-bomb": {
     "name": "Kernkraft"
   },
+  "sweet-dreams": {
+    "name": "süße Träume"
+  },
+  "early-wake": {
+    "name": "jetzt schon?"
+  },
+  "overnight-sleep": {
+    "name": "tief und fest"
+  },
   "achievement_badges": {
     "secret": "Geheimnis",
     "kind": "{kind}",
@@ -639,5 +679,37 @@
     "badges": "Abzeichen",
     "extras": "Extras",
     "sections_label": "Leistungsabschnitte"
+  },
+  "siege-breaker": {
+    "name": "Belagerungsbrecher",
+    "says": "zerstören Sie insgesamt 10 Katapulte in Castle"
+  },
+  "bomb-disposal": {
+    "name": "Bombenentschärfung",
+    "says": "entschärfen Sie insgesamt 25 Dynamitstangen in Castle"
+  },
+  "bucket-brigade": {
+    "name": "Eimerkette",
+    "says": "löschen Sie insgesamt 25 Feuer in Castle"
+  },
+  "giant-killer": {
+    "name": "Riesentöter",
+    "says": "bringen Sie einen Riesen in Castle zu Fall"
+  },
+  "reinforcements": {
+    "name": "Verstärkung",
+    "says": "senden Sie insgesamt 100 Soldaten in Castle aus"
+  },
+  "king-safe": {
+    "name": "König in Sicherheit",
+    "says": "gewinnen Sie einen Castle-Aufstieg"
+  },
+  "off-the-wall": {
+    "name": "von der Mauer",
+    "says": "stoßen Sie insgesamt 20 Leitern vom Turm in Castle"
+  },
+  "cut-loose": {
+    "name": "abgeschnitten",
+    "says": "kappen Sie insgesamt 20 Enterhaken in Castle"
   }
 }

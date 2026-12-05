@@ -175,6 +175,8 @@
         "cream": "Creme",
         "rose": "Rose",
         "harbour": "Hafen",
+        "nordic": "Nordisch",
+        "copper": "Kupfer",
         "contrast": "Hoher Kontrast"
       }
     },
@@ -188,6 +190,8 @@
         "forest": "Wald",
         "plum": "Pflaumen",
         "slate": "Schiefer",
+        "cyber": "Cyber",
+        "amber": "Bernstein",
         "terminal": "Anschluss",
         "contrast-night": "Nacht mit hohem Kontrast"
       }
@@ -208,6 +212,10 @@
         "forest": "Wald",
         "plum": "Pflaumen",
         "slate": "Schiefer",
+        "nordic": "Nordisch",
+        "copper": "Kupfer",
+        "cyber": "Cyber",
+        "amber": "Bernstein",
         "terminal": "Anschluss",
         "contrast": "Hoher Kontrast",
         "contrast-night": "Nacht mit hohem Kontrast"
@@ -215,6 +223,9 @@
     },
     "customThemes": {
       "label": "Ihre Themen"
+    },
+    "customVisionProfiles": {
+      "label": "benutzerdefinierte Farbsehprofile"
     },
     "typingFontSize": {
       "label": "Textgröße eingeben",
@@ -227,11 +238,15 @@
       "label": "Schriftgewicht",
       "description": "Wie fett der tipptext ist",
       "option": {
+        "100": "dünn",
+        "200": "extra dünn",
         "300": "300",
         "400": "400",
         "500": "500",
         "600": "600",
-        "700": "700"
+        "700": "700",
+        "800": "extra fett",
+        "900": "schwarz"
       }
     },
     "typingLineHeight": {
@@ -440,6 +455,7 @@
     },
     "language": {
       "label": "Sprache",
+      "picker_title": "Sprachauswahl",
       "description": "Schnittstellensprache; Neuladen nach Änderung",
       "option": {
         "en-GB": "Englisch (UK)",
@@ -476,6 +492,9 @@
     },
     "libraries": {
       "label": "Datensatzbibliotheken"
+    },
+    "hideIncompatibleDatasets": {
+      "label": "Datensätze in anderen Sprachen ausblenden"
     },
     "wordFilter": {
       "label": "Filter beleidigende Worte"
@@ -518,6 +537,21 @@
     },
     "calArmLifts": {
       "label": "Zeiten {companion} Der Arm wurde angehoben"
+    },
+    "calPetsToSleep": {
+      "label": "Wie oft {companion} in den Schlaf gestreichelt wurde"
+    },
+    "calEarlyWakes": {
+      "label": "Wie oft {companion} früh aufgeweckt wurde"
+    },
+    "calOvernightSleep": {
+      "label": "Schlaffortschritt von {companion} über Nacht"
+    },
+    "calOvernightDone": {
+      "label": "Erfolg für Nachtschlaf des Begleiters erreicht"
+    },
+    "calShutdown": {
+      "label": "Abschaltzustand von {companion}"
     },
     "restartRun": {
       "label": "Letzter Beginn"
@@ -668,7 +702,10 @@
     "export_first": "Ausfuhr zuerst",
     "kalibre_is_using_of_the": "Kalibre verwendet {formatSize} Von {formatSize2} Dieser Browser erlaubt es.",
     "kalibre_is_using_about": "Kalibre verwendet ungefähr {formatSize}.",
-    "couldn_t_measure": "Konnte nicht messen:{message}"
+    "couldn_t_measure": "Konnte nicht messen:{message}",
+    "profile_breakdown": "Zusammensetzung dieses Profils",
+    "downloaded_from_libraries": "aus Bibliotheken heruntergeladen",
+    "imported_by_you": "von Ihnen importiert"
   },
   "theme_editor": {
     "sample_of_this_theme": "Muster dieses Themas",
@@ -696,6 +733,7 @@
       "textDim": "Schwacher Text",
       "accent": "Akzent",
       "correct": "Typisierter Text",
+      "corrected": "erste Korrektur",
       "incorrect": "Fehler",
       "extra": "Zusätzliche Buchstaben",
       "caret": "Pflege",
@@ -736,10 +774,45 @@
     "content": "Inhalt",
     "training": "Ausbildung",
     "accessibility": "Zugänglichkeit",
-    "data": "Daten"
+    "data": "Daten",
+    "manage-data": "Daten verwalten"
   },
   "stepper": {
     "decrease": "Abnahme {label}",
     "increase": "Anstieg {label}"
+  },
+  "vision_tester": {
+    "open_tester": "Testfläche & eigene Profile",
+    "title": "Testfläche für Farbsehen",
+    "modes_heading": "Sehmodi & Filter",
+    "current_mode": "aktiv: {name}",
+    "previewing_mode": "Vorschau: {name}",
+    "apply": "Modus anwenden",
+    "cancel": "abbrechen",
+    "close": "schließen",
+    "custom_profiles": "eigene Profile",
+    "create_profile": "neues eigenes Profil",
+    "edit_profile": "Profil bearbeiten",
+    "delete_profile": "Profil löschen",
+    "profile_name": "Profilname",
+    "export": "Profil exportieren",
+    "import": "Profil importieren",
+    "import_error": "Import fehlgeschlagen: {reason}",
+    "import_invalid_json": "Ungültiges JSON-Format",
+    "import_invalid_envelope": "Ungültiges Formatumfeld",
+    "import_unsupported_version": "Nicht unterstützte Profilversion: {version}",
+    "imported": "Profil „{name}“ importiert",
+    "sample_heading": "interaktive semantische Stichprobe",
+    "sample_caption": "Muster spiegeln echten Tipptext, Fehler, zusätzliche Buchstaben, Diagrammlinien, Farbskalen und Statusanzeigen wider.",
+    "disclaimer": "Anpassungen dienen der Barrierefreiheit und Unterscheidbarkeit der Oberfläche. Sie diagnostizieren oder behandeln keine Sehschwächen.",
+    "validation_error": "Profil kann nicht gespeichert werden: {reason}",
+    "duplicate_name": "Ein Profil namens „{name}“ existiert bereits.",
+    "monotonic_hint": "Farbskala muss eine streng geordnete Luminanz beibehalten.",
+    "monochrome_hint": "Wesentliche Oberflächenelemente müssen unterscheidbar bleiben.",
+    "status_ok": "in Ordnung",
+    "status_warn": "überprüfen",
+    "status_fail": "Problem",
+    "tap_to_preview": "Vorschau",
+    "reset_to_preset": "zurücksetzen"
   }
 }

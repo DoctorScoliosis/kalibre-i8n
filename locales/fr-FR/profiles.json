@@ -78,6 +78,20 @@
     "status_aria": "statut : {status}",
     "saving": "enregistrement…"
   },
+  "menu": {
+    "editing": "modification",
+    "you": "vous",
+    "locked": "verrouillé",
+    "edit": "modifier",
+    "open": "ouvrir",
+    "new_profile": "nouveau profil",
+    "creating": "création",
+    "add_one": "en ajouter un"
+  },
+  "drop": {
+    "one_at_a_time": "déposez un seul fichier de profil à la fois",
+    "not_profile_file": "ceci n'est pas un fichier de profil : ils se terminent par {extension}"
+  },
   "profile_edit_panel": {
     "save_name": "enregistrer le nom",
     "passwords_need_a_secure_connection": "Les mots de passe nécessitent une connexion sécurisée (https:// ou localhost), donc ils ne sont pas disponibles ici.",
@@ -135,7 +149,16 @@
     "shrinking": "réduction…",
     "change_picture": "changer l'image",
     "add_a_picture": "ajouter une image",
-    "optional_shrunk_to_a_small": "Optionnel. Réduit en un petit carré et conservé dans ce navigateur."
+    "optional_shrunk_to_a_small": "Optionnel. Réduit en un petit carré et conservé dans ce navigateur.",
+    "take_photo": "prendre une photo",
+    "capture_photo": "capturer",
+    "retake_photo": "reprendre",
+    "use_photo": "utiliser la photo",
+    "camera_preview": "aperçu de l’appareil photo",
+    "camera_not_available": "L’appareil photo n’est pas disponible dans ce navigateur.",
+    "camera_permission_denied": "L’accès à l’appareil photo a été refusé.",
+    "camera_not_found": "Aucun appareil photo trouvé sur cet appareil.",
+    "camera_error": "Impossible d’accéder à l’appareil photo."
   },
   "profile_import": {
     "import_a_profile_file": "importer un fichier de profil",
@@ -251,6 +274,7 @@
     "auto_accept_yes": "oui, les ajouter automatiquement",
     "language_detail": {
       "en-US": "orthographe adaptée",
+      "fr-FR": "Français (France)",
       "zh-CN": "Chinois simplifié"
     }
   },
@@ -291,19 +315,5 @@
     "email": "Cela ressemble à une adresse e-mail. Utilisez plutôt un pseudonyme.",
     "phone": "Cela ressemble à un numéro de téléphone. Utilisez plutôt un pseudonyme.",
     "blocked": "Ce nom contient un mot que Kalibre exclut. Essayez un autre."
-  },
-  "menu": {
-    "editing": "modification",
-    "you": "vous",
-    "locked": "verrouillé",
-    "edit": "modifier",
-    "open": "ouvrir",
-    "new_profile": "nouveau profil",
-    "creating": "création",
-    "add_one": "en ajouter un"
-  },
-  "drop": {
-    "one_at_a_time": "déposez un seul fichier de profil à la fois",
-    "not_profile_file": "ceci n'est pas un fichier de profil : ils se terminent par {extension}"
   }
 }

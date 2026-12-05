@@ -175,6 +175,8 @@
         "cream": "crema",
         "rose": "rosa",
         "harbour": "porto",
+        "nordic": "nordico",
+        "copper": "rame",
         "contrast": "alto contrasto"
       }
     },
@@ -188,6 +190,8 @@
         "forest": "foresta",
         "plum": "prugna",
         "slate": "ardesia",
+        "cyber": "cyber",
+        "amber": "ambra",
         "terminal": "terminale",
         "contrast-night": "alto contrasto notturno"
       }
@@ -208,6 +212,10 @@
         "forest": "foresta",
         "plum": "prugna",
         "slate": "ardesia",
+        "nordic": "nordico",
+        "copper": "rame",
+        "cyber": "cyber",
+        "amber": "ambra",
         "terminal": "terminale",
         "contrast": "alto contrasto",
         "contrast-night": "alto contrasto notturno"
@@ -215,6 +223,9 @@
     },
     "customThemes": {
       "label": "i tuoi temi"
+    },
+    "customVisionProfiles": {
+      "label": "profili di visione personalizzati"
     },
     "typingFontSize": {
       "label": "dimensione del testo da digitare",
@@ -227,11 +238,15 @@
       "label": "peso del carattere di digitazione",
       "description": "quanto è spesso il testo da digitare",
       "option": {
+        "100": "sottile",
+        "200": "extra leggero",
         "300": "300",
         "400": "400",
         "500": "500",
         "600": "600",
-        "700": "700"
+        "700": "700",
+        "800": "extra grassetto",
+        "900": "nero"
       }
     },
     "typingLineHeight": {
@@ -440,6 +455,7 @@
     },
     "language": {
       "label": "lingua",
+      "picker_title": "selezione lingua",
       "description": "lingua dell'interfaccia; ricarica dopo la modifica",
       "option": {
         "en-GB": "inglese (UK)",
@@ -476,6 +492,9 @@
     },
     "libraries": {
       "label": "librerie di dataset"
+    },
+    "hideIncompatibleDatasets": {
+      "label": "nascondi set di dati in altre lingue"
     },
     "wordFilter": {
       "label": "filtra le parole offensive"
@@ -518,6 +537,21 @@
     },
     "calArmLifts": {
       "label": "volte in cui è stato sollevato il braccio di {companion}"
+    },
+    "calPetsToSleep": {
+      "label": "volte in cui {companion} è stato addormentato con le carezze"
+    },
+    "calEarlyWakes": {
+      "label": "volte in cui {companion} è stato svegliato presto"
+    },
+    "calOvernightSleep": {
+      "label": "avanzamento sonno notturno di {companion}"
+    },
+    "calOvernightDone": {
+      "label": "obiettivo del sonno notturno del compagno ottenuto"
+    },
+    "calShutdown": {
+      "label": "stato di spegnimento di {companion}"
     },
     "restartRun": {
       "label": "ultimo avvio"
@@ -668,7 +702,10 @@
     "export_first": "esporta prima",
     "kalibre_is_using_of_the": "kalibre usa {formatSize} dei {formatSize2} consentiti da questo browser.",
     "kalibre_is_using_about": "kalibre usa circa {formatSize}.",
-    "couldn_t_measure": "impossibile misurare: {message}"
+    "couldn_t_measure": "impossibile misurare: {message}",
+    "profile_breakdown": "composizione di questo profilo",
+    "downloaded_from_libraries": "scaricato dalle librerie",
+    "imported_by_you": "importato da te"
   },
   "theme_editor": {
     "sample_of_this_theme": "anteprima di questo tema",
@@ -696,6 +733,7 @@
       "textDim": "testo attenuato",
       "accent": "accento",
       "correct": "testo digitato",
+      "corrected": "prima correzione",
       "incorrect": "errori",
       "extra": "lettere extra",
       "caret": "cursore",
@@ -736,10 +774,45 @@
     "content": "contenuto",
     "training": "allenamento",
     "accessibility": "accessibilità",
-    "data": "dati"
+    "data": "dati",
+    "manage-data": "gestisci dati"
   },
   "stepper": {
     "decrease": "diminuisci {label}",
     "increase": "aumenta {label}"
+  },
+  "vision_tester": {
+    "open_tester": "superficie di prova e profili personalizzati",
+    "title": "superficie di prova per la visione dei colori",
+    "modes_heading": "modalità di visione e filtri",
+    "current_mode": "attivo: {name}",
+    "previewing_mode": "anteprima: {name}",
+    "apply": "applica modalità",
+    "cancel": "annulla",
+    "close": "chiudi",
+    "custom_profiles": "profili personalizzati",
+    "create_profile": "nuovo profilo personalizzato",
+    "edit_profile": "modifica profilo",
+    "delete_profile": "elimina profilo",
+    "profile_name": "nome profilo",
+    "export": "esporta profilo",
+    "import": "importa profilo",
+    "import_error": "importazione non riuscita: {reason}",
+    "import_invalid_json": "Formato JSON non valido",
+    "import_invalid_envelope": "Involucro di formato non valido",
+    "import_unsupported_version": "Versione profilo non supportata: {version}",
+    "imported": "profilo «{name}» importato",
+    "sample_heading": "campione semantico dal vivo",
+    "sample_caption": "I campioni riflettono testo di digitazione reale, errori, lettere extra, linee del grafico, scale termiche e indicatori di stato.",
+    "disclaimer": "Le regolazioni sono destinate all’accessibilità e alla distinzione visiva dell’interfaccia. Non diagnosticano né trattano disturbi visivi.",
+    "validation_error": "impossibile salvare il profilo: {reason}",
+    "duplicate_name": "Un profilo chiamato «{name}» esiste già.",
+    "monotonic_hint": "La scala termica deve mantenere una luminanza rigorosamente ordinata.",
+    "monochrome_hint": "Gli elementi essenziali dell’interfaccia devono rimanere distinguibili.",
+    "status_ok": "ottimale",
+    "status_warn": "da verificare",
+    "status_fail": "problema",
+    "tap_to_preview": "anteprima",
+    "reset_to_preset": "ripristina"
   }
 }

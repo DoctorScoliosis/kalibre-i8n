@@ -124,11 +124,35 @@
     "keys": {
       "title": "i nuovi tasti da soli"
     },
+    "pairs": {
+      "title": "coppie di tasti e sequenze"
+    },
+    "vowels": {
+      "title": "vocali e lettere comuni"
+    },
+    "reaches": {
+      "title": "estensioni dalla riga base"
+    },
     "mix": {
       "title": "i nuovi tasti con gli altri"
     }
   },
+  "tiers": {
+    "bronze": "bronzo",
+    "silver": "argento",
+    "gold": "oro",
+    "diamond": "diamante"
+  },
   "ui": {
+    "step_count": "{count, plural, one {# passaggio} many {# passaggi} other {# passaggi}}",
+    "lesson_steps_badge": "{count, plural, one {# passaggio} many {# passaggi} other {# passaggi}}",
+    "result_tier_achieved": "{tier} raggiunto: {id} {title}",
+    "tier_next_heading": "Per raggiungere {nextTier}, punta a:",
+    "tier_diamond_achieved": "★ perfezione diamante: {id} {title}!",
+    "preview_step_1": "passaggio 1",
+    "preview_step_2": "passaggio 2",
+    "preview_all": "tutto",
+    "preview_keys_label": "Anteprima tasti della lezione",
     "the_steps_again": "le fasi di nuovo",
     "steps_first": "prima {count} brevi fasi: i nuovi tasti in sequenze, poi con i tasti che conosci. Poi il test.",
     "steps_title": "Le {count} brevi fasi sui nuovi tasti, poi il test",
@@ -405,7 +429,10 @@
   "mascot": {
     "open_wardrobe": "{name}: apri il guardaroba {companion, select, cal {di lui} libby {di lei} other {loro}}",
     "open_s_wardrobe": "{name}: apri il guardaroba di {name2}",
-    "asleep_label": "{name}, addormentato: sveglia {companion, select, cal {lui} libby {lei} other {loro}}"
+    "asleep_label": "{name}, addormentato: sveglia {companion, select, cal {lui} libby {lei} other {loro}}",
+    "shutdown_label": "{name}, spento: tocca per riavviar{companion, select, cal {lo} libby {la} other {lo}}",
+    "booting_label": "{name}, avvio in corso…",
+    "dismiss_message": "attiva per ignorare questo messaggio"
   },
   "numpad_tape": {
     "entries": "voci",
