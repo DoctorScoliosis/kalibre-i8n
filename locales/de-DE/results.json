@@ -12,7 +12,7 @@
   },
   "candidate": {
     "prompt_label": "Schulungsvorschlag",
-    "body": "Sie schreiben weiter{word} · {count, plural, one {# Uhrzeit} other {# Zeiten}}Quer{sessions, plural, one {# Sitzung} other {# Sitzungen}}.",
+    "body": "Sie tippen immer wieder {word} · {count, plural, one {# Mal} other {# Mal}} in {sessions, plural, one {# Sitzung} other {# Sitzungen}}.",
     "train": "Zug",
     "dismiss": "Entlassung",
     "later": "Später",
@@ -30,15 +30,15 @@
   "race_results": {
     "full_stats": "Vollständige Statistiken",
     "your_race": "Dein Rennen",
-    "this_race_looked_like_key": "Dieses Rennen sah aus wie Key Mashing{notCountedReason}), So wurde es nicht gezählt: keine xp, Fehler oder Statistiken.",
-    "lv_to_go": "· Lv{level} · {value}Zu gehen",
+    "this_race_looked_like_key": "Dieses Rennen sah nach wahlloser Tastenhämmerei aus ({notCountedReason}) und wurde deshalb nicht gezählt: keine XP, Fehler oder Statistiken.",
+    "lv_to_go": " · Lv {level} · noch {value}",
     "drill_now": "Bohren jetzt",
-    "counts": "Fehler{errors}· Worte{words}"
+    "counts": "Fehler {errors} · Wörter {words}"
   },
   "replay_player": {
     "test_replay": "Testwiederholung",
     "pinned": "Gepinnt ✓",
-    "pinned_limit_reached_replays_unpin": "Angeheftete Grenze erreicht{PINNED_LOGS_CAP}Wiederholungen. Unpin eine ältere Wiederholung zuerst.",
+    "pinned_limit_reached_replays_unpin": "Limit für angeheftete Wiederholungen erreicht ({PINNED_LOGS_CAP}). Lösen Sie zuerst eine ältere Wiederholung.",
     "close_replay": "Close Replay",
     "replay_scrubber": "Replay Scrubber",
     "jump_to_playhead": "Springen Sie zum Playhead ⇥",
@@ -48,7 +48,7 @@
     "restart_replay": "Neustart Replay",
     "play": "Spiel",
     "saved_as_ghost": "Gerettet als Geist ✓",
-    "wpm": "{round}Wpm"
+    "wpm": "{round} WPM"
   },
   "result_chart": {
     "per_second_results": "Pro-Sekunde-Ergebnisse",
@@ -57,17 +57,17 @@
     "speed_over_time_use_the": "Geschwindigkeit im Laufe der Zeit. Verwenden Sie die linke und rechte Pfeiltaste, um jede Sekunde zu lesen."
   },
   "results": {
-    "words_lowest_accuracy_target_kept": "{words}Wörter · geringste Genauigkeit{round}% · Ziel{targetAccuracy}% · Gehalten{floorWpm}+ Wpm",
-    "words_peak_pace_lowest_target": "{words}Wörter · Spitzengeschwindigkeit{round}· Niedrig{round2}· Ziel{targetWpm}Wpm",
-    "longest_above_target_raw_in": "Längste über dem Ziel{formatDuration} · {nearMisses}· Rohöl{round} · {formatDuration2}In allen",
+    "words_lowest_accuracy_target_kept": "{words} Wörter · niedrigste Genauigkeit {round} % · Ziel {targetAccuracy} % · {floorWpm}+ WPM gehalten",
+    "words_peak_pace_lowest_target": "{words} Wörter · Spitzentempo {round} · niedrigstes {round2} · Ziel {targetWpm} WPM",
+    "longest_above_target_raw_in": "am längsten über dem Ziel {formatDuration} · {nearMisses} · roh {round} · {formatDuration2} insgesamt",
     "mistake_analysis_failed_for_this": "Fehleranalyse ist für diese Sitzung fehlgeschlagen",
     "common_mistakes": "Häufige Fehler",
     "show_the_words": "Zeigen Sie die Worte",
     "expected": "Erwartet \"\"{text}\"",
-    "typed_expected": "Typisiert{typed}, Erwartet{text}",
+    "typed_expected": "getippt {typed}, erwartet {text}",
     "deleted": "Gelöscht",
     "this_drill": "Dieser Bohrer",
-    "now": "Jetzt{to}",
+    "now": "jetzt {to}",
     "race_this_drill": "Rennen dieser Bohrer",
     "race_the_same_drill_again": "Rennen die gleiche Bohrer wieder, gegen einen Geist dieses Laufs",
     "results": "Ergebnisse",
@@ -75,18 +75,18 @@
     "wpm": "Wpm",
     "acc": "Acc",
     "this_test_looked_like_key": "Dieser Test sah aus wie Key Mashing (){notCountedReason}), So wurde es nicht gezählt: keine XP, Fehler oder Statistiken.",
-    "suggested_for_training": "{extraSuggested}Vorgeschlagene Ausbildung",
+    "suggested_for_training": "{extraSuggested} fürs Training vorgeschlagen",
     "book_range": " {start} → {end}",
     "the_end": "Das Ende",
-    "book_words": " · {count}Wörter",
+    "book_words": " · {count} Wörter",
     "overdeleted": "Sie wurden gelöscht{count, plural, one {# Korrektes Zeichen} other {# Korrekte Zeichen}}Hinter dem Schlupf",
-    "overdeleted_cost": ", Etwa{cost}Wpm",
-    "mistake_line": "{errors}In{exposures}{share}· Vorher{before}",
-    "summary_line": "Rohöl{raw} · {spread} · {duration}",
+    "overdeleted_cost": ", etwa {cost} WPM",
+    "mistake_line": "{errors} bei {exposures}{share} · vorher {before}",
+    "summary_line": "roh {raw} · {spread} · {duration}",
     "practice_words": " · {count, plural, one {# Übungswort} other {# Übungswörter}}",
     "letters_to_cover": " · {count, plural, one {# Brief} other {# Buchstaben}}Noch abzudecken",
     "mistakes_ready": "{count, plural, one {#Fehler bereit} other {#Fehler bereit}}",
-    "consistency_spread": "Konsistenz{consistency}% (±{wpmStdDev}Wpm",
+    "consistency_spread": "Konstanz {consistency} % (±{wpmStdDev} WPM)",
     "consistency_none": "Konsistenz –"
   }
 }
