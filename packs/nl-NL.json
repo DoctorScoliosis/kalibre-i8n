@@ -7,9 +7,9 @@
     "fallback": "en-GB",
     "lowercaseDates": true,
     "reviewed": "machine",
-    "revision": 5,
-    "version": "2026-10-21",
-    "changes": "Translated adaptive passage-budget settings"
+    "revision": 6,
+    "version": "2026-12-05",
+    "changes": "Completed all 5,558 messages (machine translation, not native-reviewed)"
   },
   "strings": {
     "about": {
@@ -129,6 +129,9 @@
         "tickled": "je metgezel {count, plural, one {# keer} other {# keer}} kietelen",
         "pokedTooMuch": "je metgezel acht keer snel achter elkaar porren",
         "armLifted": "de hangende arm op de pagina 'over' optillen",
+        "petsToSleep": "aai je metgezel weer in slaap {count, plural, one {# keer} other {# keer}}",
+        "earlyWakes": "maak je metgezel kort na het inslapen wakker {count, plural, one {# keer} other {# keer}}",
+        "overnightSleep": "laat je metgezel ’s nachts {hours, plural, one {# uur} other {# uur}} slapen op de over-pagina",
         "quickRestarts": "Kalibre {count, plural, one {# keer} other {# keer}} snel achter elkaar opnieuw starten en tussendoor je metgezel porren of kietelen",
         "racesDone": "{count, plural, one {# race} other {# races}} voltooien",
         "raceWins": "een {difficulty, select, easy {makkelijke } normal {normale } hard {moeilijke } other {}}{mode, select, sprint {sprint-} endurance {duurzaamheids-} grand_prix {grand-prix-} other {}}race winnen {solo, select, true {alleen} false {op je netwerk} other {}}",
@@ -170,6 +173,9 @@
       "wpm-80": {
         "name": "razendsnel"
       },
+      "wpm-90": {
+        "name": "negentig woorden"
+      },
       "wpm-100": {
         "name": "driecijferig"
       },
@@ -203,6 +209,9 @@
       "words-10k": {
         "name": "tienduizend woorden"
       },
+      "words-50k": {
+        "name": "vijftigduizend"
+      },
       "words-100k": {
         "name": "honderdduizend woorden"
       },
@@ -230,6 +239,9 @@
       "sustained-10": {
         "name": "uithoudingsvermogen"
       },
+      "sustained-15": {
+        "name": "vijftien minuten"
+      },
       "sustained-20": {
         "name": "de lange rit"
       },
@@ -245,6 +257,9 @@
       "book-finished": {
         "name": "tot de laatste pagina"
       },
+      "books-3": {
+        "name": "trilogie"
+      },
       "books-5": {
         "name": "nooit neergelegd"
       },
@@ -257,6 +272,9 @@
       "mastered-25": {
         "name": "hersteld"
       },
+      "mastered-50": {
+        "name": "vijftig hersteld"
+      },
       "mastered-100": {
         "name": "zo goed als nieuw"
       },
@@ -268,6 +286,9 @@
       },
       "drills-10": {
         "name": "geoefend"
+      },
+      "drills-25": {
+        "name": "drilsergeant"
       },
       "drills-100": {
         "name": "oefening baart kunst"
@@ -393,34 +414,44 @@
         "name": "hoofdcorrector"
       },
       "buffet-host": {
-        "name": "buffethost"
+        "name": "buffethost",
+        "says": "houd een Feed-buffet 5 minuten open"
       },
       "full-house": {
-        "name": "volle bak"
+        "name": "volle bak",
+        "says": "voltooi in totaal 50 buffetbestellingen in Feed"
       },
       "no-hints": {
-        "name": "geen hints nodig"
+        "name": "geen hints nodig",
+        "says": "houd het 3 minuten vol als kieskeurige eter in Feed zonder een woord met hint te voeren"
       },
       "station-down": {
-        "name": "station uitgevallen"
+        "name": "station uitgevallen",
+        "says": "vernietig een ruimtestation in Space"
       },
       "shrapnel-storm": {
-        "name": "granaatschervenstorm"
+        "name": "granaatschervenstorm",
+        "says": "vernietig 3 vijanden met de scherven van één landmijn in Space"
       },
       "stacked": {
-        "name": "gestapeld"
+        "name": "gestapeld",
+        "says": "activeer twee power-ups tegelijk in Space"
       },
       "autopilot-ace": {
-        "name": "autopilot-ster"
+        "name": "autopilot-ster",
+        "says": "vernietig in totaal 10 vijanden met de automaat in Space"
       },
       "dazed": {
-        "name": "duizelig en verward"
+        "name": "duizelig en verward",
+        "says": "verdoof in totaal 25 aanvallers in Castle"
       },
       "spoils-of-war": {
-        "name": "oorlogsbuit"
+        "name": "oorlogsbuit",
+        "says": "gebruik in totaal 10 power-ups in Castle"
       },
       "clean-sweep": {
-        "name": "grote schoonmaak"
+        "name": "grote schoonmaak",
+        "says": "herstel elke fout in een Spot-passage zonder een correct woord te markeren"
       },
       "race-first": {
         "name": "op je plaatsen"
@@ -665,6 +696,15 @@
       "word-bomb": {
         "name": "nucleair gaan"
       },
+      "sweet-dreams": {
+        "name": "zoete dromen"
+      },
+      "early-wake": {
+        "name": "nu al?"
+      },
+      "overnight-sleep": {
+        "name": "diep in slaap"
+      },
       "achievement_badges": {
         "secret": "geheim",
         "kind": "{kind}",
@@ -688,6 +728,38 @@
         "badges": "badges",
         "extras": "extra's",
         "sections_label": "prestatieonderdelen"
+      },
+      "siege-breaker": {
+        "name": "belegeringsbreker",
+        "says": "vernietig in totaal 10 katapulten in Castle"
+      },
+      "bomb-disposal": {
+        "name": "bommenopruiming",
+        "says": "ontmantel in totaal 25 staven dynamiet in Castle"
+      },
+      "bucket-brigade": {
+        "name": "emmerbrigade",
+        "says": "blus in totaal 25 branden in Castle"
+      },
+      "giant-killer": {
+        "name": "reuzendoder",
+        "says": "versla een reus in Castle"
+      },
+      "reinforcements": {
+        "name": "versterkingen",
+        "says": "stuur in totaal 100 soldaten op pad in Castle"
+      },
+      "king-safe": {
+        "name": "koning veilig",
+        "says": "win een Castle-klim"
+      },
+      "off-the-wall": {
+        "name": "van de muur",
+        "says": "duw in totaal 20 ladders van de toren in Castle"
+      },
+      "cut-loose": {
+        "name": "losgesneden",
+        "says": "snijd in totaal 20 enterhaken los in Castle"
       }
     },
     "cards": {
@@ -712,12 +784,19 @@
         "what_your_card_wears": "wat je kaart draagt",
         "colour": "kleur van {tokenLabel}",
         "theme_default_colour": "standaardkleur van thema",
+        "rotate_left": "naar links draaien",
+        "rotate_right": "naar rechts draaien",
+        "scale_smaller": "kleiner",
+        "scale_bigger": "groter",
         "delete_sticker": "sticker verwijderen",
         "sticker_arrows_move_it_and": "{name}-sticker: pijltjes verplaatsen hem, [ en ] draaien hem, Delete verwijdert hem; selecteer hem voor kleur en grootte",
         "selected_sticker_s_colour": "kleur van geselecteerde sticker",
+        "blend_into": "overvloeien in",
+        "showcase_achievements": "prestaties tonen",
         "add_a_sticker": "een {name}-sticker toevoegen",
         "a_secret_sticker": "een geheime sticker",
         "a_card_shows_at_most": "een kaart toont maximaal {MAX_SHOWCASE}",
+        "a_card_holds_at_most_stickers": "een kaart kan maximaal {max} stickers bevatten",
         "remove_every_sticker": "alle stickers verwijderen",
         "nothing_to_show_off_yet": "Nog niets om te laten zien. Je prestaties komen hier te staan zodra je ze verdient.",
         "tabs": {
@@ -1028,7 +1107,8 @@
         "usual_livery_colour": "gebruikelijke bestickeringskleur",
         "livery_colour_2": "bestickeringskleur",
         "this_is_your_car_on": "Dit is je auto op de baan en voor iedereen die tegen je racet. Hij draagt alleen onderdelen die je hebt verdiend.",
-        "your_race_car": "je raceauto"
+        "your_race_car": "je raceauto",
+        "open_garage": "garage openen"
       }
     },
     "chrome": {
@@ -1046,6 +1126,7 @@
       },
       "curtain": {
         "fetching": "de boeken en woordenlijst ophalen, alleen deze keer",
+        "report_problem": "een probleem melden",
         "taking_longer": "dit duurt langer dan normaal…",
         "reload": "opnieuw laden",
         "books_downloading": "de boeken worden nog gedownload. je kunt nu beginnen; ze worden op de achtergrond afgemaakt.",
@@ -1053,7 +1134,15 @@
         "still_loading": "nog steeds bezig met laden. controleer je verbinding en laad opnieuw. zodra kalibre hier is geladen, werkt het offline.",
         "older_tab": "kalibre is in een ander tabblad geopend met een oudere versie. sluit dat tabblad en dit gaat verder.",
         "couldnt_load": "kalibre kon niet laden. controleer je verbinding en laad opnieuw.",
-        "browser_too_old": "deze browser is te oud voor kalibre. een recente versie van Chrome, Edge, Firefox of Safari werkt."
+        "browser_too_old": "deze browser is te oud voor kalibre. een recente versie van Chrome, Edge, Firefox of Safari werkt.",
+        "go_back_to_previous": "terugkeren naar v{version}",
+        "fact_label": "wist je dat?",
+        "fact_category_keyboards": "toetsenborden",
+        "fact_category_typing": "typen",
+        "fact_category_linguistics": "taalkunde",
+        "fact_category_literature": "literatuur",
+        "fact_category_features": "kalibre",
+        "fact_category_general": "weetjes"
       },
       "footer": {
         "shortcuts": "toetsenbordshortcuts",
@@ -1074,6 +1163,13 @@
       "pwa": {
         "ios": "Voeg kalibre op iPhone en iPad toe aan je beginscherm (in Safari: delen → zet op beginscherm). Het opent schermvullend en bewaart de gegevens, terwijl een Safari-tabblad ze na 7 dagen zonder bezoek kan verliezen.",
         "generic": "Voeg kalibre toe aan je beginscherm (menu van de browser → toevoegen aan beginscherm, of installeren). Na installatie opent het schermvullend en is de browser beter ingesteld om je gegevens te bewaren."
+      },
+      "device_gate": {
+        "document_title": "kalibre · groter scherm vereist",
+        "title": "kalibre heeft een groter scherm nodig",
+        "phone": "telefoons worden niet ondersteund. het typoppervlak, de hulpmiddelen en de spellen van kalibre hebben meer ruimte nodig dan een telefoon kan bieden.",
+        "platforms": "gebruik een computer, een iPad met iPadOS of een Android-tablet. weergave in liggende stand past het best.",
+        "keyboard": "een fysiek toetsenbord wordt aanbevolen voor langere typesessies, maar is niet vereist. schermtoetsenborden worden op tablets nog steeds ondersteund."
       },
       "misc": {
         "kalibre_about": "kalibre, over",
@@ -1115,7 +1211,19 @@
         "badge_in_update": "in deze update",
         "badge_current": "huidig",
         "notes_not_yet": "de notities voor deze versie verschijnen zodra hij is geïnstalleerd.",
-        "stays_at": "v{current} blijft een tijdje op {link}; open daar een back-up om het te blijven gebruiken."
+        "stays_at": "v{current} blijft een tijdje op {link}; open daar een back-up om het te blijven gebruiken.",
+        "changelog_title": "wijzigingslogboek",
+        "view_all_releases": "volledig wijzigingslogboek bekijken",
+        "view_latest_only": "alleen de nieuwste update bekijken",
+        "historical_releases_count": "{count} eerdere {count, plural, one {versie} other {versies}}",
+        "update_ready_unknown": "er staat een update klaar",
+        "update_available": "v{version} is beschikbaar · downloaden",
+        "updated_elsewhere": "kalibre is in een ander tabblad bijgewerkt · opnieuw laden",
+        "download_to": "v{version} downloaden",
+        "update_meta_not_downloaded": "downloadgrootte: ~{size} · de update is nog niet gedownload, en er verandert niets totdat je bijwerkt.",
+        "update_meta_not_downloaded_unsized": "de update is nog niet gedownload, en er verandert niets totdat je bijwerkt.",
+        "downloading": "downloaden…",
+        "download_failed": "de download is niet voltooid. er is niets veranderd."
       },
       "brand": {
         "kanary_preview_build_notice": "melding over kanary-previewbuild",
@@ -1240,7 +1348,15 @@
         "select_the_details_below_to": "selecteer de onderstaande details om ze te kopiëren",
         "kalibre_couldn_t_start": "kalibre kon niet starten",
         "what_you_ve_saved_is": "wat je hebt opgeslagen staat nog in deze browser: opnieuw starten raakt het niet aan.",
-        "send_details": "als dit blijft gebeuren, stuur de details naar {address}."
+        "send_details": "als dit blijft gebeuren, stuur de details naar {address}.",
+        "previous_version_available": "de vorige versie van kalibre (v{version}) is nog steeds gedownload op dit apparaat.",
+        "rollback_keeps_data": "teruggaan wijzigt de app-bestanden, niet je opgeslagen gegevens. als de oudere versie meldt dat je gegevens nieuwer zijn, plaats dan de kopie van vóór de update terug.",
+        "go_back_to": "terugkeren naar v{version}",
+        "confirm_go_back_to": "ja, terugkeren naar v{version}",
+        "going_back": "terugkeren…",
+        "couldn_t_go_back": "kon niet terugkeren: {error}",
+        "previous_version_unavailable": "de vorige versie is niet meer beschikbaar",
+        "previous_version_missing": "de vorige versie van kalibre (v{version}) staat niet meer op dit apparaat, dus er is niets om naar terug te gaan."
       },
       "update_gate": {
         "carry_on": "doorgaan",
@@ -1503,10 +1619,13 @@
       "modal": {
         "language_reload_title": "taal wijzigen?",
         "language_reload_body": "kalibre wordt opnieuw geladen om de taal te wijzigen. sla eerst op waar je aan werkt: een test die bezig is, een tekst die je schrijft of niet-opgeslagen themawijzigingen gaan verloren.",
-        "close_named": "{title} sluiten"
+        "close_named": "{title} sluiten",
+        "headerless_accessible_name_required": "Modale vensters zonder kop vereisen een toegankelijke naam."
       },
       "translation": {
-        "not_checked_yet": "(nog niet door een moedertaalspreker gecontroleerd)"
+        "not_checked_yet": "(nog niet door een moedertaalspreker gecontroleerd)",
+        "progress": "vertaalvoortgang: {percent}%",
+        "remaining": "{count, plural, one {# bericht nog in het Engels} other {# berichten nog in het Engels}}"
       },
       "colour_picker": {
         "saturation_and_brightness": "verzadiging en helderheid",
@@ -1791,6 +1910,22 @@
           "O hé! Cal hier. Klaarwakker en met toetskap.",
           "Wakker! Wakker. Helemaal wakker. Hoi, ik ben Cal."
         ],
+        "yawn": [
+          "*geeeeuw*… word heel slaperig…",
+          "*gaap* Zo knus… oogjes worden zwaar…",
+          "*geeeeuw*… jij geeft de beste kriebels over mijn bol…"
+        ],
+        "earlyWake": [
+          "Nu al? Maar ik had me net lekker opgerold…",
+          "Mmh… nu alweer wakker?",
+          "Wat—? Maar je hebt me net ingestopt!",
+          "Nu al? Ik had amper tijd om te dromen…"
+        ],
+        "overnightSleep": [
+          "*snurk*… mmh… nog diep in slaap… wat een vredige nacht…",
+          "*zachte ademhaling*… zeven uur lang zoete dromen… zzz…",
+          "Zzz… wat een rustgevende nacht… diep in slaap…"
+        ],
         "pet": [
           "Prrrr…",
           "Mmm, precies daar.",
@@ -1833,6 +1968,18 @@
           "Snurk… hehehe… zzz",
           "Zzz… niet de… hehe… toetskap… zzz"
         ],
+        "laughingFit": [
+          "Bwahaha! Overbelasting! Buffer… loopt over… afsluiten…",
+          "Ahahaha! Toetsstuiter kritiek! Herstarten in drie, twee… *plof*",
+          "Hahaha! Te veel gekriebel! Systeemcrash! *bzzzt*",
+          "Hihihi! Ik hou het niet meer— hahaha— mijn circuits tintelen! Afsluiten!"
+        ],
+        "reboot": [
+          "*bel* Systeem hersteld. Laten we doen alsof die kietelbui nooit is gebeurd.",
+          "Biep boep! Frisse herstart. Vertel me alsjeblieft dat je klaar bent met kietelen.",
+          "Weer online! Mijn toetsen zijn opnieuw gekalibreerd en strikt kietelvrije zones.",
+          "Wauw. Wat een rit. Klaar om weer te typen wanneer jij wilt!"
+        ],
         "updateReady": [
           "Psst: v{version} staat klaar. Opnieuw laden staat in de voettekst, wanneer je maar wilt.",
           "Ooh, v{version} is er net! Laad opnieuw via de voettekst wanneer je klaar bent. Geen haast.",
@@ -1853,6 +2000,30 @@
           "Nieuw in mijn garderobe: de {item}. Klik snel met rechts op mij!",
           "Is dat een {item}? Mag ik? Klik met rechts op mij!"
         ],
+        "newItem_hat": [
+          "Een nieuwe hoed: de {item}! Klik met rechts op mij om hem te passen.",
+          "Ooh, de {item}! Hoeden zijn geweldig. Klik met rechts op mij!"
+        ],
+        "newItem_face": [
+          "Een nieuwe gezichtsstijl: {item}! Klik met rechts op mij om hem te proberen.",
+          "Kijk eens naar deze ogen! {item}! Klik snel met rechts op mij!"
+        ],
+        "newItem_necklace": [
+          "Een nieuwe halsketting: de {item}! Klik met rechts op mij om hem te passen.",
+          "Ooh, de {item}! Zo stijlvol. Klik met rechts op mij!"
+        ],
+        "newItem_bracelet": [
+          "Een nieuwe polsband: de {item}! Klik met rechts op mij om hem te passen.",
+          "Ooh, de {item} voor mijn pols! Klik met rechts op mij!"
+        ],
+        "newItem_pants": [
+          "Nieuwe broeken: {item}! Klik met rechts op mij om ze te passen.",
+          "Ooh, {item}! Een gloednieuwe broek. Klik met rechts op mij!"
+        ],
+        "newItem_background": [
+          "Een nieuwe achtergrondtegel: {item}! Klik met rechts op mij om hem te proberen.",
+          "Ooh, de {item} achtergrond! Klik snel met rechts op mij!"
+        ],
         "newItems": [
           "Ooh, {count} nieuwe dingen om te proberen! Klik met rechts op mij.",
           "{count} nieuwe dingen in mijn garderobe! Klik met rechts op mij om ze te zien."
@@ -1868,6 +2039,26 @@
         "newCardItem": [
           "Nieuw voor je kaart: de {name}! Je profiel → je kaart.",
           "Ooh, de {name}, voor je profielkaart. Kom op, probeer hem!"
+        ],
+        "newCardItem_border": [
+          "Een nieuwe rand voor je kaart: de {name}! Omlijst je stijl!",
+          "Ooh, de {name} rand! Kom op, probeer hem op je kaart!"
+        ],
+        "newCardItem_frame": [
+          "Een nieuwe fotolijst voor je kaart: de {name}! Laat hem zien!",
+          "Ooh, de {name} lijst! Kom op, probeer hem op je kaart!"
+        ],
+        "newCardItem_aura": [
+          "Een nieuwe aura voor je profielkaart: de {name}! Schitter maar!",
+          "Ooh, de {name} aura! Kom op, probeer hem op je kaart!"
+        ],
+        "newCardItem_backdrop": [
+          "Een nieuw decor voor je kaart: de {name}! Bekijk je profiel.",
+          "Ooh, het {name} decor! Breng je kaart in stijl!"
+        ],
+        "newCardItem_sticker": [
+          "Een nieuwe sticker voor je kaart: de {name}! Plak hem erop!",
+          "Ooh, een {name} sticker! Kom op, versier je kaart!"
         ],
         "newCardItems": [
           "{count} nieuwe dingen voor je kaart! Je profiel → je kaart.",
@@ -1888,6 +2079,26 @@
         "newCarPart": [
           "Iets nieuws voor je raceauto: de {name}! Je profiel → je kaart → garage.",
           "Ooh, {name} voor je auto. Kom op, probeer hem in de garage!"
+        ],
+        "newCarPart_body": [
+          "Een nieuwe carrosserie voor je raceauto: de {name}! Breng hem naar de garage!",
+          "Ooh, een nieuwe auto: de {name}! Maak een ritje in de garage!"
+        ],
+        "newCarPart_paint": [
+          "Een nieuwe lakkleur voor je auto: {name}! Kijk in de garage.",
+          "Ooh, {name} lak voor je auto! Probeer hem uit in de garage!"
+        ],
+        "newCarPart_livery": [
+          "Een nieuwe bestickering voor je raceauto: {name}! Kijk in de garage.",
+          "Ooh, een {name} bestickering! Kom op, stijl hem in de garage!"
+        ],
+        "newCarPart_wheels": [
+          "Nieuwe wielen voor je raceauto: {name}! Probeer ze in de garage.",
+          "Ooh, {name} wielen! Kom op, rol de garage in!"
+        ],
+        "newCarPart_trail": [
+          "Een nieuw spoor voor je auto: {name}! Kom op, probeer het in de garage!",
+          "Ooh, {name} voor het spoor van je auto! Laat die banden maar roken!"
         ],
         "newCarParts": [
           "{count} nieuwe onderdelen voor je raceauto! Je profiel → je kaart → garage.",
@@ -2471,6 +2682,22 @@
           "Mm, hallo. Ik ben Libby. Leuk je te zien.",
           "Hoi! Libby, de L-toets. Sorry, ik was even ingedommeld."
         ],
+        "yawn": [
+          "*gaap*… mijn oogleden voelen zwaar…",
+          "*geeeeuw*… zo behaaglijk en rustig…",
+          "*gaap*… doezel al weg…"
+        ],
+        "earlyWake": [
+          "Nu al? Ik viel net in slaap.",
+          "Hm? Zo snel al gewekt?",
+          "Nu al? Ik was nog maar net weggedommeld.",
+          "Nu al op? Mijn ogen waren amper dicht."
+        ],
+        "overnightSleep": [
+          "*zacht gesnor*… vredig rustend gedurende de nacht…",
+          "*rustige ademhaling*… diep in slaap de hele nacht lang…",
+          "Zzz… zeven uur ongestoorde rust…"
+        ],
         "pet": [
           "Prrr…",
           "Mm, dat is fijn.",
@@ -2513,6 +2740,18 @@
           "Mm… dat kietelt… zzz",
           "Zzz… pff… zzz"
         ],
+        "laughingFit": [
+          "Pfft— hahahaha! Hou op! Systeem overbelast… ga offline…",
+          "Hahaha! Mijn zelfbeheersing… volkomen zoek… afsluiten…",
+          "Ahaha! Te veel! Interne buffer vol… bezwijken…",
+          "Hihi! Niet meer, ik smeek je! Veilige modus… inschakelen…"
+        ],
+        "reboot": [
+          "Systeem hersteld. Laten we nu terugkeren naar fatsoenlijk typewerk, zullen we?",
+          "Weer online. Ik heb een officieel protest ingediend tegen kietelen.",
+          "Diagnostiek in orde. Laten we over dit incident nooit meer spreken.",
+          "Bel heeft geklonken, houding gecorrigeerd. Gereed wanneer jij dat bent."
+        ],
         "updateReady": [
           "kalibre v{version} staat klaar. Opnieuw laden staat in de voettekst, wanneer je maar wilt.",
           "Een nieuwe versie, v{version}, wacht. Laad opnieuw via de voettekst wanneer het uitkomt.",
@@ -2533,6 +2772,30 @@
           "Iets nieuws: de {item}. Klik met rechts op mij, alsjeblieft.",
           "Ik had mijn oog op de {item}. Klik met rechts op mij!"
         ],
+        "newItem_hat": [
+          "Een nieuwe hoed: de {item}. Klik met rechts op mij om hem te passen.",
+          "De {item}. Een bekoorlijke hoed om te dragen."
+        ],
+        "newItem_face": [
+          "Een nieuwe gezichtsstijl: {item}. Klik met rechts op mij om hem te proberen.",
+          "De {item}. Een frisse blik voor mijn gezicht."
+        ],
+        "newItem_necklace": [
+          "Een nieuwe halsketting: de {item}. Klik met rechts op mij om hem te passen.",
+          "De {item}. Hij zou me prachtig staan."
+        ],
+        "newItem_bracelet": [
+          "Een nieuwe polsband: de {item}. Klik met rechts op mij om hem te passen.",
+          "De {item}. Een fraaie toevoeging voor mijn pols."
+        ],
+        "newItem_pants": [
+          "Nieuwe broeken: {item}. Klik met rechts op mij om ze te passen.",
+          "{item}. Ik denk dat ze me keurig zouden staan."
+        ],
+        "newItem_background": [
+          "Een nieuwe achtergrondtegel: {item}. Klik met rechts op mij om hem te proberen.",
+          "De {item} achtergrond. Het omlijst de ruimte smaakvol."
+        ],
         "newItems": [
           "{count} nieuwe dingen om te proberen! Klik met rechts op mij.",
           "{count} nieuwe dingen voor mijn garderobe! Klik met rechts op mij."
@@ -2548,6 +2811,26 @@
         "newCardItem": [
           "Iets nieuws voor je kaart: de {name}. Je profiel → je kaart.",
           "De {name}, voor je profielkaart. Die staat je vast goed."
+        ],
+        "newCardItem_border": [
+          "Een nieuwe rand voor je kaart: de {name}. Je profiel → je kaart.",
+          "De {name} rand. Hij omlijst je kaart heel elegant."
+        ],
+        "newCardItem_frame": [
+          "Een nieuwe fotolijst voor je kaart: de {name}. Je profiel → je kaart.",
+          "De {name} lijst. Hij zou je portret mooi complementeren."
+        ],
+        "newCardItem_aura": [
+          "Een nieuwe aura voor je kaart: de {name}. Je profiel → je kaart.",
+          "De {name} aura. Hij zou heel passend zijn voor je kaart."
+        ],
+        "newCardItem_backdrop": [
+          "Een nieuw decor voor je kaart: de {name}. Je profiel → je kaart.",
+          "Het {name} decor. Het laat je kaart prachtig uitkomen."
+        ],
+        "newCardItem_sticker": [
+          "Een nieuwe sticker voor je kaart: de {name}. Je profiel → je kaart.",
+          "De {name} sticker. Hij zou smaakvol staan op je kaart."
         ],
         "newCardItems": [
           "{count} nieuwe dingen voor je kaart. Je profiel → je kaart.",
@@ -2568,6 +2851,26 @@
         "newCarPart": [
           "Iets nieuws voor je raceauto: de {name}. Je profiel → je kaart → garage.",
           "De {name}, voor je auto. Die zou je goed staan."
+        ],
+        "newCarPart_body": [
+          "Een nieuwe carrosserie: de {name}. Je profiel → je kaart → garage.",
+          "De {name} carrosserie. Hij zou niet misstaan in je garage."
+        ],
+        "newCarPart_paint": [
+          "Een nieuwe lakkleur: {name}. Je profiel → je kaart → garage.",
+          "De {name} lak. Een frisse tint voor je wagen."
+        ],
+        "newCarPart_livery": [
+          "Een nieuwe bestickering: {name}. Je profiel → je kaart → garage.",
+          "De {name} bestickering. Een verfijnde stijl voor je auto."
+        ],
+        "newCarPart_wheels": [
+          "Nieuwe wielen voor je auto: {name}. Je profiel → je kaart → garage.",
+          "De {name} wielen. Ze zouden je wagen uitstekend passen."
+        ],
+        "newCarPart_trail": [
+          "Een nieuw spoor voor je auto: {name}. Je profiel → je kaart → garage.",
+          "Het {name} spoor. Het zou er bijzonder stijlvol uitzien achter je auto."
         ],
         "newCarParts": [
           "{count} nieuwe onderdelen voor je raceauto. Je profiel → je kaart → garage.",
@@ -2860,6 +3163,8 @@
         "passages_dataset_aria": "wijzig hoeveel passages {name} bewaart",
         "remove_dataset_aria": "{name} verwijderen",
         "put_back_dataset_aria": "het originele {name} terugzetten",
+        "view_details_aria": "details bekijken voor {name}",
+        "details": "details",
         "update": "bijwerken",
         "update_to": "bijwerken naar {version}",
         "edit": "bewerken",
@@ -2883,6 +3188,9 @@
         "downloading_progress": "\"{name}\" downloaden… {done} van {total}",
         "downloaded": "{status, select, update {\"{name}\" bijgewerkt} other {\"{name}\" gedownload}}. het staat nu aan en werkt offline.",
         "download_failed": "\"{name}\" kon niet worden gedownload: {error}",
+        "rebuilding_started": "passages opnieuw opbouwen…",
+        "updating_started": "dataset bijwerken…",
+        "removing_started": "dataset verwijderen…",
         "licence": "licentie: {licence}",
         "version_passages": "versie {version} · {count, plural, one {# passage} other {# passages}}",
         "library_from": "van {name}",
@@ -2895,6 +3203,8 @@
         "text_of_work": "tekst van {title}",
         "edit_draft": "\"{name}\" bewerken",
         "check_before_installing": "controleren vóór installatie",
+        "maximum_recalculate_label": "passages maximaal herberekenen (geen limiet + vloeiende extractie)",
+        "maximum_recalculate_hint": "Behoudt elke mogelijke passage over alineagrenzen heen voor maximale afwisseling. Neemt meer opslagruimte in beslag.",
         "add_text": "{title} toevoegen"
       },
       "dataset_cap": {
@@ -2925,7 +3235,9 @@
         "rebuilt_summary": "\"{name}\" opnieuw opgebouwd: {passages}{size}, {cap}.",
         "size_suffix": ", {size}",
         "download": "downloaden",
-        "passages": "passages"
+        "passages": "passages",
+        "maximum_preset_btn": "maximum",
+        "incompatible_warning": "de taal van deze dataset komt niet overeen met je interfacetaal; deze blijft buiten oefeningen."
       },
       "dataset_install_flow": {
         "translator_optional": "vertaler (optioneel)",
@@ -2961,7 +3273,27 @@
         "each_file_must_be_under": "Elk bestand moet kleiner zijn dan 20 MB.",
         "added": "{what} toegevoegd",
         "quoted_title": "\"{title}\"",
-        "added_some": "{texts} toegevoegd; niet aangevinkt, zonder typbaar proza: {skipped}"
+        "added_some": "{texts} toegevoegd; niet aangevinkt, zonder typbaar proza: {skipped}",
+        "language": "taal",
+        "language_hint": "taal van deze dataset",
+        "from_wikipedia": "van Wikipedia",
+        "wikipedia_heading": "importeren van Wikipedia",
+        "wikipedia_articles_label": "artikelen of webadressen (één per regel)",
+        "wikipedia_articles_placeholder": "Zonnestelsel\nnl:Albert Einstein\nhttps://nl.wikipedia.org/wiki/Aarde",
+        "wikipedia_search_placeholder": "Wikipedia-artikelen zoeken…",
+        "wikipedia_search_button": "zoeken",
+        "wikipedia_searching": "zoeken op Wikipedia…",
+        "wikipedia_no_search_results": "geen overeenkomende artikelen gevonden",
+        "wikipedia_disambiguation_title": "kies een artikel voor „{title}”",
+        "wikipedia_disambiguation_hint": "Deze titel is een doorverwijspagina. Kies het gewenste artikel of de gewenste artikelen:",
+        "wikipedia_disambiguation_add": "selectie toevoegen",
+        "wikipedia_privacy_note": "hierdoor worden artikelen bij Wikipedia opgevraagd; Wikimedia ziet dus je IP-adres en de opgegeven titels of zoektermen.",
+        "wikipedia_licensing_notice": "De meeste teksten op Wikipedia zijn beschikbaar onder CC BY-SA 4.0 en de GNU Free Documentation License (GFDL), maar er kunnen uitzonderingen en andere voorwaarden gelden. Kalibre extraheert en schoont artikelteksten op, waardoor het resultaat kan afwijken van de bron. Bewaar vóór het exporteren of delen de vermelding en licentielinks van het artikel, geef wijzigingen aan en volg de geldende share-alike-voorwaarden. Controleer de licentiegegevens bij elk artikel. Wikipedia en Wikimedia bevelen Kalibre niet aan.",
+        "wikipedia_licensing_acknowledge": "Ik begrijp het en ga akkoord",
+        "wikipedia_licensing_reopen": "licentiemelding",
+        "wikipedia_fetch_button": "artikelen ophalen",
+        "wikipedia_cancel_button": "ophalen annuleren",
+        "wikipedia_skipped_summary": "{count, plural, one {# artikel overgeslagen} other {# artikelen overgeslagen}}"
       },
       "library": {
         "looking_in_the_libraries": "in de bibliotheken zoeken…",
@@ -2988,7 +3320,28 @@
         "has_no_texts": "\"{name}\" bevat geen teksten.",
         "is_too_large": "{id}/{path} is te groot.",
         "has_files_its_checksum_list": "\"{name}\" bevat bestanden die niet door de checksumlijst worden gedekt, dus het is niet gedownload.",
-        "is_too_large_to_download": "\"{name}\" is te groot om te downloaden."
+        "is_too_large_to_download": "\"{name}\" is te groot om te downloaden.",
+        "already_added": "Die bibliotheek staat al in de kiezer.",
+        "checking_library": "Bibliotheek controleren…",
+        "chooser_hint": "Kies een bibliotheek om boeken en citaatcollecties te bekijken. Elke bibliotheek heeft een eigen lijst.",
+        "chooser_count": "{count, plural, one {# bibliotheek beschikbaar} other {# bibliotheken beschikbaar}}",
+        "downloadable_count": "{count, plural, one {# dataset beschikbaar om te downloaden} other {# datasets beschikbaar om te downloaden}}",
+        "last_updated": "Laatst bijgewerkt op {date}",
+        "last_updated_unknown": "Bijwerkdatum niet beschikbaar",
+        "browse_datasets": "Datasets bekijken",
+        "open_library": "Datasets in {name} bekijken",
+        "add_library_heading": "Nog een bibliotheek toevoegen",
+        "add_library_hint": "Voeg een openbare Kalibre-bibliotheek toe via eigenaar/repo of HTTPS-adres. De datasets worden apart vermeld.",
+        "search_this_library": "Zoeken in datasets van deze bibliotheek",
+        "no_matching_datasets": "Geen datasets komen overeen met deze zoekopdracht.",
+        "no_datasets_available": "Deze bibliotheek heeft geen datasets beschikbaar.",
+        "more_results": "{count, plural, one {# extra dataset; verfijn je zoekopdracht} other {# extra datasets; verfijn je zoekopdracht}}",
+        "unavailable_count": "{count, plural, one {# bibliotheek niet bereikbaar} other {# bibliotheken niet bereikbaar}}",
+        "third_party_disclaimer": "Afkomstig van een externe bibliotheek; Kalibre heeft deze inhoud niet gecontroleerd.",
+        "browser_column": "kolom met datasetresultaten",
+        "incompatible_warning": "de taal van deze dataset komt niet overeen met je interfacetaal; deze blijft buiten oefeningen.",
+        "hide_incompatible_label": "datasets in andere talen verbergen",
+        "hidden_incompatible_count": "({count, plural, one {# verborgen in een andere taal} other {# verborgen in andere talen}})"
       },
       "datasets": {
         "where_private_files": "de privé-opslag van bestanden van deze browser",
@@ -2999,14 +3352,59 @@
         "storage_kept": "Geïnstalleerde datasets worden bewaard in {where}.",
         "installed_quotes": "\"{name}\" geïnstalleerd: {count} citaten (duplicaten verwijderd). ",
         "saved_summary": "\"{name}\" opgeslagen: {texts}, {passages}. ",
-        "installed_summary": "\"{name}\" geïnstalleerd: {texts}, {passages}. "
+        "installed_summary": "\"{name}\" geïnstalleerd: {texts}, {passages}. ",
+        "hide_incompatible_label": "datasets in andere talen verbergen",
+        "hidden_incompatible_count": "({count, plural, one {# verborgen in een andere taal} other {# verborgen in andere talen}})"
       },
       "dataset_draft": {
         "untitled": "zonder titel"
       },
       "dataset_install": {
         "has_no_usable_prose_it": "\"{title}\" bevat geen bruikbaar proza (er zijn zinnen nodig, niet alleen koppen of lijsten).",
-        "this_file_is_not_a": "Dit bestand is geen Kalibre-datasetpakket."
+        "this_file_is_not_a": "Dit bestand is geen Kalibre-datasetpakket.",
+        "language_required": "Een taal is vereist om een dataset samen te stellen."
+      },
+      "search": {
+        "placeholder": "datasets zoeken op titel, auteur of licentie…",
+        "aria_label": "datasets zoeken",
+        "clear": "wissen",
+        "clear_aria": "zoekopdracht wissen",
+        "no_matches": "geen datasets komen overeen met „{query}”",
+        "matching_count": "{count, plural, one {# overeenkomende dataset} other {# overeenkomende datasets}}"
+      },
+      "sort": {
+        "label": "sorteren op",
+        "name": "naam",
+        "passages": "passages",
+        "texts": "teksten",
+        "size": "grootte",
+        "asc": "oplopend",
+        "desc": "aflopend",
+        "toggle_direction": "sorteerrichting wisselen: momenteel {direction}"
+      },
+      "pagination": {
+        "nav_aria": "datasetpagina’s",
+        "prev": "vorige pagina",
+        "next": "volgende pagina",
+        "page_of": "pagina {current} van {total}",
+        "total_count": "({count, plural, one {# dataset} other {# datasets}})"
+      },
+      "details": {
+        "quotes_summary": "{count, plural, one {# citaat} other {# citaten}} in deze collectie",
+        "no_books": "geen boeken gevonden in deze dataset",
+        "table_title": "titel",
+        "table_words": "woorden",
+        "table_passages": "passages",
+        "table_composition": "samenstelling",
+        "total_books": "totaal ({count, plural, one {# boek} other {# boeken}})",
+        "table_author": "auteur",
+        "composition_sort_by": "sorteren op grootte",
+        "composition_total": "totaal aantal passages",
+        "composition_small": "klein",
+        "composition_medium": "gemiddeld",
+        "composition_large": "groot",
+        "composition_huge": "zeer groot",
+        "composition_massive": "enorm"
       }
     },
     "drills": {
@@ -3023,6 +3421,7 @@
         "manage_in_mistakes": "beheren bij fouten",
         "recommended": "aanbevolen",
         "recommended_title": "Vink de fouten aan die nu het oefenen waard zijn, zoveel als een oefening kan bevatten",
+        "recommended_set": "aanbevolen set",
         "all": "alle",
         "none": "geen",
         "train_and_drill_these": "deze trainen en oefenen"
@@ -3042,6 +3441,8 @@
         "finding_quotes": "citaten met deze fouten zoeken…",
         "no_quotes_found": "Er is geen citaat van deze lengte met deze fouten. Probeer een andere lengte, of een woordenoefening.",
         "quotes_with_mistakes": "citaten met deze fouten",
+        "quotes_selected": "{selected} van {total} geselecteerd",
+        "recommended_set_title": "Selecteer de best passende citaten voor deze fouten",
         "best_fit": "beste match",
         "typed_lately": "recent getypt",
         "recommended_reason": "{recommended} wordt aanbevolen: {reason}",
@@ -3053,18 +3454,39 @@
         "usual": "gebruikelijk",
         "seen_not_trained": "gezien, nog niet getraind",
         "empty_nothing_in_training": "Nog niets in training. Blijf typen: Kalibre stelt fouten voor die steeds terugkomen.",
-        "empty_seen_not_trained": "Nog niets in training. Deze zijn wel voorgekomen maar nog niet getraind: vink aan waar je aan wilt werken."
+        "empty_seen_not_trained": "Nog niets in training. Deze zijn wel voorgekomen maar nog niet getraind: vink aan waar je aan wilt werken.",
+        "drill_plan": "oefenplan",
+        "drill_mode": "oefenmodus",
+        "selected_mistakes_count": "{count, plural, one {# fout geselecteerd} other {# fouten geselecteerd}}",
+        "selected_quotes_count": "{count, plural, one {# citaat geselecteerd} other {# citaten geselecteerd}}",
+        "remove_mistake": "{mistake} verwijderen",
+        "show_all_chips": "alle {count} tonen",
+        "show_fewer_chips": "minder tonen",
+        "show_full_list": "alle {count} fouten tonen",
+        "hide_full_list": "volledige lijst verbergen",
+        "more_hits": "+{count} meer",
+        "show_fewer_hits": "minder tonen",
+        "quote_progress": "citaat {current} van {total}",
+        "drilling_targets": "{targets} oefenen",
+        "drilling_mistakes": "je eigen fouten oefenen",
+        "quote_mode": "citatenoefening",
+        "words_mode": "{count} woorden oefening",
+        "no_targets_selected": "Selecteer minstens één fout om te oefenen.",
+        "no_quotes_selected": "Selecteer minstens één citaat om te oefenen."
       },
       "status": {
         "training": "training",
         "improving": "verbeterend",
         "suggested": "voorgesteld",
         "watching": "in de gaten"
+      },
+      "errors": {
+        "aborted": "bewerking is geannuleerd"
       }
     },
     "games": {
       "feed": {
-        "title": "feed",
+        "title": "voeren",
         "blurb": "Voer een hongerig wezen de woorden waar het om vraagt voordat zijn geduld op is, of organiseer een buffet voor een menigte.",
         "modes": {
           "prompted": "kieskeurige eter",
@@ -3139,7 +3561,236 @@
         "section_critical": ", kritiek",
         "section_needs": ", heeft stenen nodig die {requirement}",
         "news_line": "{label}: {note}",
-        "powerup": "power-up"
+        "powerup": "power-up",
+        "units": {
+          "brute": "bruut",
+          "sapper": "sappeur",
+          "catapult": "katapult",
+          "operator": "bediener",
+          "anarchist": "anarchist",
+          "giant": "reus",
+          "soldier": "soldaat",
+          "rogue": "schurk"
+        },
+        "sections": {
+          "west-tower": "westelijke toren",
+          "west-wall": "westelijke muur",
+          "inner-west-wall": "binnenste westmuur",
+          "gate": "poort",
+          "inner-east-wall": "binnenste oostmuur",
+          "east-wall": "oostelijke muur",
+          "east-tower": "oostelijke toren",
+          "west-foundation": "westelijke fundering",
+          "keep": "donjon",
+          "east-foundation": "oostelijke fundering"
+        },
+        "kinds": {
+          "wall": "muur",
+          "tower": "toren",
+          "gate": "poort",
+          "foundation": "fundering",
+          "keep": "donjon"
+        },
+        "marks": {
+          "critical": "kritiek",
+          "breach": "doorbraak",
+          "requirement": "!"
+        },
+        "summary": {
+          "held": "behouden",
+          "overrun": "onder de voet gelopen",
+          "waves": "golven",
+          "bricks_laid": "stenen gelegd",
+          "crushed": "verpletterd",
+          "strongest": "sterkste",
+          "damage_taken": "opgelopen schade",
+          "sections_lost": "secties verloren",
+          "catapults_destroyed": "katapulten vernietigd",
+          "fires_out": "branden geblust",
+          "soldiers_sent": "soldaten gestuurd",
+          "floors_held": "verdiepingen behouden",
+          "climbers_downed": "klimmers neergehaald",
+          "breaches": "doorbraken",
+          "ladders_pushed": "ladders weggeduwd",
+          "ropes_cut": "touwen doorgesneden",
+          "defeated": "verloren van",
+          "defeat_guard": "de wacht is gevallen",
+          "defeat_king": "de koning is ontsnapt"
+        },
+        "titles": {
+          "foe": {
+            "brute": "bruut: klik of laat een steen vallen om te verpletteren ({hp} LP)",
+            "sapper": "sappeur: klik of laat een steen vallen om te verpletteren ({hp} LP)",
+            "anarchist": "anarchist: klik of laat een steen vallen om te verpletteren ({hp} LP)",
+            "giant": "reus: alleen een sterk woord verdooft hem; zwakke stenen ketsen af ({hp} LP)"
+          },
+          "catapult": "katapult: {state} · {ammo} · frame {percent}%",
+          "catapult_aiming": ", gericht op: {section}",
+          "operator": "bediener: klik of gooi een steen om uit te schakelen ({hp}% over)",
+          "rubble": "puin: hier werd een katapult vernietigd",
+          "repair_crew": "reparatieploeg: klik of gooi een steen om het werk te stoppen ({hp}% over · {percent}% klaar)",
+          "dynamite": "dynamiet: nog {seconds, plural, one {# seconde} other {# seconden}} te gaan · klik om te ontmantelen",
+          "fire": "vuur: {percent}% brandtijd over · blus met de emmer",
+          "strong_word": "een sterk woord is nodig: zwakke stenen doen nauwelijks pijn en verdoven niet"
+        },
+        "siege": {
+          "state": {
+            "arriving": "bedieners komen aan",
+            "setup": "opbouwen",
+            "carrying": "draagt een rotsblok",
+            "loading": "laden",
+            "aiming": "richten",
+            "releasing": "afvuren",
+            "unmanned": "onbemand",
+            "empty": "geen rotsen meer",
+            "destroyed": "vernield",
+            "repairing": "wordt gerepareerd"
+          },
+          "ammo": "{count, plural, =0 {geen rotsen meer over} one {nog # rots over} other {nog # rotsen over}}"
+        },
+        "cursor": {
+          "site_catapult": "gericht op: katapult · {state} · {ammo}",
+          "site_rubble": "gericht op: puin waar een katapult stond",
+          "site_empty": "gericht op: de belegeringslinie · hier is niets"
+        },
+        "sabotage": {
+          "fuse": "{seconds} s"
+        },
+        "bucket": {
+          "label": "emmer",
+          "title": "emmer: {water}/{capacity} water · klik erop en dan op een vuur (of druk 0, dan spatie)",
+          "title_armed": "emmer gereed: klik op een vuur of druk spatie erboven (esc om neer te zetten)",
+          "level": "{water}/{capacity}"
+        },
+        "garrison": {
+          "cooldown": "nog {seconds} s tot gereed",
+          "ready": "klaar om soldaten te sturen",
+          "next_size": "volgende: {count, plural, one {# soldaat} other {# soldaten}}",
+          "deployed": "{count, plural, one {# soldaat ingezet} other {# soldaten ingezet}}",
+          "spawning": "soldaten sturen: {count, plural, =0 {de laatste is buiten} one {nog # te gaan} other {nog # te gaan}}",
+          "cancelled": "de golf in voorbereiding is verloren gegaan",
+          "destroyed": "verloren: geen soldaten tot de kazerne herbouwd is",
+          "friendly_fire_on": "eigen vuur actief"
+        },
+        "climb": {
+          "the_tower": "de toren",
+          "hint": "Klik om een steen uit het raam te werpen · Spatie laat er een vallen · Backspace duwt een ladder weg of snijdt een touw door · of klik op de ladder of het touw",
+          "king": "de koning",
+          "side": {
+            "left": "links",
+            "right": "rechts"
+          },
+          "window_title": "raam {side}, verdieping {floor}",
+          "window_needs": " · vereist {requirement}",
+          "cursor_window": "het raam {side}, verdieping {floor}",
+          "rogue_title": "schurk ({kit}) · {hp} levenspunten",
+          "kit": {
+            "ladder": "ladder",
+            "grapple": "enterhaak"
+          },
+          "limping": " · hinkt",
+          "ladder_title": "ladder · klik om van de muur te duwen",
+          "rope_title": "touw · klik om door te snijden",
+          "floors_held": "verdiepingen behouden: {held}/{total}",
+          "breaches": "doorbraken: {count}/{limit}",
+          "resolve_title": "Vastberadenheid van de schurken: neemt af zolang niemand binnen is",
+          "interior": {
+            "label": "doorsnede van de toren en omgeving: kamers, trappen, hal, put, koning, wacht en indringers",
+            "hint": "← → lopen · ↑/↓ trappen · Shift sprinten · eerste steen rust automatisch uit · klik vijand om te werpen · voorraad of 1–9 om te wisselen · slag voor dichtbij",
+            "windows_need": "de ramen vragen: {needs}",
+            "inside": "{count, plural, =0 {niemand binnen} one {# schurk binnen} other {# schurken binnen}}",
+            "king_title": {
+              "calm": "de koning is rustig",
+              "alarmed": "de koning is gealarmeerd: er is een schurk binnen",
+              "danger": "de koning is in gevaar",
+              "captured": "de koning is meegenomen: stop de drager",
+              "dropped": "de koning ligt op de grond: bereik hem en begeleid hem naar de troon",
+              "escorting": "de koning wordt terug naar de troon begeleid",
+              "safe": "de koning is in veiligheid"
+            },
+            "guard_title": "jij · gezondheid {health} · adem {breath}",
+            "intruder_title": "{name} binnen · kamer {floor} · {hp} levenspunten · nog {left} van het doel",
+            "carrying_note": " · draagt de koning",
+            "variant": {
+              "rogue": "schurk",
+              "scribe": "schrijver",
+              "bruiser": "vechtjas",
+              "knight": "ridder",
+              "arsonist": "brandstichter",
+              "soaker": "plensgooier",
+              "runner": "renner"
+            },
+            "needs_strength": "slagkracht {value}+",
+            "well_title": {
+              "well": "de waterput: klik met het watergereedschap om de emmer te nemen",
+              "empty": "de waterput: klik met het watergereedschap om de emmer te vullen",
+              "filling": "vullen: blijf bij de put",
+              "full": "de waterput: je emmer is vol"
+            },
+            "exit_title": "ontsnappingslijn: als de drager hier voorbij is, is de koning ontkomen",
+            "fire_title": "vuur · nog {seconds} s",
+            "wet_title": "natte vloer · nog {seconds} s",
+            "barricade_title": {
+              "building": "barricade in aanbouw · blijf ernaast staan",
+              "intact": "een barricade · nog {hp} LP",
+              "damaged": "een beschadigde barricade · nog {hp} LP",
+              "burning": "een brandende barricade · nog {hp} LP"
+            },
+            "anchor_title": {
+              "stairs": "bouwplaats voor de trap · {cost} stenen",
+              "landing": "bouwplaats bovenaan de trap · {cost} stenen",
+              "door": "bouwplaats voor de deur · {cost} stenen"
+            },
+            "loose_title": "{word} · nog {left} van {of} worpen over · klik om op te pakken wanneer je ernaast staat",
+            "tool": {
+              "combat": "werpen",
+              "bash": "slaan",
+              "water": "water",
+              "barricade": "barricade"
+            },
+            "tool_help": {
+              "combat": "klik op een specifieke vijand om te werpen, of klik om handmatig te richten; geen automatische richtfunctie",
+              "bash": "klik op een vijand dichtbij om met de steen te slaan; een harde klap sloopt hem",
+              "water": "een klik bij de put pakt de emmer en vult hem; een klik op vuur blust het",
+              "barricade": "klik op een bouwplaats en bevestig"
+            },
+            "tools_label": "wat een klik doet",
+            "reload": "pak een steen",
+            "reload_help": "de eerste beschikbare steen wordt automatisch uitgerust; spatie of enter pakt er een als je hand leeg is",
+            "rescue": "begeleid de koning",
+            "build": "bouwen",
+            "build_cost": "bouwen · {cost} stenen",
+            "clear": "afbreken",
+            "health": "gezondheid {value}",
+            "breath": "adem {value}",
+            "hand": "in de hand: {word} · {strength} · nog {left} van {of} worpen over",
+            "uses_left": "nog {left}/{of} worpen over",
+            "hand_empty": "niets in de hand",
+            "bucket": {
+              "well": "emmer: bij de put",
+              "empty": "emmer: leeg",
+              "filling": "emmer: vullen ({percent}%)",
+              "full": "emmer: vol"
+            },
+            "where": {
+              "room": "je bent in kamer {floor}",
+              "lobby": "je bent in de hal",
+              "outside": "je bent buiten",
+              "behind": "je bent achter de toren"
+            },
+            "prompt": {
+              "up": "↑ trap op",
+              "down": "↓ trap af",
+              "door_in": "↑ naar binnen door de deur",
+              "line_up": "↑ omhoog klimmen",
+              "line_down": "↓ omlaag klimmen",
+              "well": "bij de put",
+              "pickup": "klik op een steen om op te pakken",
+              "rescue": "begeleid de koning",
+              "push": "backspace duwt weg of snijdt door"
+            }
+          }
+        }
       },
       "space": {
         "title": "ruimte",
@@ -3159,10 +3810,33 @@
         "score": "score {round}",
         "destroyed": "vernietigd {value}",
         "s_left": "{ceil}s over",
-        "trigger_jammed_type_or_backspace": "trekker vastgelopen · typ “{word}”, of backspace twee keer om een schot te schrappen"
+        "trigger_jammed_type_or_backspace": "trekker vastgelopen · typ “{word}”, of backspace twee keer om een schot te schrappen",
+        "accumulator": "lading {charge}/{capacity}",
+        "accumulator_meter": "accumulatorlading",
+        "accumulator_warning": {
+          "near": "bijna vol",
+          "over": "overbelast: voorzichtig",
+          "critical": "het volgende woord overbelast"
+        },
+        "accumulator_pending": "{word} · spatie om naar het magazijn te sturen",
+        "boss": {
+          "meter": "romp van het moederschip",
+          "hull": "moederschip {percent}%",
+          "no_time_limit": "geen tijdslimiet",
+          "side": {
+            "left": "links",
+            "right": "rechts"
+          },
+          "damage": "toegebrachte schade {damage}",
+          "elite_meter": "schade toegebracht aan het moederschip"
+        },
+        "summary": {
+          "bosses": "eindbazen verslagen",
+          "boss_damage": "schade aan moederschip"
+        }
       },
       "spot": {
-        "title": "spot",
+        "title": "foutzoeker",
         "blurb": "Vind de fouten die in een passage zijn geplant en zet ze recht.",
         "modes": {
           "prompted": "proeflezen"
@@ -3175,8 +3849,111 @@
         "repairing": "{title} · herstel het op zijn plek (← → verplaatsen) en druk op enter",
         "repairing_retry": " · nog één poging",
         "repairing_cancel": " · esc om te annuleren",
+        "editing_word": "woord bewerken · druk op Enter om te bevestigen · Esc om te annuleren",
         "find_mistake": "vind een fout: klik op een woord of gebruik de pijltjes en druk dan op enter",
         "paused_fix": "{title} · druk op enter om verder te herstellen, of klik waar je wilt beginnen"
+      },
+      "marathon": {
+        "title": "marathon",
+        "blurb": "Kijk een heel boek na tegen de klok: herstellingen leveren tijd op, fouten kosten tijd.",
+        "modes": {
+          "prompted": "een boek nalezen"
+        },
+        "setup": {
+          "source_label": "boek",
+          "loading": "passende boeken zoeken…",
+          "none": "geen enkel boek in je datasets telt {min}–{max} woorden voor {difficulty}. de bibliotheek in teksten → datasets bevat kortere werken.",
+          "unavailable": "dat boek kon niet worden geladen. kies een ander of probeer opnieuw.",
+          "words": "{count, plural, one {# woord} other {# woorden}}",
+          "pages": "{count, plural, one {# pagina} other {# pagina’s}}",
+          "estimate": "ongeveer {minutes} min",
+          "by": "van {author}",
+          "list_aria": "boeken die lang genoeg zijn voor een marathon",
+          "details_aria": "het gekozen boek"
+        },
+        "hud": {
+          "time_aria": "resterende tijd",
+          "page": "pagina {page} van {pages}",
+          "page_found": "{found} van {total} gevonden op deze pagina",
+          "progress_aria": "hoeveel van het boek is afgerond",
+          "gained": "+{seconds}s",
+          "lost": "−{seconds}s"
+        },
+        "summary": {
+          "score": "score",
+          "cleared": "pagina’s",
+          "time_left": "resterende tijd",
+          "repaired": "hersteld",
+          "missed": "getoond",
+          "penalties": "strafseconden",
+          "book": "boek",
+          "difficulty": "moeilijkheidsgraad",
+          "pages": "{cleared}/{pages}"
+        }
+      },
+      "scroller": {
+        "title": "scroller",
+        "blurb": "Kijk een passage of een heel boek na terwijl de tekst omhoog scrolt: herstel elke fout voordat de regel de bovenkant verlaat.",
+        "modes": {
+          "passage": "een passage nalezen",
+          "book": "een boek nalezen"
+        },
+        "setup": {
+          "label_passage": "volgende passage",
+          "label_book": "boek",
+          "loading_passage": "volgende passage zoeken…",
+          "loading_book": "passende boeken zoeken…",
+          "none_passage": "geen enkele passage in je datasets telt {min}–{max} woorden voor {difficulty}. de bibliotheek in teksten → datasets heeft er meer.",
+          "none_book": "geen enkel boek in je datasets telt {min}–{max} woorden. de bibliotheek in teksten → datasets bevat langere werken.",
+          "unavailable": "die bron kon niet worden geladen. probeer opnieuw of kies een andere.",
+          "words": "{count, plural, one {# woord} other {# woorden}}",
+          "estimate": "ongeveer {minutes} min",
+          "by": "van {author}",
+          "rotation": "passages wisselen elkaar af: elke sessie speelt de volgende.",
+          "passage_aria": "de volgende passage",
+          "list_aria": "passende boeken",
+          "details_aria": "het gekozen boek"
+        },
+        "hud": {
+          "lives_aria": "levens: {lives} van {max}",
+          "lost": "−1 leven · {cause}",
+          "restored": "+1 leven · {cause}",
+          "streak": "reeks {streak}/{goal}",
+          "progress_aria": "hoeveel van de bron al voorbij is gescrold",
+          "boundary_aria": "faalgrens: een fout waarvan de regel deze grens passeert kost een leven"
+        },
+        "causes": {
+          "falseFlag": "vals alarm",
+          "wrongRepair": "verkeerde herstelling",
+          "missed": "voorbijgescrold",
+          "streak": "herstellingen op rij",
+          "complex": "complexe herstelling",
+          "recovery": "herkansing"
+        },
+        "status": {
+          "find": "onderschep elke fout voordat de regel de bovenkant bereikt: klik op een woord of gebruik de pijltjestoetsen en druk op Enter",
+          "missed": "{count, plural, one {een fout is voorbijgescrold} other {# fouten zijn voorbijgescrold}}",
+          "out_of_lives": "geen levens meer",
+          "finished": "voltooid"
+        },
+        "recovery": {
+          "aria": "herkansing: herstel de fout in één keer om een leven terug te winnen"
+        },
+        "summary": {
+          "score": "score",
+          "progress": "voortgang",
+          "progress_passage": "{percent}% van de passage",
+          "progress_book": "{percent}% van het boek",
+          "finished": "voltooid",
+          "lives": "levens over",
+          "lives_value": "{lives}/{max}",
+          "repaired": "hersteld",
+          "missed": "gemist",
+          "penalties": "strafseconden",
+          "restored": "levens hersteld",
+          "source": "bron",
+          "difficulty": "moeilijkheidsgraad"
+        }
       },
       "ui": {
         "pause": "pauzeren",
@@ -3194,10 +3971,12 @@
         "mode": "modus",
         "difficulty": "moeilijkheid",
         "details": "details",
-        "replay": "replay",
+        "replay": "opnieuw spelen",
         "main": "hoofdmenu",
         "demo_caption": "demo · beweeg erover om te spelen",
         "play_game": "{title} spelen",
+        "needs_keyboard": "de klim wordt gespeeld met een fysiek toetsenbord: de wachter beweegt met de pijltjestoetsen en stenen worden getypt. druk op een toets om te ontgrendelen",
+        "needs_keyboard_note": "de klim vereist een fysiek toetsenbord. druk op een willekeurige toets om te ontgrendelen",
         "all_games": "alle spellen",
         "demo_aria": "{title}: {label}-demo",
         "no_passages": "Geen passages om te proeflezen. Schakel een dataset in via teksten → datasets.",
@@ -3214,6 +3993,7 @@
         "heading": "resultaten van {title}",
         "status_failed": "game over",
         "status_aborted": "vroeg beëindigd",
+        "abandoned_completion_note": "voortijdig beëindigd · telt niet mee voor voltooiingsprestaties",
         "status_done": "klaar",
         "play_again": "opnieuw spelen",
         "change_setup": "instellingen wijzigen",
@@ -3284,7 +4064,9 @@
         "mechanic_visuals": "mechaniekbeelden",
         "mechanics_contexts": "mechaniekcontexten",
         "more": "meer ▾",
-        "demonstration_variants": "demovarianten"
+        "demonstration_variants": "demovarianten",
+        "game_information": "spelinformatie",
+        "game_configuration": "spelconfiguratie"
       },
       "ghost_shelf": {
         "kalibre_can_t_reach_your": "kalibre kan je map niet bereiken: sta dit toe via instellingen → gegevens",
@@ -3303,10 +4085,11 @@
       },
       "powerup_tray": {
         "shift": "{label}: {help} (shift+{value})",
-        "powerups_two_at_once": "power-ups {length}/{storage} · twee tegelijk"
+        "powerups_two_at_once": "power-ups {length}/{storage} · twee tegelijk",
+        "running": "actief"
       },
       "race_card": {
-        "ghost": "ghost",
+        "ghost": "geest",
         "race_people_on_your_network": "race tegen mensen op je netwerk",
         "your_car_dress_it_in": "je auto. kleed hem aan via je profiel → je kaart → garage; verdien onderdelen door te racen en te spelen.",
         "race_a_demo_playing_while": "race: een demo die speelt wanneer je erover gaat of focust",
@@ -3332,226 +4115,226 @@
       "games_registry": {
         "STRENGTH_MECHANIC": {
           "strength": {
-            "label": "strength",
-            "summary": "typing accuracy determines word strength. 1 per letter, +1 for K V W Y, +2 for J Q X Z. on hard, close variants of recent words count for less."
+            "label": "kracht",
+            "summary": "typnauwkeurigheid bepaalt de woordkracht. 1 per letter, +1 voor K V W Y, +2 voor J Q X Z. op moeilijk tellen nauwe varianten van recente woorden voor minder mee."
           }
         },
         "GAMES": {
           "feed": {
             "options": {
               "serving": {
-                "label": "serving tray",
+                "label": "serveerdienblad",
                 "choices": {
                   "off": {
-                    "label": "off"
+                    "label": "uit"
                   },
                   "on": {
-                    "label": "on"
+                    "label": "aan"
                   }
                 }
               }
             },
             "contexts": {
               "getting-started": {
-                "label": "getting started",
-                "group": "getting started",
-                "summary": "type words to load the spoon, then carry them to feed the creature.",
+                "label": "eerste stappen",
+                "group": "eerste stappen",
+                "summary": "typ woorden om de lepel te vullen en voer daarmee het wezen.",
                 "highlights": [
-                  "type a word to load it onto the spoon",
-                  "click and drag the spoon to the creature to serve"
+                  "typ een woord om het op de lepel te laden",
+                  "klik en sleep de lepel naar het wezen om te serveren"
                 ],
                 "details": [
-                  "each word you serve restores time. longer words restore more.",
-                  "keep the creature happy to stay alive; wrong targets or misses keep the food on the spoon."
+                  "elk geserveerd woord herstelt tijd; langere woorden herstellen meer.",
+                  "houd het wezen tevreden om te overleven; verkeerde doelen of missers houden het eten op de lepel."
                 ],
                 "mechanics": {
                   "mood": {
-                    "label": "mood",
-                    "summary": "the creature’s mood drops over time if it isn’t fed."
+                    "label": "humeur",
+                    "summary": "het humeur van het wezen daalt na verloop van tijd als het niet gevoerd wordt."
                   },
                   "patience": {
-                    "label": "patience",
-                    "summary": "a timer counts down. serving a word that fits restores time."
+                    "label": "geduld",
+                    "summary": "een timer loopt af. het serveren van een passend woord herstelt tijd."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "load spoon with word"
+                    "action": "vul lepel met woord"
                   }
                 },
                 "visuals": {
                   "mood-content": {
-                    "label": "content"
+                    "label": "tevreden"
                   },
                   "mood-peckish": {
-                    "label": "peckish"
+                    "label": "trek"
                   },
                   "mood-starving": {
-                    "label": "starving"
+                    "label": "uitgehongerd"
                   }
                 }
               },
               "creature-requests": {
-                "label": "creature requests",
-                "group": "getting started",
-                "summary": "the creature asks for a kind of word — match it to earn full time.",
+                "label": "wensen van het wezen",
+                "group": "eerste stappen",
+                "summary": "het wezen vraagt om een specifiek soort woord — voldoe eraan om volledige tijd te verdienen.",
                 "highlights": [
-                  "read the prompt above the creature",
-                  "a matching word earns full time; a wrong one costs time"
+                  "lees de aanwijzing boven het wezen",
+                  "een passend woord geeft volledige tijd; een verkeerd woord kost tijd"
                 ],
                 "details": [
-                  "requests include: short or long words, words starting with a letter, or words containing certain letters.",
-                  "stuck for a while, or missed twice? a word that fits shows faintly on the creature, worth half the time."
+                  "verzoeken omvatten: korte of lange woorden, woorden beginnend met een letter, of woorden met bepaalde letters.",
+                  "even vastgelopen, of twee missers? een passend woord verschijnt vaag op de buik van het wezen, goed voor de halve tijd."
                 ],
                 "notes": {
                   "hard": {
-                    "text": "prompts are more specific and less time is given."
+                    "text": "aanwijzingen zijn specifieker en er wordt minder tijd gegeven."
                   }
                 },
                 "mechanics": {
                   "prompts": {
-                    "label": "prompts",
-                    "summary": "the creature shows what kind of word it wants."
+                    "label": "aanwijzingen",
+                    "summary": "het wezen toont welk soort woord het wil hebben."
                   },
                   "hint": {
-                    "label": "belly hint",
-                    "summary": "after idling or two misses, a valid word appears faintly on the creature."
+                    "label": "buikhint",
+                    "summary": "na stilzitten of twee missers verschijnt een geldig woord vaag op het wezen."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "load spoon with word"
+                    "action": "vul lepel met woord"
                   }
                 },
                 "subDemos": {
                   "i0": {
-                    "label": "belly hint"
+                    "label": "buikhint"
                   }
                 },
                 "visuals": {
                   "prompt-need": {
-                    "label": "word prompt"
+                    "label": "woordaanwijzing"
                   },
                   "belly-hint": {
-                    "label": "belly hint (half time)"
+                    "label": "buikhint (halve tijd)"
                   }
                 }
               },
               "snack-mode": {
-                "label": "snack mode",
-                "group": "getting started",
-                "summary": "the creature eats any word — stronger words fill it up more, but it gets hungry faster.",
+                "label": "snackmodus",
+                "group": "eerste stappen",
+                "summary": "het wezen eet elk woord — sterkere woorden vullen meer, maar het krijgt sneller honger.",
                 "highlights": [
-                  "any valid word feeds the creature",
-                  "longer and more accurate words restore more time"
+                  "elk geldig woord voedt het wezen",
+                  "langere en nauwkeurigere woorden herstellen meer tijd"
                 ],
                 "details": [
-                  "there are no prompts: type whatever word you like.",
-                  "the creature drains its patience faster than in fussy eater, so speed matters."
+                  "er zijn geen aanwijzingen: typ elk gewenst woord.",
+                  "het geduld van het wezen raakt sneller op dan bij kieskeurige eter, dus snelheid telt."
                 ],
                 "controls": {
                   "i0": {
-                    "action": "load spoon with word"
+                    "action": "vul lepel met woord"
                   }
                 },
                 "visuals": {
                   "free-eating": {
-                    "label": "any valid word"
+                    "label": "elk geldig woord"
                   },
                   "fast-patience": {
-                    "label": "accelerated hunger"
+                    "label": "versnelde honger"
                   }
                 }
               },
               "buffet": {
-                "label": "buffet service",
-                "group": "getting started",
-                "summary": "guests order several kinds of word. serve words to the table and they eat what fits.",
+                "label": "buffetservice",
+                "group": "eerste stappen",
+                "summary": "gasten bestellen verschillende soorten woorden. serveer woorden aan tafel en ze eten wat past.",
                 "highlights": [
-                  "guests arrive with orders of 1–3 word types",
-                  "keep overall satisfaction above the red line"
+                  "gasten arriveren met bestellingen van 1–3 woordtypen",
+                  "houd de algehele tevredenheid boven de rode lijn"
                 ],
                 "details": [
-                  "type a word and press space to put it on the table. guests eat what matches their orders.",
-                  "a filled order pleases the guest and raises satisfaction. a guest who waits too long leaves upset.",
-                  "nonsense words are tossed and hurt satisfaction. typos produce burnt dishes worth half.",
-                  "dishes left on the table go stale and are wasted."
+                  "typ een woord en druk op spatie om het op tafel te zetten. gasten eten wat aansluit bij hun bestelling.",
+                  "een voltooide bestelling stemt de gast tevreden en verhoogt de tevredenheid. een gast die te lang wacht vertrekt ontstemd.",
+                  "onzinwoorden worden weggegooid en schaden de tevredenheid. typfouten leveren aangebrande gerechten op die half meetellen.",
+                  "gerechten die op tafel blijven staan worden oud en gaan verloren."
                 ],
                 "mechanics": {
                   "table": {
-                    "label": "table",
-                    "summary": "served words go on a shared table. guests eat what matches."
+                    "label": "tafel",
+                    "summary": "geserveerde woorden komen op een gedeelde tafel. gasten eten wat past."
                   },
                   "satisfaction": {
-                    "label": "satisfaction",
-                    "summary": "a 0–100 meter. if it falls to the floor line, the buffet closes."
+                    "label": "tevredenheid",
+                    "summary": "een meter van 0–100. zakt deze naar de ondergrens, dan sluit het buffet."
                   },
                   "orders": {
-                    "label": "orders",
-                    "summary": "each guest has 1–3 word-type requirements on their ticket."
+                    "label": "bestellingen",
+                    "summary": "elke gast heeft 1–3 woordtype-eisen op het bestelbonnetje."
                   },
                   "stale": {
-                    "label": "stale dishes",
-                    "summary": "uncollected dishes go stale and hurt satisfaction."
+                    "label": "oude gerechten",
+                    "summary": "ongenade gerechten worden oud en schaden de tevredenheid."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "serve word to table"
+                    "action": "serveer woord aan tafel"
                   }
                 },
                 "visuals": {
                   "guest-ticket": {
-                    "label": "order ticket"
+                    "label": "bestelbon"
                   },
                   "buffet-table": {
-                    "label": "serving table"
+                    "label": "serveertafel"
                   },
                   "satisfaction-floor": {
-                    "label": "satisfaction floor"
+                    "label": "tevredenheidsondergrens"
                   }
                 }
               },
               "serving": {
-                "label": "physical serving",
-                "group": "getting started",
-                "summary": "load words onto the spoon and physically carry them to the creature to serve.",
+                "label": "fysiek serveren",
+                "group": "eerste stappen",
+                "summary": "Laad woorden op de lepel en breng ze fysiek naar het wezen om het te voeren.",
                 "highlights": [
-                  "type a word to load it onto the spoon",
-                  "click the spoon, drag it to the creature, and release to serve"
+                  "Typ een woord om het op de lepel te laden",
+                  "Klik op de lepel, sleep naar het wezen en laat los om te serveren"
                 ],
                 "details": [
-                  "matching words feed the creature and restore time; wrong words cost time.",
-                  "drop outside the creature to keep the food and try again.",
-                  "press escape to cancel the food on the spoon."
+                  "Overeenkomende woorden voeren het wezen en herstellen tijd; verkeerde woorden kosten tijd.",
+                  "Laat buiten het wezen los om het voedsel te behouden en opnieuw te proberen.",
+                  "Druk op Escape om het voedsel op de lepel te annuleren."
                 ],
                 "mechanics": {
                   "spoon": {
-                    "label": "spoon",
-                    "summary": "a valid typed word loads the spoon. click and drag to serve."
+                    "label": "lepel",
+                    "summary": "Een geldig getypt woord laadt de lepel. Klik en sleep om te serveren."
                   },
                   "targeting": {
-                    "label": "targeting",
-                    "summary": "hover over the creature to highlight it, then release to deliver the food."
+                    "label": "richten",
+                    "summary": "Beweeg over het wezen om het te markeren en laat los om het voedsel te bezorgen."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "load spoon"
+                    "action": "lepel laden"
                   },
                   "i1": {
-                    "action": "carry and serve"
+                    "action": "dragen en serveren"
                   },
                   "i2": {
-                    "action": "cancel food"
+                    "action": "voedsel annuleren"
                   }
                 },
                 "visuals": {
                   "loaded-spoon": {
-                    "label": "loaded spoon"
+                    "label": "geladen lepel"
                   },
                   "creature-highlight": {
-                    "label": "target highlight"
+                    "label": "doelmarkering"
                   }
                 }
               }
@@ -3560,235 +4343,493 @@
           "castle": {
             "options": {
               "waves": {
-                "label": "waves",
+                "label": "aanvalsgolven",
                 "choices": {
                   "endless": {
-                    "label": "endless"
+                    "label": "eindeloos"
+                  }
+                }
+              },
+              "variant": {
+                "label": "versie",
+                "choices": {
+                  "siege": {
+                    "label": "de belegering"
+                  },
+                  "climb": {
+                    "label": "de torenbeklimming"
                   }
                 }
               }
             },
             "contexts": {
               "getting-started": {
-                "label": "getting started",
-                "group": "getting started",
-                "summary": "type words to make bricks, aim at a section, and lay them to build and repair your castle.",
+                "label": "eerste stappen",
+                "group": "eerste stappen",
+                "summary": "typ woorden om stenen te maken, richt op een sectie en plaats ze om je kasteel te bouwen en repareren.",
                 "highlights": [
-                  "type a word to make a brick",
-                  "aim with the arrows or mouse, then press space to lay it"
+                  "typ een woord om een steen te maken",
+                  "richt met pijltjestoetsen of muis en druk op spatie om te metselen"
                 ],
                 "details": [
-                  "longer words make stronger bricks. typos make cracked ones.",
-                  "the castle starts whole, with a calm to stock up before the first wave.",
-                  "bricks appear in the stockpile; pick one with 1–9 or drag it with the mouse."
+                  "langere woorden leveren sterkere stenen op. typfouten maken gebarsten stenen.",
+                  "het kasteel begint intact, met een rustperiode om voorraad op te bouwen voor de eerste golf.",
+                  "stenen verschijnen in de voorraad; kies er een met 1–9 of sleep met de muis."
                 ],
                 "notes": {
                   "prompted": {
-                    "text": "in special bricks mode, sections under attack need specific words. an off-spec brick loses most of its strength."
+                    "text": "in speciale-stenenmodus vereisen aangevallen secties specifieke woorden. een afwijkende steen verliest het merendeel van zijn kracht."
                   }
                 },
                 "mechanics": {
                   "stockpile": {
-                    "label": "stockpile",
-                    "summary": "typed words become bricks waiting in the yard. pick one with a number key or use the newest."
+                    "label": "voorraad",
+                    "summary": "getypte woorden worden stenen die op de werf wachten. kies er een met een cijfertoets of gebruik de nieuwste."
                   },
                   "quality": {
-                    "label": "brick quality",
-                    "summary": "solid, patched, cracked or rubble — depends on word length and typing accuracy."
+                    "label": "steenkwaliteit",
+                    "summary": "massief, opgelapt, gebarsten of puin — hangt af van woordlengte en typnauwkeurigheid."
                   },
                   "cursor": {
-                    "label": "aiming",
-                    "summary": "the cursor shows where the next brick will go. move it with arrows or click a section."
+                    "label": "richten",
+                    "summary": "de cursor toont waar de volgende steen terechtkomt. beweeg met pijlen of klik op een sectie."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "aim at a section"
+                    "action": "richt op een sectie"
                   },
                   "i1": {
-                    "action": "lay the newest brick"
+                    "action": "plaats de nieuwste steen"
                   },
                   "i2": {
-                    "action": "pick a brick from the stockpile"
+                    "action": "kies een steen uit de voorraad"
                   }
                 },
                 "visuals": {
                   "stockpile-yard": {
-                    "label": "stockpile yard"
+                    "label": "opslagwerf"
                   },
                   "brick-solid": {
-                    "label": "solid brick"
+                    "label": "massieve steen"
                   },
                   "brick-cracked": {
-                    "label": "cracked brick"
+                    "label": "gebarsten steen"
                   }
                 }
               },
               "surviving": {
-                "label": "surviving",
-                "group": "surviving",
-                "summary": "keep the gate and the keep standing. each wave loses heart and retreats when critical sections hold.",
+                "label": "overleven",
+                "group": "overleven",
+                "summary": "houd de poort en de donjon overeind. elke golf verliest moed en trekt zich terug als kritieke secties standhouden.",
                 "highlights": [
-                  "the gate and the keep are critical — losing the keep ends the game",
-                  "repair damaged sections by laying bricks on them"
+                  "de poort en de donjon zijn cruciaal — verlies van de donjon betekent game over",
+                  "repareer beschadigde secties door er stenen op te metselen"
                 ],
                 "details": [
-                  "castle sections have integrity that drops when enemies attack.",
-                  "high average repair across the castle drains the wave’s resolve faster.",
-                  "each wave retreats when its resolve reaches zero, or when all its enemies are destroyed."
+                  "kasteelsecties hebben een weerstand die daalt wanneer vijanden aanvallen.",
+                  "een hoge gemiddelde reparatiegraad door het hele kasteel breekt de strijdlust van de golf sneller.",
+                  "elke golf trekt zich terug wanneer de strijdlust nul bereikt, of wanneer alle vijanden verslagen zijn."
                 ],
                 "notes": {
                   "hard": {
-                    "text": "enemies arrive stronger and in larger numbers."
+                    "text": "vijanden zijn sterker en komen in grotere getale."
                   }
                 },
                 "mechanics": {
                   "sections": {
-                    "label": "castle sections",
-                    "summary": "wall, tower, gate, keep and foundations. each has its own integrity."
+                    "label": "kasteelsecties",
+                    "summary": "muur, toren, poort, donjon en fundamenten. elk met eigen weerstand."
                   },
                   "integrity": {
-                    "label": "integrity",
-                    "summary": "a section’s hit points. reaches zero and the section is breached."
+                    "label": "weerstand",
+                    "summary": "de trefferpunten van een sectie. bereikt dit nul, dan is de sectie doorbroken."
                   },
                   "resolve": {
-                    "label": "wave resolve",
-                    "summary": "a meter showing how close the wave is to retreating."
+                    "label": "strijdlust van de golf",
+                    "summary": "een meter die toont hoe dicht de golf bij terugtrekking is."
                   },
                   "waves": {
-                    "label": "waves",
-                    "summary": "enemies arrive in numbered waves, with calms in between."
+                    "label": "golven",
+                    "summary": "vijanden komen in genummerde golven, met rustperioden ertussen."
                   }
                 },
                 "visuals": {
                   "curtain-wall": {
-                    "label": "curtain wall"
+                    "label": "weermuur"
                   },
                   "gatehouse": {
-                    "label": "gatehouse"
+                    "label": "poortgebouw"
                   },
                   "great-keep": {
-                    "label": "great keep"
+                    "label": "grote donjon"
                   },
                   "wave-resolve": {
-                    "label": "wave resolve"
+                    "label": "golfstrijdlust"
                   }
                 }
               },
               "fighting": {
-                "label": "fighting",
-                "group": "fighting",
+                "label": "gevecht",
+                "group": "gevecht",
                 "highlights": [
-                  "shift+enter drops a brick on the targeted attacker",
-                  "brutes ram, sappers chip, catapults lob boulders from a distance"
+                  "shift+enter werpt een steen op de gerichte aanvaller",
+                  "brutes ram, sappers chip, catapults lob boulders from a distance",
+                  "een reus vereist een sterk woord"
                 ],
                 "details": [
-                  "a brick drop deals damage equal to the brick’s strength.",
-                  "an enemy that isn’t crushed may be stunned for a moment.",
-                  "catapults station at a distance: a dashed arc shows where one is aiming."
+                  "een vallende steen brengt schade toe gelijk aan de kracht van de steen.",
+                  "een vijand die niet verpletterd wordt kan even verdoofd raken.",
+                  "catapults station at a distance: a dashed arc shows where one is aiming.",
+                  "een reus heeft veel meer gezondheid. Zwakke stenen deren hem nauwelijks en verdoven niet: alleen een sterk woord heeft effect."
                 ],
                 "mechanics": {
                   "brute": {
-                    "label": "brute",
-                    "summary": "rams sections up close. tires after a set number of blows."
+                    "label": "bruut",
+                    "summary": "beukt van dichtbij op secties. raakt vermoeid na een vast aantal slagen."
                   },
                   "sapper": {
-                    "label": "sapper",
-                    "summary": "chips at sections. wanders between targets."
+                    "label": "sappeur",
+                    "summary": "hakt secties af. dwaalt tussen verschillende doelen."
                   },
                   "catapult": {
-                    "label": "catapult"
+                    "label": "katapult",
+                    "about": "Staat achter in het veld met bemanning en rotsen en slingert keien in een hoge boog. Werp een steen op het wapen of de bediener om het te stoppen."
                   },
                   "stun": {
-                    "label": "stun",
-                    "summary": "a non-lethal brick drop may stun the attacker, halting it briefly."
+                    "label": "verdoven",
+                    "summary": "een niet-dodelijke steenworp kan de aanvaller verdoven en tijdelijk stoppen."
                   },
                   "drops": {
-                    "label": "brick drops",
-                    "summary": "drop a brick on an enemy to damage or crush it."
+                    "label": "stenen werpen",
+                    "summary": "werp een steen op een vijand om schade toe te brengen of te verpletteren."
+                  },
+                  "giant": {
+                    "label": "reus",
+                    "summary": "Een kolossale stormram die nooit moe wordt. Vereist een sterk woord: zwakke stenen deren hem nauwelijks en kunnen hem niet verdoven."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "drop brick on enemy"
+                    "action": "werp steen op vijand"
                   },
                   "i1": {
-                    "action": "aim at a section or enemy"
+                    "action": "richt op een sectie of vijand"
                   }
                 },
                 "subDemos": {
                   "i0": {
-                    "label": "brick drops"
+                    "label": "stenen werpen"
+                  },
+                  "i1": {
+                    "label": "een reus"
                   }
                 },
                 "visuals": {
                   "brute-ram": {
-                    "label": "brute (ram)"
+                    "label": "bruut (rammen)"
                   },
                   "sapper-pick": {
-                    "label": "sapper (chip)"
+                    "label": "sappeur (hakken)"
                   },
                   "catapult-siege": {
-                    "label": "catapult (siege)"
+                    "label": "katapult (belegering)"
                   },
                   "boulder-arc": {
-                    "label": "boulder arc"
+                    "label": "rotsbaan"
+                  },
+                  "giant-stomp": {
+                    "label": "reus (stampen)"
                   }
-                }
+                },
+                "intro": "Laat stenen op aanvallers vallen om ze te verpletteren en slinger stenen naar katapulten in het veld."
               },
               "powering-up": {
-                "label": "powering up",
-                "group": "powering up",
-                "summary": "crushed enemies sometimes drop powerups. store them and switch them on when you need them.",
+                "label": "krachtversterking",
+                "group": "krachtversterking",
+                "summary": "verpletterde vijanden laten soms power-ups vallen. bewaar ze en activeer ze wanneer nodig.",
                 "highlights": [
-                  "catch a powerup when an enemy is crushed",
-                  "activate with shift+1–3 or click a slot"
+                  "vang een power-up wanneer een vijand verpletterd wordt",
+                  "activeer met shift+1–3 of klik op een vak"
                 ],
                 "details": [
-                  "up to three powerups can be stored. two can be active at once.",
-                  "mortar makes brick drops hit harder. mason makes laid bricks count for more. oil stuns all enemies on the field. mend repairs the weakest critical section."
+                  "tot drie power-ups kunnen worden bewaard. twee kunnen tegelijk actief zijn.",
+                  "mortel laat vallende stenen harder treffen. metselaar laat gemetselde stenen zwaarder meetellen. olie verdooft alle vijanden op het veld. herstel repareert de zwakste kritieke sectie."
                 ],
                 "mechanics": {
                   "mortar": {
-                    "label": "mortar",
-                    "summary": "brick drops deal double damage."
+                    "label": "mortel",
+                    "summary": "vallende stenen richten dubbele schade aan."
                   },
                   "mason": {
-                    "label": "mason",
-                    "summary": "placed bricks grant 1.5× strength."
+                    "label": "metselaar",
+                    "summary": "geplaatste stenen bieden 1,5× zoveel kracht."
                   },
                   "oil": {
-                    "label": "oil",
-                    "summary": "stuns all attackers on the field immediately."
+                    "label": "olie",
+                    "summary": "verdooft direct alle aanvallers op het veld."
                   },
                   "mend": {
-                    "label": "mend",
-                    "summary": "restores integrity to the weakest gate or keep."
+                    "label": "noodherstel",
+                    "summary": "herstelt weerstand van de zwakste poort of donjon."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "activate powerup slot 1"
+                    "action": "activeer power-upvak 1"
                   },
                   "i1": {
-                    "action": "activate powerup slot 2"
+                    "action": "activeer power-upvak 2"
                   },
                   "i2": {
-                    "action": "activate powerup slot 3"
+                    "action": "activeer power-upvak 3"
                   }
                 },
                 "visuals": {
                   "mortar-powerup": {
-                    "label": "mortar (2× drops)"
+                    "label": "mortel (2× worpschade)"
                   },
                   "mason-powerup": {
-                    "label": "mason (1.5× wall)"
+                    "label": "metselaar (1,5× muur)"
                   },
                   "oil-powerup": {
-                    "label": "boiling oil (stun all)"
+                    "label": "kokende olie (verdoof alles)"
                   },
                   "mend-powerup": {
-                    "label": "field mend (repair)"
+                    "label": "veldherstel (reparatie)"
+                  }
+                }
+              },
+              "siege": {
+                "label": "belegering",
+                "group": "belegering",
+                "summary": "Katapulten en hun bemanning opereren achter in het veld. Schakel de bedieners uit, vernietig het frame of laat hun rotsen opraken.",
+                "highlights": [
+                  "Bedieners dragen rotsen en laden de katapult: let op de werpboog",
+                  "Slinger een steen naar de bediener of het frame: klik erop of beweeg de cursor omhoog en druk op Shift+Enter"
+                ],
+                "details": [
+                  "Elke katapult heeft één bediener en een stapel rotsen. De bediener draagt een rots, laadt, richt en vuurt.",
+                  "Schakel de bediener uit en de katapult stopt. Een reeds geladen rots blijft liggen, maar niemand kan hem afvuren.",
+                  "Een harde treffer op het frame tijdens het richten laat de rots vallen. Vernietig het frame om het in puin te veranderen.",
+                  "Latere golven kunnen een reparatieploeg naar het puin sturen. Houd hen tegen zodat het puin blijft liggen."
+                ],
+                "mechanics": {
+                  "crew": {
+                    "label": "bemanning",
+                    "summary": "Draagt rotsen van de stapel naar de lepel. Schakel hen uit om de katapult te stoppen."
+                  },
+                  "rocks": {
+                    "label": "rotsen",
+                    "summary": "Elke katapult start met een beperkte voorraad. Bij elke laadbeurt wordt er één verbruikt."
+                  },
+                  "interrupt": {
+                    "label": "onderbreken",
+                    "summary": "Een harde klap op het frame tijdens het richten laat de rots vallen."
+                  },
+                  "rubble": {
+                    "label": "puin",
+                    "summary": "Een vernielde katapult laat puin achter. Een reparatieploeg kan proberen hem te herbouwen."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "naar boven bewegen naar de belegeringslinie"
+                  },
+                  "i1": {
+                    "action": "steen slingeren naar bediener, dan naar het frame"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "katapultcyclus"
+                  },
+                  "i1": {
+                    "label": "een schot stoppen"
+                  }
+                },
+                "visuals": {
+                  "catapult-crew": {
+                    "label": "katapult en bemanning"
+                  },
+                  "rock-pile": {
+                    "label": "rotsstapel"
+                  },
+                  "rubble-heap": {
+                    "label": "puinhoop"
+                  },
+                  "repair-crew": {
+                    "label": "reparatieploeg"
+                  }
+                }
+              },
+              "sabotage": {
+                "label": "sabotage",
+                "group": "sabotage",
+                "summary": "Anarchisten plaatsen dynamiet en gooien brandfakkels. Ontmantel dynamiet, blus branden of schakel de anarchist uit.",
+                "highlights": [
+                  "Dynamiet heeft een brandende lont: klik erop of druk op Backspace in die sectie",
+                  "Elk woord vult de emmer: houd hem klaar en giet over een brand"
+                ],
+                "details": [
+                  "Dynamiet tikt af met een brandende lont op de muur. Ontmantel het door te klikken of op Backspace te drukken in die sectie voor de explosie.",
+                  "Vuur verspreidt zich en verzwakt muren continu. Een sectie die instort neemt zijn vuur mee naar beneden.",
+                  "Elk getypt woord kan de emmer vullen volgens zijn steenkracht. Druk op 0 met een gekozen steen of klik op de steen en dan op de emmer. Druk leeg op 0 om te gieten.",
+                  "elk getypt woord kan de emmer vullen volgens zijn steenkracht. Druk op 0 met gekozen stenen, of klik op een steen en dan op de emmer. Druk op 0 zonder keuze of klik op de emmer en dan op een brandende sectie om te gieten. Esc zet hem neer."
+                ],
+                "mechanics": {
+                  "anarchist": {
+                    "label": "anarchist",
+                    "summary": "Plaatst dynamiet of gooit fakkels achter elkaar. Schakel hem uit om verdere schade te voorkomen."
+                  },
+                  "dynamite": {
+                    "label": "dynamiet",
+                    "summary": "Brandende lont op muur of toren. Verwoest de sectie, buren en wat aan de voet staat."
+                  },
+                  "fire": {
+                    "label": "brand",
+                    "summary": "Verbrandt een basis of donjon, en kan op hogere niveaus overslaan naar buren."
+                  },
+                  "bucket": {
+                    "label": "emmer",
+                    "summary": "Elk woord vult hem volgens steenkracht. Eén gietbeurt blust één brand."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "dynamiet in de sectie ontmantelen"
+                  },
+                  "i1": {
+                    "action": "emmer vullen of klaarmaken om te gieten"
+                  },
+                  "i2": {
+                    "action": "gieten over de brandende sectie"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "dynamiet"
+                  },
+                  "i1": {
+                    "label": "brandbestrijding"
+                  }
+                },
+                "visuals": {
+                  "dynamite-fuse": {
+                    "label": "dynamiet en lont"
+                  },
+                  "fire-flame": {
+                    "label": "brand"
+                  },
+                  "water-bucket": {
+                    "label": "wateremmer"
+                  }
+                }
+              },
+              "defence": {
+                "label": "verdediging",
+                "group": "verdediging",
+                "summary": "De twee bases sturen golven soldaten om de muren te verdedigen. Houd ze intact en let op voor eigen vuur.",
+                "highlights": [
+                  "Soldaten rukken uit vanuit de funderingen en binden aanvallers in gevecht",
+                  "Houd de funderingen intact om steeds grotere ondersteuningsgolven te sturen"
+                ],
+                "details": [
+                  "De twee bases zijn de funderingen achter de poort. Elke telt af, staat paraat en stuurt soldaten zodra er een vijandelijke golf is.",
+                  "Soldaten lopen naar de dichtstbijzijnde bruut, sappeur of anarchist en vallen hem aan. Beziggehouden aanvallers slaan soldaten in plaats van muren.",
+                  "Een basis die verloren gaat tijdens het aftellen verliest die golf. Een basis die tijdens het uitzenden valt voltooit de reeds vertrokken troepen.",
+                  "Op moeilijk verwonden vallende stenen ook eigen soldaten naast de aanvaller. Soldaten keren terug wanneer de vijand wijkt."
+                ],
+                "mechanics": {
+                  "bases": {
+                    "label": "funderingbases",
+                    "summary": "Verzamelen troepen en zenden steungolven uit bij vijandelijk contact."
+                  },
+                  "soldiers": {
+                    "label": "soldaten",
+                    "summary": "Vechten tegen bruten en sappeurs om muren te ontlasten."
+                  },
+                  "friendly_fire": {
+                    "label": "eigen vuur",
+                    "summary": "Alleen op moeilijk: vallende stenen verwonden ook soldaten die naast het doelwit staan."
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "soldaten uitzenden"
+                  },
+                  "i1": {
+                    "label": "vijanden afleiden"
+                  }
+                },
+                "visuals": {
+                  "base-ring": {
+                    "label": "basis en ring"
+                  },
+                  "soldier-helmet": {
+                    "label": "soldaat"
+                  }
+                }
+              },
+              "climb": {
+                "label": "de torenbeklimming",
+                "group": "de torenbeklimming",
+                "summary": "Schurken zetten ladders op en werpen enterhaken naar de toren om de trappen naar de koning te bestormen. Loop zelf door de kamers, mik elke steen en bescherm de koning.",
+                "highlights": [
+                  "De toren in doorsnede: zie schurken door vensters binnendringen en jaag op de ontvoerder",
+                  "Loop er zelf rond: trappen op, door de deur naar de put voor water. Elke steen wordt met de hand gericht"
+                ],
+                "details": [
+                  "De toren heeft meerdere kamers boven elkaar, een hal beneden met buitendeur en de koning op zijn troon bovenaan. Een schurk die binnenkomt loopt naar de trap en klimt omhoog.",
+                  "Bereikt een schurk de koning, dan grijpt hij hem vast en daalt af naar buiten. Stop hem met stenen: als hij valt laat hij de koning vallen en moet je hem bereiken om hem veilig te stellen.",
+                  "Stenen werp je met de hand: spatie pakt er een, een klik werpt naar de aanwijzer. Schrijvers eisen lange woorden, vechtjassen harde klappen, ridders beide; brandstichters stichten brand en plensgooiers maken de vloer nat."
+                ],
+                "mechanics": {
+                  "floors": {
+                    "label": "verdiepingen",
+                    "summary": "Schurken beklimmen de laagste nog staande kamer. Bereikt er een de top van de trap, dan is die kamer voorgoed verloren."
+                  },
+                  "ladders": {
+                    "label": "stormladders",
+                    "summary": "Aan de voet gebouwd en opgericht. Duw ze weg zodat de klimmer naar beneden valt."
+                  },
+                  "grapples": {
+                    "label": "enterhaken",
+                    "summary": "Een haak aan de vensterbank. Snijd het touw door zodat de klimmer valt."
+                  },
+                  "impacts": {
+                    "label": "impact",
+                    "summary": "Een steen raakt volgens woordkracht en snelheid; voltreffers op het hoofd richten meer schade aan."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "lopen (Shift sprint); omhoog en omlaag nemen trappen, deuren en ladders"
+                  },
+                  "i1": {
+                    "action": "spatie of Enter pakt steen; klik werpt naar de aanwijzer"
+                  },
+                  "i2": {
+                    "action": "backspace duwt ladder weg of snijdt touw door bij dichtbijgelegen venster"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "ladders wegduwen"
+                  },
+                  "i1": {
+                    "label": "touwen doorsnijden"
+                  },
+                  "i2": {
+                    "label": "verdieping valt"
+                  }
+                },
+                "visuals": {
+                  "climb-tower": {
+                    "label": "de toren"
+                  },
+                  "climb-rogue": {
+                    "label": "schurk"
                   }
                 }
               }
@@ -3797,10 +4838,10 @@
           "space": {
             "options": {
               "duration": {
-                "label": "length",
+                "label": "duur",
                 "choices": {
                   "endless": {
-                    "label": "endless"
+                    "label": "eindeloos"
                   },
                   "i1": {
                     "label": "1 min"
@@ -3809,263 +4850,370 @@
                     "label": "2 min"
                   }
                 }
+              },
+              "variant": {
+                "label": "variant",
+                "choices": {
+                  "standard": {
+                    "label": "standaard"
+                  },
+                  "elite": {
+                    "label": "elite"
+                  }
+                }
               }
             },
             "contexts": {
               "getting-started": {
-                "label": "getting started",
-                "group": "getting started",
-                "summary": "steer the ship, type words to load the magazine, and fire to destroy enemies.",
+                "label": "eerste stappen",
+                "group": "eerste stappen",
+                "summary": "stuur het schip, typ woorden om het magazijn te laden en vuur om vijanden te vernietigen.",
                 "highlights": [
-                  "move with the mouse or arrow keys",
-                  "type a word and press enter to fire"
+                  "beweeg met de muis of de pijltjestoetsen",
+                  "typ een woord en druk op enter om te vuren"
                 ],
                 "details": [
-                  "finished words load into the magazine. press enter to fire the chosen shot.",
-                  "a word finished with enter fires it at once without loading first.",
-                  "use ↑ ↓ or the scroll wheel to choose which magazine slot to fire."
+                  "voltooide woorden laden in het magazijn. druk op enter om het gekozen schot af te vuren.",
+                  "een woord afgesloten met enter vuurt direct zonder eerst in het magazijn te laden.",
+                  "gebruik ↑ ↓ of het muiswiel om te kiezen welk magazijnvak je afvuurt."
                 ],
                 "notes": {
                   "prompted": {
-                    "text": "in targeted mode, every enemy ship has a word requirement. non-matching shots bounce off."
+                    "text": "in doelgerichte modus heeft elk vijandelijk schip een woordeis. niet-passende schoten ketsen af."
                   }
                 },
                 "mechanics": {
                   "movement": {
-                    "label": "movement",
-                    "summary": "the ship steers horizontally. move with the mouse or ← →."
+                    "label": "beweging",
+                    "summary": "het schip stuurt horizontaal. beweeg met de muis of ← →."
                   },
                   "magazine": {
-                    "label": "magazine",
-                    "summary": "typed words fill the magazine. enter fires. ↑ ↓ choose a slot."
+                    "label": "magazijn",
+                    "summary": "getypte woorden vullen het magazijn. enter vuurt. ↑ ↓ kiezen een vak."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "move the ship"
+                    "action": "stuur het schip"
                   },
                   "i1": {
-                    "action": "fire the chosen magazine shot"
+                    "action": "vuur het gekozen magazijnschot"
                   },
                   "i2": {
-                    "action": "choose a magazine slot"
+                    "action": "kies een magazijnvak"
                   }
                 },
                 "visuals": {
                   "starfighter": {
-                    "label": "starfighter"
+                    "label": "sterrenjager"
                   },
                   "magazine-slots": {
-                    "label": "magazine slots"
+                    "label": "magazijnvakken"
                   }
                 }
               },
               "surviving": {
-                "label": "surviving",
-                "group": "surviving",
-                "summary": "avoid damage, clear jams, dodge asteroids, and use rescue ships to repair.",
+                "label": "overleven",
+                "group": "overleven",
+                "summary": "vermijd schade, hef blokkades op, ontwijk asteroïden en gebruik reddingsschepen voor reparaties.",
                 "highlights": [
-                  "the ship has health — hits reduce it, and zero ends the game",
-                  "type the word on a green rescue ship to repair"
+                  "het schip heeft bepantsering — treffers verlagen dit en nul betekent game over",
+                  "typ het woord op een groen reddingsschip om te repareren"
                 ],
                 "details": [
-                  "clean words never jam. typos might, and nonsense jams more often.",
-                  "when jammed, type the word shown to clear it, or press backspace twice with nothing typed to scrap the shot.",
-                  "don’t shoot rescue ships: a hit one heals less (not on easy).",
-                  "asteroids are indestructible obstacles. big ones break into several pieces when shot.",
-                  "drones lock on with a dashed line and dive straight down. steer away.",
-                  "ships that get past the bottom do no harm."
+                  "foutloze woorden blokkeren nooit. typfouten soms, en onzinwoorden blokkeren vaker.",
+                  "bij een blokkade typ je het getoonde woord om deze op te heffen, of druk je tweemaal op backspace om het schot te wissen.",
+                  "schiet niet op reddingsschepen: een geraakt schip geneest minder (behalve op makkelijk).",
+                  "asteroïden zijn onverwoestbare obstakels. grote breken bij beschieting in meerdere stukken.",
+                  "drones richten zich met een stippellijn op je en duiken recht omlaag. stuur opzij.",
+                  "schepen die onderaan voorbijglippen richten geen schade aan."
                 ],
                 "notes": {
                   "easy": {
-                    "text": "shooting a rescue ship doesn’t reduce its healing."
+                    "text": "op een reddingsschip schieten verlaagt de genezing niet."
                   }
                 },
                 "mechanics": {
                   "health": {
-                    "label": "health",
-                    "summary": "the ship’s hit points. zero means game over."
+                    "label": "pantser",
+                    "summary": "de trefferpunten van het schip. nul betekent game over."
                   },
                   "jams": {
-                    "label": "jams",
-                    "summary": "a jammed gun can’t fire until cleared. typos and nonsense raise the jam risk."
+                    "label": "blokkades",
+                    "summary": "een geblokkeerd wapen kan niet vuren tot het vrij is. typfouten en onzin verhogen het risico."
                   },
                   "asteroids": {
-                    "label": "asteroids",
-                    "summary": "rocks that can’t be destroyed. big ones split into pieces."
+                    "label": "asteroïden",
+                    "summary": "rotsen die niet vernietigd kunnen worden. grote breken in stukken."
                   },
                   "rescue": {
-                    "label": "rescue ships",
-                    "summary": "green ships with a word. type it to repair the hull."
+                    "label": "reddingsschepen",
+                    "summary": "groene schepen met een woord. typ het om de romp te repareren."
                   },
                   "drones": {
-                    "label": "drones",
-                    "summary": "lock on and dive straight down. dodge the dive line."
+                    "label": "duikdrones",
+                    "summary": "richten zich op je en duiken recht naar beneden. ontwijk de duiklijn."
                   },
                   "jammer": {
-                    "label": "jammer",
-                    "summary": "increases the chance of jams while alive."
+                    "label": "stoorzender",
+                    "summary": "verhoogt de kans op blokkades zolang deze actief is."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "scrap the chosen shot (clears a jam)"
+                    "action": "wis het gekozen schot (heft blokkade op)"
                   }
                 },
                 "subDemos": {
                   "i0": {
-                    "label": "rescue repair"
+                    "label": "reddingsreparatie"
                   }
                 },
                 "visuals": {
                   "rescue-ship": {
-                    "label": "rescue ship (heal)"
+                    "label": "reddingsschip (herstel)"
                   },
                   "dive-drone": {
-                    "label": "dive drone"
+                    "label": "duikdrone"
                   },
                   "asteroid": {
-                    "label": "asteroid obstacle"
+                    "label": "asteroïde-obstakel"
                   },
                   "weapon-jam": {
-                    "label": "weapon jam"
+                    "label": "wapenblokkade"
                   }
                 }
               },
               "fighting": {
-                "label": "fighting",
-                "group": "fighting",
-                "summary": "load the magazine, intercept missiles and fighters, and use the bomb to clear the field.",
+                "label": "gevecht",
+                "group": "gevecht",
+                "summary": "laad het magazijn, onderschep raketten en jagers en gebruik de bom om het veld schoon te vegen.",
                 "highlights": [
-                  "missiles carry a letter — type it with nothing typed to shoot them down",
-                  "shift+enter detonates the bomb when charged"
+                  "raketten dragen een letter — typ deze zonder actieve invoer om ze neer te halen",
+                  "shift+enter laat de bom ontploffen wanneer deze is opgeladen"
                 ],
                 "details": [
-                  "loading words charges the bomb meter. when full, shift+enter clears all missiles and damages every enemy.",
+                  "woorden laden vult de bommeter. wanneer vol veegt shift+enter alle raketten weg en beschadigt elke vijand.",
                   "high-quality loaded words charge the capacitor. alt+enter discharges a vertical piercing laser; overload at 100% shatters shielded ships.",
                   "space stations launch fighters that chase you. type a fighter’s letter to shoot it down.",
                   "landmines burst into shrapnel when shot, which hits everything nearby, including you."
                 ],
                 "notes": {
                   "prompted": {
-                    "text": "in targeted mode, every ship has a word requirement that must be matched."
+                    "text": "in doelgerichte modus heeft elk schip een woordeis waaraan voldaan moet worden."
                   }
                 },
                 "mechanics": {
                   "missiles": {
-                    "label": "missiles",
-                    "summary": "carry a letter token. with nothing typed, type it to shoot them down instantly."
+                    "label": "raketten",
+                    "summary": "dragen een letter. typ deze met een lege invoer om ze direct neer te halen."
                   },
                   "bomb": {
-                    "label": "bomb",
-                    "summary": "charges as you load words. shift+enter detonates, clearing missiles and damaging enemies."
+                    "label": "bom",
+                    "summary": "laadt op terwijl je woorden laadt. shift+enter ontsteekt de bom, wist raketten en beschadigt vijanden."
                   },
                   "fighters": {
-                    "label": "fighters",
-                    "summary": "small ships launched by stations. chase the player. type their letter to intercept."
+                    "label": "jagers",
+                    "summary": "kleine schepen gelanceerd door stations. jagen op de speler. typ hun letter om ze te onderscheppen."
                   },
                   "stations": {
                     "label": "stations",
-                    "summary": "large hubs that hover and spawn fighters."
+                    "summary": "grote knooppunten die zweven en jagers lanceren."
                   },
                   "landmines": {
-                    "label": "landmines",
-                    "summary": "spiked mines. shrapnel on destruction hits everything nearby."
+                    "label": "mijnen",
+                    "summary": "puntige mijnen. rondvliegende scherven bij vernietiging raken alles in de buurt."
                   },
                   "shields": {
-                    "label": "shields",
-                    "summary": "some ships have shields that only break to words matching a requirement."
+                    "label": "schilden",
+                    "summary": "sommige schepen hebben schilden die alleen breken met woorden die aan een eis voldoen."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "detonate the bomb"
+                    "action": "breng de bom tot ontploffing"
                   }
                 },
                 "subDemos": {
                   "i0": {
-                    "label": "bomb shockwave"
+                    "label": "schokgolf van bom"
                   }
                 },
                 "visuals": {
                   "missile-token": {
-                    "label": "missile (letter)"
+                    "label": "raket (letter)"
                   },
                   "bomb-shockwave": {
-                    "label": "bomb shockwave"
+                    "label": "bom-schokgolf"
                   },
                   "orbital-station": {
-                    "label": "orbital station"
+                    "label": "orbitaal station"
                   },
                   "shrapnel-mine": {
-                    "label": "landmine"
+                    "label": "mijn"
                   }
                 }
               },
               "powering-up": {
-                "label": "powering up",
-                "group": "powering up",
-                "summary": "destroyed enemies drop powerups. catch them, store them, and switch them on.",
+                "label": "krachtversterking",
+                "group": "krachtversterking",
+                "summary": "vernietigde vijanden laten power-ups vallen. vang ze, sla ze op en schakel ze in.",
                 "highlights": [
-                  "catch a floating powerup to store it",
-                  "activate with shift+1–3 or click a slot"
+                  "vang een zwevende power-up om deze op te slaan",
+                  "activeer met shift+1–3 of klik op een vak",
+                  "de accumulator is een power-up die woorden bundelt in één lading: spatie voegt een woord toe, spatie zonder getypte tekst vuurt het af"
                 ],
                 "details": [
-                  "up to three powerups can be stored. two kinds can be active at once; the same kind again stacks its timer.",
-                  "double fire: each shot fires twice before being spent.",
-                  "gatling: every letter typed fires an instant bolt.",
-                  "shield: a barrier absorbs hits for the ship.",
-                  "automaton: automatically picks the best shot for the biggest threat.",
-                  "homing: fired words steer toward targets."
+                  "tot drie power-ups kunnen worden bewaard. twee soorten kunnen tegelijk actief zijn; dezelfde soort stapelt de tijd op.",
+                  "dubbelvuur: elk schot vuurt tweemaal voordat het verbruikt is.",
+                  "snelvuur: elke getypte letter vuurt direct een energiestraal af.",
+                  "schild: een barrière absorbeert treffers voor het schip.",
+                  "automaat: kiest automatisch het beste schot voor de grootste dreiging.",
+                  "doelzoekend: afgevuurde woorden sturen dynamisch naar doelwitten.",
+                  "de accumulator stapelt niet en heeft geen timer. Hij vuurt nooit uit zichzelf: voorbij de limiet raakt het schip overbelast, vernietigt nabije vijanden en eindigt de run. Een typefout beëindigd met spatie wordt vastgehouden tot je hem herstelt; Enter vuurt hem direct af."
                 ],
                 "mechanics": {
                   "double": {
-                    "label": "double",
-                    "summary": "shots fire twice before being spent."
+                    "label": "dubbelvuur",
+                    "summary": "schoten vuren tweemaal voordat ze verbruikt zijn."
                   },
                   "gatling": {
-                    "label": "gatling",
-                    "summary": "every letter typed fires an instant energy bolt."
+                    "label": "snelvuur",
+                    "summary": "elke getypte letter vuurt direct een energiestraal af."
                   },
                   "shield": {
-                    "label": "shield",
-                    "summary": "an energy barrier absorbs hits."
+                    "label": "schild",
+                    "summary": "een energiebarrière vangt treffers op."
                   },
                   "automaton": {
-                    "label": "automaton",
-                    "summary": "auto-selects the best shot for the worst threat."
+                    "label": "automaat",
+                    "summary": "selecteert automatisch het beste schot voor het gevaarlijkste doelwit."
                   },
                   "homing": {
-                    "label": "homing",
-                    "summary": "fired words steer dynamically toward targets."
+                    "label": "doelzoekend",
+                    "summary": "afgevuurde woorden sturen dynamisch richting doelwitten."
+                  },
+                  "accumulator": {
+                    "label": "accumulator",
+                    "summary": "Woorden voltooid met spatie bouwen lading op; spatie zonder tekst vuurt een enkel zwaar schot af."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "activate powerup slot 1"
+                    "action": "activeer power-upvak 1"
                   },
                   "i1": {
-                    "action": "activate powerup slot 2"
+                    "action": "activeer power-upvak 2"
                   },
                   "i2": {
-                    "action": "activate powerup slot 3"
+                    "action": "activeer power-upvak 3"
+                  },
+                  "i3": {
+                    "action": "voeg een woord toe aan de lading, of vuur af zonder getypte tekst"
                   }
                 },
                 "visuals": {
                   "powerup-double": {
-                    "label": "double fire"
+                    "label": "dubbelvuur"
                   },
                   "powerup-gatling": {
-                    "label": "gatling stream"
+                    "label": "snelvuurstroom"
                   },
                   "powerup-shield": {
-                    "label": "deflector barrier"
+                    "label": "afweerschild"
                   },
                   "powerup-automaton": {
-                    "label": "automaton aim"
+                    "label": "automatisch richten"
                   },
                   "powerup-homing": {
-                    "label": "homing seeker"
+                    "label": "doelzoekende jager"
+                  },
+                  "powerup-accumulator": {
+                    "label": "accumulatormeter"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "accumulator"
+                  },
+                  "i1": {
+                    "label": "overbelasting"
+                  }
+                }
+              },
+              "boss": {
+                "label": "het moederschip",
+                "group": "het moederschip",
+                "summary": "Een gigantisch moederschip arriveert met een eigen woordvereiste, twee gatlings, onderscheppers en mijnen. Haal het neer om het gevecht te winnen.",
+                "highlights": [
+                  "Het moederschip accepteert alleen woorden die voldoen aan zijn vereiste, die elke paar seconden wisselt",
+                  "Zijn twee gatlings accepteren elk woord: vernietig er een om de helft van de kogels definitief te stoppen",
+                  "Een tijdrun eindigt in een finaal moederschip: versla het om te winnen zonder tijdslimiet",
+                  "Een eliterun kent geen overwinning op het moederschip: overleef tot de tijd om is en de toegebrachte schade is je score",
+                  "Een vernietigde gatling wordt herbouwd na een korte pauze met een zichtbare aftelling"
+                ],
+                "details": [
+                  "In een eindeloze run arriveert een moederschip na een reeks gewone golven en keert de run terug naar normaal wanneer het valt. Elk moederschip is taaier dan het vorige.",
+                  "In een tijdrun is er één moederschip wanneer de klok afloopt. Je wint door het te verslaan; verlies van je schip is een nederlaag.",
+                  "Het insigne boven het schip toont de huidige vereiste. Bij verandering telt de vorige nog even door voor schoten die al onderweg zijn.",
+                  "Gatlingkogels bevatten geen letters en kunnen niet worden neergeschoten: ontwijk ze. Een schild absorbeert een heel salvo als één treffer.",
+                  "Onderscheppers doorkruisen het veld en ontwijken schoten, maar geen explosies. Ze rammen nooit en hebben geen vereiste.",
+                  "De woordbom beschadigt het moederschip en de wapens slechts licht, maar ruimt raketten en kogels op en vernietigt onderscheppers. Accumulatorladingen negeren de vereiste.",
+                  "Terwijl het moederschip aanwezig is, verschijnen alleen asteroïden vanzelf. Reddingsschepen blijven arriveren.",
+                  "Een eliterun start direct bij het moederschip en duurt op elke moeilijkheidsgraad even lang. Standhouden tot de tijd om is voltooit de uitdaging.",
+                  "De meter naast je schip meet toegebrachte schade, niet resterende gezondheid, en raakt nooit helemaal vol.",
+                  "Een vernietigde gatling blijft even stil en toont dan vijftien seconden lang een ring en contour voordat hij weer vuurt. Hogere niveaus repareren sneller."
+                ],
+                "mechanics": {
+                  "mothership": {
+                    "label": "moederschip",
+                    "summary": "Een kolossaal schip met beperkte gezondheid, getoond als een meter naast die van jezelf."
+                  },
+                  "requirements": {
+                    "label": "wisselende vereiste",
+                    "summary": "Het gevraagde woord wisselt elke paar seconden, sneller op hogere moeilijkheidsgraden."
+                  },
+                  "gatlings": {
+                    "label": "snelvuurkanonnen",
+                    "summary": "Twee geschutten die salvo's kogels over het veld vuren. Vernietigde blijven uitgeschakeld."
+                  },
+                  "dogfighters": {
+                    "label": "onderscheppers",
+                    "summary": "Kleine schepen zonder letters die manoeuvreren, schoten ontwijken en korte salvo's afvuren."
+                  },
+                  "milestones": {
+                    "label": "mijlpalen",
+                    "summary": "Eindeloze runs ontmoeten elke paar golven een moederschip; tijdruns eindigen ermee."
+                  },
+                  "elite": {
+                    "label": "eliterun",
+                    "summary": "Het moederschip kan niet worden neergehaald. Overleef tot de tijd om is; toegebrachte schade is je score."
+                  },
+                  "regeneration": {
+                    "label": "gatlingherbouw",
+                    "summary": "Een vernietigde gatling wordt herbouwd na een pauze met een zichtbare aftelklok."
+                  }
+                },
+                "visuals": {
+                  "mothership-hull": {
+                    "label": "moederschip en rompmeter"
+                  },
+                  "boss-gatling": {
+                    "label": "gatlingsalvo"
+                  },
+                  "elite-meter": {
+                    "label": "schademeter"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "moederschip"
+                  },
+                  "i1": {
+                    "label": "snelvuurkanonnen"
+                  },
+                  "i2": {
+                    "label": "eliterun"
                   }
                 }
               }
@@ -4074,219 +5222,483 @@
           "spot": {
             "options": {
               "variant": {
-                "label": "play",
+                "label": "speelwijze",
                 "choices": {
                   "timed": {
-                    "label": "timed"
+                    "label": "met tijd"
                   },
                   "endless": {
-                    "label": "endless"
+                    "label": "eindeloos"
                   }
                 }
               },
               "duration": {
-                "label": "time"
+                "label": "tijd"
               }
             },
             "help": [
-              "Point at a word or move with ← → (↑ ↓ by line); click it or press Enter if it’s wrong.",
-              "The word stays in place: fix it there (← → Home End move the caret, or click in it) and press Enter. Spelling, punctuation, capitals and spacing all count.",
-              "Shift+Enter gives up on a passage and moves to the next.",
-              "Finding and fixing are scored separately; flagging a correct word costs you."
+              "Wijs een woord aan of navigeer met ← → (↑ ↓ per regel); klik erop of druk op Enter als het fout is.",
+              "Het woord blijft staan: verbeter het ter plekke (← → Home End verplaatsen de cursor, of klik erin) en druk op Enter. Spelling, leestekens, hoofdletters en spaties tellen allemaal mee.",
+              "Shift+Enter slaat een passage over en gaat door naar de volgende.",
+              "Opsporen en verbeteren worden apart beoordeeld; een correct woord markeren kost punten."
             ],
             "contexts": {
               "getting-started": {
-                "label": "getting started",
-                "group": "getting started",
-                "summary": "find the mistakes planted in a passage and put them right.",
+                "label": "eerste stappen",
+                "group": "eerste stappen",
+                "summary": "vind de opzettelijke fouten in een passage en herstel ze.",
                 "highlights": [
-                  "click a word or move with the arrow keys",
-                  "press enter to flag a mistake, then type the fix"
+                  "klik op een woord of navigeer met de pijltjestoetsen",
+                  "druk op enter om een fout te markeren en typ vervolgens de correctie"
                 ],
                 "details": [
-                  "passages come from books in your library. each has several planted errors.",
-                  "shift+enter gives up on a passage and moves to the next.",
-                  "errors include spelling, punctuation, capitalisation, sound-alikes and letter slips."
+                  "passages komen uit boeken in je bibliotheek. elk bevat meerdere opzettelijke fouten.",
+                  "shift+enter geeft een passage op en gaat naar de volgende.",
+                  "fouten omvatten spelling, interpunctie, hoofdlettergebruik, klankgelijken en letterverwisselingen."
                 ],
                 "mechanics": {
                   "errors": {
-                    "label": "error types",
-                    "summary": "spelling, punctuation, capitalisation, sound-alikes and letter slips."
+                    "label": "fouttypen",
+                    "summary": "spelling, leestekens, hoofdlettergebruik, homofonen en letterfouten."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "move between words"
+                    "action": "navigeer tussen woorden"
                   },
                   "i1": {
-                    "action": "move between lines"
+                    "action": "navigeer tussen regels"
                   },
                   "i2": {
-                    "action": "flag a word as wrong"
+                    "action": "markeer woord als fout"
                   },
                   "i3": {
-                    "action": "skip to next passage"
+                    "action": "sla over naar volgende passage"
                   }
                 },
                 "visuals": {
                   "passage-line": {
-                    "label": "passage text"
+                    "label": "passagetekst"
                   },
                   "planted-error": {
-                    "label": "planted error"
+                    "label": "opzettelijke fout"
                   }
                 }
               },
               "finding-mistakes": {
-                "label": "finding mistakes",
-                "group": "surviving",
-                "summary": "scan the passage, select a word you think is wrong, and press enter to flag it.",
+                "label": "fouten opsporen",
+                "group": "overleven",
+                "summary": "scan de passage, selecteer een woord dat volgens jou fout is en druk op enter om het te markeren.",
                 "highlights": [
-                  "click a word or use the arrow keys to select it",
-                  "flagging a correct word costs you"
+                  "klik op een woord of gebruik de pijltjestoetsen om het te selecteren",
+                  "een correct woord markeren kost punten"
                 ],
                 "details": [
-                  "move with ← → word by word, or ↑ ↓ line by line. click a word to jump; click away to clear.",
-                  "finding and fixing are scored separately.",
-                  "flagging a word that’s actually correct counts as a false flag and costs points."
+                  "beweeg met ← → woord voor woord, of ↑ ↓ regel voor regel. klik op een woord om te springen; klik ernaast om te wissen.",
+                  "opsporen en corrigeren worden apart beoordeeld.",
+                  "een woord markeren dat eigenlijk correct is telt als vals alarm en kost punten."
                 ],
                 "mechanics": {
                   "selection": {
-                    "label": "word selection",
-                    "summary": "click or use the arrow keys to select a word. selecting is free; only enter flags."
+                    "label": "woordselectie",
+                    "summary": "klik of gebruik de pijltjestoetsen om een woord te selecteren. selecteren is gratis; alleen enter markeert."
                   },
                   "false-flag": {
-                    "label": "false flags",
-                    "summary": "flagging a correct word costs points and (in endless mode) time."
+                    "label": "vals alarm",
+                    "summary": "een correct woord markeren kost punten en (in eindeloze modus) tijd."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "move between words"
+                    "action": "navigeer tussen woorden"
                   },
                   "i1": {
-                    "action": "move between lines"
+                    "action": "navigeer tussen regels"
                   },
                   "i2": {
-                    "action": "flag the selected word"
+                    "action": "markeer het geselecteerde woord"
                   }
                 },
                 "subDemos": {
                   "i0": {
-                    "label": "passage scan"
+                    "label": "passagescan"
                   }
                 },
                 "visuals": {
                   "selected-word": {
-                    "label": "selected word"
+                    "label": "geselecteerd woord"
+                  },
+                  "click-select": {
+                    "label": "klik om te selecteren"
                   },
                   "false-flag-penalty": {
-                    "label": "false flag penalty"
+                    "label": "straf voor vals alarm"
                   }
                 }
               },
               "correcting-mistakes": {
-                "label": "correcting mistakes",
-                "group": "surviving",
-                "summary": "the flagged word stays in place. fix it there and press enter to commit the repair.",
+                "label": "fouten herstellen",
+                "group": "overleven",
+                "summary": "het gemarkeerde woord blijft op zijn plek. herstel het daar en druk op enter om de correctie te bevestigen.",
                 "highlights": [
-                  "the word is edited directly in the passage",
-                  "move the caret with arrow keys or click inside the word"
+                  "het woord wordt direct in de passage bewerkt",
+                  "verplaats de cursor met de pijltjestoetsen of klik in het woord"
                 ],
                 "details": [
-                  "use ← → to move the caret, home and end to jump. delete and backspace work as usual.",
-                  "click inside the word to place the caret at a specific position.",
-                  "you get two attempts. if both fail, the correct word is revealed.",
-                  "press escape to cancel a repair without penalty.",
-                  "click another word mid-fix and the fix waits, as you left it, for you to click back."
+                  "gebruik ← → om de cursor te verplaatsen, home en end om te springen. delete en backspace werken zoals gebruikelijk.",
+                  "klik in het woord om de cursor op een specifieke positie te plaatsen.",
+                  "je krijgt twee pogingen. mislukken beide, dan wordt het juiste woord onthuld.",
+                  "druk op escape om een reparatie zonder straf te annuleren.",
+                  "klik tijdens het herstellen op een ander woord en de reparatie blijft wachten tot je terugklikt."
                 ],
                 "mechanics": {
                   "caret": {
-                    "label": "caret editing",
-                    "summary": "move the cursor inside the word to edit individual characters."
+                    "label": "cursorbewerking",
+                    "summary": "verplaats de cursor in het woord om afzonderlijke tekens te bewerken."
                   },
                   "retries": {
-                    "label": "repair attempts",
-                    "summary": "two tries to fix a word. after two failures, the answer is shown."
+                    "label": "herkansingen",
+                    "summary": "twee pogingen om een woord te repareren. na twee mislukkingen wordt het antwoord getoond."
                   },
                   "cancel": {
-                    "label": "cancel",
-                    "summary": "escape cancels a repair without penalty."
+                    "label": "annuleren",
+                    "summary": "escape annuleert een reparatie zonder strafpunten."
                   }
                 },
                 "controls": {
                   "i0": {
-                    "action": "move caret inside the word"
+                    "action": "verplaats cursor in het woord"
                   },
                   "i1": {
-                    "action": "caret to start of word"
+                    "action": "cursor naar begin van woord"
                   },
                   "i2": {
-                    "action": "caret to end of word"
+                    "action": "cursor naar einde van woord"
                   },
                   "i3": {
-                    "action": "commit the repair"
+                    "action": "bevestig de reparatie"
                   },
                   "i4": {
-                    "action": "cancel repair"
+                    "action": "annuleer reparatie"
                   },
                   "i5": {
-                    "action": "delete forward"
+                    "action": "voorwaarts wissen"
                   }
                 },
                 "visuals": {
                   "inline-caret": {
-                    "label": "inline caret"
+                    "label": "cursor in tekst"
                   },
                   "in-place-edit": {
-                    "label": "in-place edit"
+                    "label": "ter plekke bewerken"
                   },
                   "attempt-limit": {
-                    "label": "2 attempts limit"
+                    "label": "limiet van 2 pogingen"
                   }
                 }
               },
               "scoring": {
-                "label": "scoring",
-                "group": "surviving",
-                "summary": "finding and fixing are scored separately. timed mode has a fixed clock; endless tops up on repairs.",
+                "label": "scoretelling",
+                "group": "overleven",
+                "summary": "opsporen en herstellen worden apart gescoord. tijdmodus heeft een vaste klok; eindeloos vult tijd aan bij herstel.",
                 "highlights": [
-                  "detection score: how many errors you found",
-                  "repair score: how accurately you fixed them"
+                  "detectiescore: hoeveel fouten je hebt gevonden",
+                  "herstelscore: hoe nauwkeurig je ze hebt gerepareerd"
                 ],
                 "details": [
-                  "timed mode: a fixed duration counts down. find and fix as many as you can.",
-                  "endless mode: time drains continuously. each successful repair tops up the bank. false flags cost time.",
-                  "a clean sweep is recorded when all errors in a passage are repaired with no false flags."
+                  "tijdmodus: een vaste duur telt af. vind en herstel er zoveel mogelijk.",
+                  "eindeloze modus: tijd loopt voortdurend af. elke succesvolle reparatie vult de tijdreserve aan. vals alarm kost tijd.",
+                  "een vlekkeloze ronde wordt geregistreerd wanneer alle fouten in een passage hersteld zijn zonder vals alarm."
                 ],
                 "notes": {
                   "hard": {
-                    "text": "errors are subtler and the timer is shorter."
+                    "text": "fouten zijn subtieler en de timer is korter."
                   }
                 },
                 "mechanics": {
                   "detection": {
-                    "label": "detection",
-                    "summary": "scored by precision and recall — how many real errors you found versus false flags."
+                    "label": "detectie",
+                    "summary": "gescoord op precisie en opkomst — hoeveel echte fouten je vond tegenover vals alarm."
                   },
                   "repair": {
-                    "label": "repair",
-                    "summary": "scored by how accurately you fixed the flagged words."
+                    "label": "reparatie",
+                    "summary": "gescoord op hoe nauwkeurig je de gemarkeerde woorden herstelde."
                   },
                   "sweep": {
-                    "label": "clean sweep",
-                    "summary": "all errors repaired, no false flags, on a single passage."
+                    "label": "vlekkeloze ronde",
+                    "summary": "alle fouten hersteld zonder vals alarm in één passage."
                   }
                 },
                 "visuals": {
                   "detection-score": {
-                    "label": "detection score"
+                    "label": "detectiescore"
                   },
                   "repair-score": {
-                    "label": "repair score"
+                    "label": "herstelscore"
                   },
                   "clean-sweep": {
-                    "label": "clean sweep bonus"
+                    "label": "bonus vlekkeloze ronde"
+                  }
+                }
+              }
+            }
+          },
+          "marathon": {
+            "help": [
+              "Een heel boek, pagina voor pagina. Vind elke ingebouwde fout (klik op een woord of gebruik de pijltjes, dan Enter) en herstel hem ter plekke.",
+              "Elke reparatie voegt tijd toe en elk vals alarm of verkeerde poging kost tijd. Als de klok op nul staat, is de run voorbij.",
+              "Een pagina is voltooid zodra alle fouten hersteld of getoond zijn; voltooi de laatste pagina met resterende tijd om te winnen."
+            ],
+            "contexts": {
+              "getting-started": {
+                "label": "eerste stappen",
+                "group": "eerste stappen",
+                "summary": "Corrigeer een heel boek uit je bibliotheek, pagina voor pagina, voordat de tijd op is.",
+                "highlights": [
+                  "Kies een boek tussen het minimum van de moeilijkheidsgraad en 5.000 woorden",
+                  "Elke pagina wordt voltooid zodra alle fouten hersteld of getoond zijn"
+                ],
+                "details": [
+                  "Boeken komen uit je geactiveerde verzamelingen; de volledige tekst wordt eenmalig opgehaald en bewaard.",
+                  "Overslaan is niet mogelijk: een pagina blijft staan tot alle fouten zijn afgehandeld.",
+                  "Voortijdig beëindigen telt als een nederlaag."
+                ],
+                "mechanics": {
+                  "pages": {
+                    "label": "pagina's",
+                    "summary": "Ongeveer 150 woorden per pagina, met een fout elke 50, 40 of 30 woorden afhankelijk van de moeilijkheid."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "tussen woorden bewegen"
+                  },
+                  "i1": {
+                    "action": "geselecteerd woord markeren of herstelling bevestigen"
+                  }
+                },
+                "visuals": {
+                  "page-progress": {
+                    "label": "paginavoortgang"
+                  },
+                  "time-bank": {
+                    "label": "tijdbank"
+                  }
+                }
+              },
+              "time-bank": {
+                "label": "tijdbank",
+                "group": "overleven",
+                "summary": "De klok loopt alleen tijdens het spelen. Reparaties voegen tijd toe, fouten kosten tijd, en nul beëindigt de run meteen.",
+                "highlights": [
+                  "Een reparatie voegt 48, 34 of 29 seconden toe afhankelijk van de moeilijkheid",
+                  "Een vals alarm of foute reparatie kost tijd"
+                ],
+                "details": [
+                  "Makkelijk start met 4 minuten, normaal met 3 en moeilijk met 2; de bank bevat maximaal 7, 5 of 4 minuten.",
+                  "Twee foute pogingen tonen het antwoord: de pagina kan verder, maar het telt als een misser.",
+                  "Woorden selecteren en de cursor verplaatsen kost nooit tijd."
+                ],
+                "mechanics": {
+                  "reward": {
+                    "label": "reparaties",
+                    "summary": "Elke correctie voegt tijd toe, tot de limiet van de bank."
+                  },
+                  "penalty": {
+                    "label": "fouten",
+                    "summary": "Een vals alarm kost 4, 9 of 12 seconden; een verkeerde reparatie 5, 12 of 15."
+                  }
+                },
+                "visuals": {
+                  "time-gain": {
+                    "label": "tijdwinst"
+                  },
+                  "time-loss": {
+                    "label": "tijdverlies"
+                  }
+                }
+              },
+              "scoring": {
+                "label": "score",
+                "group": "overleven",
+                "summary": "De score is op 1000: vooral hoe netjes je het boek hebt gecorrigeerd, plus de resterende tijd.",
+                "highlights": [
+                  "80% voor reparaties over alle fouten, valse alarmen en verkeerde pogingen",
+                  "20% voor de resterende tijd aan het einde"
+                ],
+                "details": [
+                  "Een perfecte run die eindigt met een volle bank scoort 1000 punten.",
+                  "Getoonde antwoorden tellen als missers, niet als reparaties.",
+                  "Als de tijd opraakt, scoort de run alleen voor het voltooide deel van het boek."
+                ],
+                "mechanics": {
+                  "quality": {
+                    "label": "kwaliteit",
+                    "summary": "Reparaties gedeeld door geplaatste fouten, valse alarmen en verkeerde pogingen."
+                  },
+                  "time": {
+                    "label": "tijd",
+                    "summary": "Resterende tijd boven de limiet van de bank; nul bij een mislukte run."
+                  }
+                },
+                "visuals": {
+                  "final-score": {
+                    "label": "eindscore"
+                  }
+                }
+              }
+            }
+          },
+          "scroller": {
+            "help": [
+              "Corrigeer een passage of een heel boek terwijl het omhoog scrollt. Vind elke geplaatste fout (klik op een woord of gebruik de pijltjes, dan Enter) en herstel hem voordat zijn regel de bovenste lijn passeert.",
+              "Je hebt vijf levens. Een vals alarm, een foute reparatie of een weggescrollde fout kost elk één leven.",
+              "Levens komen één voor één terug door reeksen successen, complexe reparaties en oplichtende herstelfouten."
+            ],
+            "contexts": {
+              "getting-started": {
+                "label": "eerste stappen",
+                "group": "eerste stappen",
+                "summary": "Corrigeer een passage of een heel boek terwijl het omhoog scrolt en herstel elke fout voordat de regel bovenaan verdwijnt.",
+                "highlights": [
+                  "Een nog niet opgeloste fout die de bovenste lijn passeert kost een leven",
+                  "Je hebt vijf levens en de run stopt zodra ze op zijn"
+                ],
+                "details": [
+                  "Er is geen timer: de tekst scrolt in een vast tempo voor de moeilijkheid en stopt bij pauze.",
+                  "Selecteer een woord en druk op Enter om het te markeren, en verbeter het ter plekke.",
+                  "Voortijdig beëindigen telt als een nederlaag."
+                ],
+                "mechanics": {
+                  "scrolling": {
+                    "label": "scrollen",
+                    "summary": "Elke regel blijft even lang in beeld, ongeacht de venstergrootte."
+                  },
+                  "boundary": {
+                    "label": "bovenste lijn",
+                    "summary": "Een fout die onopgelost de bovenste lijn passeert is definitief verloren."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "tussen woorden bewegen"
+                  },
+                  "i1": {
+                    "action": "tussen regels bewegen"
+                  },
+                  "i2": {
+                    "action": "geselecteerd woord markeren of herstelling bevestigen"
+                  }
+                },
+                "visuals": {
+                  "boundary": {
+                    "label": "bovenste lijn"
+                  },
+                  "lives": {
+                    "label": "levens"
+                  }
+                }
+              },
+              "lives-and-recovery": {
+                "label": "levens en herstel",
+                "group": "overleven",
+                "summary": "Je hebt vijf levens. Elk leven kan worden herwonnen, maar nooit meer dan één per reparatie.",
+                "highlights": [
+                  "Vals alarm, foute reparatie of weggescrollde fout kosten elk één leven",
+                  "Tien opeenvolgende reparaties, een complexe herstelling of een herstelfout leveren een leven terug"
+                ],
+                "details": [
+                  "Een herstelfout licht op. Los hem bij de eerste poging op voor een leven; een foute eerste poging verspeelt de kans.",
+                  "Elk verloren leven reset de reeks opeenvolgende reparaties.",
+                  "Twee foute pogingen tonen het antwoord; die fout kan dan niet meer verloren gaan door weg te scrollen."
+                ],
+                "mechanics": {
+                  "lives": {
+                    "label": "levens",
+                    "summary": "Maximaal vijf. Nul beëindigt de run meteen."
+                  },
+                  "streak": {
+                    "label": "reeks",
+                    "summary": "Tien reparaties op rij leveren een leven terug als je onder de vijf zit."
+                  },
+                  "complex": {
+                    "label": "complexe herstellingen",
+                    "summary": "Een fout die meer dan één bewerking vereist om op te lossen levert een leven terug."
+                  },
+                  "recovery": {
+                    "label": "herstelfouten",
+                    "summary": "Zeldzaam en oplichtend: los er een bij de eerste poging op voor een leven."
+                  }
+                },
+                "visuals": {
+                  "life-pips": {
+                    "label": "levensstippen"
+                  },
+                  "recovery-aura": {
+                    "label": "herstelgloed"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "herstelkans"
+                  }
+                }
+              },
+              "passages-and-books": {
+                "label": "passages en boeken",
+                "group": "spelen",
+                "summary": "De passagemodus speelt een fragment; de boekmodus doorloopt een heel werk van begin tot eind.",
+                "highlights": [
+                  "Passages wisselen elkaar om de beurt af bij elke run",
+                  "Boeken worden gekozen uit de passende werken"
+                ],
+                "details": [
+                  "Een passage is een echte tekst in originele volgorde, afgestemd op de moeilijkheid.",
+                  "Een boek wordt eenmalig opgehaald en bewaard, en van het eerste tot het laatste woord gespeeld.",
+                  "Een boek dat niet meer past wordt niet tussentijds vervangen."
+                ],
+                "mechanics": {
+                  "passages": {
+                    "label": "passages",
+                    "summary": "Geen keuze en niet overslaan: de volgende op rij."
+                  },
+                  "books": {
+                    "label": "boeken",
+                    "summary": "Een lange run: een heel boek, een uur of langer."
+                  }
+                },
+                "visuals": {
+                  "source": {
+                    "label": "bron"
+                  }
+                }
+              },
+              "scoring": {
+                "label": "score",
+                "group": "overleven",
+                "summary": "De score is op 1000: vooral hoe netjes je de bereikte fouten hebt opgelost, plus resterende levens.",
+                "highlights": [
+                  "80% voor reparaties over bereikte fouten, valse alarmen en foute pogingen, geschaald naar voortgang",
+                  "20% voor de resterende levens aan het einde"
+                ],
+                "details": [
+                  "Het voltooien van het hele werk levert de volledige waardering op; falen telt alleen de afgelegde afstand zonder levensbonus.",
+                  "Getoonde antwoorden en verloren fouten tellen nooit als reparaties.",
+                  "Er zijn geen combo's of vermenigvuldigers."
+                ],
+                "mechanics": {
+                  "quality": {
+                    "label": "kwaliteit",
+                    "summary": "Reparaties gedeeld door bereikte fouten, valse alarmen en foute pogingen."
+                  },
+                  "lives": {
+                    "label": "levens",
+                    "summary": "Resterende levens op vijf; nul bij een mislukte run."
+                  }
+                },
+                "visuals": {
+                  "final-score": {
+                    "label": "eindscore"
                   }
                 }
               }
@@ -4297,17 +5709,21 @@
       },
       "space_time": {
         "powerups": {
-          "double": "dubbel vuur",
-          "gatling": "gatling",
+          "double": "dubbelvuur",
+          "gatling": "snelvuur",
           "shield": "schild",
           "automaton": "automaat",
-          "homing": "zoekend"
+          "homing": "doelzoekend",
+          "accumulator": "accumulator"
         },
         "stored": "{name} opgeslagen · shift+{slot} om te gebruiken",
         "storage_full": "opslag vol: {name} verloren",
         "nothing_stored": "daar is niets opgeslagen",
         "busy": "er draaien er al twee: {name} wacht",
-        "cant_use": "{name} kan niet worden gebruikt"
+        "cant_use": "{name} kan niet worden gebruikt",
+        "on": "{name} aan",
+        "stacked": "{name} gestapeld",
+        "running": "{name} is al actief"
       },
       "constraints": {
         "min_length": "{value}+ letters",
@@ -4337,47 +5753,64 @@
       },
       "space_ui": {
         "shot": {
-          "fired": "{word} · {power} damage",
-          "fired_typo": " (a typo: half strength)",
-          "fired_one_left": " (1 left)",
-          "fired_automaton": " · automaton → {target}",
-          "fighter_down": "fighter {word} shot down",
-          "loaded": "{word} · loaded, {power}",
-          "fizzle": "{word} · not a word, it fizzled",
-          "fizzle_jam": "{word} · not a word: it fizzled and jammed the trigger",
-          "scrap_armed": "backspace again to scrap {word}",
-          "scrap_clear_jam": " and clear the jam",
-          "scrap_armed_jam": "backspace again to clear the jam",
-          "scrapped_word": "{word} scrapped",
-          "scrapped": "scrapped",
-          "jam_cleared_suffix": " · jam cleared",
-          "rescue_hit": "careful: you hit the rescue ship ({word})",
-          "rescue_lost": "the rescue ship was lost",
-          "jammed": "{word} jammed the trigger · it stays loaded",
-          "locked": "the trigger is jammed",
-          "full": "{word} · the magazine is full: fire first",
-          "empty": "nothing loaded: finish a word first",
-          "cleared": "jam cleared",
-          "intercepted": "missile {word} shot down",
-          "repaired": "{word} · repaired {healed}",
-          "bomb": "bomb!",
-          "bomb_not_ready": "the bomb isn’t charged yet",
-          "gatling": "rapid fire · {word}",
-          "shield_absorb": "shield absorbed {source} hit!"
+          "fired": "{word} · {power} schade",
+          "fired_typo": " (een typfout: halve kracht)",
+          "fired_one_left": " (nog 1 over)",
+          "fired_automaton": " · automaat → {target}",
+          "fighter_down": "jager {word} neergehaald",
+          "loaded": "{word} · geladen, {power}",
+          "fizzle": "{word} · geen geldig woord, ging in rook op",
+          "fizzle_jam": "{word} · geen geldig woord: ging in rook op en blokkeerde de trekker",
+          "scrap_armed": "druk nogmaals op backspace om {word} te wissen",
+          "scrap_clear_jam": " en de blokkade op te heffen",
+          "scrap_armed_jam": "druk nogmaals op backspace om de blokkade op te heffen",
+          "scrapped_word": "{word} gewist",
+          "scrapped": "gewist",
+          "jam_cleared_suffix": " · blokkade opgeheven",
+          "rescue_hit": "voorzichtig: je raakte het reddingsschip ({word})",
+          "rescue_lost": "het reddingsschip is verloren gegaan",
+          "jammed": "{word} blokkeerde de trekker · blijft geladen",
+          "locked": "de trekker is geblokkeerd",
+          "full": "{word} · het magazijn is vol: vuur eerst",
+          "empty": "niets geladen: typ eerst een woord af",
+          "cleared": "blokkade opgeheven",
+          "intercepted": "raket {word} neergehaald",
+          "repaired": "{word} · {healed} gerepareerd",
+          "bomb": "bom!",
+          "bomb_not_ready": "de bom is nog niet opgeladen",
+          "gatling": "snelvuur · {word}",
+          "shield_absorb": "schild absorbeerde treffer van {source}!",
+          "accumulated": "{word} · toegevoegd aan lading, +{power}",
+          "held_typo": "{word} · typfout vastgehouden: corrigeer het, of druk op Enter om zo te vuren",
+          "pending": "{word} · gecorrigeerd: nogmaals spatie stuurt het naar het magazijn",
+          "routed": "{word} · naar het magazijn gestuurd",
+          "released": "lading afgevuurd · {power} schade",
+          "nothing_charged": "nog niets geladen: typ eerst een woord",
+          "overload": "overbelast!",
+          "boss_incoming": "het moederschip nadert",
+          "boss_requirement": "het moederschip vereist nu {requirement}",
+          "boss_gatling_down": "gatling {side} uitgeschakeld",
+          "boss_defeated": "het moederschip is neergehaald",
+          "dogfighter_down": "onderschepper neergehaald",
+          "boss_gatling_rebuilding": "gatling {side} herstelt",
+          "boss_gatling_back": "gatling {side} is terug",
+          "boss_survived": "tijd is om: je hebt standgehouden tegen het moederschip"
         },
         "powerup_help": {
           "double": "elk schot vuurt twee keer",
           "gatling": "elke letter vuurt een straal",
           "shield": "vangt een paar treffers voor je op",
           "automaton": "kiest bij het vuren het beste schot voor de grootste dreiging",
-          "homing": "afgevuurde woorden sturen naar vijanden"
+          "homing": "afgevuurde woorden sturen naar vijanden",
+          "accumulator": "spatie voegt een woord toe aan de lading · spatie zonder invoer vuurt deze af"
         },
         "powerup_label": {
-          "double": "dubbel",
-          "gatling": "gatling",
+          "double": "dubbelvuur",
+          "gatling": "snelvuur",
           "shield": "schild",
           "automaton": "automaat",
-          "homing": "zoekend"
+          "homing": "doelzoekend",
+          "accumulator": "accumulator"
         }
       },
       "castle_notes": {
@@ -4391,8 +5824,122 @@
         "already_solid": "al stevig",
         "wrong_kind_of_brick": "verkeerde soort steen",
         "nobody_to_drop_it_on": "niemand om hem op te laten vallen",
+        "bash_no_target": "geen vijand dichtbij genoeg om te slaan",
         "two_are_running_already": "er zijn er al twee bezig",
-        "nothing_stored_there": "daar is niets opgeslagen"
+        "nothing_stored_there": "daar is niets opgeslagen",
+        "crushed": {
+          "brute": "een bruut verpletterd",
+          "sapper": "een sappeur verpletterd",
+          "catapult": "een katapult verpletterd",
+          "operator": "een bediener neergehaald",
+          "anarchist": "een anarchist verpletterd",
+          "giant": "een reus neergehaald",
+          "rogue": "een schurk neergehaald"
+        },
+        "hit": {
+          "brute": "een bruut geraakt",
+          "sapper": "een sappeur geraakt",
+          "catapult": "een katapult geraakt",
+          "operator": "een bediener geraakt",
+          "anarchist": "een anarchist geraakt",
+          "giant": "een reus geraakt",
+          "rogue": "een schurk geraakt"
+        },
+        "hit_stunned": {
+          "brute": "een bruut geraakt · verdoofd",
+          "sapper": "een sappeur geraakt · verdoofd",
+          "catapult": "een katapult geraakt · verdoofd",
+          "operator": "een bediener geraakt · verdoofd",
+          "anarchist": "een anarchist geraakt · verdoofd",
+          "giant": "een reus geraakt · verdoofd",
+          "rogue": "een schurk geraakt · verdoofd"
+        },
+        "dropped_stored": {
+          "brute": "de bruut liet {label} vallen · shift+{slot} om te gebruiken",
+          "sapper": "de sappeur liet {label} vallen · shift+{slot} om te gebruiken",
+          "catapult": "de katapult liet {label} vallen · shift+{slot} om te gebruiken",
+          "operator": "de bediener liet {label} vallen · shift+{slot} om te gebruiken",
+          "anarchist": "de anarchist liet {label} vallen · shift+{slot} om te gebruiken",
+          "giant": "de reus liet {label} vallen · shift+{slot} om te gebruiken",
+          "rogue": "de schurk liet {label} vallen · shift+{slot} om te gebruiken"
+        },
+        "dropped_full": {
+          "brute": "de bruut liet {label} vallen, maar de opslag is vol",
+          "sapper": "de sappeur liet {label} vallen, maar de opslag is vol",
+          "catapult": "de katapult liet {label} vallen, maar de opslag is vol",
+          "operator": "de bediener liet {label} vallen, maar de opslag is vol",
+          "anarchist": "de anarchist liet {label} vallen, maar de opslag is vol",
+          "giant": "de reus liet {label} vallen, maar de opslag is vol",
+          "rogue": "de schurk liet {label} vallen, maar de opslag is vol"
+        },
+        "laid_many": "{count, plural, one {# steen} other {# stenen}}",
+        "powerup_on": "actief",
+        "powerup_stacked": "gestapeld",
+        "attackers_stunned": "{count, plural, one {# aanvaller verdoofd} other {# aanvallers verdoofd}}",
+        "section_mended": "{section} hersteld",
+        "shot_interrupted": "schot onderbroken",
+        "cannot_build": "niets om hier buiten te bouwen",
+        "alert": {
+          "catapult_destroyed": "een katapult is vernietigd",
+          "repair_crew": "een ploeg snelt naar het puin",
+          "repair_done": "een katapult is herbouwd",
+          "repair_failed": "de reparatieploeg is uitgeschakeld: het puin blijft liggen",
+          "dynamite_placed": "dynamiet geplaatst bij: {section}",
+          "fire_started": "brand bij: {section}",
+          "critical_danger": "de {section} is in gevaar",
+          "base_ready": "de {section} is klaar om soldaten te sturen",
+          "breach": "er is een schurk binnen",
+          "floor_lost": "een verdieping is gevallen",
+          "king_in_danger": "de koning is in gevaar",
+          "king_captured": "de koning is meegenomen: stop de drager",
+          "king_dropped": "de koning ligt op de grond: bereik hem",
+          "king_escorting": "je hebt de koning: begeleid hem terug naar de troon",
+          "king_safe": "de koning is in veiligheid",
+          "blaze": "brand in kamer {floor}"
+        },
+        "dynamite_disarmed": "dynamiet ontmanteld",
+        "water_filled": "+{added} water · {water}/{capacity}",
+        "water_overflow": "+{added} water · {lost} gemorst · {water}/{capacity}",
+        "not_enough_water": "de emmer heeft {cost} water nodig om te gieten",
+        "nothing_burning": "er brandt daar niets",
+        "water_poured": "vuur geblust",
+        "bucket_armed": "emmer gereed · spatie giet over een brandende sectie",
+        "ladder_pushed": "ladder van de muur geduwd",
+        "ladder_broken": "ladder verbrijzeld",
+        "grapple_cut": "enterhaak doorgesneden",
+        "knocked_down": "omvergeworpen",
+        "brick_missed": "gemist",
+        "out_of_reach": "buiten bereik",
+        "nothing_to_push": "niets om hier weg te duwen of door te snijden",
+        "resisted": "weerstand geboden: woord of werpkracht was onvoldoende",
+        "reloaded": "een steen in de hand",
+        "already_holding": "je hebt al een steen vast",
+        "empty_handed": "niets in de hand: spatie of enter pakt een steen",
+        "cannot_throw_now": "nu niet",
+        "picked_up": "opgepakt",
+        "nothing_to_pick_up": "geen steen daar",
+        "too_far": "te ver weg: loop dichterbij",
+        "no_stairs_here": "geen trap, deur of ladder hier",
+        "fell_from_line": "van het touw gevallen",
+        "slipped": "uitgegleden op de natte vloer",
+        "no_bucket": "haal eerst de emmer bij de put",
+        "bucket_taken": "emmer meegenomen: klik opnieuw op de put om te vullen",
+        "bucket_empty": "de emmer is leeg: vul hem bij de put",
+        "bucket_full": "de emmer is vol",
+        "bucket_filled": "emmer vol: draag hem naar het vuur",
+        "filling": "vullen: blijf bij de put",
+        "filling_stopped": "vullen gestopt: het water is verloren",
+        "doused": "vuur geblust",
+        "nothing_to_pour_on": "er brandt daar niets",
+        "no_anchor_there": "geen plek om daar te bouwen",
+        "barricade_started": "bouw gestart: blijf ernaast staan",
+        "barricade_built": "barricade gebouwd",
+        "barricade_broken": "een barricade is gebroken",
+        "barricade_cleared": "barricade afgebroken",
+        "not_enough_bricks": "niet genoeg stenen in voorraad",
+        "king_escorting": "de koning wordt terug naar de troon begeleid",
+        "king_secured": "de koning is in veiligheid",
+        "king_needs_no_help": "de koning heeft geen hulp nodig"
       }
     },
     "learn": {
@@ -4521,11 +6068,35 @@
         "keys": {
           "title": "de nieuwe toetsen op zichzelf"
         },
+        "pairs": {
+          "title": "toetsparen en patronen"
+        },
+        "vowels": {
+          "title": "klinkers en veelvoorkomende letters"
+        },
+        "reaches": {
+          "title": "reiken vanaf de basisrij"
+        },
         "mix": {
           "title": "de nieuwe toetsen met de rest"
         }
       },
+      "tiers": {
+        "bronze": "brons",
+        "silver": "zilver",
+        "gold": "goud",
+        "diamond": "diamant"
+      },
       "ui": {
+        "step_count": "{count, plural, one {# stap} other {# stappen}}",
+        "lesson_steps_badge": "{count, plural, one {# stap} other {# stappen}}",
+        "result_tier_achieved": "{tier} behaald: {id} {title}",
+        "tier_next_heading": "Om {nextTier} te bereiken, richt je op:",
+        "tier_diamond_achieved": "★ diamant-perfectie: {id} {title}!",
+        "preview_step_1": "stap 1",
+        "preview_step_2": "stap 2",
+        "preview_all": "alles",
+        "preview_keys_label": "Voorbeeld van lestoetsen",
         "the_steps_again": "de stappen opnieuw",
         "steps_first": "eerst {count} korte stappen: de nieuwe toetsen in patronen, daarna met de toetsen die je kent. Dan de test.",
         "steps_title": "de {count} korte stappen op de nieuwe toetsen, daarna de test",
@@ -4802,7 +6373,10 @@
       "mascot": {
         "open_wardrobe": "{name}: {companion, select, cal {zijn} libby {haar} other {hun}} garderobe openen",
         "open_s_wardrobe": "{name}: garderobe van {name2} openen",
-        "asleep_label": "{name}, slapend: maak {companion, select, cal {hem} libby {haar} other {hen}} wakker"
+        "asleep_label": "{name}, slapend: maak {companion, select, cal {hem} libby {haar} other {hen}} wakker",
+        "shutdown_label": "{name}, uitgeschakeld: tik om {companion, select, cal {hem} libby {haar} other {hen}} opnieuw op te starten",
+        "booting_label": "{name}, start op…",
+        "dismiss_message": "activeren om dit bericht te sluiten"
       },
       "numpad_tape": {
         "entries": "invoeren",
@@ -5002,6 +6576,12 @@
         "drill": "oefenen",
         "drill_aria": "{mistake} oefenen",
         "drill_all": "mijn trainingsfouten oefenen",
+        "train_selected": "geselecteerde oefenen",
+        "train_all": "alles oefenen",
+        "select_mistake": "{mistake} selecteren",
+        "select_all": "alles selecteren",
+        "view_trend": "trend bekijken voor {mistake}",
+        "view_trend_title": "Trend voor {mistake} inspecteren",
         "stop": "stoppen",
         "stop_aria": "{mistake} trainen stoppen",
         "export": "exporteren ",
@@ -5030,7 +6610,8 @@
         "pager_aria": "pagina's van foutentabel",
         "no_qualifiers_mistakes": "Nog geen fouten {qualifiers}{inSection, select, true { in {section}} other {}}.",
         "no_in_section": "Nog geen fouten in {section}.",
-        "training_words_note": "{count, plural, one {# woord} other {# woorden}} met consistente fouten in training."
+        "training_words_note": "{count, plural, one {# woord} other {# woorden}} met consistente fouten in training.",
+        "selected_count": "{count, plural, one {# geselecteerd} other {# geselecteerd}}"
       },
       "mistake_map": {
         "mistakes_click_to_isolate": "{label}-fouten – klik om te isoleren",
@@ -5047,7 +6628,24 @@
         "rate_over_tests": "foutenpercentage {from} → {to} over {count, plural, one {# test} other {# tests}}",
         "mark_label": "{mistake}: {rate} van de tijd",
         "started_at": "{summary} · training gestart op {rate}",
-        "keyboard_label": "Toetsenbord met {count, plural, one {# fout} other {# fouten}} erop. De lijst hieronder bevat dezelfde fouten."
+        "keyboard_label": "Toetsenbord met {count, plural, one {# fout} other {# fouten}} erop. De lijst hieronder bevat dezelfde fouten.",
+        "key_with_mistakes": "{key} ({count, plural, one {# fout} other {# fouten}}) – klik om te isoleren",
+        "key_no_mistakes": "{key} (geen fouten vastgelegd)",
+        "key_isolated": "toets {key}",
+        "key_isolated_summary": "{count, plural, one {# fout} other {# fouten}} op of afwijkend naar deze toets",
+        "show_all_keys": "alle toetsen tonen",
+        "show_all_keys_aria": "toetsisolatie wissen en alle fouten tonen",
+        "no_key_mistakes": "Geen fouten vastgelegd voor {key}.",
+        "no_words_for_key": "Geen woorden of spaties vastgelegd voor {key}.",
+        "illustrates_mistake": "in {mistake}",
+        "rel_outgoing": "bedoeld {expected} → getypt {typed}",
+        "rel_incoming": "afwijking van {expected}",
+        "rel_missed": "gemist",
+        "rel_extra": "extra",
+        "rel_shift": "shift",
+        "rel_swapped": "omgewisseld met {other}",
+        "rel_persistent": "aanhoudend",
+        "space_key_name": "spatie"
       },
       "mistakes": {
         "actions": "acties",
@@ -5111,6 +6709,22 @@
         "hesitation_before": "pauze voor {expected}",
         "hesitation": "aarzeling",
         "tricky": "lastig: {expected}"
+      },
+      "trend_detail": {
+        "trend_title": "{mistake} · foutpercentagetrend",
+        "table_caption": "Testhistorie en foutpercentages voor {mistake}",
+        "test_column_date": "datum",
+        "test_column_source": "test",
+        "test_column_exposures": "getypt",
+        "test_column_errors": "fouten",
+        "test_column_rate": "foutpercentage",
+        "point_info": "{date} · {source} · {errors} van {exposures} fouten ({rate})",
+        "started_baseline": "begonnen op {rate}",
+        "goal_improving": "verbeterend ({rate})",
+        "goal_mastered": "beheerst ({rate})",
+        "zoom": "zoom",
+        "no_data": "nog niet genoeg testhistorie met deze fout",
+        "test_source_default": "test"
       }
     },
     "profiles": {
@@ -5264,7 +6878,16 @@
         "shrinking": "verkleinen…",
         "change_picture": "foto wijzigen",
         "add_a_picture": "een foto toevoegen",
-        "optional_shrunk_to_a_small": "Optioneel. Verkleind tot een klein vierkant en in deze browser bewaard."
+        "optional_shrunk_to_a_small": "Optioneel. Verkleind tot een klein vierkant en in deze browser bewaard.",
+        "take_photo": "een foto maken",
+        "capture_photo": "vastleggen",
+        "retake_photo": "opnieuw",
+        "use_photo": "foto gebruiken",
+        "camera_preview": "cameravoorbeeld",
+        "camera_not_available": "Camera is niet beschikbaar in deze browser.",
+        "camera_permission_denied": "Cameratoegang is geweigerd.",
+        "camera_not_found": "Geen camera gevonden op dit apparaat.",
+        "camera_error": "Kon geen toegang krijgen tot de camera."
       },
       "profile_import": {
         "import_a_profile_file": "een profielbestand importeren",
@@ -5647,6 +7270,9 @@
         "mode_sustained": "aanhoudend",
         "ghost_off": "geen ghost",
         "ghost_wpm": "{wpm} wpm",
+        "ghost_pace_survived": "{wpm} wpm · {time} overleefd",
+        "ghost_accuracy_survived": "{accuracy} · {time} overleefd",
+        "ghost_survived": "{time} overleefd",
         "ghost_when": " · {date}",
         "ghost_best": "jouw beste",
         "ghost_last": "jouw laatste run",
@@ -5963,6 +7589,8 @@
             "cream": "crème",
             "rose": "roos",
             "harbour": "haven",
+            "nordic": "noords",
+            "copper": "koper",
             "contrast": "hoog contrast"
           }
         },
@@ -5976,6 +7604,8 @@
             "forest": "bos",
             "plum": "pruim",
             "slate": "leisteen",
+            "cyber": "cyber",
+            "amber": "amber",
             "terminal": "terminal",
             "contrast-night": "hoog contrast nacht"
           }
@@ -5996,6 +7626,10 @@
             "forest": "bos",
             "plum": "pruim",
             "slate": "leisteen",
+            "nordic": "noords",
+            "copper": "koper",
+            "cyber": "cyber",
+            "amber": "amber",
             "terminal": "terminal",
             "contrast": "hoog contrast",
             "contrast-night": "hoog contrast nacht"
@@ -6003,6 +7637,9 @@
         },
         "customThemes": {
           "label": "jouw thema's"
+        },
+        "customVisionProfiles": {
+          "label": "aangepaste kleurzichtprofielen"
         },
         "typingFontSize": {
           "label": "grootte van typtekst",
@@ -6015,11 +7652,15 @@
           "label": "gewicht van typlettertype",
           "description": "hoe vet de typtekst is",
           "option": {
+            "100": "dun",
+            "200": "extra licht",
             "300": "300",
             "400": "400",
             "500": "500",
             "600": "600",
-            "700": "700"
+            "700": "700",
+            "800": "extra vet",
+            "900": "zwaar"
           }
         },
         "typingLineHeight": {
@@ -6228,6 +7869,7 @@
         },
         "language": {
           "label": "taal",
+          "picker_title": "taalkeuze",
           "description": "taal van de interface; laad opnieuw na wijzigen",
           "option": {
             "en-GB": "Engels (VK)",
@@ -6264,6 +7906,9 @@
         },
         "libraries": {
           "label": "datasetbibliotheken"
+        },
+        "hideIncompatibleDatasets": {
+          "label": "datasets in andere talen verbergen"
         },
         "wordFilter": {
           "label": "aanstootgevende woorden filteren"
@@ -6306,6 +7951,21 @@
         },
         "calArmLifts": {
           "label": "keer dat de arm van {companion} werd opgetild"
+        },
+        "calPetsToSleep": {
+          "label": "aantal keren dat {companion} in slaap werd geaaid"
+        },
+        "calEarlyWakes": {
+          "label": "aantal keren dat {companion} vroeg werd gewekt"
+        },
+        "calOvernightSleep": {
+          "label": "nachtrustvoortgang van {companion}"
+        },
+        "calOvernightDone": {
+          "label": "prestatie voor nachtrust van metgezel behaald"
+        },
+        "calShutdown": {
+          "label": "uitschakelstatus van {companion}"
         },
         "restartRun": {
           "label": "laatste start"
@@ -6385,6 +8045,10 @@
         },
         "numpadConfig": {
           "label": "instellingen tien-toetsentest"
+        },
+        "autoDownloadUpdates": {
+          "label": "updates automatisch downloaden",
+          "description": "nieuwe versies worden op de achtergrond gedownload en wachten af; kalibre schakelt nooit over voordat jij het goedkeurt. als dit uit staat, worden ze alleen gedownload als jij erom vraagt"
         }
       },
       "actions": {
@@ -6456,7 +8120,10 @@
         "export_first": "eerst exporteren",
         "kalibre_is_using_of_the": "kalibre gebruikt {formatSize} van de {formatSize2} die deze browser toestaat.",
         "kalibre_is_using_about": "kalibre gebruikt ongeveer {formatSize}.",
-        "couldn_t_measure": "kon niet meten: {message}"
+        "couldn_t_measure": "kon niet meten: {message}",
+        "profile_breakdown": "opbouw van dit profiel",
+        "downloaded_from_libraries": "gedownload uit bibliotheken",
+        "imported_by_you": "door jou geïmporteerd"
       },
       "theme_editor": {
         "sample_of_this_theme": "voorbeeld van dit thema",
@@ -6484,6 +8151,7 @@
           "textDim": "gedimde tekst",
           "accent": "accent",
           "correct": "getypte tekst",
+          "corrected": "eerste correctie",
           "incorrect": "fouten",
           "extra": "extra letters",
           "caret": "cursor",
@@ -6524,11 +8192,61 @@
         "content": "inhoud",
         "training": "training",
         "accessibility": "toegankelijkheid",
-        "data": "gegevens"
+        "data": "gegevens",
+        "updates": "updates",
+        "manage-data": "gegevens beheren"
       },
       "stepper": {
         "decrease": "{label} verlagen",
         "increase": "{label} verhogen"
+      },
+      "vision_tester": {
+        "open_tester": "testoppervlak & aangepaste profielen",
+        "title": "testoppervlak voor kleurzicht",
+        "modes_heading": "zichtmodi & filters",
+        "current_mode": "actief: {name}",
+        "previewing_mode": "voorbeeld: {name}",
+        "apply": "modus toepassen",
+        "cancel": "annuleren",
+        "close": "sluiten",
+        "custom_profiles": "aangepaste profielen",
+        "create_profile": "nieuw aangepast profiel",
+        "edit_profile": "profiel bewerken",
+        "delete_profile": "profiel verwijderen",
+        "profile_name": "profielnaam",
+        "export": "profiel exporteren",
+        "import": "profiel importeren",
+        "import_error": "importeren mislukt: {reason}",
+        "import_invalid_json": "Ongeldige JSON-indeling",
+        "import_invalid_envelope": "Ongeldige indelingsenvelop",
+        "import_unsupported_version": "Niet-ondersteunde profielversie: {version}",
+        "imported": "profiel „{name}” geïmporteerd",
+        "sample_heading": "live semantische steekproef",
+        "sample_caption": "Monsters tonen echte typetekst, fouten, extra letters, grafieklijnen, warmteschalen en statusindicatoren.",
+        "disclaimer": "Aanpassingen zijn bedoeld voor toegankelijkheid en visuele onderscheiding. Ze stellen geen diagnoses en behandelen geen aandoeningen.",
+        "validation_error": "kan profiel niet opslaan: {reason}",
+        "duplicate_name": "Er bestaat al een profiel met de naam „{name}”.",
+        "monotonic_hint": "Warmteschaal moet een strikt geordende helderheid behouden.",
+        "monochrome_hint": "Essentiële interface-elementen moeten onderscheidbaar blijven.",
+        "status_ok": "in orde",
+        "status_warn": "nakijken",
+        "status_fail": "probleem",
+        "tap_to_preview": "voorbeeld",
+        "reset_to_preset": "herstellen"
+      },
+      "updates_panel": {
+        "available": "v{version} is beschikbaar. de versie is niet gedownload, dus er is niets veranderd.",
+        "download": "v{version} downloaden",
+        "downloading": "downloaden…",
+        "download_failed": "de download is niet voltooid. er is niets veranderd; je kunt het opnieuw proberen.",
+        "downloaded": "v{version} is gedownload en wacht. er verandert niets totdat je bijwerkt.",
+        "held": "v{version} is op dit apparaat gedownload, maar kalibre blijft v{current} gebruiken totdat je bijwerkt.",
+        "update_refused": "die versie is nog niet klaar met downloaden, dus ze kan nog niet worden gebruikt.",
+        "recovery_heading": "vorige versie",
+        "recovery_none": "er staat geen eerdere versie op dit apparaat, dus er is niets om naar terug te gaan.",
+        "recovery_reverted": "je bent teruggegaan naar een eerdere versie. de nieuwere staat er nog; werk bij wanneer je er klaar voor bent.",
+        "recovery_held": "kalibre draait de versie die je het laatst hebt goedgekeurd. de nieuwere wacht hierboven op je goedkeuring.",
+        "recovery_unavailable": "kalibre kan de updateservice nu niet bereiken en kan dus niet zien of er een eerdere versie is opgeslagen. laad de pagina opnieuw en kijk nog eens."
       }
     },
     "stats": {
@@ -6811,7 +8529,12 @@
         "deleted": "citaat verwijderd",
         "unknown": "— onbekend",
         "too_short": " · te kort voor tests ({min}+ tekens)",
-        "empty": "Voeg citaten toe die je leuk vindt; ze verschijnen in citaat- en gemengde tests. Verzamelingen zoals een quotes.json-bestand kunnen onder datasets worden geïnstalleerd."
+        "empty": "Voeg citaten toe die je leuk vindt; ze verschijnen in citaat- en gemengde tests. Verzamelingen zoals een quotes.json-bestand kunnen onder datasets worden geïnstalleerd.",
+        "options_aria": "citaatopties",
+        "previous_page": "vorige",
+        "next_page": "volgende",
+        "page_status": "pagina {page} van {pages}",
+        "pagination_aria": "mijn citaatpagina’s"
       },
       "github_import": {
         "github_s_limit_for_downloads": "De downloadlimiet van GitHub zonder inloggen is bereikt. Probeer het over een uur opnieuw.",
@@ -6822,6 +8545,21 @@
         "the_files_couldn_t_be": "De bestanden konden niet worden gedownload.",
         "listing_files": "bestanden weergeven…",
         "downloading_progress": "{current} van {total} downloaden…"
+      },
+      "wikipedia_import": {
+        "checking_wikipedia": "wikipedia controleren…",
+        "downloading_progress": "„{title}” ophalen ({current} van {total})…",
+        "rate_limited": "Wikipedia beperkt verzoeken. Pauzeren…",
+        "server_lagged": "Wikipedia-servers zijn druk bezet. Pauzeren…",
+        "request_failed": "Wikipedia antwoordde met {status}.",
+        "network_error": "Kon Wikipedia niet bereiken. Controleer je verbinding.",
+        "no_articles_found": "Geen overeenkomende Wikipedia-artikelen gevonden.",
+        "no_prose_in_article": "„{title}” bevat geen bruikbare lopende tekstalinea’s.",
+        "disambiguation_detected": "„{title}” is een doorverwijspagina.",
+        "cancelled": "Import geannuleerd.",
+        "unsupported_edition": "De Wikipedia-editie „{wiki}” wordt niet ondersteund.",
+        "mixed_editions_declined": "Een dataset mag niet verschillende Wikipedia-edities mengen. „{current}” kan niet worden gecombineerd met „{incoming}”.",
+        "export_blocked_licence": "Export geblokkeerd: deze dataset bevat Wikipedia-materiaal met onopgeloste of onvolledige licentievoorwaarden. Controleer de licentiegegevens op elk artikel voordat je het deelt."
       },
       "importers": {
         "doesn_t_look_like_a": "{name} lijkt geen tekstbestand.",
@@ -6849,6 +8587,7 @@
         "dim_text": "gedimde tekst",
         "accent": "accent",
         "typed_text": "getypte tekst",
+        "corrected": "eerste correctie",
         "mistakes": "fouten",
         "extra_letters": "extra letters",
         "caret": "cursor"
@@ -7007,6 +8746,18 @@
         },
         "contrast-night": {
           "name": "hoog contrast nacht"
+        },
+        "nordic": {
+          "name": "noords"
+        },
+        "copper": {
+          "name": "koper"
+        },
+        "cyber": {
+          "name": "cyber"
+        },
+        "amber": {
+          "name": "amber"
         }
       },
       "checks": {
@@ -7015,6 +8766,7 @@
         "textDim_bg": "gedimde tekst op de pagina",
         "textDim_surface": "gedimde tekst op panelen",
         "correct_bg": "getypte tekst",
+        "corrected_bg": "eerste correctie",
         "incorrect_bg": "fouten",
         "correct_textDim": "getypte tekst onderscheidt zich van tekst die nog moet worden getypt",
         "accent_bg": "accent",
