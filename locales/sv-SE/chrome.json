@@ -55,8 +55,8 @@
     "document_title": "kalibre · större skärm krävs",
     "title": "kalibre behöver en större skärm",
     "phone": "telefoner stöds inte. kalibres skrivyta, verktyg och spel behöver mer utrymme än vad en telefon kan erbjuda.",
-    "platforms": "använd en dator, en iPad med iPadOS eller en Android-surfplatta. liggande läge är mest bekvämt.",
-    "keyboard": "ett fysiskt tangentbord rekommenderas för längre skrivpass, men är inget krav. skärmtangentbord stöds fortfarande på surfplattor."
+    "platforms": "använd en dator eller en surfplatta med tangentbord.",
+    "keyboard": "ett fysiskt tangentbord rekommenderas: touch typing kräver ett, och tester och spel är rättvisare med ett."
   },
   "misc": {
     "kalibre_about": "kalibre, om",
@@ -243,7 +243,11 @@
     "going_back": "går tillbaka…",
     "couldn_t_go_back": "kunde inte gå tillbaka: {error}",
     "previous_version_unavailable": "den tidigare versionen är inte längre tillgänglig",
-    "previous_version_missing": "den tidigare kalibre-versionen (v{version}) finns inte längre kvar på den här enheten, så det finns inget att gå tillbaka till."
+    "previous_version_missing": "den tidigare kalibre-versionen (v{version}) finns inte längre kvar på den här enheten, så det finns inget att gå tillbaka till.",
+    "restored_build_note": "den här kopian av kalibre återställdes från en tidigare version, och dina sparade data är nyare än vad den kan öppna. gå tillbaka till den senaste versionen för att öppna dina data.",
+    "return_to_latest": "gå tillbaka till den senaste versionen",
+    "returning": "går tillbaka till den senaste versionen…",
+    "couldn_t_return": "kunde inte gå tillbaka till den senaste versionen: {error}"
   },
   "update_gate": {
     "carry_on": "fortsätt",
@@ -274,5 +278,9 @@
       "offline": "offline",
       "self-hosted": "egen drift"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre fungerar bäst med ett fysiskt tangentbord. anslut ett och tryck på valfri tangent, så försvinner den här notisen.",
+    "dismiss": "avfärda"
   }
 }

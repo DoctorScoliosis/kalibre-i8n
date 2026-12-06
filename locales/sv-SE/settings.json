@@ -635,6 +635,49 @@
     "autoDownloadUpdates": {
       "label": "ladda ner uppdateringar automatiskt",
       "description": "nya versioner laddas ner i bakgrunden och väntar; kalibre byter aldrig förrän du godkänner. när det är av laddas de bara ner när du ber om det"
+    },
+    "passageCacheMb": {
+      "label": "avsnittsminne",
+      "description": "hur mycket nyligen läst text som stannar i minnet; mindre sparar minne, med mer läses biblioteket mer sällan",
+      "option": {
+        "8": "8 MB",
+        "16": "16 MB",
+        "32": "32 MB",
+        "64": "64 MB",
+        "128": "128 MB"
+      }
+    },
+    "quoteReadsAhead": {
+      "label": "verk som läses samtidigt",
+      "description": "hur många verk som läses samtidigt när citat söks; färre är snällare mot långsammare datorer",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4",
+        "8": "8"
+      }
+    },
+    "drillSuggestions": {
+      "label": "citatförslag för övningar",
+      "description": "hur många citat övningssidan föreslår",
+      "option": {
+        "5": "5",
+        "10": "10",
+        "20": "20"
+      }
+    },
+    "drillIndexesKept": {
+      "label": "behållna satsindex för övningar",
+      "description": "varje ändring av dataset, stavning eller ordfilter bygger ett nytt index (ungefär 10–15 MB med huvudbiblioteket); äldre släpps",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4"
+      }
+    },
+    "pauseHiddenWork": {
+      "label": "pausa bakgrundsarbete i dolda flikar",
+      "description": "uppdateringskontroller, anslutningskontrollen, förnyade kontroller av uppdrag och demoanimeringar väntar tills du kommer tillbaka till fliken"
     }
   },
   "actions": {
@@ -780,7 +823,9 @@
     "accessibility": "tillgänglighet",
     "data": "data",
     "updates": "uppdateringar",
-    "manage-data": "hantera data"
+    "manage-data": "hantera data",
+    "versions": "versioner",
+    "advanced": "avancerat"
   },
   "stepper": {
     "decrease": "minska {label}",
@@ -833,5 +878,66 @@
     "recovery_reverted": "du gick tillbaka till en tidigare version. den nyare finns kvar; uppdatera till den när du är redo.",
     "recovery_held": "kalibre kör den version du senast godkände. den nyare väntar på ditt godkännande ovan.",
     "recovery_unavailable": "kalibre når inte sin uppdateringstjänst just nu och kan därför inte avgöra om det finns en tidigare version sparad. ladda om sidan och titta igen."
+  },
+  "versions_panel": {
+    "explain": "det här är kopior av kalibre självt, sparade så att du kan gå tillbaka om en uppdatering ställer till problem. dina egna data är separata: att återställa eller ta bort en version ändrar dem aldrig.",
+    "looking": "letar…",
+    "not_available_here": "inte tillgängligt här. kalibre behåller tidigare versioner bara när det körs via sin service worker; den här sidan gör inte det.",
+    "none": "det finns ännu inga tidigare versioner sparade på den här enheten. en sparas varje gång kalibre uppdateras.",
+    "none_unavailable": "inget är sparat och inget kan återställas.",
+    "limit": "kalibre behåller upp till {count} tidigare versioner.",
+    "status_quota": "det finns inte tillräckligt med plats på den här enheten för att behålla alla, så vissa tidigare versioner kan saknas.",
+    "status_unavailable": "den här webbläsaren låter inte kalibre spara tidigare versioner, så ingen kan återställas.",
+    "status_unknown": "kalibre kan inte avgöra om det har kunnat behålla tidigare versioner, så listan nedan visar vad som är sparat just nu.",
+    "storage_using": "kalibre och dess sparade versioner använder {used} av {quota}.",
+    "persisted": "webbläsaren har gått med på att inte rensa dem automatiskt.",
+    "keep_safe": "skydda sparade versioner från automatisk rensning",
+    "persist_done": "klart. webbläsaren rensar dem inte själv; om du själv rensar webbplatsdata försvinner de ändå.",
+    "persist_refused": "webbläsaren sa nej för tillfället. sparade versioner kan ändå rensas när enheten får ont om plats.",
+    "pinned_line": "du kör v{version}, en tidigare version. nyare versioner väntar tills du går tillbaka till den senaste.",
+    "return_to_latest": "gå tillbaka till den senaste",
+    "returning": "går tillbaka till den senaste versionen…",
+    "return_failed": "kunde inte gå tillbaka till den senaste versionen just nu. inget har ändrats; försök igen.",
+    "version": "v{version}",
+    "build": "build {build}",
+    "state_verified": "verifierad",
+    "state_unverified": "overifierad kopia",
+    "state_damaged": "skadad",
+    "state_incompatible": "inte kompatibel med dina data",
+    "kept_because": "kan inte tas bort: {reason}.",
+    "protected_in_use": "används",
+    "protected_way_back": "din väg tillbaka",
+    "protected_held": "väntar på ditt godkännande",
+    "protected_known_good": "senaste versionen som är känd för att fungera",
+    "restore": "återställ",
+    "restore_title": "återställa v{version}?",
+    "restore_body": "kalibre laddar om i v{version}. dina data förblir som de är, och du kan när som helst gå tillbaka till den senaste versionen här.",
+    "restore_confirm": "återställ och ladda om",
+    "restoring": "återställer…",
+    "reloading": "återställd. laddar om i v{version}…",
+    "restore_disabled_here": "du kör redan den här versionen.",
+    "delete": "ta bort",
+    "delete_title": "ta bort v{version}?",
+    "delete_body": "det här tar bort v{version} som en version du kan gå tillbaka till. dina data rörs inte. rensar du webbläsarens webbplatsdata försvinner även alla sparade versioner.",
+    "delete_confirm": "ta bort den",
+    "delete_disabled": "kan inte tas bort: {reason}.",
+    "deleted": "v{version} borttagen.",
+    "refused_not_found": "den versionen finns inte längre sparad.",
+    "refused_not_ready": "den versionen har inte sparats färdigt än.",
+    "refused_corrupt": "den kopian är skadad och kan därför inte användas.",
+    "refused_incompatible": "dina sparade data är nyare än den versionen förstår, så den kan inte återställas.",
+    "refused_unsupported": "den versionen är för gammal för att kalibre ska kunna återställa den.",
+    "refused_unknown_data_version": "kalibre kan inte avgöra hur den versionen lagrar data och återställer den därför inte.",
+    "refused_unknown_data": "kalibre kan inte avgöra hur nya dina sparade data är just nu och återställer därför inget.",
+    "refused_current": "det är versionen du kör.",
+    "refused_protected": "den versionen används eller är din väg tillbaka, så den kan inte tas bort.",
+    "refused_unavailable": "kalibre når inte sin uppdateringstjänst just nu. ladda om sidan och titta igen.",
+    "refused_failed": "det fungerade inte. inget har ändrats."
+  },
+  "advanced_warning": {
+    "text": "de här inställningarna är för dem som vet vad de gör. standardvärdena passar de flesta datorer; att ändra dem kan göra kalibre långsammare eller få det att använda mer minne.",
+    "dismiss": "förstått",
+    "hide_session": "visa inte igen under den här sessionen",
+    "label": "om avancerade inställningar"
   }
 }

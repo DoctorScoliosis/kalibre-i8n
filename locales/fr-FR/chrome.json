@@ -55,8 +55,8 @@
     "document_title": "kalibre · écran plus grand requis",
     "title": "kalibre a besoin d’un écran plus grand",
     "phone": "les téléphones ne sont pas pris en charge. l’espace de frappe, les outils et les jeux de kalibre nécessitent plus d’espace qu’un téléphone ne peut en offrir.",
-    "platforms": "utilisez un ordinateur, un iPad sous iPadOS ou une tablette Android. l’affichage en mode paysage est particulièrement adapté.",
-    "keyboard": "un clavier physique est recommandé pour les longues séances de frappe, mais il n’est pas obligatoire. les claviers virtuels restent pris en charge sur tablette."
+    "platforms": "utilisez un ordinateur, ou une tablette avec un clavier.",
+    "keyboard": "un clavier physique est recommandé : la frappe sans regarder en a besoin, et les tests et les jeux n’en sont que plus équitables."
   },
   "misc": {
     "kalibre_about": "kalibre, à propos",
@@ -243,7 +243,11 @@
     "going_back": "retour en cours…",
     "couldn_t_go_back": "impossible de revenir en arrière : {error}",
     "previous_version_unavailable": "la version précédente n’est plus disponible",
-    "previous_version_missing": "la version précédente de kalibre (v{version}) n’est plus conservée sur cet appareil, il n’y a donc rien à restaurer."
+    "previous_version_missing": "la version précédente de kalibre (v{version}) n’est plus conservée sur cet appareil, il n’y a donc rien à restaurer.",
+    "restored_build_note": "cette copie de kalibre a été restaurée à partir d’une version antérieure, et vos données enregistrées sont plus récentes que ce qu’elle peut ouvrir. revenez à la dernière version pour ouvrir vos données.",
+    "return_to_latest": "revenir à la dernière version",
+    "returning": "retour à la dernière version…",
+    "couldn_t_return": "impossible de revenir à la dernière version : {error}"
   },
   "update_gate": {
     "carry_on": "continuer",
@@ -274,5 +278,9 @@
       "offline": "hors ligne",
       "self-hosted": "auto-hébergé"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre fonctionne mieux avec un clavier physique. connectez-en un et appuyez sur n’importe quelle touche : cette note disparaîtra.",
+    "dismiss": "ignorer"
   }
 }

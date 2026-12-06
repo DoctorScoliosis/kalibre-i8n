@@ -55,8 +55,8 @@
     "document_title": "kalibre · 需要更大的屏幕",
     "title": "kalibre 需要更大的屏幕",
     "phone": "不支持手机设备。kalibre 的打字界面、练习工具和游戏所需要的空间超出了手机屏幕所能提供的范围。",
-    "platforms": "请使用电脑、运行 iPadOS 的 iPad 或 Android 平板电脑。横屏模式体验最佳。",
-    "keyboard": "对于长时间的打字练习，建议使用实体键盘，但这并非强制要求。平板电脑上的虚拟键盘依然受支持。"
+    "platforms": "请使用电脑，或带有键盘的平板电脑。",
+    "keyboard": "建议使用实体键盘：盲打需要它，测试和游戏也会更公平。"
   },
   "misc": {
     "kalibre_about": "kalibre，关于",
@@ -243,7 +243,11 @@
     "going_back": "正在回退……",
     "couldn_t_go_back": "无法回退：{error}",
     "previous_version_unavailable": "上一版本已不可用",
-    "previous_version_missing": "此设备上已不再保存 kalibre 的上一版本（v{version}），因此无法回退。"
+    "previous_version_missing": "此设备上已不再保存 kalibre 的上一版本（v{version}），因此无法回退。",
+    "restored_build_note": "这份 kalibre 副本是从较早的版本恢复的，而你保存的数据比它能打开的更新。请回到最新版本以打开你的数据。",
+    "return_to_latest": "回到最新版本",
+    "returning": "正在回到最新版本……",
+    "couldn_t_return": "无法回到最新版本：{error}"
   },
   "update_gate": {
     "carry_on": "继续",
@@ -274,5 +278,9 @@
       "offline": "离线",
       "self-hosted": "自托管"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre 配合实体键盘使用效果最好。连上键盘后按任意键，这条提示就会消失。",
+    "dismiss": "关闭"
   }
 }

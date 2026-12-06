@@ -1168,8 +1168,8 @@
         "document_title": "kalibre · større skjerm kreves",
         "title": "kalibre trenger en større skjerm",
         "phone": "telefoner støttes ikke. kalibres skriveflate, verktøy og spill trenger mer plass enn en telefon kan tilby.",
-        "platforms": "bruk en datamaskin, en iPad med iPadOS eller et Android-nettbrett. liggende visning passer best.",
-        "keyboard": "et fysisk tastatur anbefales for lengre skriveøkter, men det er ikke et krav. skjermtastatur støttes fortsatt på nettbrett."
+        "platforms": "bruk en datamaskin eller et nettbrett med tastatur.",
+        "keyboard": "et fysisk tastatur anbefales: blindskrift trenger det, og tester og spill er mer rettferdige med ett."
       },
       "misc": {
         "kalibre_about": "kalibre, om",
@@ -1356,7 +1356,11 @@
         "going_back": "går tilbake…",
         "couldn_t_go_back": "kunne ikke gå tilbake: {error}",
         "previous_version_unavailable": "den forrige versjonen er ikke lenger tilgjengelig",
-        "previous_version_missing": "den forrige kalibre-versjonen (v{version}) er ikke lenger lagret på denne enheten, så det er ingenting å gå tilbake til."
+        "previous_version_missing": "den forrige kalibre-versjonen (v{version}) er ikke lenger lagret på denne enheten, så det er ingenting å gå tilbake til.",
+        "restored_build_note": "denne kopien av kalibre ble gjenopprettet fra en tidligere versjon, og de lagrede dataene dine er nyere enn den kan åpne. gå tilbake til den nyeste versjonen for å åpne dataene dine.",
+        "return_to_latest": "gå tilbake til den nyeste versjonen",
+        "returning": "går tilbake til den nyeste versjonen…",
+        "couldn_t_return": "kunne ikke gå tilbake til den nyeste versjonen: {error}"
       },
       "update_gate": {
         "carry_on": "fortsett",
@@ -1387,6 +1391,10 @@
           "offline": "frakoblet",
           "self-hosted": "selvhostet"
         }
+      },
+      "keyboard_note": {
+        "text": "kalibre fungerer best med et fysisk tastatur. koble til ett og trykk på en vilkårlig tast, så forsvinner denne meldingen.",
+        "dismiss": "avvis"
       }
     },
     "commands": {
@@ -7004,7 +7012,34 @@
         "language_detail": {
           "en-US": "anpassad staving",
           "fr-FR": "franska (Frankrike)",
-          "zh-CN": "forenklet kinesisk"
+          "zh-CN": "forenklet kinesisk",
+          "da-DK": "dansk",
+          "de-DE": "tysk",
+          "es-ES": "spansk (Spania)",
+          "it-IT": "italiensk",
+          "nb-NO": "norsk bokmål",
+          "nl-NL": "nederlandsk (Nederland)",
+          "pt-BR": "portugisisk (Brasil)",
+          "sv-SE": "svensk"
+        },
+        "back": "tilbake",
+        "next": "neste",
+        "finish": "ferdig",
+        "downloads_note": "henter bøker i bakgrunnen, {percent}%",
+        "intro": {
+          "loading": "laster inn",
+          "begin": "klikk hvor som helst, eller trykk på en tast for å begynne",
+          "begin_touch": "trykk hvor som helst for å begynne",
+          "logo_alt": "midnattssommer",
+          "skip": "hopp over introen",
+          "continue": "fortsett",
+          "saving_icon": "dette ikonet vises mens kalibre lagrer.",
+          "keep_open": "la denne fanen stå åpen til den forsvinner."
+        },
+        "outro": {
+          "hope_you_enjoy": "vi håper du liker kalibre.",
+          "fetching": "henter fortsatt bøkene og ordboken",
+          "start_without_waiting": "start uten å vente"
         }
       },
       "passkey_utils": {
@@ -8049,6 +8084,49 @@
         "autoDownloadUpdates": {
           "label": "last ned oppdateringer automatisk",
           "description": "nye versjoner lastes ned i bakgrunnen og venter; kalibre bytter aldri før du godkjenner det. når det er av, lastes de bare ned når du ber om det"
+        },
+        "passageCacheMb": {
+          "label": "minne for avsnitt",
+          "description": "hvor mye nylig lest tekst som blir i minnet; mindre sparer minne, mer leser biblioteket sjeldnere",
+          "option": {
+            "8": "8 MB",
+            "16": "16 MB",
+            "32": "32 MB",
+            "64": "64 MB",
+            "128": "128 MB"
+          }
+        },
+        "quoteReadsAhead": {
+          "label": "verk lest samtidig",
+          "description": "hvor mange verk som leses samtidig mens den leter etter sitater; færre er snillere mot tregere datamaskiner",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4",
+            "8": "8"
+          }
+        },
+        "drillSuggestions": {
+          "label": "foreslåtte sitater til øvelse",
+          "description": "hvor mange sitater øvelsessiden foreslår",
+          "option": {
+            "5": "5",
+            "10": "10",
+            "20": "20"
+          }
+        },
+        "drillIndexesKept": {
+          "label": "lagrede setningsindekser for øvelser",
+          "description": "hver endring av datasett, staving eller ordfilter bygger en ny indeks (omtrent 10–15 MB med hovedbiblioteket); eldre indekser frigis",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4"
+          }
+        },
+        "pauseHiddenWork": {
+          "label": "sett bakgrunnsarbeid på pause i skjulte faner",
+          "description": "oppdateringssjekk, tilkoblingssjekk, nye oppdragssjekker og demoanimasjoner venter til du er tilbake i fanen"
         }
       },
       "actions": {
@@ -8194,7 +8272,9 @@
         "accessibility": "tilgjengelighet",
         "data": "data",
         "updates": "oppdateringer",
-        "manage-data": "administrer data"
+        "manage-data": "administrer data",
+        "versions": "versjoner",
+        "advanced": "avansert"
       },
       "stepper": {
         "decrease": "reduser {label}",
@@ -8247,6 +8327,67 @@
         "recovery_reverted": "du gikk tilbake til en tidligere versjon. den nyere er fortsatt lagret; oppdater til den når du er klar.",
         "recovery_held": "kalibre kjører versjonen du sist godkjente. den nyere venter på godkjenningen din ovenfor.",
         "recovery_unavailable": "kalibre får ikke kontakt med oppdateringstjenesten akkurat nå, så den kan ikke se om en tidligere versjon er lagret. last inn siden på nytt og se igjen."
+      },
+      "versions_panel": {
+        "explain": "dette er kopier av kalibre selv, lagret så du kan gå tilbake hvis en oppdatering oppfører seg rart. dine egne data er atskilt: å gjenopprette eller slette en versjon endrer dem aldri.",
+        "looking": "leter…",
+        "not_available_here": "ikke tilgjengelig her. kalibre lagrer bare tidligere versjoner når den kjører gjennom service workeren sin, og det gjør ikke denne siden.",
+        "none": "det er ikke lagret noen tidligere versjoner på denne enheten ennå. én lagres hver gang kalibre oppdateres.",
+        "none_unavailable": "ingenting er lagret, og ingenting kan gjenopprettes.",
+        "limit": "kalibre lagrer opptil {count} tidligere versjoner.",
+        "status_quota": "det er ikke plass nok på denne enheten til å lagre alle, så noen tidligere versjoner kan mangle.",
+        "status_unavailable": "denne nettleseren lar ikke kalibre lagre tidligere versjoner, så ingen kan gjenopprettes.",
+        "status_unknown": "kalibre kan ikke avgjøre om den har klart å lagre tidligere versjoner, så listen nedenfor viser det som er lagret akkurat nå.",
+        "storage_using": "kalibre og de lagrede versjonene bruker {used} av {quota}.",
+        "persisted": "nettleseren har gått med på at de ikke slettes automatisk.",
+        "keep_safe": "beskytt de lagrede versjonene mot automatisk sletting",
+        "persist_done": "ferdig. nettleseren sletter dem ikke av seg selv; sletter du nettsteddata selv, forsvinner de likevel.",
+        "persist_refused": "nettleseren sa nei for nå. lagrede versjoner kan fortsatt slettes når enheten har lite plass.",
+        "pinned_line": "du kjører v{version}, en tidligere versjon. nyere versjoner venter til du går tilbake til den nyeste.",
+        "return_to_latest": "gå tilbake til den nyeste",
+        "returning": "går tilbake til den nyeste versjonen…",
+        "return_failed": "kunne ikke gå tilbake til den nyeste versjonen akkurat nå. ingenting er endret; prøv igjen.",
+        "version": "v{version}",
+        "build": "build {build}",
+        "state_verified": "verifisert",
+        "state_unverified": "ikke verifisert kopi",
+        "state_damaged": "skadet",
+        "state_incompatible": "ikke kompatibel med dataene dine",
+        "kept_because": "kan ikke slettes: {reason}.",
+        "protected_in_use": "i bruk",
+        "protected_way_back": "veien din tilbake",
+        "protected_held": "venter på godkjenningen din",
+        "protected_known_good": "siste versjon som er kjent for å virke",
+        "restore": "gjenopprett",
+        "restore_title": "gjenopprette v{version}?",
+        "restore_body": "kalibre lastes inn på nytt i v{version}. dataene dine blir som de er, og du kan gå tilbake til den nyeste versjonen her når du vil.",
+        "restore_confirm": "gjenopprett og last på nytt",
+        "restoring": "gjenoppretter…",
+        "reloading": "gjenopprettet. laster inn på nytt i v{version}…",
+        "restore_disabled_here": "du kjører allerede denne versjonen.",
+        "delete": "slett",
+        "delete_title": "slette v{version}?",
+        "delete_body": "dette fjerner v{version} som en versjon du kan gå tilbake til. dataene dine blir ikke rørt. sletter du nettleserens nettsteddata, fjernes alle lagrede versjoner også.",
+        "delete_confirm": "slett den",
+        "delete_disabled": "kan ikke slettes: {reason}.",
+        "deleted": "v{version} er slettet.",
+        "refused_not_found": "den versjonen er ikke lenger lagret.",
+        "refused_not_ready": "den versjonen er ikke ferdig lagret.",
+        "refused_corrupt": "den kopien er skadet, så den kan ikke brukes.",
+        "refused_incompatible": "de lagrede dataene dine er nyere enn den versjonen forstår, så den kan ikke gjenopprettes.",
+        "refused_unsupported": "den versjonen er for gammel til at kalibre kan gjenopprette den.",
+        "refused_unknown_data_version": "kalibre kan ikke avgjøre hvordan den versjonen lagrer data, så den gjenoppretter den ikke.",
+        "refused_unknown_data": "kalibre kan ikke avgjøre hvor nye de lagrede dataene dine er akkurat nå, så den gjenoppretter ingenting.",
+        "refused_current": "det er versjonen du kjører.",
+        "refused_protected": "den versjonen er i bruk eller er veien din tilbake, så den kan ikke slettes.",
+        "refused_unavailable": "kalibre får ikke kontakt med oppdateringstjenesten sin akkurat nå. last inn siden på nytt og se igjen.",
+        "refused_failed": "det fungerte ikke. ingenting er endret."
+      },
+      "advanced_warning": {
+        "text": "disse innstillingene er for folk som vet hva de gjør. standardverdiene passer de fleste datamaskiner; endrer du dem, kan kalibre bli tregere eller bruke mer minne.",
+        "dismiss": "skjønner",
+        "hide_session": "ikke vis igjen i denne økten",
+        "label": "om avanserte innstillinger"
       }
     },
     "stats": {

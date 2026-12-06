@@ -635,6 +635,49 @@
     "autoDownloadUpdates": {
       "label": "baixar atualizações automaticamente",
       "description": "as versões novas são baixadas em segundo plano e ficam esperando; o kalibre nunca troca de versão até você aprovar. desativado, elas só são baixadas quando você pede"
+    },
+    "passageCacheMb": {
+      "label": "memória de trechos",
+      "description": "quanto texto lido recentemente fica na memória; um valor baixo economiza memória e um alto lê a biblioteca com menos frequência",
+      "option": {
+        "8": "8 MB",
+        "16": "16 MB",
+        "32": "32 MB",
+        "64": "64 MB",
+        "128": "128 MB"
+      }
+    },
+    "quoteReadsAhead": {
+      "label": "obras lidas de uma vez",
+      "description": "quantas obras são lidas juntas enquanto se buscam citações; um valor baixo é mais leve para computadores lentos",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4",
+        "8": "8"
+      }
+    },
+    "drillSuggestions": {
+      "label": "sugestões de citações para o treino",
+      "description": "quantas citações a página de treino sugere",
+      "option": {
+        "5": "5",
+        "10": "10",
+        "20": "20"
+      }
+    },
+    "drillIndexesKept": {
+      "label": "índices de frases de treino guardados",
+      "description": "cada mudança de conjuntos de dados, ortografia ou filtro de palavras cria um novo índice (cerca de 10–15 MB com a biblioteca principal); os antigos são descartados",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4"
+      }
+    },
+    "pauseHiddenWork": {
+      "label": "pausar o trabalho em segundo plano em abas ocultas",
+      "description": "as verificações de atualização, a verificação de conexão, as verificações periódicas de missões e as animações de demonstração esperam até você voltar à aba"
     }
   },
   "actions": {
@@ -780,7 +823,9 @@
     "accessibility": "acessibilidade",
     "data": "dados",
     "updates": "atualizações",
-    "manage-data": "gerenciar dados"
+    "manage-data": "gerenciar dados",
+    "versions": "versões",
+    "advanced": "avançado"
   },
   "stepper": {
     "decrease": "diminuir {label}",
@@ -833,5 +878,66 @@
     "recovery_reverted": "você voltou para uma versão anterior. a mais nova continua guardada; atualize para ela quando estiver pronto.",
     "recovery_held": "o kalibre está usando a última versão que você aprovou. a mais nova espera sua aprovação logo acima.",
     "recovery_unavailable": "o kalibre não consegue falar com o serviço de atualização agora, então não sabe se há uma versão anterior guardada. recarregue a página e confira de novo."
+  },
+  "versions_panel": {
+    "explain": "são cópias do próprio kalibre, guardadas para você voltar se uma atualização der problema. seus dados são separados: restaurar ou excluir uma versão nunca os altera.",
+    "looking": "procurando…",
+    "not_available_here": "não está disponível aqui. o kalibre só guarda versões anteriores quando funciona pelo service worker, e esta página não está usando.",
+    "none": "nenhuma versão anterior está guardada neste dispositivo ainda. uma é guardada a cada atualização do kalibre.",
+    "none_unavailable": "nada está guardado, e nada pode ser restaurado.",
+    "limit": "o kalibre guarda até {count} versões anteriores.",
+    "status_quota": "não há espaço suficiente neste dispositivo para guardar todas, então algumas versões anteriores podem estar faltando.",
+    "status_unavailable": "este navegador não está deixando o kalibre guardar versões anteriores, então nenhuma pode ser restaurada.",
+    "status_unknown": "o kalibre não sabe se conseguiu guardar versões anteriores, então a lista abaixo é o que está guardado agora.",
+    "storage_using": "o kalibre e suas versões guardadas estão usando {used} de {quota}.",
+    "persisted": "o navegador concordou em não limpá-las automaticamente.",
+    "keep_safe": "proteger as versões guardadas da limpeza automática",
+    "persist_done": "pronto. o navegador não vai limpá-las sozinho; se você mesmo limpar os dados do site, elas ainda vão embora.",
+    "persist_refused": "o navegador recusou por enquanto. as versões guardadas ainda podem ser limpas quando o dispositivo estiver sem espaço.",
+    "pinned_line": "você está usando a v{version}, uma versão anterior. as versões mais novas esperam que você volte para a mais recente.",
+    "return_to_latest": "voltar para a mais recente",
+    "returning": "voltando para a versão mais recente…",
+    "return_failed": "não foi possível voltar para a versão mais recente agora. nada mudou; tente de novo.",
+    "version": "v{version}",
+    "build": "build {build}",
+    "state_verified": "verificada",
+    "state_unverified": "cópia não verificada",
+    "state_damaged": "danificada",
+    "state_incompatible": "incompatível com seus dados",
+    "kept_because": "não pode ser excluída: {reason}.",
+    "protected_in_use": "em uso",
+    "protected_way_back": "seu caminho de volta",
+    "protected_held": "aguardando sua aprovação",
+    "protected_known_good": "última versão conhecida por funcionar",
+    "restore": "restaurar",
+    "restore_title": "restaurar a v{version}?",
+    "restore_body": "o kalibre vai recarregar na v{version}. seus dados ficam como estão, e você pode voltar aqui para a versão mais recente quando quiser.",
+    "restore_confirm": "restaurar e recarregar",
+    "restoring": "restaurando…",
+    "reloading": "restaurada. recarregando na v{version}…",
+    "restore_disabled_here": "você já está usando esta versão.",
+    "delete": "excluir",
+    "delete_title": "excluir a v{version}?",
+    "delete_body": "isso remove a v{version} das versões para as quais você pode voltar. seus dados não são alterados. limpar os dados do site deste navegador também removeria todas as versões guardadas.",
+    "delete_confirm": "excluir",
+    "delete_disabled": "não pode ser excluída: {reason}.",
+    "deleted": "v{version} excluída.",
+    "refused_not_found": "essa versão não está mais guardada.",
+    "refused_not_ready": "essa versão ainda não terminou de ser guardada.",
+    "refused_corrupt": "essa cópia está danificada, então não pode ser usada.",
+    "refused_incompatible": "seus dados salvos são mais novos do que essa versão entende, então ela não pode ser restaurada.",
+    "refused_unsupported": "essa versão é antiga demais para o kalibre restaurar.",
+    "refused_unknown_data_version": "o kalibre não sabe como essa versão guarda os dados, então não vai restaurá-la.",
+    "refused_unknown_data": "o kalibre não consegue saber agora quão novos são seus dados salvos, então não vai restaurar nada.",
+    "refused_current": "essa é a versão que você está usando.",
+    "refused_protected": "essa versão está em uso ou é seu caminho de volta, então não pode ser excluída.",
+    "refused_unavailable": "o kalibre não consegue falar com o serviço de atualização agora. recarregue a página e confira de novo.",
+    "refused_failed": "isso não funcionou. nada mudou."
+  },
+  "advanced_warning": {
+    "text": "estas configurações são para quem sabe o que está fazendo. os padrões servem para a maioria dos computadores; mudá-las pode deixar o kalibre mais lento ou fazer ele usar mais memória.",
+    "dismiss": "entendi",
+    "hide_session": "não mostrar de novo nesta sessão",
+    "label": "sobre as configurações avançadas"
   }
 }

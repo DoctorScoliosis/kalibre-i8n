@@ -55,8 +55,8 @@
     "document_title": "kalibre · se necesita una pantalla más grande",
     "title": "kalibre necesita una pantalla más grande",
     "phone": "los teléfonos no son compatibles. la superficie de mecanografía, las herramientas y los juegos de kalibre necesitan más espacio del que puede ofrecer un teléfono.",
-    "platforms": "usa un ordenador, un iPad con iPadOS o una tableta Android. la orientación horizontal resulta más cómoda.",
-    "keyboard": "se recomienda un teclado físico para sesiones de mecanografía largas, pero no es obligatorio. los teclados en pantalla siguen siendo compatibles en tabletas."
+    "platforms": "usa un ordenador, o una tableta con teclado.",
+    "keyboard": "se recomienda un teclado físico: la mecanografía a ciegas lo necesita, y las pruebas y los juegos son más justos con uno."
   },
   "misc": {
     "kalibre_about": "kalibre, acerca de",
@@ -243,7 +243,11 @@
     "going_back": "volviendo atrás…",
     "couldn_t_go_back": "no se pudo volver atrás: {error}",
     "previous_version_unavailable": "la versión anterior ya no está disponible",
-    "previous_version_missing": "la versión anterior de kalibre (v{version}) ya no está guardada en este dispositivo, así que no hay nada a lo que volver."
+    "previous_version_missing": "la versión anterior de kalibre (v{version}) ya no está guardada en este dispositivo, así que no hay nada a lo que volver.",
+    "restored_build_note": "esta copia de kalibre se ha restaurado desde una versión anterior, y tus datos guardados son más recientes de lo que puede abrir. vuelve a la última versión para abrir tus datos.",
+    "return_to_latest": "volver a la última versión",
+    "returning": "volviendo a la última versión…",
+    "couldn_t_return": "no se pudo volver a la última versión: {error}"
   },
   "update_gate": {
     "carry_on": "continuar",
@@ -274,5 +278,9 @@
       "offline": "sin conexión",
       "self-hosted": "autoalojado"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre funciona mejor con un teclado físico. conecta uno y pulsa cualquier tecla: esta nota desaparecerá.",
+    "dismiss": "descartar"
   }
 }

@@ -635,6 +635,49 @@
     "autoDownloadUpdates": {
       "label": "updates automatisch downloaden",
       "description": "nieuwe versies worden op de achtergrond gedownload en wachten af; kalibre schakelt nooit over voordat jij het goedkeurt. als dit uit staat, worden ze alleen gedownload als jij erom vraagt"
+    },
+    "passageCacheMb": {
+      "label": "passagegeheugen",
+      "description": "hoeveel recent gelezen tekst in het geheugen blijft; minder bespaart geheugen, met meer wordt de bibliotheek minder vaak gelezen",
+      "option": {
+        "8": "8 MB",
+        "16": "16 MB",
+        "32": "32 MB",
+        "64": "64 MB",
+        "128": "128 MB"
+      }
+    },
+    "quoteReadsAhead": {
+      "label": "werken tegelijk lezen",
+      "description": "hoeveel werken tegelijk worden gelezen bij het zoeken naar citaten; minder is vriendelijker voor tragere computers",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4",
+        "8": "8"
+      }
+    },
+    "drillSuggestions": {
+      "label": "citaatsuggesties voor oefeningen",
+      "description": "hoeveel citaten de oefenpagina voorstelt",
+      "option": {
+        "5": "5",
+        "10": "10",
+        "20": "20"
+      }
+    },
+    "drillIndexesKept": {
+      "label": "bewaarde zinnenindexen voor oefeningen",
+      "description": "elke wijziging van datasets, spelling of woordenfilter bouwt een nieuwe index op (ongeveer 10–15 MB met de hoofdbibliotheek); oudere worden vrijgegeven",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4"
+      }
+    },
+    "pauseHiddenWork": {
+      "label": "achtergrondwerk pauzeren in verborgen tabbladen",
+      "description": "updatecontroles, de verbindingscontrole, het opnieuw controleren van missies en demo-animaties wachten tot je terugkeert naar het tabblad"
     }
   },
   "actions": {
@@ -780,7 +823,9 @@
     "accessibility": "toegankelijkheid",
     "data": "gegevens",
     "updates": "updates",
-    "manage-data": "gegevens beheren"
+    "manage-data": "gegevens beheren",
+    "versions": "versies",
+    "advanced": "geavanceerd"
   },
   "stepper": {
     "decrease": "{label} verlagen",
@@ -833,5 +878,66 @@
     "recovery_reverted": "je bent teruggegaan naar een eerdere versie. de nieuwere staat er nog; werk bij wanneer je er klaar voor bent.",
     "recovery_held": "kalibre draait de versie die je het laatst hebt goedgekeurd. de nieuwere wacht hierboven op je goedkeuring.",
     "recovery_unavailable": "kalibre kan de updateservice nu niet bereiken en kan dus niet zien of er een eerdere versie is opgeslagen. laad de pagina opnieuw en kijk nog eens."
+  },
+  "versions_panel": {
+    "explain": "dit zijn kopieën van kalibre zelf, bewaard zodat je terug kunt gaan als een update problemen geeft. je eigen gegevens staan apart: een versie herstellen of verwijderen verandert ze nooit.",
+    "looking": "zoeken…",
+    "not_available_here": "hier niet beschikbaar. kalibre bewaart eerdere versies alleen wanneer het via zijn service worker draait; deze pagina doet dat niet.",
+    "none": "er staan nog geen eerdere versies op dit apparaat. bij elke update van kalibre wordt er één bewaard.",
+    "none_unavailable": "er is niets opgeslagen en er kan niets worden hersteld.",
+    "limit": "kalibre bewaart maximaal {count} eerdere versies.",
+    "status_quota": "er is niet genoeg ruimte op dit apparaat om ze allemaal te bewaren, dus sommige eerdere versies kunnen ontbreken.",
+    "status_unavailable": "deze browser laat kalibre geen eerdere versies opslaan, dus er kan geen enkele worden hersteld.",
+    "status_unknown": "kalibre kan niet zien of het eerdere versies heeft kunnen bewaren, dus de lijst hieronder is wat er nu is opgeslagen.",
+    "storage_using": "kalibre en de opgeslagen versies gebruiken {used} van {quota}.",
+    "persisted": "de browser heeft ermee ingestemd ze niet automatisch te wissen.",
+    "keep_safe": "opgeslagen versies beschermen tegen automatisch wissen",
+    "persist_done": "klaar. de browser wist ze niet vanzelf; als je zelf sitegegevens wist, gebeurt dat wel.",
+    "persist_refused": "de browser zei voorlopig nee. opgeslagen versies kunnen nog steeds worden gewist als het apparaat krap in ruimte zit.",
+    "pinned_line": "je draait v{version}, een eerdere versie. nieuwere versies wachten tot je terugkeert naar de nieuwste.",
+    "return_to_latest": "terug naar de nieuwste",
+    "returning": "terug naar de nieuwste versie…",
+    "return_failed": "kon nu niet terug naar de nieuwste versie. er is niets veranderd; probeer het opnieuw.",
+    "version": "v{version}",
+    "build": "build {build}",
+    "state_verified": "geverifieerd",
+    "state_unverified": "niet-geverifieerde kopie",
+    "state_damaged": "beschadigd",
+    "state_incompatible": "niet compatibel met je gegevens",
+    "kept_because": "kan niet worden verwijderd: {reason}.",
+    "protected_in_use": "in gebruik",
+    "protected_way_back": "je weg terug",
+    "protected_held": "wacht op je goedkeuring",
+    "protected_known_good": "laatste versie waarvan bekend is dat hij werkt",
+    "restore": "herstellen",
+    "restore_title": "v{version} herstellen?",
+    "restore_body": "kalibre laadt opnieuw in v{version}. je gegevens blijven zoals ze zijn, en je kunt hier wanneer je wilt terug naar de nieuwste versie.",
+    "restore_confirm": "herstellen en opnieuw laden",
+    "restoring": "herstellen…",
+    "reloading": "hersteld. opnieuw laden in v{version}…",
+    "restore_disabled_here": "je draait deze versie al.",
+    "delete": "verwijderen",
+    "delete_title": "v{version} verwijderen?",
+    "delete_body": "hiermee verdwijnt v{version} als versie waar je naar terug kunt. je gegevens blijven onaangeroerd. als je de sitegegevens van deze browser wist, verdwijnen ook alle opgeslagen versies.",
+    "delete_confirm": "verwijderen",
+    "delete_disabled": "kan niet worden verwijderd: {reason}.",
+    "deleted": "v{version} verwijderd.",
+    "refused_not_found": "die versie is niet meer opgeslagen.",
+    "refused_not_ready": "die versie is nog niet klaar met opslaan.",
+    "refused_corrupt": "die kopie is beschadigd en kan dus niet worden gebruikt.",
+    "refused_incompatible": "je opgeslagen gegevens zijn nieuwer dan die versie begrijpt, dus hij kan niet worden hersteld.",
+    "refused_unsupported": "die versie is te oud om door kalibre te worden hersteld.",
+    "refused_unknown_data_version": "kalibre kan niet zien hoe die versie gegevens opslaat en herstelt hem dus niet.",
+    "refused_unknown_data": "kalibre kan nu niet zien hoe nieuw je opgeslagen gegevens zijn en herstelt dus niets.",
+    "refused_current": "dat is de versie die je draait.",
+    "refused_protected": "die versie is in gebruik of is je weg terug, dus hij kan niet worden verwijderd.",
+    "refused_unavailable": "kalibre kan de updateservice nu niet bereiken. laad de pagina opnieuw en kijk nog eens.",
+    "refused_failed": "dat werkte niet. er is niets veranderd."
+  },
+  "advanced_warning": {
+    "text": "deze instellingen zijn voor mensen die weten wat ze doen. de standaardwaarden passen bij de meeste computers; ze aanpassen kan kalibre langzamer maken of meer geheugen laten gebruiken.",
+    "dismiss": "begrepen",
+    "hide_session": "deze sessie niet meer tonen",
+    "label": "over geavanceerde instellingen"
   }
 }

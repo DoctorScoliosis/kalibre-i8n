@@ -55,8 +55,8 @@
     "document_title": "kalibre · større skærm påkrævet",
     "title": "kalibre kræver en større skærm",
     "phone": "mobiltelefoner understøttes ikke. kalibres skriveflade, værktøjer og spil kræver mere plads, end en telefon kan tilbyde.",
-    "platforms": "brug en computer, en iPad med iPadOS eller en Android-tablet. en liggende visning passer bedst.",
-    "keyboard": "et fysisk tastatur anbefales til længere skrivesessioner, men er ikke påkrævet. skærmtastaturer understøttes fortsat på tablets."
+    "platforms": "brug en computer eller en tablet med tastatur.",
+    "keyboard": "et fysisk tastatur anbefales: touch typing kræver et, og tests og spil er mere retfærdige med et."
   },
   "misc": {
     "kalibre_about": "kalibre, om",
@@ -243,7 +243,11 @@
     "going_back": "går tilbage…",
     "couldn_t_go_back": "kunne ikke gå tilbage: {error}",
     "previous_version_unavailable": "den forrige version er ikke længere tilgængelig",
-    "previous_version_missing": "den forrige kalibre-version (v{version}) er ikke længere gemt på denne enhed, så der er intet at gå tilbage til."
+    "previous_version_missing": "den forrige kalibre-version (v{version}) er ikke længere gemt på denne enhed, så der er intet at gå tilbage til.",
+    "restored_build_note": "denne kopi af kalibre blev gendannet fra en tidligere version, og dine gemte data er nyere, end den kan åbne. gå tilbage til den nyeste version for at åbne dine data.",
+    "return_to_latest": "gå tilbage til den nyeste version",
+    "returning": "går tilbage til den nyeste version…",
+    "couldn_t_return": "kunne ikke gå tilbage til den nyeste version: {error}"
   },
   "update_gate": {
     "carry_on": "fortsæt",
@@ -274,5 +278,9 @@
       "offline": "offline",
       "self-hosted": "selvhostet"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre fungerer bedst med et fysisk tastatur. tilslut et, og tryk på en vilkårlig tast, så forsvinder denne note.",
+    "dismiss": "afvis"
   }
 }

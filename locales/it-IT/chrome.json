@@ -55,8 +55,8 @@
     "document_title": "kalibre · schermo più grande richiesto",
     "title": "kalibre ha bisogno di uno schermo più grande",
     "phone": "i telefoni non sono supportati. l’area di digitazione, gli strumenti e i giochi di kalibre richiedono più spazio di quanto uno smartphone possa offrire.",
-    "platforms": "usa un computer, un iPad con iPadOS o un tablet Android. la visualizzazione orizzontale è la più confortevole.",
-    "keyboard": "si consiglia una tastiera fisica per sessioni di digitazione prolungate, ma non è obbligatoria. le tastiere su schermo rimangono supportate sui tablet."
+    "platforms": "usa un computer, o un tablet con tastiera.",
+    "keyboard": "si consiglia una tastiera fisica: la scrittura a tocco ne ha bisogno, e test e giochi sono più equi con una."
   },
   "misc": {
     "kalibre_about": "kalibre, informazioni",
@@ -243,7 +243,11 @@
     "going_back": "ritorno in corso…",
     "couldn_t_go_back": "impossibile tornare indietro: {error}",
     "previous_version_unavailable": "la versione precedente non è più disponibile",
-    "previous_version_missing": "la versione precedente di kalibre (v{version}) non è più salvata su questo dispositivo, quindi non c’è nulla a cui tornare."
+    "previous_version_missing": "la versione precedente di kalibre (v{version}) non è più salvata su questo dispositivo, quindi non c’è nulla a cui tornare.",
+    "restored_build_note": "questa copia di kalibre è stata ripristinata da una versione precedente e i tuoi dati salvati sono più recenti di quanto riesca ad aprire. torna all’ultima versione per aprire i tuoi dati.",
+    "return_to_latest": "torna all’ultima versione",
+    "returning": "ritorno all’ultima versione…",
+    "couldn_t_return": "impossibile tornare all’ultima versione: {error}"
   },
   "update_gate": {
     "carry_on": "continua",
@@ -274,5 +278,9 @@
       "offline": "offline",
       "self-hosted": "autogestito"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre funziona meglio con una tastiera fisica. collegala e premi un tasto qualsiasi: questa nota sparirà.",
+    "dismiss": "ignora"
   }
 }

@@ -55,8 +55,8 @@
     "document_title": "kalibre · tela maior necessária",
     "title": "o kalibre precisa de uma tela maior",
     "phone": "celulares não são compatíveis. a área de digitação, as ferramentas e os jogos do kalibre precisam de mais espaço do que um telefone pode oferecer.",
-    "platforms": "use um computador, um iPad com iPadOS ou um tablet Android. a orientação paisagem é a mais confortável.",
-    "keyboard": "um teclado físico é recomendado para sessões de digitação mais longas, mas não é obrigatório. teclados virtuais continuam sendo suportados em tablets."
+    "platforms": "use um computador, ou um tablet com teclado.",
+    "keyboard": "um teclado físico é recomendado: a digitação por toque precisa de um, e testes e jogos são mais justos com ele."
   },
   "misc": {
     "kalibre_about": "kalibre, sobre",
@@ -243,7 +243,11 @@
     "going_back": "voltando…",
     "couldn_t_go_back": "não foi possível voltar: {error}",
     "previous_version_unavailable": "a versão anterior não está mais disponível",
-    "previous_version_missing": "a versão anterior do kalibre (v{version}) não está mais guardada neste dispositivo, então não há nada para onde voltar."
+    "previous_version_missing": "a versão anterior do kalibre (v{version}) não está mais guardada neste dispositivo, então não há nada para onde voltar.",
+    "restored_build_note": "esta cópia do kalibre foi restaurada de uma versão anterior, e seus dados salvos são mais novos do que ela consegue abrir. volte para a versão mais recente para abrir seus dados.",
+    "return_to_latest": "voltar para a versão mais recente",
+    "returning": "voltando para a versão mais recente…",
+    "couldn_t_return": "não foi possível voltar para a versão mais recente: {error}"
   },
   "update_gate": {
     "carry_on": "continuar",
@@ -274,5 +278,9 @@
       "offline": "offline",
       "self-hosted": "hospedado por você"
     }
+  },
+  "keyboard_note": {
+    "text": "o kalibre funciona melhor com um teclado físico. conecte um e pressione qualquer tecla: esta nota desaparece.",
+    "dismiss": "dispensar"
   }
 }

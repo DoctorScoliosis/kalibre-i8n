@@ -635,6 +635,49 @@
     "autoDownloadUpdates": {
       "label": "download opdateringer automatisk",
       "description": "nye versioner downloades i baggrunden og venter; kalibre skifter aldrig, før du godkender det. slået fra downloades de kun, når du beder om det"
+    },
+    "passageCacheMb": {
+      "label": "hukommelse til afsnit",
+      "description": "hvor meget nyligt læst tekst der bliver i hukommelsen; mindre sparer hukommelse, mere læser biblioteket sjældnere",
+      "option": {
+        "8": "8 MB",
+        "16": "16 MB",
+        "32": "32 MB",
+        "64": "64 MB",
+        "128": "128 MB"
+      }
+    },
+    "quoteReadsAhead": {
+      "label": "værker læst samtidig",
+      "description": "hvor mange værker der læses samtidig, mens der ledes efter citater; færre er skånsomt for langsommere computere",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4",
+        "8": "8"
+      }
+    },
+    "drillSuggestions": {
+      "label": "foreslåede citater til øvelse",
+      "description": "hvor mange citater der foreslås på øvelsessiden",
+      "option": {
+        "5": "5",
+        "10": "10",
+        "20": "20"
+      }
+    },
+    "drillIndexesKept": {
+      "label": "gemte sætningsindekser til øvelser",
+      "description": "hver ændring af datasæt, stavning eller ordfilter bygger et nyt indeks (cirka 10–15 MB med hovedbiblioteket); ældre indekser frigives",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4"
+      }
+    },
+    "pauseHiddenWork": {
+      "label": "sæt baggrundsarbejde på pause i skjulte faner",
+      "description": "opdateringstjek, forbindelsestjek, gentjek af opgaver og demoanimationer venter, til du vender tilbage til fanen"
     }
   },
   "actions": {
@@ -780,7 +823,9 @@
     "accessibility": "tillgänglighet",
     "data": "data",
     "updates": "opdateringer",
-    "manage-data": "administrer data"
+    "manage-data": "administrer data",
+    "versions": "versioner",
+    "advanced": "avanceret"
   },
   "stepper": {
     "decrease": "reduser {label}",
@@ -833,5 +878,66 @@
     "recovery_reverted": "du gik tilbage til en tidligere version. den nyere er stadig gemt; opdater til den, når du er klar.",
     "recovery_held": "kalibre kører den version, du sidst godkendte. den nyere venter på din godkendelse ovenfor.",
     "recovery_unavailable": "kalibre kan ikke nå sin opdateringstjeneste lige nu, så den kan ikke se, om en tidligere version er gemt. genindlæs siden og kig igen."
+  },
+  "versions_panel": {
+    "explain": "dette er kopier af kalibre selv, gemt så du kan gå tilbage, hvis en opdatering driller. dine egne data er adskilt: at gendanne eller slette en version ændrer dem aldrig.",
+    "looking": "leder…",
+    "not_available_here": "ikke tilgængelig her. kalibre gemmer kun tidligere versioner, når den kører via sin service worker, og det gør denne side ikke.",
+    "none": "der er endnu ikke gemt tidligere versioner på denne enhed. der gemmes én, hver gang kalibre opdateres.",
+    "none_unavailable": "der er intet gemt, og intet kan gendannes.",
+    "limit": "kalibre gemmer op til {count} tidligere versioner.",
+    "status_quota": "der er ikke plads nok på denne enhed til at gemme dem alle, så nogle tidligere versioner kan mangle.",
+    "status_unavailable": "denne browser tillader ikke, at kalibre gemmer tidligere versioner, så ingen kan gendannes.",
+    "status_unknown": "kalibre kan ikke afgøre, om det er lykkedes at gemme tidligere versioner, så listen nedenfor viser, hvad der er gemt lige nu.",
+    "storage_using": "kalibre og dens gemte versioner bruger {used} af {quota}.",
+    "persisted": "browseren har accepteret, at de ikke ryddes automatisk.",
+    "keep_safe": "beskyt de gemte versioner mod automatisk rydning",
+    "persist_done": "færdig. browseren rydder dem ikke af sig selv; rydder du selv webstedsdata, forsvinder de stadig.",
+    "persist_refused": "browseren sagde nej for nu. gemte versioner kan stadig blive ryddet, når enheden mangler plads.",
+    "pinned_line": "du kører v{version}, en tidligere version. nyere versioner venter, til du vender tilbage til den nyeste.",
+    "return_to_latest": "gå tilbage til den nyeste",
+    "returning": "går tilbage til den nyeste version…",
+    "return_failed": "kunne ikke gå tilbage til den nyeste version lige nu. intet er ændret; prøv igen.",
+    "version": "v{version}",
+    "build": "build {build}",
+    "state_verified": "verificeret",
+    "state_unverified": "ikke verificeret kopi",
+    "state_damaged": "beskadiget",
+    "state_incompatible": "uforenelig med dine data",
+    "kept_because": "kan ikke slettes: {reason}.",
+    "protected_in_use": "i brug",
+    "protected_way_back": "din vej tilbage",
+    "protected_held": "venter på din godkendelse",
+    "protected_known_good": "sidste version, der vides at virke",
+    "restore": "gendan",
+    "restore_title": "gendan v{version}?",
+    "restore_body": "kalibre genindlæses i v{version}. dine data forbliver, som de er, og du kan når som helst gå tilbage til den nyeste version her.",
+    "restore_confirm": "gendan og genindlæs",
+    "restoring": "gendanner…",
+    "reloading": "gendannet. genindlæser i v{version}…",
+    "restore_disabled_here": "du kører allerede denne version.",
+    "delete": "slet",
+    "delete_title": "slet v{version}?",
+    "delete_body": "dette fjerner v{version} som en version, du kan gå tilbage til. dine data berøres ikke. rydder du browserens webstedsdata, fjernes alle gemte versioner også.",
+    "delete_confirm": "slet den",
+    "delete_disabled": "kan ikke slettes: {reason}.",
+    "deleted": "v{version} er slettet.",
+    "refused_not_found": "den version er ikke længere gemt.",
+    "refused_not_ready": "den version er ikke færdig med at blive gemt.",
+    "refused_corrupt": "den kopi er beskadiget, så den kan ikke bruges.",
+    "refused_incompatible": "dine gemte data er nyere, end den version forstår, så den kan ikke gendannes.",
+    "refused_unsupported": "den version er for gammel til, at kalibre kan gendanne den.",
+    "refused_unknown_data_version": "kalibre kan ikke afgøre, hvordan den version gemmer data, så den gendanner den ikke.",
+    "refused_unknown_data": "kalibre kan ikke afgøre, hvor nye dine gemte data er lige nu, så den gendanner intet.",
+    "refused_current": "det er den version, du kører.",
+    "refused_protected": "den version er i brug eller er din vej tilbage, så den kan ikke slettes.",
+    "refused_unavailable": "kalibre kan ikke få fat i sin opdateringstjeneste lige nu. genindlæs siden, og kig igen.",
+    "refused_failed": "det virkede ikke. intet er ændret."
+  },
+  "advanced_warning": {
+    "text": "disse indstillinger er for folk, der ved, hvad de laver. standardværdierne passer til de fleste computere; ændrer du dem, kan kalibre blive langsommere eller bruge mere hukommelse.",
+    "dismiss": "forstået",
+    "hide_session": "vis ikke igen i denne session",
+    "label": "om avancerede indstillinger"
   }
 }

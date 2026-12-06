@@ -1177,8 +1177,8 @@
         "document_title": "kalibre · se necesita una pantalla más grande",
         "title": "kalibre necesita una pantalla más grande",
         "phone": "los teléfonos no son compatibles. la superficie de mecanografía, las herramientas y los juegos de kalibre necesitan más espacio del que puede ofrecer un teléfono.",
-        "platforms": "usa un ordenador, un iPad con iPadOS o una tableta Android. la orientación horizontal resulta más cómoda.",
-        "keyboard": "se recomienda un teclado físico para sesiones de mecanografía largas, pero no es obligatorio. los teclados en pantalla siguen siendo compatibles en tabletas."
+        "platforms": "usa un ordenador, o una tableta con teclado.",
+        "keyboard": "se recomienda un teclado físico: la mecanografía a ciegas lo necesita, y las pruebas y los juegos son más justos con uno."
       },
       "misc": {
         "kalibre_about": "kalibre, acerca de",
@@ -1365,7 +1365,11 @@
         "going_back": "volviendo atrás…",
         "couldn_t_go_back": "no se pudo volver atrás: {error}",
         "previous_version_unavailable": "la versión anterior ya no está disponible",
-        "previous_version_missing": "la versión anterior de kalibre (v{version}) ya no está guardada en este dispositivo, así que no hay nada a lo que volver."
+        "previous_version_missing": "la versión anterior de kalibre (v{version}) ya no está guardada en este dispositivo, así que no hay nada a lo que volver.",
+        "restored_build_note": "esta copia de kalibre se ha restaurado desde una versión anterior, y tus datos guardados son más recientes de lo que puede abrir. vuelve a la última versión para abrir tus datos.",
+        "return_to_latest": "volver a la última versión",
+        "returning": "volviendo a la última versión…",
+        "couldn_t_return": "no se pudo volver a la última versión: {error}"
       },
       "update_gate": {
         "carry_on": "continuar",
@@ -1396,6 +1400,10 @@
           "offline": "sin conexión",
           "self-hosted": "autoalojado"
         }
+      },
+      "keyboard_note": {
+        "text": "kalibre funciona mejor con un teclado físico. conecta uno y pulsa cualquier tecla: esta nota desaparecerá.",
+        "dismiss": "descartar"
       }
     },
     "commands": {
@@ -7013,7 +7021,34 @@
         "language_detail": {
           "en-US": "ortografía adaptada",
           "fr-FR": "francés (Francia)",
-          "zh-CN": "chino simplificado"
+          "zh-CN": "chino simplificado",
+          "da-DK": "danés",
+          "de-DE": "alemán",
+          "es-ES": "español (España)",
+          "it-IT": "italiano",
+          "nb-NO": "noruego (Bokmål)",
+          "nl-NL": "neerlandés (Países Bajos)",
+          "pt-BR": "portugués (Brasil)",
+          "sv-SE": "sueco"
+        },
+        "back": "atrás",
+        "next": "siguiente",
+        "finish": "finalizar",
+        "downloads_note": "descargando los libros en segundo plano, {percent}%",
+        "intro": {
+          "loading": "cargando",
+          "begin": "haz clic en cualquier sitio o pulsa cualquier tecla para empezar",
+          "begin_touch": "toca en cualquier sitio para empezar",
+          "logo_alt": "midnight summer",
+          "skip": "omitir la introducción",
+          "continue": "continuar",
+          "saving_icon": "este icono aparece mientras kalibre guarda.",
+          "keep_open": "mantén esta pestaña abierta hasta que desaparezca."
+        },
+        "outro": {
+          "hope_you_enjoy": "Esperamos que disfrutes de kalibre.",
+          "fetching": "todavía descargando los libros y el diccionario",
+          "start_without_waiting": "empezar sin esperar"
         }
       },
       "passkey_utils": {
@@ -8058,6 +8093,49 @@
         "autoDownloadUpdates": {
           "label": "descargar actualizaciones automáticamente",
           "description": "las versiones nuevas se descargan en segundo plano y esperan; kalibre nunca cambia hasta que lo apruebes. si está desactivado, solo se descargan cuando lo pides"
+        },
+        "passageCacheMb": {
+          "label": "memoria de pasajes",
+          "description": "cuánto texto leído recientemente permanece en memoria; un valor bajo ahorra memoria y uno alto lee la biblioteca con menos frecuencia",
+          "option": {
+            "8": "8 MB",
+            "16": "16 MB",
+            "32": "32 MB",
+            "64": "64 MB",
+            "128": "128 MB"
+          }
+        },
+        "quoteReadsAhead": {
+          "label": "obras leídas a la vez",
+          "description": "cuántas obras se leen a la vez mientras se buscan citas; un valor bajo es más suave con los ordenadores lentos",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4",
+            "8": "8"
+          }
+        },
+        "drillSuggestions": {
+          "label": "sugerencias de citas para practicar",
+          "description": "cuántas citas sugiere la página de práctica",
+          "option": {
+            "5": "5",
+            "10": "10",
+            "20": "20"
+          }
+        },
+        "drillIndexesKept": {
+          "label": "índices de frases de práctica guardados",
+          "description": "cada cambio de conjuntos de datos, ortografía o filtro de palabras crea un índice nuevo (unos 10–15 MB con la biblioteca principal); los antiguos se descartan",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4"
+          }
+        },
+        "pauseHiddenWork": {
+          "label": "pausar el trabajo en segundo plano en las pestañas ocultas",
+          "description": "las comprobaciones de actualización, la comprobación de conexión, las comprobaciones periódicas de misiones y las animaciones de demostración esperan a que vuelvas a la pestaña"
         }
       },
       "actions": {
@@ -8203,7 +8281,9 @@
         "accessibility": "accesibilidad",
         "data": "datos",
         "updates": "actualizaciones",
-        "manage-data": "gestionar datos"
+        "manage-data": "gestionar datos",
+        "versions": "versiones",
+        "advanced": "avanzado"
       },
       "stepper": {
         "decrease": "disminuir {label}",
@@ -8256,6 +8336,67 @@
         "recovery_reverted": "has vuelto a una versión anterior. la más reciente sigue guardada; actualiza a ella cuando quieras.",
         "recovery_held": "kalibre usa la última versión que aprobaste. la más reciente espera tu aprobación más arriba.",
         "recovery_unavailable": "kalibre no puede conectar ahora mismo con su servicio de actualizaciones, así que no sabe si hay una versión anterior guardada. recarga la página y vuelve a mirar."
+      },
+      "versions_panel": {
+        "explain": "son copias de kalibre en sí, guardadas para que puedas volver si una actualización da problemas. tus propios datos están aparte: restaurar o eliminar una versión nunca los cambia.",
+        "looking": "buscando…",
+        "not_available_here": "no está disponible aquí. kalibre solo guarda versiones anteriores cuando funciona a través de su service worker, y esta página no lo usa.",
+        "none": "todavía no hay ninguna versión anterior guardada en este dispositivo. se guarda una cada vez que kalibre se actualiza.",
+        "none_unavailable": "no hay nada guardado y no se puede restaurar nada.",
+        "limit": "kalibre guarda hasta {count} versiones anteriores.",
+        "status_quota": "no hay espacio suficiente en este dispositivo para guardarlas todas, así que puede que falten algunas versiones anteriores.",
+        "status_unavailable": "este navegador no deja que kalibre guarde versiones anteriores, así que no se puede restaurar ninguna.",
+        "status_unknown": "kalibre no puede saber si ha podido guardar versiones anteriores, así que la lista de abajo es lo que hay guardado ahora mismo.",
+        "storage_using": "kalibre y sus versiones guardadas están usando {used} de {quota}.",
+        "persisted": "el navegador ha aceptado no borrarlas automáticamente.",
+        "keep_safe": "proteger las versiones guardadas del borrado automático",
+        "persist_done": "listo. el navegador no las borrará por su cuenta; si borras tú los datos del sitio, sí desaparecerán.",
+        "persist_refused": "el navegador ha dicho que no por ahora. las versiones guardadas aún pueden borrarse si al dispositivo le falta espacio.",
+        "pinned_line": "estás usando la v{version}, una versión anterior. las versiones más nuevas esperan a que vuelvas a la última.",
+        "return_to_latest": "volver a la última",
+        "returning": "volviendo a la última versión…",
+        "return_failed": "ahora mismo no se ha podido volver a la última versión. no ha cambiado nada; inténtalo de nuevo.",
+        "version": "v{version}",
+        "build": "compilación {build}",
+        "state_verified": "verificada",
+        "state_unverified": "copia sin verificar",
+        "state_damaged": "dañada",
+        "state_incompatible": "incompatible con tus datos",
+        "kept_because": "no se puede eliminar: {reason}.",
+        "protected_in_use": "en uso",
+        "protected_way_back": "tu camino de vuelta",
+        "protected_held": "esperando tu aprobación",
+        "protected_known_good": "última versión que se sabe que funciona",
+        "restore": "restaurar",
+        "restore_title": "¿restaurar la v{version}?",
+        "restore_body": "kalibre se recargará con la v{version}. tus datos se quedan como están, y puedes volver aquí a la última versión cuando quieras.",
+        "restore_confirm": "restaurar y recargar",
+        "restoring": "restaurando…",
+        "reloading": "restaurada. recargando con la v{version}…",
+        "restore_disabled_here": "ya estás usando esta versión.",
+        "delete": "eliminar",
+        "delete_title": "¿eliminar la v{version}?",
+        "delete_body": "esto quita la v{version} de las versiones a las que puedes volver. tus datos no se tocan. borrar los datos del sitio de este navegador también eliminaría todas las versiones guardadas.",
+        "delete_confirm": "eliminarla",
+        "delete_disabled": "no se puede eliminar: {reason}.",
+        "deleted": "se ha eliminado la v{version}.",
+        "refused_not_found": "esa versión ya no está guardada.",
+        "refused_not_ready": "esa versión aún no ha terminado de guardarse.",
+        "refused_corrupt": "esa copia está dañada, así que no se puede usar.",
+        "refused_incompatible": "tus datos guardados son más recientes de lo que esa versión entiende, así que no se puede restaurar.",
+        "refused_unsupported": "esa versión es demasiado antigua para que kalibre pueda restaurarla.",
+        "refused_unknown_data_version": "kalibre no sabe cómo guarda los datos esa versión, así que no la restaurará.",
+        "refused_unknown_data": "kalibre no sabe ahora mismo cuán recientes son tus datos guardados, así que no restaurará nada.",
+        "refused_current": "esa es la versión que estás usando.",
+        "refused_protected": "esa versión está en uso o es tu camino de vuelta, así que no se puede eliminar.",
+        "refused_unavailable": "kalibre no puede conectar con su servicio de actualizaciones ahora mismo. recarga la página y vuelve a mirar.",
+        "refused_failed": "eso no ha funcionado. no ha cambiado nada."
+      },
+      "advanced_warning": {
+        "text": "estos ajustes son para quienes saben lo que hacen. los valores predeterminados van bien en la mayoría de ordenadores; cambiarlos puede hacer que kalibre vaya más lento o use más memoria.",
+        "dismiss": "entendido",
+        "hide_session": "no mostrar de nuevo en esta sesión",
+        "label": "acerca de los ajustes avanzados"
       }
     },
     "stats": {

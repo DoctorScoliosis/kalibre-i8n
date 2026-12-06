@@ -1177,8 +1177,8 @@
         "document_title": "Kalibre · größerer Bildschirm erforderlich",
         "title": "Kalibre benötigt einen größeren Bildschirm",
         "phone": "Smartphones werden nicht unterstützt. Die Tippfläche, Werkzeuge und Spiele von Kalibre benötigen mehr Platz, als ein Smartphone bieten kann.",
-        "platforms": "Verwenden Sie einen Computer, ein iPad mit iPadOS oder ein Android-Tablet. Eine Querformatansicht ist am angenehmsten.",
-        "keyboard": "Für längere Tipp-Sitzungen wird eine physische Tastatur empfohlen, sie ist jedoch nicht erforderlich. Bildschirmtastaturen auf Tablets werden weiterhin unterstützt."
+        "platforms": "Verwenden Sie einen Computer oder ein Tablet mit Tastatur.",
+        "keyboard": "Eine physische Tastatur wird empfohlen: Blindschreiben braucht eine, und Tests und Spiele sind damit fairer."
       },
       "misc": {
         "kalibre_about": "Kaliber, etwa",
@@ -1365,7 +1365,11 @@
         "going_back": "zurückkehren…",
         "couldn_t_go_back": "Zurückgehen fehlgeschlagen: {error}",
         "previous_version_unavailable": "die vorherige Version ist nicht mehr verfügbar",
-        "previous_version_missing": "Die vorherige kalibre-Version (v{version}) ist nicht mehr auf diesem Gerät gespeichert, deshalb gibt es nichts, wozu Sie zurückkehren könnten."
+        "previous_version_missing": "Die vorherige kalibre-Version (v{version}) ist nicht mehr auf diesem Gerät gespeichert, deshalb gibt es nichts, wozu Sie zurückkehren könnten.",
+        "restored_build_note": "Diese Kopie von kalibre wurde aus einer früheren Version wiederhergestellt, und Ihre gespeicherten Daten sind neuer, als sie öffnen kann. Kehren Sie zur neuesten Version zurück, um Ihre Daten zu öffnen.",
+        "return_to_latest": "Zur neuesten Version zurückkehren",
+        "returning": "Zurück zur neuesten Version…",
+        "couldn_t_return": "Konnte nicht zur neuesten Version zurückkehren: {error}"
       },
       "update_gate": {
         "carry_on": "Weiterführen",
@@ -1396,6 +1400,10 @@
           "offline": "Offline",
           "self-hosted": "Selbstgehostet"
         }
+      },
+      "keyboard_note": {
+        "text": "kalibre funktioniert am besten mit einer physischen Tastatur. Schließen Sie eine an und drücken Sie eine beliebige Taste, dann verschwindet dieser Hinweis.",
+        "dismiss": "Ausblenden"
       }
     },
     "commands": {
@@ -7013,7 +7021,34 @@
         "language_detail": {
           "en-US": "Angepasste Schreibweise",
           "fr-FR": "Französisch (Frankreich)",
-          "zh-CN": "Chinesisch vereinfacht"
+          "zh-CN": "Chinesisch vereinfacht",
+          "da-DK": "Dänisch",
+          "de-DE": "Deutsch",
+          "es-ES": "Spanisch (Spanien)",
+          "it-IT": "Italienisch",
+          "nb-NO": "Norwegisch (Bokmål)",
+          "nl-NL": "Niederländisch (Niederlande)",
+          "pt-BR": "Portugiesisch (Brasilien)",
+          "sv-SE": "Schwedisch"
+        },
+        "back": "Zurück",
+        "next": "Weiter",
+        "finish": "Fertig",
+        "downloads_note": "Bücher werden im Hintergrund geladen, {percent} %",
+        "intro": {
+          "loading": "Lädt",
+          "begin": "Klicken Sie irgendwo oder drücken Sie eine beliebige Taste, um zu beginnen.",
+          "begin_touch": "Tippen Sie irgendwo, um zu beginnen.",
+          "logo_alt": "midnight summer",
+          "skip": "Intro überspringen",
+          "continue": "Weiter",
+          "saving_icon": "Dieses Symbol wird angezeigt, während kalibre speichert.",
+          "keep_open": "Bitte lassen Sie diesen Tab offen, bis er verschwindet."
+        },
+        "outro": {
+          "hope_you_enjoy": "Wir hoffen, kalibre gefällt Ihnen.",
+          "fetching": "Bücher und Wörterbuch werden noch geladen",
+          "start_without_waiting": "Ohne Warten starten"
         }
       },
       "passkey_utils": {
@@ -8058,6 +8093,49 @@
         "autoDownloadUpdates": {
           "label": "Updates automatisch herunterladen",
           "description": "Neue Versionen werden im Hintergrund heruntergeladen und warten; kalibre wechselt nie, bevor Sie zustimmen. Ist die Option aus, werden sie nur auf Ihre Anfrage heruntergeladen."
+        },
+        "passageCacheMb": {
+          "label": "Passagenspeicher",
+          "description": "Wie viel zuletzt gelesener Text im Speicher bleibt; weniger spart Speicher, mit mehr wird die Bibliothek seltener gelesen.",
+          "option": {
+            "8": "8 MB",
+            "16": "16 MB",
+            "32": "32 MB",
+            "64": "64 MB",
+            "128": "128 MB"
+          }
+        },
+        "quoteReadsAhead": {
+          "label": "Werke gleichzeitig lesen",
+          "description": "Wie viele Werke beim Finden von Zitaten zusammen gelesen werden; weniger ist schonender für langsamere Computer.",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4",
+            "8": "8"
+          }
+        },
+        "drillSuggestions": {
+          "label": "Zitatvorschläge für Übungen",
+          "description": "Wie viele Zitate die Übungsseite vorschlägt.",
+          "option": {
+            "5": "5",
+            "10": "10",
+            "20": "20"
+          }
+        },
+        "drillIndexesKept": {
+          "label": "Behaltene Satzindizes für Übungen",
+          "description": "Jede Änderung an Datensätzen, Rechtschreibung oder Wortfilter baut einen neuen Index auf (etwa 10–15 MB mit der Hauptbibliothek); ältere werden verworfen.",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4"
+          }
+        },
+        "pauseHiddenWork": {
+          "label": "Hintergrundarbeit in ausgeblendeten Tabs pausieren",
+          "description": "Update-Prüfungen, die Verbindungsprüfung, das erneute Prüfen von Quests und Demo-Animationen warten, bis Sie zum Tab zurückkehren."
         }
       },
       "actions": {
@@ -8203,7 +8281,9 @@
         "accessibility": "Zugänglichkeit",
         "data": "Daten",
         "updates": "Updates",
-        "manage-data": "Daten verwalten"
+        "manage-data": "Daten verwalten",
+        "versions": "Versionen",
+        "advanced": "Erweitert"
       },
       "stepper": {
         "decrease": "Abnahme {label}",
@@ -8256,6 +8336,67 @@
         "recovery_reverted": "Sie sind zu einer früheren Version zurückgekehrt. Die neuere ist weiterhin gespeichert; aktualisieren Sie darauf, wenn Sie bereit sind.",
         "recovery_held": "kalibre läuft mit der Version, die Sie zuletzt bestätigt haben. Die neuere wartet oben auf Ihre Bestätigung.",
         "recovery_unavailable": "kalibre erreicht seinen Update-Worker gerade nicht und kann daher nicht feststellen, ob eine frühere Version gespeichert ist. Laden Sie die Seite neu und schauen Sie noch einmal nach."
+      },
+      "versions_panel": {
+        "explain": "Dies sind Kopien von kalibre selbst. Sie werden aufbewahrt, damit Sie zurückgehen können, falls ein Update Probleme macht. Ihre eigenen Daten sind getrennt: Das Wiederherstellen oder Löschen einer Version ändert sie nie.",
+        "looking": "Suche…",
+        "not_available_here": "Hier nicht verfügbar. kalibre behält frühere Versionen nur, wenn es über seinen Service Worker läuft; diese Seite tut das nicht.",
+        "none": "Auf diesem Gerät sind noch keine früheren Versionen gespeichert. Bei jedem Update von kalibre wird eine behalten.",
+        "none_unavailable": "Es ist nichts gespeichert, und nichts kann wiederhergestellt werden.",
+        "limit": "kalibre behält bis zu {count} früheren Versionen.",
+        "status_quota": "Auf diesem Gerät ist nicht genug Platz, um alle zu behalten, daher können einige frühere Versionen fehlen.",
+        "status_unavailable": "Dieser Browser lässt kalibre keine früheren Versionen speichern, daher kann keine wiederhergestellt werden.",
+        "status_unknown": "kalibre kann nicht feststellen, ob es frühere Versionen behalten konnte; die Liste unten zeigt, was gerade gespeichert ist.",
+        "storage_using": "kalibre und seine gespeicherten Versionen verwenden {used} von {quota}.",
+        "persisted": "Der Browser hat zugestimmt, sie nicht automatisch zu löschen.",
+        "keep_safe": "Gespeicherte Versionen vor automatischem Löschen schützen",
+        "persist_done": "Fertig. Der Browser löscht sie nicht von selbst; wenn Sie die Websitedaten selbst löschen, werden sie trotzdem entfernt.",
+        "persist_refused": "Der Browser hat vorerst abgelehnt. Gespeicherte Versionen können trotzdem gelöscht werden, wenn der Platz auf dem Gerät knapp wird.",
+        "pinned_line": "Sie führen v{version} aus, eine frühere Version. Neuere Versionen warten, bis Sie zur neuesten zurückkehren.",
+        "return_to_latest": "Zur neuesten Version zurückkehren",
+        "returning": "Zurück zur neuesten Version…",
+        "return_failed": "Die Rückkehr zur neuesten Version hat gerade nicht geklappt. Es hat sich nichts geändert; versuchen Sie es erneut.",
+        "version": "v{version}",
+        "build": "Build {build}",
+        "state_verified": "Geprüft",
+        "state_unverified": "Ungeprüfte Kopie",
+        "state_damaged": "Beschädigt",
+        "state_incompatible": "Nicht mit Ihren Daten kompatibel",
+        "kept_because": "Kann nicht gelöscht werden: {reason}.",
+        "protected_in_use": "In Verwendung",
+        "protected_way_back": "Ihr Weg zurück",
+        "protected_held": "Wartet auf Ihre Zustimmung",
+        "protected_known_good": "Letzte Version, die bekanntermaßen funktioniert",
+        "restore": "Wiederherstellen",
+        "restore_title": "v{version} wiederherstellen?",
+        "restore_body": "kalibre lädt v{version} neu. Ihre Daten bleiben unverändert, und Sie können jederzeit hier zur neuesten Version zurückkehren.",
+        "restore_confirm": "Wiederherstellen und neu laden",
+        "restoring": "Wird wiederhergestellt…",
+        "reloading": "Wiederhergestellt. Wird in v{version} neu geladen…",
+        "restore_disabled_here": "Sie führen diese Version bereits aus.",
+        "delete": "Löschen",
+        "delete_title": "v{version} löschen?",
+        "delete_body": "Damit fällt v{version} als Version weg, zu der Sie zurückkehren können. Ihre Daten bleiben unberührt. Wenn Sie die Websitedaten dieses Browsers löschen, werden auch alle gespeicherten Versionen entfernt.",
+        "delete_confirm": "Löschen",
+        "delete_disabled": "Kann nicht gelöscht werden: {reason}.",
+        "deleted": "v{version} gelöscht.",
+        "refused_not_found": "Diese Version ist nicht mehr gespeichert.",
+        "refused_not_ready": "Diese Version wurde noch nicht fertig gespeichert.",
+        "refused_corrupt": "Diese Kopie ist beschädigt und kann daher nicht verwendet werden.",
+        "refused_incompatible": "Ihre gespeicherten Daten sind neuer, als diese Version versteht, daher kann sie nicht wiederhergestellt werden.",
+        "refused_unsupported": "Diese Version ist zu alt, als dass kalibre sie wiederherstellen könnte.",
+        "refused_unknown_data_version": "kalibre kann nicht feststellen, wie diese Version Daten speichert, und stellt sie daher nicht wieder her.",
+        "refused_unknown_data": "kalibre kann gerade nicht feststellen, wie neu Ihre gespeicherten Daten sind, und stellt daher nichts wiederher.",
+        "refused_current": "Das ist die Version, die Sie gerade ausführen.",
+        "refused_protected": "Diese Version wird verwendet oder ist Ihr Weg zurück, daher kann sie nicht gelöscht werden.",
+        "refused_unavailable": "kalibre erreicht seinen Update-Worker gerade nicht. Laden Sie die Seite neu und schauen Sie noch einmal nach.",
+        "refused_failed": "Das hat nicht funktioniert. Es hat sich nichts geändert."
+      },
+      "advanced_warning": {
+        "text": "Diese Einstellungen sind für Leute, die wissen, was sie tun. Die Standardwerte passen zu den meisten Computern; Änderungen können kalibre langsamer machen oder mehr Speicher verbrauchen.",
+        "dismiss": "Verstanden",
+        "hide_session": "In dieser Sitzung nicht mehr anzeigen",
+        "label": "Über erweiterte Einstellungen"
       }
     },
     "stats": {

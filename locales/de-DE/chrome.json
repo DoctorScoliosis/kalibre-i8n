@@ -55,8 +55,8 @@
     "document_title": "Kalibre · größerer Bildschirm erforderlich",
     "title": "Kalibre benötigt einen größeren Bildschirm",
     "phone": "Smartphones werden nicht unterstützt. Die Tippfläche, Werkzeuge und Spiele von Kalibre benötigen mehr Platz, als ein Smartphone bieten kann.",
-    "platforms": "Verwenden Sie einen Computer, ein iPad mit iPadOS oder ein Android-Tablet. Eine Querformatansicht ist am angenehmsten.",
-    "keyboard": "Für längere Tipp-Sitzungen wird eine physische Tastatur empfohlen, sie ist jedoch nicht erforderlich. Bildschirmtastaturen auf Tablets werden weiterhin unterstützt."
+    "platforms": "Verwenden Sie einen Computer oder ein Tablet mit Tastatur.",
+    "keyboard": "Eine physische Tastatur wird empfohlen: Blindschreiben braucht eine, und Tests und Spiele sind damit fairer."
   },
   "misc": {
     "kalibre_about": "Kaliber, etwa",
@@ -243,7 +243,11 @@
     "going_back": "zurückkehren…",
     "couldn_t_go_back": "Zurückgehen fehlgeschlagen: {error}",
     "previous_version_unavailable": "die vorherige Version ist nicht mehr verfügbar",
-    "previous_version_missing": "Die vorherige kalibre-Version (v{version}) ist nicht mehr auf diesem Gerät gespeichert, deshalb gibt es nichts, wozu Sie zurückkehren könnten."
+    "previous_version_missing": "Die vorherige kalibre-Version (v{version}) ist nicht mehr auf diesem Gerät gespeichert, deshalb gibt es nichts, wozu Sie zurückkehren könnten.",
+    "restored_build_note": "Diese Kopie von kalibre wurde aus einer früheren Version wiederhergestellt, und Ihre gespeicherten Daten sind neuer, als sie öffnen kann. Kehren Sie zur neuesten Version zurück, um Ihre Daten zu öffnen.",
+    "return_to_latest": "Zur neuesten Version zurückkehren",
+    "returning": "Zurück zur neuesten Version…",
+    "couldn_t_return": "Konnte nicht zur neuesten Version zurückkehren: {error}"
   },
   "update_gate": {
     "carry_on": "Weiterführen",
@@ -274,5 +278,9 @@
       "offline": "Offline",
       "self-hosted": "Selbstgehostet"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre funktioniert am besten mit einer physischen Tastatur. Schließen Sie eine an und drücken Sie eine beliebige Taste, dann verschwindet dieser Hinweis.",
+    "dismiss": "Ausblenden"
   }
 }
