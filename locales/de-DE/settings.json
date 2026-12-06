@@ -175,6 +175,8 @@
         "cream": "Creme",
         "rose": "Rose",
         "harbour": "Hafen",
+        "nordic": "Nordisch",
+        "copper": "Kupfer",
         "contrast": "Hoher Kontrast"
       }
     },
@@ -188,6 +190,8 @@
         "forest": "Wald",
         "plum": "Pflaumen",
         "slate": "Schiefer",
+        "cyber": "Cyber",
+        "amber": "Bernstein",
         "terminal": "Anschluss",
         "contrast-night": "Nacht mit hohem Kontrast"
       }
@@ -208,6 +212,10 @@
         "forest": "Wald",
         "plum": "Pflaumen",
         "slate": "Schiefer",
+        "nordic": "Nordisch",
+        "copper": "Kupfer",
+        "cyber": "Cyber",
+        "amber": "Bernstein",
         "terminal": "Anschluss",
         "contrast": "Hoher Kontrast",
         "contrast-night": "Nacht mit hohem Kontrast"
@@ -215,6 +223,9 @@
     },
     "customThemes": {
       "label": "Ihre Themen"
+    },
+    "customVisionProfiles": {
+      "label": "benutzerdefinierte Farbsehprofile"
     },
     "typingFontSize": {
       "label": "Textgröße eingeben",
@@ -227,11 +238,15 @@
       "label": "Schriftgewicht",
       "description": "Wie fett der tipptext ist",
       "option": {
+        "100": "dünn",
+        "200": "extra dünn",
         "300": "300",
         "400": "400",
         "500": "500",
         "600": "600",
-        "700": "700"
+        "700": "700",
+        "800": "extra fett",
+        "900": "schwarz"
       }
     },
     "typingLineHeight": {
@@ -355,25 +370,25 @@
       "label": "Unterrichtsbegleiter",
       "description": "Bei der Einrichtung ausgewählt und vom Profil beibehalten",
       "option": {
-        "cal": "Kalk",
+        "cal": "Cal",
         "libby": "Libby"
       }
     },
     "mascotChatter": {
-      "label": "{companion} Geschwätz",
-      "description": "Wie viel {companion} Sagt",
+      "label": "Gesprächigkeit von {companion}",
+      "description": "Wie viel {companion} sagt",
       "option": {
         "chatty": "Gesprächig",
         "quiet": "Nur was zählt"
       }
     },
     "mascotSounds": {
-      "label": "{companion} Klänge",
+      "label": "Klänge von {companion}",
       "description": "Kleine Chirps im Unterricht (niemals mitten im Wort), ein Schnurren beim Streicheln und ein Kichern beim Kitzeln"
     },
     "mascotVolume": {
-      "label": "{companion} Volumen",
-      "description": "Wie laut {companion} Ist"
+      "label": "Lautstärke von {companion}",
+      "description": "Wie laut {companion} ist"
     },
     "uiFontSize": {
       "label": "Schnittstellentextgröße",
@@ -440,6 +455,7 @@
     },
     "language": {
       "label": "Sprache",
+      "picker_title": "Sprachauswahl",
       "description": "Schnittstellensprache; Neuladen nach Änderung",
       "option": {
         "en-GB": "Englisch (UK)",
@@ -477,6 +493,9 @@
     "libraries": {
       "label": "Datensatzbibliotheken"
     },
+    "hideIncompatibleDatasets": {
+      "label": "Datensätze in anderen Sprachen ausblenden"
+    },
     "wordFilter": {
       "label": "Filter beleidigende Worte"
     },
@@ -484,7 +503,7 @@
       "label": "Eigene Wörter zum Filtern"
     },
     "companionLook": {
-      "label": "{companion}’Look"
+      "label": "Aussehen von {companion}"
     },
     "stenoNoteShown": {
       "label": "Stenonote gezeigt"
@@ -493,19 +512,19 @@
       "label": "Letzter Besuch"
     },
     "calSeen": {
-      "label": "{companion}’ Gesehene Positionen"
+      "label": "Gesehene Gegenstände von {companion}"
     },
     "calPets": {
-      "label": "Zeiten {companion} Wurde gestreichelt"
+      "label": "Wie oft {companion} gestreichelt wurde"
     },
     "calPokes": {
-      "label": "Zeiten {companion} Wurde gestochen"
+      "label": "Wie oft {companion} angestupst wurde"
     },
     "calTickles": {
-      "label": "Zeiten {companion} Wurde gekitzelt"
+      "label": "Wie oft {companion} gekitzelt wurde"
     },
     "calPokeFits": {
-      "label": "Zeiten {companion} Wurde zu viel gestochen"
+      "label": "Wie oft {companion} zu oft angestupst wurde"
     },
     "raceNoticeSeen": {
       "label": "Rennanzeige gesehen"
@@ -517,7 +536,22 @@
       "label": "Update erwähnt"
     },
     "calArmLifts": {
-      "label": "Zeiten {companion} Der Arm wurde angehoben"
+      "label": "Wie oft der Arm von {companion} angehoben wurde"
+    },
+    "calPetsToSleep": {
+      "label": "Wie oft {companion} in den Schlaf gestreichelt wurde"
+    },
+    "calEarlyWakes": {
+      "label": "Wie oft {companion} früh aufgeweckt wurde"
+    },
+    "calOvernightSleep": {
+      "label": "Schlaffortschritt von {companion} über Nacht"
+    },
+    "calOvernightDone": {
+      "label": "Erfolg für Nachtschlaf des Begleiters erreicht"
+    },
+    "calShutdown": {
+      "label": "Abschaltzustand von {companion}"
     },
     "restartRun": {
       "label": "Letzter Beginn"
@@ -597,6 +631,53 @@
     },
     "numpadConfig": {
       "label": "Zehn-Schlüssel-Testaufbau"
+    },
+    "autoDownloadUpdates": {
+      "label": "Updates automatisch herunterladen",
+      "description": "Neue Versionen werden im Hintergrund heruntergeladen und warten; kalibre wechselt nie, bevor Sie zustimmen. Ist die Option aus, werden sie nur auf Ihre Anfrage heruntergeladen."
+    },
+    "passageCacheMb": {
+      "label": "Passagenspeicher",
+      "description": "Wie viel zuletzt gelesener Text im Speicher bleibt; weniger spart Speicher, mit mehr wird die Bibliothek seltener gelesen.",
+      "option": {
+        "8": "8 MB",
+        "16": "16 MB",
+        "32": "32 MB",
+        "64": "64 MB",
+        "128": "128 MB"
+      }
+    },
+    "quoteReadsAhead": {
+      "label": "Werke gleichzeitig lesen",
+      "description": "Wie viele Werke beim Finden von Zitaten zusammen gelesen werden; weniger ist schonender für langsamere Computer.",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4",
+        "8": "8"
+      }
+    },
+    "drillSuggestions": {
+      "label": "Zitatvorschläge für Übungen",
+      "description": "Wie viele Zitate die Übungsseite vorschlägt.",
+      "option": {
+        "5": "5",
+        "10": "10",
+        "20": "20"
+      }
+    },
+    "drillIndexesKept": {
+      "label": "Behaltene Satzindizes für Übungen",
+      "description": "Jede Änderung an Datensätzen, Rechtschreibung oder Wortfilter baut einen neuen Index auf (etwa 10–15 MB mit der Hauptbibliothek); ältere werden verworfen.",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4"
+      }
+    },
+    "pauseHiddenWork": {
+      "label": "Hintergrundarbeit in ausgeblendeten Tabs pausieren",
+      "description": "Update-Prüfungen, die Verbindungsprüfung, das erneute Prüfen von Quests und Demo-Animationen warten, bis Sie zum Tab zurückkehren."
     }
   },
   "actions": {
@@ -629,8 +710,8 @@
     "never_backed_up": "Dieses Profil wurde noch nicht gesichert. ",
     "last_backup": "Letztes Backup {when}. ",
     "export_explained": "Ein Export ist eine Datei mit der Historie dieses Profils (im Export des Kalibre-Ordners gespeichert, wenn eine vorhanden ist); Wiederherstellen mit \"Profildatei importieren\" im Profilmenü.",
-    "copy_line": "Von {when}, Kurz vor {what} Geändert, wie Daten gespeichert werden ·{records} Aufzeichnungen",
-    "copy_app": " Kalibre v {app}",
+    "copy_line": "von {when}, kurz bevor{what} die Art der Datenspeicherung geändert hat · {records} Datensätze",
+    "copy_app": " kalibre v{app}",
     "copy_update": " Eine Aktualisierung",
     "allow_again": "Erneut erlauben",
     "save_over_it": "Sparen Sie darüber hinweg",
@@ -668,7 +749,10 @@
     "export_first": "Ausfuhr zuerst",
     "kalibre_is_using_of_the": "Kalibre verwendet {formatSize} Von {formatSize2} Dieser Browser erlaubt es.",
     "kalibre_is_using_about": "Kalibre verwendet ungefähr {formatSize}.",
-    "couldn_t_measure": "Konnte nicht messen:{message}"
+    "couldn_t_measure": "Konnte nicht messen:{message}",
+    "profile_breakdown": "Zusammensetzung dieses Profils",
+    "downloaded_from_libraries": "aus Bibliotheken heruntergeladen",
+    "imported_by_you": "von Ihnen importiert"
   },
   "theme_editor": {
     "sample_of_this_theme": "Muster dieses Themas",
@@ -696,6 +780,7 @@
       "textDim": "Schwacher Text",
       "accent": "Akzent",
       "correct": "Typisierter Text",
+      "corrected": "erste Korrektur",
       "incorrect": "Fehler",
       "extra": "Zusätzliche Buchstaben",
       "caret": "Pflege",
@@ -736,10 +821,123 @@
     "content": "Inhalt",
     "training": "Ausbildung",
     "accessibility": "Zugänglichkeit",
-    "data": "Daten"
+    "data": "Daten",
+    "updates": "Updates",
+    "manage-data": "Daten verwalten",
+    "versions": "Versionen",
+    "advanced": "Erweitert"
   },
   "stepper": {
     "decrease": "Abnahme {label}",
     "increase": "Anstieg {label}"
+  },
+  "vision_tester": {
+    "open_tester": "Testfläche & eigene Profile",
+    "title": "Testfläche für Farbsehen",
+    "modes_heading": "Sehmodi & Filter",
+    "current_mode": "aktiv: {name}",
+    "previewing_mode": "Vorschau: {name}",
+    "apply": "Modus anwenden",
+    "cancel": "abbrechen",
+    "close": "schließen",
+    "custom_profiles": "eigene Profile",
+    "create_profile": "neues eigenes Profil",
+    "edit_profile": "Profil bearbeiten",
+    "delete_profile": "Profil löschen",
+    "profile_name": "Profilname",
+    "export": "Profil exportieren",
+    "import": "Profil importieren",
+    "import_error": "Import fehlgeschlagen: {reason}",
+    "import_invalid_json": "Ungültiges JSON-Format",
+    "import_invalid_envelope": "Ungültiges Formatumfeld",
+    "import_unsupported_version": "Nicht unterstützte Profilversion: {version}",
+    "imported": "Profil „{name}“ importiert",
+    "sample_heading": "interaktive semantische Stichprobe",
+    "sample_caption": "Muster spiegeln echten Tipptext, Fehler, zusätzliche Buchstaben, Diagrammlinien, Farbskalen und Statusanzeigen wider.",
+    "disclaimer": "Anpassungen dienen der Barrierefreiheit und Unterscheidbarkeit der Oberfläche. Sie diagnostizieren oder behandeln keine Sehschwächen.",
+    "validation_error": "Profil kann nicht gespeichert werden: {reason}",
+    "duplicate_name": "Ein Profil namens „{name}“ existiert bereits.",
+    "monotonic_hint": "Farbskala muss eine streng geordnete Luminanz beibehalten.",
+    "monochrome_hint": "Wesentliche Oberflächenelemente müssen unterscheidbar bleiben.",
+    "status_ok": "in Ordnung",
+    "status_warn": "überprüfen",
+    "status_fail": "Problem",
+    "tap_to_preview": "Vorschau",
+    "reset_to_preset": "zurücksetzen"
+  },
+  "updates_panel": {
+    "available": "v{version} ist verfügbar. Es wurde noch nicht heruntergeladen, daher hat sich nichts geändert.",
+    "download": "v{version} herunterladen",
+    "downloading": "wird heruntergeladen…",
+    "download_failed": "Der Download wurde nicht abgeschlossen. Es hat sich nichts geändert; Sie können es erneut versuchen.",
+    "downloaded": "v{version} ist heruntergeladen und wartet. Nichts ändert sich, bis Sie aktualisieren.",
+    "held": "v{version} ist auf diesem Gerät heruntergeladen, aber kalibre läuft weiter mit v{current}, bis Sie aktualisieren.",
+    "update_refused": "Diese Version wurde noch nicht fertig heruntergeladen und kann deshalb noch nicht verwendet werden.",
+    "recovery_heading": "vorherige Version",
+    "recovery_none": "Auf diesem Gerät ist keine frühere Version gespeichert, deshalb gibt es nichts, wozu Sie zurückkehren könnten.",
+    "recovery_reverted": "Sie sind zu einer früheren Version zurückgekehrt. Die neuere ist weiterhin gespeichert; aktualisieren Sie darauf, wenn Sie bereit sind.",
+    "recovery_held": "kalibre läuft mit der Version, die Sie zuletzt bestätigt haben. Die neuere wartet oben auf Ihre Bestätigung.",
+    "recovery_unavailable": "kalibre erreicht seinen Update-Worker gerade nicht und kann daher nicht feststellen, ob eine frühere Version gespeichert ist. Laden Sie die Seite neu und schauen Sie noch einmal nach."
+  },
+  "versions_panel": {
+    "explain": "Dies sind Kopien von kalibre selbst. Sie werden aufbewahrt, damit Sie zurückgehen können, falls ein Update Probleme macht. Ihre eigenen Daten sind getrennt: Das Wiederherstellen oder Löschen einer Version ändert sie nie.",
+    "looking": "Suche…",
+    "not_available_here": "Hier nicht verfügbar. kalibre behält frühere Versionen nur, wenn es über seinen Service Worker läuft; diese Seite tut das nicht.",
+    "none": "Auf diesem Gerät sind noch keine früheren Versionen gespeichert. Bei jedem Update von kalibre wird eine behalten.",
+    "none_unavailable": "Es ist nichts gespeichert, und nichts kann wiederhergestellt werden.",
+    "limit": "kalibre behält bis zu {count} früheren Versionen.",
+    "status_quota": "Auf diesem Gerät ist nicht genug Platz, um alle zu behalten, daher können einige frühere Versionen fehlen.",
+    "status_unavailable": "Dieser Browser lässt kalibre keine früheren Versionen speichern, daher kann keine wiederhergestellt werden.",
+    "status_unknown": "kalibre kann nicht feststellen, ob es frühere Versionen behalten konnte; die Liste unten zeigt, was gerade gespeichert ist.",
+    "storage_using": "kalibre und seine gespeicherten Versionen verwenden {used} von {quota}.",
+    "persisted": "Der Browser hat zugestimmt, sie nicht automatisch zu löschen.",
+    "keep_safe": "Gespeicherte Versionen vor automatischem Löschen schützen",
+    "persist_done": "Fertig. Der Browser löscht sie nicht von selbst; wenn Sie die Websitedaten selbst löschen, werden sie trotzdem entfernt.",
+    "persist_refused": "Der Browser hat vorerst abgelehnt. Gespeicherte Versionen können trotzdem gelöscht werden, wenn der Platz auf dem Gerät knapp wird.",
+    "pinned_line": "Sie führen v{version} aus, eine frühere Version. Neuere Versionen warten, bis Sie zur neuesten zurückkehren.",
+    "return_to_latest": "Zur neuesten Version zurückkehren",
+    "returning": "Zurück zur neuesten Version…",
+    "return_failed": "Die Rückkehr zur neuesten Version hat gerade nicht geklappt. Es hat sich nichts geändert; versuchen Sie es erneut.",
+    "version": "v{version}",
+    "build": "Build {build}",
+    "state_verified": "Geprüft",
+    "state_unverified": "Ungeprüfte Kopie",
+    "state_damaged": "Beschädigt",
+    "state_incompatible": "Nicht mit Ihren Daten kompatibel",
+    "kept_because": "Kann nicht gelöscht werden: {reason}.",
+    "protected_in_use": "In Verwendung",
+    "protected_way_back": "Ihr Weg zurück",
+    "protected_held": "Wartet auf Ihre Zustimmung",
+    "protected_known_good": "Letzte Version, die bekanntermaßen funktioniert",
+    "restore": "Wiederherstellen",
+    "restore_title": "v{version} wiederherstellen?",
+    "restore_body": "kalibre lädt v{version} neu. Ihre Daten bleiben unverändert, und Sie können jederzeit hier zur neuesten Version zurückkehren.",
+    "restore_confirm": "Wiederherstellen und neu laden",
+    "restoring": "Wird wiederhergestellt…",
+    "reloading": "Wiederhergestellt. Wird in v{version} neu geladen…",
+    "restore_disabled_here": "Sie führen diese Version bereits aus.",
+    "delete": "Löschen",
+    "delete_title": "v{version} löschen?",
+    "delete_body": "Damit fällt v{version} als Version weg, zu der Sie zurückkehren können. Ihre Daten bleiben unberührt. Wenn Sie die Websitedaten dieses Browsers löschen, werden auch alle gespeicherten Versionen entfernt.",
+    "delete_confirm": "Löschen",
+    "delete_disabled": "Kann nicht gelöscht werden: {reason}.",
+    "deleted": "v{version} gelöscht.",
+    "refused_not_found": "Diese Version ist nicht mehr gespeichert.",
+    "refused_not_ready": "Diese Version wurde noch nicht fertig gespeichert.",
+    "refused_corrupt": "Diese Kopie ist beschädigt und kann daher nicht verwendet werden.",
+    "refused_incompatible": "Ihre gespeicherten Daten sind neuer, als diese Version versteht, daher kann sie nicht wiederhergestellt werden.",
+    "refused_unsupported": "Diese Version ist zu alt, als dass kalibre sie wiederherstellen könnte.",
+    "refused_unknown_data_version": "kalibre kann nicht feststellen, wie diese Version Daten speichert, und stellt sie daher nicht wieder her.",
+    "refused_unknown_data": "kalibre kann gerade nicht feststellen, wie neu Ihre gespeicherten Daten sind, und stellt daher nichts wiederher.",
+    "refused_current": "Das ist die Version, die Sie gerade ausführen.",
+    "refused_protected": "Diese Version wird verwendet oder ist Ihr Weg zurück, daher kann sie nicht gelöscht werden.",
+    "refused_unavailable": "kalibre erreicht seinen Update-Worker gerade nicht. Laden Sie die Seite neu und schauen Sie noch einmal nach.",
+    "refused_failed": "Das hat nicht funktioniert. Es hat sich nichts geändert."
+  },
+  "advanced_warning": {
+    "text": "Diese Einstellungen sind für Leute, die wissen, was sie tun. Die Standardwerte passen zu den meisten Computern; Änderungen können kalibre langsamer machen oder mehr Speicher verbrauchen.",
+    "dismiss": "Verstanden",
+    "hide_session": "In dieser Sitzung nicht mehr anzeigen",
+    "label": "Über erweiterte Einstellungen"
   }
 }

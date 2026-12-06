@@ -13,6 +13,7 @@
   },
   "curtain": {
     "fetching": "Bücher und Wörterbuch holen, nur dieses eine Mal",
+    "report_problem": "ein Problem melden",
     "taking_longer": "Das dauert länger als gewöhnlich...",
     "reload": "Nachladung",
     "books_downloading": "Die Bücher werden immer noch heruntergeladen. Du kannst jetzt anfangen und sie werden im Hintergrund enden.",
@@ -20,7 +21,15 @@
     "still_loading": "Immer noch beladen. Überprüfen Sie Ihre Verbindung und laden Sie dann neu. Sobald kalibre hier geladen hat, funktioniert es offline.",
     "older_tab": "Kalibre ist in einem anderen tab geöffnet, in einer älteren version. Schließen Sie diesen Tab und dieser wird weitergehen.",
     "couldnt_load": "Kalibre konnte nicht laden. Überprüfen Sie Ihre Verbindung und laden Sie dann neu.",
-    "browser_too_old": "Dieser Browser ist zu alt für Kalibre. Ein neuer Chrome, Edge, Firefox oder Safari wird es ausführen."
+    "browser_too_old": "Dieser Browser ist zu alt für Kalibre. Ein neuer Chrome, Edge, Firefox oder Safari wird es ausführen.",
+    "go_back_to_previous": "zurück zu v{version}",
+    "fact_label": "schon gewusst?",
+    "fact_category_keyboards": "Tastaturen",
+    "fact_category_typing": "Tippen",
+    "fact_category_linguistics": "Linguistik",
+    "fact_category_literature": "Literatur",
+    "fact_category_features": "Kalibre",
+    "fact_category_general": "Wissenswertes"
   },
   "footer": {
     "shortcuts": "Tastenkürzel",
@@ -42,6 +51,13 @@
     "ios": "Auf iPhone und iPad fügen Sie Kalibre zu Ihrem Startbildschirm hinzu (in Safari: teilen → zum Startbildschirm hinzufügen). Es öffnet den Vollbildschirm und behält seine Daten, wo ein Safari-Tab nach 7 Tagen ohne Besuch verloren gehen kann.",
     "generic": "Hinzufügen von Kalibre zu Ihrem Startbildschirm (Menü des Browsers → Hinzufügen zum Startbildschirm oder Installieren). Installiert, öffnet es den Vollbildbildschirm und der Browser ist bereit, seine Daten zu behalten."
   },
+  "device_gate": {
+    "document_title": "Kalibre · größerer Bildschirm erforderlich",
+    "title": "Kalibre benötigt einen größeren Bildschirm",
+    "phone": "Smartphones werden nicht unterstützt. Die Tippfläche, Werkzeuge und Spiele von Kalibre benötigen mehr Platz, als ein Smartphone bieten kann.",
+    "platforms": "Verwenden Sie einen Computer oder ein Tablet mit Tastatur.",
+    "keyboard": "Eine physische Tastatur wird empfohlen: Blindschreiben braucht eine, und Tests und Spiele sind damit fairer."
+  },
   "misc": {
     "kalibre_about": "Kaliber, etwa",
     "backup_due": "Einstellungen, Backup fällig",
@@ -60,29 +76,41 @@
   },
   "updates": {
     "whats_new_title": "Was ist neu",
-    "status_up_to_date": "Kalibre v {version} · Up to date",
-    "update_ready": "V {version} Ist bereit",
-    "update_ready_read_first": "V {version} Bereit ist · zuerst lesen",
-    "update_meta": "Sie können jetzt aktualisieren oder auf Ihrer aktuellen Version bleiben (v){current}).",
-    "update_meta_size": "Downloadgröße: ~{size} · Sie können jetzt aktualisieren oder auf Ihrer aktuellen Version bleiben (v){current}).",
-    "update_to": "Update auf v {version}",
-    "stay_on": "Bleiben Sie auf V {current}",
-    "updating": "Aktualisierung...",
-    "check_button": "Überprüfen Sie auf Updates",
-    "checking": "Überprüfung ...",
-    "check_checking": "Schauend...",
+    "status_up_to_date": "kalibre v{version} · aktuell",
+    "update_ready": "v{version} ist bereit",
+    "update_ready_read_first": "v{version} ist bereit · zuerst lesen",
+    "update_meta": "Sie können jetzt aktualisieren oder bei Ihrer aktuellen Version (v{current}) bleiben.",
+    "update_meta_size": "Downloadgröße: ~{size} · Sie können jetzt aktualisieren oder bei Ihrer aktuellen Version (v{current}) bleiben.",
+    "update_to": "auf v{version} aktualisieren",
+    "stay_on": "bei v{current} bleiben",
+    "updating": "wird aktualisiert …",
+    "check_button": "nach Updates suchen",
+    "checking": "wird geprüft …",
+    "check_checking": "suche …",
     "check_current": "Sie sind auf der neuesten Version",
     "check_offline": "Konnte den Server gerade nicht erreichen",
     "check_unavailable": "Updates funktionieren nur in der installierten oder gehosteten App",
     "breaking_intro": "Dieses Update ändert, wie kalibre Ihre Daten speichert:",
     "breaking_note": "Sobald es fertig ist, können ältere Versionen von kalibre Ihre Daten nicht öffnen, also speichern Sie zuerst ein Backup: eine Profildatei für jedes Profil auf diesem Gerät.",
-    "breaking_older_at": "V {version} Aufenthalte in",
-    "save_backup": "Save ein Backup",
-    "saving": "Sparen...",
+    "breaking_older_at": "v{version} bleibt bei",
+    "save_backup": "Backup speichern",
+    "saving": "wird gespeichert …",
     "badge_in_update": "In diesem Update",
     "badge_current": "Aktuell",
     "notes_not_yet": "Die Notizen für diese Version werden angezeigt, sobald sie installiert ist.",
-    "stays_at": "V {current} Aufenthalte in {link} Für eine Weile; Öffnen Sie dort ein Backup, um es weiter zu verwenden."
+    "stays_at": "v{current} bleibt vorerst unter {link}; öffnen Sie dort ein Backup, um es weiter zu verwenden.",
+    "changelog_title": "Änderungsprotokoll",
+    "view_all_releases": "vollständiges Änderungsprotokoll anzeigen",
+    "view_latest_only": "nur das neueste Update anzeigen",
+    "historical_releases_count": "{count} frühere {count, plural, one {Version} other {Versionen}}",
+    "update_ready_unknown": "ein Update ist bereit",
+    "update_available": "v{version} ist verfügbar · herunterladen",
+    "updated_elsewhere": "kalibre wurde in einem anderen Tab aktualisiert · neu laden",
+    "download_to": "v{version} herunterladen",
+    "update_meta_not_downloaded": "Downloadgröße: ~{size} · Es ist noch nicht heruntergeladen, und nichts ändert sich, bis Sie aktualisieren.",
+    "update_meta_not_downloaded_unsized": "Es ist noch nicht heruntergeladen, und nichts ändert sich, bis Sie aktualisieren.",
+    "downloading": "wird heruntergeladen…",
+    "download_failed": "Der Download wurde nicht abgeschlossen. Es hat sich nichts geändert."
   },
   "brand": {
     "kanary_preview_build_notice": "Kanary Preview Build Benachrichtigung",
@@ -119,7 +147,7 @@
   "older_version": {
     "older_version": "Ältere Version",
     "it_keeps_its_own_data": "Es behält seine eigenen Daten, abgesehen von der aktuellen Version: Um Ihre hier zu verwenden, importieren Sie eine Profildatei, die vor dem Update gespeichert wurde (Profilmenü → Importieren einer Profildatei).",
-    "this_is_kalibre_v_kept": "Dies ist kalibre v {version} Behalten, damit du zurückgehen kannst. ",
+    "this_is_kalibre_v_kept": "Dies ist kalibre v{version}, aufbewahrt, damit Sie zurückgehen können. ",
     "go_to_the_current_version": "Gehen Sie zur aktuellen Version",
     "hide_this_until_the_page": "Verstecken Sie dies, bis die Seite neu geladen wird",
     "hide_until_the_page_reloads": "Verstecken, bis die Seite neu geladen wird"
@@ -207,11 +235,23 @@
     "select_the_details_below_to": "Wählen Sie unten die Details aus, um sie zu kopieren",
     "kalibre_couldn_t_start": "Kalibre konnte nicht starten",
     "what_you_ve_saved_is": "Was Sie gespeichert haben, ist immer noch in diesem Browser: Neustarten berührt es nicht.",
-    "send_details": "Wenn es weitergeht, senden Sie die Details an {address}."
+    "send_details": "Wenn es weitergeht, senden Sie die Details an {address}.",
+    "previous_version_available": "Die vorherige Version von Kalibre (v{version}) ist auf diesem Gerät noch heruntergeladen.",
+    "rollback_keeps_data": "Das Zurückgehen ändert die Anwendungsdateien, nicht Ihre gespeicherten Daten. Wenn die ältere Version meldet, dass Ihre Daten neuer sind, stellen Sie die Kopie von vor dem Update wieder her.",
+    "go_back_to": "zurück zu v{version}",
+    "confirm_go_back_to": "Ja, zurück zu v{version}",
+    "going_back": "zurückkehren…",
+    "couldn_t_go_back": "Zurückgehen fehlgeschlagen: {error}",
+    "previous_version_unavailable": "die vorherige Version ist nicht mehr verfügbar",
+    "previous_version_missing": "Die vorherige kalibre-Version (v{version}) ist nicht mehr auf diesem Gerät gespeichert, deshalb gibt es nichts, wozu Sie zurückkehren könnten.",
+    "restored_build_note": "Diese Kopie von kalibre wurde aus einer früheren Version wiederhergestellt, und Ihre gespeicherten Daten sind neuer, als sie öffnen kann. Kehren Sie zur neuesten Version zurück, um Ihre Daten zu öffnen.",
+    "return_to_latest": "Zur neuesten Version zurückkehren",
+    "returning": "Zurück zur neuesten Version…",
+    "couldn_t_return": "Konnte nicht zur neuesten Version zurückkehren: {error}"
   },
   "update_gate": {
     "carry_on": "Weiterführen",
-    "kalibre_v_changes_how_it": "Kalibre v {appVersion} Ändert, wie es Ihre Daten speichert",
+    "kalibre_v_changes_how_it": "kalibre v{appVersion} ändert, wie es Ihre Daten speichert",
     "nothing_has_changed_yet_once": "Es hat sich noch nichts geändert. Sobald dies der Fall ist, können ältere Versionen von kalibre Ihre Daten nicht öffnen, also speichern Sie zuerst ein Backup: eine Profildatei für jedes Profil auf diesem Gerät.",
     "older_version": "Oder verwenden Sie die Version davor, bei {link} Vorerst: Öffnen Sie dort Ihr Backup."
   },
@@ -238,5 +278,9 @@
       "offline": "Offline",
       "self-hosted": "Selbstgehostet"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre funktioniert am besten mit einer physischen Tastatur. Schließen Sie eine an und drücken Sie eine beliebige Taste, dann verschwindet dieser Hinweis.",
+    "dismiss": "Ausblenden"
   }
 }

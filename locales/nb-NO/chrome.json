@@ -13,6 +13,7 @@
   },
   "curtain": {
     "fetching": "henter bøkene og ordboken, bare denne ene gangen",
+    "report_problem": "rapporter et problem",
     "taking_longer": "dette tar lengre tid enn vanlig…",
     "reload": "last inn på nytt",
     "books_downloading": "bøkene lastes fortsatt ned. du kan starte nå, og de blir ferdige i bakgrunnen.",
@@ -21,7 +22,6 @@
     "older_tab": "kalibre er åpen i en annen fane, på en eldre versjon. lukk den fanen, så fortsetter denne.",
     "couldnt_load": "kalibre kunne ikke lastes inn. sjekk tilkoblingen, og last inn på nytt.",
     "browser_too_old": "denne nettleseren er for gammel for kalibre. en nyere versjon av Chrome, Edge, Firefox eller Safari fungerer.",
-    "report_problem": "rapporter et problem",
     "go_back_to_previous": "gå tilbake til v{version}",
     "fact_label": "visste du at?",
     "fact_category_keyboards": "tastaturer",
@@ -50,6 +50,13 @@
   "pwa": {
     "ios": "På iPhone og iPad kan du legge kalibre til på hjemskjermen (i Safari: del → legg til på hjemskjermen). Det åpnes i fullskjerm og beholder dataene sine, mens en Safari-fane kan miste dem etter 7 dager uten besøk.",
     "generic": "Legg kalibre til på hjemskjermen (nettleserens meny → legg til på hjemskjermen, eller installer). Når det er installert, åpnes det i fullskjerm, og nettleseren er bedre rustet til å beholde dataene dine."
+  },
+  "device_gate": {
+    "document_title": "kalibre · større skjerm kreves",
+    "title": "kalibre trenger en større skjerm",
+    "phone": "telefoner støttes ikke. kalibres skriveflate, verktøy og spill trenger mer plass enn en telefon kan tilby.",
+    "platforms": "bruk en datamaskin eller et nettbrett med tastatur.",
+    "keyboard": "et fysisk tastatur anbefales: blindskrift trenger det, og tester og spill er mer rettferdige med ett."
   },
   "misc": {
     "kalibre_about": "kalibre, om",
@@ -95,7 +102,15 @@
     "changelog_title": "endringslogg",
     "view_all_releases": "se hele endringsloggen",
     "view_latest_only": "se bare siste oppdatering",
-    "historical_releases_count": "{count} tidligere {count, plural, one {versjon} other {versjoner}}"
+    "historical_releases_count": "{count} tidligere {count, plural, one {versjon} other {versjoner}}",
+    "update_ready_unknown": "en oppdatering er klar",
+    "update_available": "v{version} er tilgjengelig · last ned",
+    "updated_elsewhere": "kalibre ble oppdatert i en annen fane · last inn på nytt",
+    "download_to": "last ned v{version}",
+    "update_meta_not_downloaded": "nedlastingsstørrelse: ~{size} · den er ikke lastet ned ennå, og ingenting endres før du oppdaterer.",
+    "update_meta_not_downloaded_unsized": "den er ikke lastet ned ennå, og ingenting endres før du oppdaterer.",
+    "downloading": "laster ned…",
+    "download_failed": "nedlastingen ble ikke ferdig. ingenting er endret."
   },
   "brand": {
     "kanary_preview_build_notice": "melding om Kanary-forhåndsversjon",
@@ -227,7 +242,12 @@
     "confirm_go_back_to": "ja, gå tilbake til v{version}",
     "going_back": "går tilbake…",
     "couldn_t_go_back": "kunne ikke gå tilbake: {error}",
-    "previous_version_unavailable": "den forrige versjonen er ikke lenger tilgjengelig"
+    "previous_version_unavailable": "den forrige versjonen er ikke lenger tilgjengelig",
+    "previous_version_missing": "den forrige kalibre-versjonen (v{version}) er ikke lenger lagret på denne enheten, så det er ingenting å gå tilbake til.",
+    "restored_build_note": "denne kopien av kalibre ble gjenopprettet fra en tidligere versjon, og de lagrede dataene dine er nyere enn den kan åpne. gå tilbake til den nyeste versjonen for å åpne dataene dine.",
+    "return_to_latest": "gå tilbake til den nyeste versjonen",
+    "returning": "går tilbake til den nyeste versjonen…",
+    "couldn_t_return": "kunne ikke gå tilbake til den nyeste versjonen: {error}"
   },
   "update_gate": {
     "carry_on": "fortsett",
@@ -259,11 +279,8 @@
       "self-hosted": "selvhostet"
     }
   },
-  "device_gate": {
-    "document_title": "kalibre · større skjerm kreves",
-    "title": "kalibre trenger en større skjerm",
-    "phone": "telefoner støttes ikke. kalibres skriveflate, verktøy og spill trenger mer plass enn en telefon kan tilby.",
-    "platforms": "bruk en datamaskin, en iPad med iPadOS eller et Android-nettbrett. liggende visning passer best.",
-    "keyboard": "et fysisk tastatur anbefales for lengre skriveøkter, men det er ikke et krav. skjermtastatur støttes fortsatt på nettbrett."
+  "keyboard_note": {
+    "text": "kalibre fungerer best med et fysisk tastatur. koble til ett og trykk på en vilkårlig tast, så forsvinner denne meldingen.",
+    "dismiss": "avvis"
   }
 }

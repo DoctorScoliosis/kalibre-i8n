@@ -175,6 +175,8 @@
         "cream": "crème",
         "rose": "rose",
         "harbour": "port",
+        "nordic": "nordique",
+        "copper": "cuivre",
         "contrast": "contraste élevé"
       }
     },
@@ -188,6 +190,8 @@
         "forest": "forêt",
         "plum": "prune",
         "slate": "ardoise",
+        "cyber": "cyber",
+        "amber": "ambre",
         "terminal": "terminal",
         "contrast-night": "contraste élevé nuit"
       }
@@ -208,6 +212,10 @@
         "forest": "forêt",
         "plum": "prune",
         "slate": "ardoise",
+        "nordic": "nordique",
+        "copper": "cuivre",
+        "cyber": "cyber",
+        "amber": "ambre",
         "terminal": "terminal",
         "contrast": "contraste élevé",
         "contrast-night": "contraste élevé nuit"
@@ -215,6 +223,9 @@
     },
     "customThemes": {
       "label": "vos thèmes"
+    },
+    "customVisionProfiles": {
+      "label": "profils de vision personnalisés"
     },
     "typingFontSize": {
       "label": "taille du texte de frappe",
@@ -227,11 +238,15 @@
       "label": "épaisseur de la police de frappe",
       "description": "à quel point le texte de frappe est en gras",
       "option": {
+        "100": "très fin",
+        "200": "extra fin",
         "300": "300",
         "400": "400",
         "500": "500",
         "600": "600",
-        "700": "700"
+        "700": "700",
+        "800": "extra gras",
+        "900": "ultra gras"
       }
     },
     "typingLineHeight": {
@@ -440,6 +455,7 @@
     },
     "language": {
       "label": "langue",
+      "picker_title": "choix de la langue",
       "description": "langue de l'interface ; rechargez après avoir changé",
       "option": {
         "en-GB": "Anglais (Royaume-Uni)",
@@ -476,6 +492,9 @@
     },
     "libraries": {
       "label": "bibliothèques de jeux de données"
+    },
+    "hideIncompatibleDatasets": {
+      "label": "masquer les jeux de données dans d’autres langues"
     },
     "wordFilter": {
       "label": "filtrer les mots offensants"
@@ -518,6 +537,21 @@
     },
     "calArmLifts": {
       "label": "nombre de fois où le bras de {companion} a été levé"
+    },
+    "calPetsToSleep": {
+      "label": "nombre de fois où {companion} a été rendormi par des caresses"
+    },
+    "calEarlyWakes": {
+      "label": "nombre de fois où {companion} a été réveillé tôt"
+    },
+    "calOvernightSleep": {
+      "label": "progression du sommeil nocturne de {companion}"
+    },
+    "calOvernightDone": {
+      "label": "succès de sommeil nocturne du compagnon obtenu"
+    },
+    "calShutdown": {
+      "label": "état d’extinction de {companion}"
     },
     "restartRun": {
       "label": "dernier démarrage"
@@ -597,6 +631,53 @@
     },
     "numpadConfig": {
       "label": "configuration du test du pavé numérique"
+    },
+    "autoDownloadUpdates": {
+      "label": "télécharger automatiquement les mises à jour",
+      "description": "les nouvelles versions se téléchargent en arrière-plan et attendent ; kalibre ne change jamais de version sans votre accord. désactivé, elles ne se téléchargent que sur demande"
+    },
+    "passageCacheMb": {
+      "label": "mémoire des passages",
+      "description": "combien de texte lu récemment reste en mémoire ; une valeur basse économise de la mémoire, une valeur haute lit la bibliothèque moins souvent",
+      "option": {
+        "8": "8 Mo",
+        "16": "16 Mo",
+        "32": "32 Mo",
+        "64": "64 Mo",
+        "128": "128 Mo"
+      }
+    },
+    "quoteReadsAhead": {
+      "label": "ouvrages lus à la fois",
+      "description": "combien d’ouvrages sont lus en même temps pendant la recherche de citations ; moins ménage les ordinateurs plus lents",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4",
+        "8": "8"
+      }
+    },
+    "drillSuggestions": {
+      "label": "suggestions de citations pour l’entraînement",
+      "description": "combien de citations la page d’entraînement suggère",
+      "option": {
+        "5": "5",
+        "10": "10",
+        "20": "20"
+      }
+    },
+    "drillIndexesKept": {
+      "label": "index de phrases d’entraînement conservés",
+      "description": "chaque changement de jeux de données, d’orthographe ou de filtre de mots construit un nouvel index (environ 10–15 Mo avec la bibliothèque principale) ; les anciens sont libérés",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4"
+      }
+    },
+    "pauseHiddenWork": {
+      "label": "mettre en pause le travail en arrière-plan dans les onglets masqués",
+      "description": "les vérifications de mise à jour, la vérification de la connexion, les vérifications périodiques des quêtes et les animations de démonstration attendent que vous reveniez sur l’onglet"
     }
   },
   "actions": {
@@ -668,7 +749,10 @@
     "export_first": "exporter d'abord",
     "kalibre_is_using_of_the": "Kalibre utilise {formatSize} des {formatSize2} que ce navigateur lui permet.",
     "kalibre_is_using_about": "Kalibre utilise environ {formatSize}.",
-    "couldn_t_measure": "impossible de mesurer : {message}"
+    "couldn_t_measure": "impossible de mesurer : {message}",
+    "profile_breakdown": "composition de ce profil",
+    "downloaded_from_libraries": "téléchargé depuis les bibliothèques",
+    "imported_by_you": "importé par vous"
   },
   "theme_editor": {
     "sample_of_this_theme": "exemple de ce thème",
@@ -696,6 +780,7 @@
       "textDim": "texte atténué",
       "accent": "accent",
       "correct": "texte tapé",
+      "corrected": "première correction",
       "incorrect": "erreurs",
       "extra": "lettres supplémentaires",
       "caret": "curseur",
@@ -736,10 +821,123 @@
     "content": "contenu",
     "training": "entraînement",
     "accessibility": "accessibilité",
-    "data": "données"
+    "data": "données",
+    "updates": "mises à jour",
+    "manage-data": "gérer les données",
+    "versions": "versions",
+    "advanced": "avancé"
   },
   "stepper": {
     "decrease": "diminuer {label}",
     "increase": "augmenter {label}"
+  },
+  "vision_tester": {
+    "open_tester": "surface de test & profils personnalisés",
+    "title": "surface de test de la vision des couleurs",
+    "modes_heading": "modes de vision & filtres",
+    "current_mode": "actif : {name}",
+    "previewing_mode": "aperçu : {name}",
+    "apply": "appliquer le mode",
+    "cancel": "annuler",
+    "close": "fermer",
+    "custom_profiles": "profils personnalisés",
+    "create_profile": "nouveau profil personnalisé",
+    "edit_profile": "modifier le profil",
+    "delete_profile": "supprimer le profil",
+    "profile_name": "nom du profil",
+    "export": "exporter le profil",
+    "import": "importer un profil",
+    "import_error": "échec de l’importation : {reason}",
+    "import_invalid_json": "Format JSON non valide",
+    "import_invalid_envelope": "Enveloppe de format non valide",
+    "import_unsupported_version": "Version de profil non prise en charge : {version}",
+    "imported": "profil « {name} » importé",
+    "sample_heading": "échantillon sémantique en direct",
+    "sample_caption": "Les échantillons reflètent la frappe réelle, les erreurs, les lettres en trop, les lignes de graphique, les échelles thermiques et les indicateurs d’état.",
+    "disclaimer": "Les ajustements visent l’accessibilité et la lisibilité de l’interface. Ils ne constituent pas un diagnostic médical.",
+    "validation_error": "impossible d’enregistrer le profil : {reason}",
+    "duplicate_name": "Un profil nommé « {name} » existe déjà.",
+    "monotonic_hint": "L’échelle thermique doit conserver une luminance strictement ordonnée.",
+    "monochrome_hint": "Les éléments essentiels de l’interface doivent rester distincts.",
+    "status_ok": "correct",
+    "status_warn": "à vérifier",
+    "status_fail": "problème",
+    "tap_to_preview": "aperçu",
+    "reset_to_preset": "réinitialiser"
+  },
+  "updates_panel": {
+    "available": "v{version} est disponible. elle n’a pas été téléchargée, donc rien n’a changé.",
+    "download": "télécharger v{version}",
+    "downloading": "téléchargement…",
+    "download_failed": "le téléchargement ne s’est pas terminé. rien n’a changé ; vous pouvez réessayer.",
+    "downloaded": "v{version} est téléchargée et attend. rien ne change tant que vous ne mettez pas à jour.",
+    "held": "v{version} est téléchargée sur cet appareil, mais kalibre continue d’utiliser v{current} jusqu’à ce que vous mettiez à jour.",
+    "update_refused": "cette version n’a pas fini de se télécharger, elle ne peut donc pas encore être utilisée.",
+    "recovery_heading": "version précédente",
+    "recovery_none": "aucune version antérieure n’est conservée sur cet appareil, il n’y a donc rien à restaurer.",
+    "recovery_reverted": "vous êtes revenu à une version antérieure. la plus récente est toujours conservée ; passez-y quand vous serez prêt.",
+    "recovery_held": "kalibre utilise la dernière version que vous avez approuvée. la plus récente attend votre accord ci-dessus.",
+    "recovery_unavailable": "kalibre ne parvient pas à joindre son agent de mise à jour pour le moment, il ne peut donc pas savoir si une version antérieure est conservée. rechargez la page et regardez à nouveau."
+  },
+  "versions_panel": {
+    "explain": "ce sont des copies de kalibre lui-même, conservées pour vous permettre de revenir en arrière si une mise à jour pose problème. vos propres données sont séparées : restaurer ou supprimer une version ne les modifie jamais.",
+    "looking": "recherche…",
+    "not_available_here": "indisponible ici. kalibre ne conserve les versions antérieures que lorsqu’il fonctionne via son service worker, ce que cette page n’utilise pas.",
+    "none": "aucune version antérieure n’est encore conservée sur cet appareil. une version est conservée à chaque mise à jour de kalibre.",
+    "none_unavailable": "rien n’est conservé, et rien ne peut être restauré.",
+    "limit": "kalibre conserve jusqu’à {count} versions antérieures.",
+    "status_quota": "il n’y a pas assez de place sur cet appareil pour toutes les conserver, certaines versions antérieures peuvent donc manquer.",
+    "status_unavailable": "ce navigateur ne laisse pas kalibre conserver des versions antérieures, aucune ne peut donc être restaurée.",
+    "status_unknown": "kalibre ne peut pas savoir s’il a pu conserver des versions antérieures, la liste ci-dessous montre donc ce qui est stocké en ce moment.",
+    "storage_using": "kalibre et ses versions conservées utilisent {used} sur {quota}.",
+    "persisted": "le navigateur a accepté de ne pas les effacer automatiquement.",
+    "keep_safe": "protéger les versions conservées de l’effacement automatique",
+    "persist_done": "c’est fait. le navigateur ne les effacera pas de lui-même ; si vous effacez vous-même les données du site, elles disparaîtront quand même.",
+    "persist_refused": "le navigateur a refusé pour l’instant. les versions conservées peuvent encore être effacées si l’appareil manque d’espace.",
+    "pinned_line": "vous utilisez la v{version}, une version antérieure. les versions plus récentes attendent que vous reveniez à la dernière.",
+    "return_to_latest": "revenir à la dernière version",
+    "returning": "retour à la dernière version…",
+    "return_failed": "impossible de revenir à la dernière version pour l’instant. rien n’a changé ; réessayez.",
+    "version": "v{version}",
+    "build": "build {build}",
+    "state_verified": "vérifiée",
+    "state_unverified": "copie non vérifiée",
+    "state_damaged": "endommagée",
+    "state_incompatible": "incompatible avec vos données",
+    "kept_because": "impossible de la supprimer : {reason}.",
+    "protected_in_use": "en cours d’utilisation",
+    "protected_way_back": "votre chemin de retour",
+    "protected_held": "en attente de votre approbation",
+    "protected_known_good": "dernière version connue pour fonctionner",
+    "restore": "restaurer",
+    "restore_title": "restaurer la v{version} ?",
+    "restore_body": "kalibre va redémarrer avec la v{version}. vos données restent telles quelles, et vous pouvez revenir ici à la dernière version quand vous le souhaitez.",
+    "restore_confirm": "restaurer et recharger",
+    "restoring": "restauration…",
+    "reloading": "restaurée. redémarrage avec la v{version}…",
+    "restore_disabled_here": "vous utilisez déjà cette version.",
+    "delete": "supprimer",
+    "delete_title": "supprimer la v{version} ?",
+    "delete_body": "cela retire la v{version} des versions vers lesquelles vous pouvez revenir. vos données ne sont pas touchées. effacer les données du site de ce navigateur supprimerait aussi toutes les versions conservées.",
+    "delete_confirm": "la supprimer",
+    "delete_disabled": "impossible de la supprimer : {reason}.",
+    "deleted": "v{version} supprimée.",
+    "refused_not_found": "cette version n’est plus conservée.",
+    "refused_not_ready": "cette version n’a pas fini d’être conservée.",
+    "refused_corrupt": "cette copie est endommagée, elle ne peut donc pas être utilisée.",
+    "refused_incompatible": "vos données enregistrées sont plus récentes que cette version ne sait les lire, elle ne peut donc pas être restaurée.",
+    "refused_unsupported": "cette version est trop ancienne pour que kalibre puisse la restaurer.",
+    "refused_unknown_data_version": "kalibre ne sait pas comment cette version stocke les données, il ne la restaurera donc pas.",
+    "refused_unknown_data": "kalibre ne sait pas pour l’instant à quel point vos données enregistrées sont récentes, il ne restaurera donc rien.",
+    "refused_current": "c’est la version que vous utilisez.",
+    "refused_protected": "cette version est en cours d’utilisation ou constitue votre chemin de retour, elle ne peut donc pas être supprimée.",
+    "refused_unavailable": "kalibre ne parvient pas à joindre son agent de mise à jour pour l’instant. rechargez la page et regardez à nouveau.",
+    "refused_failed": "cela n’a pas fonctionné. rien n’a changé."
+  },
+  "advanced_warning": {
+    "text": "ces paramètres sont destinés aux personnes qui savent ce qu’elles font. les valeurs par défaut conviennent à la plupart des ordinateurs ; les modifier peut rendre kalibre plus lent ou lui faire utiliser plus de mémoire.",
+    "dismiss": "compris",
+    "hide_session": "ne plus afficher pendant cette session",
+    "label": "à propos des paramètres avancés"
   }
 }

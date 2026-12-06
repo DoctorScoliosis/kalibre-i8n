@@ -75,7 +75,236 @@
     "section_critical": ", kritiskt",
     "section_needs": ", behöver tegel som {requirement}",
     "news_line": "{label}: {note}",
-    "powerup": "kraftbonus"
+    "powerup": "kraftbonus",
+    "units": {
+      "brute": "bängel",
+      "sapper": "sappör",
+      "catapult": "katapult",
+      "operator": "operatör",
+      "anarchist": "anarkist",
+      "giant": "jätte",
+      "soldier": "soldat",
+      "rogue": "skurk"
+    },
+    "sections": {
+      "west-tower": "västra tornet",
+      "west-wall": "västra muren",
+      "inner-west-wall": "inre västra muren",
+      "gate": "port",
+      "inner-east-wall": "inre östra muren",
+      "east-wall": "östra muren",
+      "east-tower": "östra tornet",
+      "west-foundation": "västra grunden",
+      "keep": "kärntorn",
+      "east-foundation": "östra grunden"
+    },
+    "kinds": {
+      "wall": "mur",
+      "tower": "torn",
+      "gate": "port",
+      "foundation": "grund",
+      "keep": "kärntorn"
+    },
+    "marks": {
+      "critical": "kritiskt",
+      "breach": "bräsch",
+      "requirement": "!"
+    },
+    "summary": {
+      "held": "hållet",
+      "overrun": "översvämmad",
+      "waves": "vågor",
+      "bricks_laid": "tegelstenar lagda",
+      "crushed": "krossade",
+      "strongest": "starkaste",
+      "damage_taken": "tagen skada",
+      "sections_lost": "förlorade sektioner",
+      "catapults_destroyed": "katapulter förstörda",
+      "fires_out": "bränder släckta",
+      "soldiers_sent": "utsända soldater",
+      "floors_held": "hållna våningar",
+      "climbers_downed": "klättrare fällda",
+      "breaches": "genombrott",
+      "ladders_pushed": "nedknuffade stegar",
+      "ropes_cut": "avskurna rep",
+      "defeated": "besegrad av",
+      "defeat_guard": "vakten föll",
+      "defeat_king": "kungen kom undan"
+    },
+    "titles": {
+      "foe": {
+        "brute": "bängel: klicka eller släpp tegelsten för att krossa ({hp} KP)",
+        "sapper": "sappör: klicka eller släpp tegelsten för att krossa ({hp} KP)",
+        "anarchist": "anarkist: klicka eller släpp tegelsten för att krossa ({hp} KP)",
+        "giant": "jätte: endast ett starkt ord bedövar den; svaga tegelstenar studsar bort ({hp} KP)"
+      },
+      "catapult": "katapult: {state} · {ammo} · stomme {percent}%",
+      "catapult_aiming": ", siktar mot: {section}",
+      "operator": "operatör: klicka eller kasta en tegelsten för att fälla ({hp}% kvar)",
+      "rubble": "ruiner: här förstördes en katapult",
+      "repair_crew": "reparationslag: klicka eller kasta en tegelsten för att stoppa arbetet ({hp}% kvar · {percent}% klart)",
+      "dynamite": "dynamit: {seconds, plural, one {# sekund} other {# sekunder}} kvar · klicka för att desarmera",
+      "fire": "eld: {percent}% brinntid kvar · släck med hinken",
+      "strong_word": "ett starkt ord krävs: svaga tegelstenar gör knappt skada och kan inte bedöva"
+    },
+    "siege": {
+      "state": {
+        "arriving": "operatörer närmar sig",
+        "setup": "bygger upp",
+        "carrying": "bär ett stenblock",
+        "loading": "laddar",
+        "aiming": "siktar",
+        "releasing": "avfyrar",
+        "unmanned": "obemannad",
+        "empty": "slut på stenar",
+        "destroyed": "förstörd",
+        "repairing": "repareras"
+      },
+      "ammo": "{count, plural, =0 {inga stenar kvar} one {# sten kvar} other {# stenar kvar}}"
+    },
+    "cursor": {
+      "site_catapult": "siktar mot: katapult · {state} · {ammo}",
+      "site_rubble": "siktar mot: ruiner av en katapult",
+      "site_empty": "siktar mot: belägringslinjen · inget här"
+    },
+    "sabotage": {
+      "fuse": "{seconds} s"
+    },
+    "bucket": {
+      "label": "hink",
+      "title": "hink: {water}/{capacity} vatten · klicka på den och sedan på en eld (eller tryck 0, sedan mellanslag)",
+      "title_armed": "hink redo: klicka på en eld eller tryck mellanslag över den (esc för att ställa ner)",
+      "level": "{water}/{capacity}"
+    },
+    "garrison": {
+      "cooldown": "{seconds} s tills den är redo",
+      "ready": "redo att skicka soldater",
+      "next_size": "nästa: {count, plural, one {# soldat} other {# soldater}}",
+      "deployed": "{count, plural, one {# soldat ute} other {# soldater ute}}",
+      "spawning": "skickar soldater: {count, plural, =0 {den sista är ute} one {ytterligare # på väg} other {ytterligare # på väg}}",
+      "cancelled": "vågen som förbereddes gick förlorad",
+      "destroyed": "förlorad: inga soldater förrän den byggts upp igen",
+      "friendly_fire_on": "egen eld aktiverad"
+    },
+    "climb": {
+      "the_tower": "tornet",
+      "hint": "Klicka för att kasta en tegelsten från fönstret · Mellanslag släpper en · Backsteg knuffar ner stege eller kapar rep · eller klicka på stegen eller repet",
+      "king": "kungen",
+      "side": {
+        "left": "vänster",
+        "right": "höger"
+      },
+      "window_title": "fönster {side}, våning {floor}",
+      "window_needs": " · kräver {requirement}",
+      "cursor_window": "fönstret {side}, våning {floor}",
+      "rogue_title": "skurk ({kit}) · {hp} hälsopoäng",
+      "kit": {
+        "ladder": "stege",
+        "grapple": "änterhake"
+      },
+      "limping": " · haltar",
+      "ladder_title": "stege · klicka för att knuffa ner från muren",
+      "rope_title": "rep · klicka för att kapa",
+      "floors_held": "hållna våningar: {held}/{total}",
+      "breaches": "genombrott: {count}/{limit}",
+      "resolve_title": "Skurkarnas beslutsamhet: minskar så länge ingen är inne",
+      "interior": {
+        "label": "genomskärning av tornet och omgivningen: rum, trappor, entréhall, brunn, kung, vakt och inkräktare",
+        "hint": "← → gå · ↑/↓ trappor · Skift spurtar · första tegelstenen utrustas automatiskt · klicka fiende för att kasta · förråd eller 1–9 för att byta · slag för närstrid",
+        "windows_need": "fönstren kräver: {needs}",
+        "inside": "{count, plural, =0 {ingen inne} one {# skurk inne} other {# skurkar inne}}",
+        "king_title": {
+          "calm": "kungen är lugn",
+          "alarmed": "kungen är orolig: en skurk är inne",
+          "danger": "kungen är i fara",
+          "captured": "kungen har förts bort: stoppa bäraren",
+          "dropped": "kungen ligger på golvet: nå fram till honom och eskortera till tronen",
+          "escorting": "kungen eskorteras tillbaka till tronen",
+          "safe": "kungen är i säkerhet"
+        },
+        "guard_title": "du · hälsa {health} · andedräkt {breath}",
+        "intruder_title": "{name} inne · rum {floor} · {hp} hälsopoäng · {left} från målet",
+        "carrying_note": " · bär kungen",
+        "variant": {
+          "rogue": "skurk",
+          "scribe": "skrivare",
+          "bruiser": "slagskämpe",
+          "knight": "riddare",
+          "arsonist": "mordbrännare",
+          "soaker": "blötläggare",
+          "runner": "löpare"
+        },
+        "needs_strength": "slagkraft {value}+",
+        "well_title": {
+          "well": "brunnen: med vattenverktyget, klicka för att ta hinken",
+          "empty": "brunnen: klicka med vattenverktyget för att fylla hinken",
+          "filling": "fyller: stå kvar vid brunnen",
+          "full": "brunnen: din hink är full"
+        },
+        "exit_title": "flyktlinje: passerar en bärare här är kungen förlorad",
+        "fire_title": "eld · {seconds} s kvar",
+        "wet_title": "blött golv · {seconds} s kvar",
+        "barricade_title": {
+          "building": "barrikad under uppbyggnad · stå kvar bredvid",
+          "intact": "en barrikad · {hp} KP kvar",
+          "damaged": "en skadad barrikad · {hp} KP kvar",
+          "burning": "en brinnande barrikad · {hp} KP kvar"
+        },
+        "anchor_title": {
+          "stairs": "byggplats framför trappan · {cost} tegelstenar",
+          "landing": "byggplats högst upp i trappan · {cost} tegelstenar",
+          "door": "byggplats framför dörren · {cost} tegelstenar"
+        },
+        "loose_title": "{word} · {left} av {of} kast kvar · klicka för att plocka upp när du står bredvid",
+        "tool": {
+          "combat": "kasta",
+          "bash": "slå",
+          "water": "vatten",
+          "barricade": "barrikad"
+        },
+        "tool_help": {
+          "combat": "klicka på en specifik fiende för att kasta, eller klicka för att sikta manuellt; inget autosikte",
+          "bash": "klicka på en fiende nära för att slå med tegelstenen; en hård träff nöter ner den",
+          "water": "ett klick vid brunnen tar hinken och fyller den; ett klick på en eld släcker den",
+          "barricade": "klicka på en byggplats och bekräfta"
+        },
+        "tools_label": "vad ett klick gör",
+        "reload": "ta en tegelsten",
+        "reload_help": "första tillgängliga tegelsten utrustas automatiskt; mellanslag eller retur utrustar en när handen är tom",
+        "rescue": "eskortera kungen",
+        "build": "bygg",
+        "build_cost": "bygg · {cost} tegelstenar",
+        "clear": "montera ner",
+        "health": "hälsa {value}",
+        "breath": "andedräkt {value}",
+        "hand": "i handen: {word} · {strength} · {left} av {of} kast kvar",
+        "uses_left": "{left}/{of} kast kvar",
+        "hand_empty": "inget i handen",
+        "bucket": {
+          "well": "hink: vid brunnen",
+          "empty": "hink: tom",
+          "filling": "hink: fylls ({percent}%)",
+          "full": "hink: full"
+        },
+        "where": {
+          "room": "du är i rum {floor}",
+          "lobby": "du är i entréhallen",
+          "outside": "du är utomhus",
+          "behind": "du är bakom tornet"
+        },
+        "prompt": {
+          "up": "↑ uppför trappan",
+          "down": "↓ nedför trappan",
+          "door_in": "↑ in genom dörren",
+          "line_up": "↑ klättra upp",
+          "line_down": "↓ klättra ner",
+          "well": "vid brunnen",
+          "pickup": "klicka på en tegelsten för att plocka upp den",
+          "rescue": "eskortera kungen",
+          "push": "backsteg knuffar eller kapar"
+        }
+      }
+    }
   },
   "space": {
     "title": "rymd",
@@ -95,7 +324,30 @@
     "score": "poäng {round}",
     "destroyed": "förstörde {value}",
     "s_left": "{ceil}s kvar",
-    "trigger_jammed_type_or_backspace": "avtryckaren har fastnat · skriv ”{word}” eller tryck backsteg två gånger för att skrota ett skott"
+    "trigger_jammed_type_or_backspace": "avtryckaren har fastnat · skriv ”{word}” eller tryck backsteg två gånger för att skrota ett skott",
+    "accumulator": "laddning {charge}/{capacity}",
+    "accumulator_meter": "ackumulatorladdning",
+    "accumulator_warning": {
+      "near": "nära full kapacitet",
+      "over": "överkapacitet: var försiktig",
+      "critical": "nästa ord överbelastar"
+    },
+    "accumulator_pending": "{word} · mellanslag för att skicka till magasinet",
+    "boss": {
+      "meter": "moderskeppets skrov",
+      "hull": "moderskeppet {percent}%",
+      "no_time_limit": "ingen tidsgräns",
+      "side": {
+        "left": "vänster",
+        "right": "höger"
+      },
+      "damage": "tillfogad skada {damage}",
+      "elite_meter": "skada tillfogad moderskeppet"
+    },
+    "summary": {
+      "bosses": "bossar besegrade",
+      "boss_damage": "skada på moderskepp"
+    }
   },
   "spot": {
     "title": "upptäck",
@@ -111,8 +363,111 @@
     "repairing": "{title} · rätta på plats (← → flytta) och tryck retur",
     "repairing_retry": " · ett försök till",
     "repairing_cancel": " · esc för att avbryta",
+    "editing_word": "redigerar ord · tryck Enter för att bekräfta · Esc för att avbryta",
     "find_mistake": "hitta ett misstag: klicka på ett ord eller använd pilarna och tryck sedan retur",
     "paused_fix": "{title} · tryck retur för att fortsätta rätta, eller klicka där du vill börja"
+  },
+  "marathon": {
+    "title": "maraton",
+    "blurb": "Korrekturläs en hel bok mot klockan: rättelser köper tid, fel kostar tid.",
+    "modes": {
+      "prompted": "korrekturläs en bok"
+    },
+    "setup": {
+      "source_label": "bok",
+      "loading": "söker böcker som passar…",
+      "none": "ingen bok i dina dataset har {min}–{max} ord för {difficulty}. biblioteket i texter → dataset har kortare verk.",
+      "unavailable": "boken kunde inte laddas. välj en annan eller försök igen.",
+      "words": "{count, plural, one {# ord} other {# ord}}",
+      "pages": "{count, plural, one {# sida} other {# sidor}}",
+      "estimate": "cirka {minutes} min",
+      "by": "av {author}",
+      "list_aria": "böcker långa nog för ett maraton",
+      "details_aria": "den valda boken"
+    },
+    "hud": {
+      "time_aria": "tid kvar",
+      "page": "sida {page} av {pages}",
+      "page_found": "hittade {found} av {total} på denna sida",
+      "progress_aria": "hur mycket av boken som är klar",
+      "gained": "+{seconds}s",
+      "lost": "−{seconds}s"
+    },
+    "summary": {
+      "score": "poäng",
+      "cleared": "sidor",
+      "time_left": "tid kvar",
+      "repaired": "rättade",
+      "missed": "visade",
+      "penalties": "straffsekunder",
+      "book": "bok",
+      "difficulty": "svårighetsgrad",
+      "pages": "{cleared}/{pages}"
+    }
+  },
+  "scroller": {
+    "title": "scroller",
+    "blurb": "Korrekturläs ett avsnitt eller en hel bok medan den rullar uppåt: rätta varje fel innan dess rad lämnar toppen.",
+    "modes": {
+      "passage": "korrekturläs ett avsnitt",
+      "book": "korrekturläs en bok"
+    },
+    "setup": {
+      "label_passage": "nästa avsnitt",
+      "label_book": "bok",
+      "loading_passage": "söker nästa avsnitt…",
+      "loading_book": "söker böcker som passar…",
+      "none_passage": "inget avsnitt i dina dataset har {min}–{max} ord för {difficulty}. biblioteket i texter → dataset har fler.",
+      "none_book": "ingen bok i dina dataset har {min}–{max} ord. biblioteket i texter → dataset har längre verk.",
+      "unavailable": "källan kunde inte laddas. försök igen eller välj en annan.",
+      "words": "{count, plural, one {# ord} other {# ord}}",
+      "estimate": "cirka {minutes} min",
+      "by": "av {author}",
+      "rotation": "avsnitten turas om: varje runda spelar nästa.",
+      "passage_aria": "nästa avsnitt",
+      "list_aria": "böcker som passar",
+      "details_aria": "den valda boken"
+    },
+    "hud": {
+      "lives_aria": "liv: {lives} av {max}",
+      "lost": "−1 liv · {cause}",
+      "restored": "+1 liv · {cause}",
+      "streak": "svit {streak}/{goal}",
+      "progress_aria": "hur mycket av källan som har rullat förbi",
+      "boundary_aria": "förlustgräns: ett fel vars rad passerar toppen kostar ett liv"
+    },
+    "causes": {
+      "falseFlag": "falskt larm",
+      "wrongRepair": "felaktig rättelse",
+      "missed": "rullade förbi",
+      "streak": "rättelser i rad",
+      "complex": "komplex rättelse",
+      "recovery": "räddningsfel"
+    },
+    "status": {
+      "find": "hitta varje fel innan dess rad når toppen: klicka på ett ord eller använd pilarna, tryck sedan Enter",
+      "missed": "{count, plural, one {ett fel rullade förbi} other {# fel rullade förbi}}",
+      "out_of_lives": "inga liv kvar",
+      "finished": "slutfört"
+    },
+    "recovery": {
+      "aria": "räddningschans: rätta det på första försöket för att vinna tillbaka ett liv"
+    },
+    "summary": {
+      "score": "poäng",
+      "progress": "framsteg",
+      "progress_passage": "{percent}% av avsnittet",
+      "progress_book": "{percent}% av boken",
+      "finished": "slutfört",
+      "lives": "liv kvar",
+      "lives_value": "{lives}/{max}",
+      "repaired": "rättade",
+      "missed": "missade",
+      "penalties": "straffsekunder",
+      "restored": "liv återställda",
+      "source": "källa",
+      "difficulty": "svårighetsgrad"
+    }
   },
   "ui": {
     "pause": "paus",
@@ -134,6 +489,8 @@
     "main": "huvudmeny",
     "demo_caption": "demo · håll muspekaren över för att spela",
     "play_game": "spela {title}",
+    "needs_keyboard": "klättringen spelas med fysiskt tangentbord: vakten styrs med piltangenterna och tegelstenar skrivs in. tryck på en tangent för att låsa upp",
+    "needs_keyboard_note": "klättringen kräver ett fysiskt tangentbord. tryck på valfri tangent för att låsa upp",
     "all_games": "alla spel",
     "demo_aria": "{title}: {label}-demo",
     "no_passages": "Inga textavsnitt att korrekturläsa. Aktivera ett dataset i texter → dataset.",
@@ -150,6 +507,7 @@
     "heading": "{title} resultat",
     "status_failed": "spelet är slut",
     "status_aborted": "avslutat tidigt",
+    "abandoned_completion_note": "avbröts i förtid · räknas inte mot slutförandeprestationer",
     "status_done": "klart",
     "play_again": "spela igen",
     "change_setup": "ändra upplägg",
@@ -220,7 +578,9 @@
     "mechanic_visuals": "mekanikvisualiseringar",
     "mechanics_contexts": "mekanikkontexter",
     "more": "mer ▾",
-    "demonstration_variants": "demonstrationsvarianter"
+    "demonstration_variants": "demonstrationsvarianter",
+    "game_information": "spelinformation",
+    "game_configuration": "spelkonfiguration"
   },
   "ghost_shelf": {
     "kalibre_can_t_reach_your": "Kalibre når inte din mapp: tillåt den under inställningar → data",
@@ -239,7 +599,8 @@
   },
   "powerup_tray": {
     "shift": "{label}: {help} (skift+{value})",
-    "powerups_two_at_once": "kraftbonusar {length}/{storage} · två samtidigt"
+    "powerups_two_at_once": "kraftbonusar {length}/{storage} · två samtidigt",
+    "running": "igång"
   },
   "race_card": {
     "ghost": "spöke",
@@ -265,106 +626,13 @@
     "close_to": " · nära ”{variantOf}” {percent}",
     "repeat": " · upprepa {percent}"
   },
-  "space_time": {
-    "powerups": {
-      "double": "dubbelskott",
-      "gatling": "kulspruta",
-      "shield": "sköld",
-      "automaton": "automat",
-      "homing": "målsökande"
-    },
-    "stored": "{name} lagrad · skift+{slot} för att använda",
-    "storage_full": "lagringen är full: {name} förlorad",
-    "nothing_stored": "inget lagrat där",
-    "busy": "två körs redan: {name} väntar",
-    "cant_use": "{name} kan inte användas"
-  },
-  "constraints": {
-    "min_length": "{value}+ bokstäver",
-    "min_length_need": "ett långt ord, {value} bokstäver eller fler",
-    "max_length": "högst {value} bokstäver",
-    "max_length_need": "ett kort ord, högst {value} bokstäver",
-    "starts_with": "börjar med {letter}",
-    "starts_with_need": "något som börjar med {letter}",
-    "ends_with": "slutar med {letter}",
-    "ends_with_need": "något som slutar på {letter}",
-    "contains": "har {letter}",
-    "contains_need": "något med {letter} i",
-    "min_strength": "styrka {value}+",
-    "min_strength_need": "ett starkt ord, styrka {value} eller mer",
-    "passage_length": "{min}–{max} ord",
-    "passage_length_need": "ett textavsnitt på minst {min} ord",
-    "any_word": "vilket ord som helst",
-    "want": "Jag vill ha {needs}.",
-    "want_any": "Jag vill ha vilket ord som helst."
-  },
-  "moods": {
-    "satisfied": "nöjd",
-    "hungry": "hungrig",
-    "very_hungry": "mycket hungrig",
-    "urgent": "brådskande",
-    "critical": "kritiskt"
-  },
-  "space_ui": {
-    "shot": {
-      "fired": "{word} · {power} skada",
-      "fired_typo": " (ett skrivfel: halva styrkan)",
-      "fired_one_left": " (1 kvar)",
-      "fired_automaton": " · automat → {target}",
-      "fighter_down": "jaktplan {word} nedskjutet",
-      "loaded": "{word} · laddat, {power}",
-      "fizzle": "{word} · inte ett ord, det fizzlade",
-      "fizzle_jam": "{word} · inte ett ord: det fizzlade och fastnade avtryckaren",
-      "scrap_armed": "backsteg igen för att skrota {word}",
-      "scrap_clear_jam": " och rensa fastkörningen",
-      "scrap_armed_jam": "backsteg igen för att rensa fastkörningen",
-      "scrapped_word": "{word} skrotat",
-      "scrapped": "skrotat",
-      "jam_cleared_suffix": " · fastkörning rensad",
-      "rescue_hit": "försiktigt: du träffade räddningsskeppet ({word})",
-      "rescue_lost": "räddningsskeppet gick förlorat",
-      "jammed": "{word} fastnade avtryckaren · det förblir laddat",
-      "locked": "avtryckaren har fastnat",
-      "full": "{word} · magasinet är fullt: skjut först",
-      "empty": "inget laddat: slutför ett ord först",
-      "cleared": "fastkörning rensad",
-      "intercepted": "robot {word} nedskjuten",
-      "repaired": "{word} · reparerade {healed}",
-      "bomb": "bomb!",
-      "bomb_not_ready": "bomben är inte laddad ännu",
-      "gatling": "snabbeld · {word}",
-      "shield_absorb": "skölden absorberade träffen från {source}!"
-    },
-    "powerup_help": {
-      "double": "varje skott skjuter två gånger",
-      "gatling": "varje bokstav skjuter en blixt",
-      "shield": "tar några träffar åt dig",
-      "automaton": "skjutning väljer bästa skott mot det värsta hotet",
-      "homing": "avfyrade ord styr mot fiender"
-    },
-    "powerup_label": {
-      "double": "dubbel",
-      "gatling": "kulspruta",
-      "shield": "sköld",
-      "automaton": "automat",
-      "homing": "målsökande"
-    }
-  },
-  "castle_notes": {
-    "solid": "helt",
-    "patched": "lagat",
-    "cracked": "sprucket",
-    "mortar": "murbruk",
-    "rubble": "ruinmassa",
-    "stockpile_full": "lagret är fullt",
-    "no_bricks_yet": "inga tegel ännu",
-    "already_solid": "redan helt",
-    "wrong_kind_of_brick": "fel sorts tegel",
-    "nobody_to_drop_it_on": "ingen att släppa det på",
-    "two_are_running_already": "två körs redan",
-    "nothing_stored_there": "inget lagrat där"
-  },
   "games_registry": {
+    "STRENGTH_MECHANIC": {
+      "strength": {
+        "label": "styrka",
+        "summary": "skrivträffsäkerheten avgör ordets styrka. 1 per bokstav, +1 för K V W Y, +2 för J Q X Z. på svår räknas nära varianter av nyliga ord mindre."
+      }
+    },
     "GAMES": {
       "feed": {
         "options": {
@@ -544,35 +812,35 @@
           "serving": {
             "label": "fysisk servering",
             "group": "komma igång",
-            "summary": "ladda ord på skeden och bär den fysiskt till varelsen för att servera.",
+            "summary": "Ladda ord på skeden och bär dem fysiskt till varelsen för att mata den.",
             "highlights": [
-              "skriv ett ord för att ladda det på skeden",
-              "klicka på skeden, dra den till varelsen och släpp för att servera"
+              "Skriv ett ord för att ladda det på skeden",
+              "Klicka på skeden, dra den till varelsen och släpp för att servera"
             ],
             "details": [
-              "matchande ord matar varelsen och återställer tid; fel ord kostar tid.",
-              "släpp utanför varelsen för att behålla maten och försöka igen.",
-              "tryck Escape för att avbryta maten på skeden."
+              "Matchande ord matar varelsen och ger tid tillbaka; felaktiga ord kostar tid.",
+              "Släpp utanför varelsen för att behålla maten och försöka igen.",
+              "Tryck på Escape för att avbryta maten på skeden."
             ],
             "mechanics": {
               "spoon": {
                 "label": "sked",
-                "summary": "ett giltigt skrivet ord laddar skeden. klicka och dra för att servera."
+                "summary": "Ett giltigt skrivet ord laddar skeden. Klicka och dra för att servera."
               },
               "targeting": {
-                "label": "målsökning",
-                "summary": "håll muspekaren över varelsen för att markera den och släpp sedan för att leverera maten."
+                "label": "sikte",
+                "summary": "Håll muspekaren över varelsen för att markera den och släpp för att leverera maten."
               }
             },
             "controls": {
               "i0": {
-                "action": "ladda skeden"
+                "action": "ladda sked"
               },
               "i1": {
-                "action": "bär och servera"
+                "action": "bära och servera"
               },
               "i2": {
-                "action": "avbryt mat"
+                "action": "avbryta mat"
               }
             },
             "visuals": {
@@ -580,7 +848,7 @@
                 "label": "laddad sked"
               },
               "creature-highlight": {
-                "label": "målmarkering"
+                "label": "markerat mål"
               }
             }
           }
@@ -593,6 +861,17 @@
             "choices": {
               "endless": {
                 "label": "ändlös"
+              }
+            }
+          },
+          "variant": {
+            "label": "version",
+            "choices": {
+              "siege": {
+                "label": "belägringen"
+              },
+              "climb": {
+                "label": "tornbestigningen"
               }
             }
           }
@@ -709,12 +988,14 @@
             "group": "strid",
             "highlights": [
               "skift+retur släpper ett tegel på den utvalda angriparen",
-              "råskinnare stångar, sappörer hackar och katapulter slungar sten från avstånd"
+              "råskinnare stångar, sappörer hackar och katapulter slungar sten från avstånd",
+              "en jätte kräver ett starkt ord"
             ],
             "details": [
               "ett tegelsläpp gör skada motsvarande teglets styrka.",
               "en fiende som inte krossas kan bedövas en stund.",
-              "katapulter står på avstånd: en streckad båge visar vart en siktar."
+              "katapulter står på avstånd: en streckad båge visar vart en siktar.",
+              "en jätte har mycket mer hälsa. Svaga tegelstenar skadar den knappt och kan inte bedöva den: endast ett starkt ord biter."
             ],
             "mechanics": {
               "brute": {
@@ -726,7 +1007,8 @@
                 "summary": "hackar på sektioner. vandrar mellan mål."
               },
               "catapult": {
-                "label": "katapult"
+                "label": "katapult",
+                "about": "Står längst bak med besättning och stenhög och kastar stenblock i en hög kastbana. Slunga en tegelsten mot den eller operatören för att stoppa den."
               },
               "stun": {
                 "label": "bedövning",
@@ -735,6 +1017,10 @@
               "drops": {
                 "label": "tegelsläpp",
                 "summary": "släpp ett tegel på en fiende för att skada eller krossa den."
+              },
+              "giant": {
+                "label": "jätte",
+                "summary": "En väldig murbräcka som aldrig tröttnar. Kräver ett starkt ord: svaga tegelstenar biter knappt och kan inte bedöva den."
               }
             },
             "controls": {
@@ -748,6 +1034,9 @@
             "subDemos": {
               "i0": {
                 "label": "tegelsläpp"
+              },
+              "i1": {
+                "label": "en jätte"
               }
             },
             "visuals": {
@@ -762,8 +1051,12 @@
               },
               "boulder-arc": {
                 "label": "stenbåge"
+              },
+              "giant-stomp": {
+                "label": "jätte (tramp)"
               }
-            }
+            },
+            "intro": "Släpp tegelstenar på anfallarna för att krossa dem och kasta tegelstenar mot katapulterna ute på fältet."
           },
           "powering-up": {
             "label": "kraftbonusar",
@@ -820,6 +1113,239 @@
                 "label": "fältlagning (reparation)"
               }
             }
+          },
+          "siege": {
+            "label": "belägring",
+            "group": "belägring",
+            "summary": "Katapulter och deras operatörer verkar längst bak på fältet. Stoppa operatörerna, krossa stommen eller vänta ut deras stenar.",
+            "highlights": [
+              "Operatörer bär stenar och laddar katapulten: håll koll på kastbanan",
+              "Kasta en tegelsten mot operatören eller stommen: klicka eller flytta upp markören och tryck på Skift+Retur"
+            ],
+            "details": [
+              "Varje katapult har en operatör och en stenhög. Operatören bär en sten, laddar, siktar och fyrar av.",
+              "Slå ut operatören så stannar katapulten. En redan laddad sten ligger kvar, men ingen kan avfyra den.",
+              "En hård träff mot stommen under siktning spiller stenen. Förstör stommen för att förvandla den till ruiner.",
+              "Senare vågor kan skicka reparationslag till ruinerna. Stoppa dem så att ruinerna förblir liggande."
+            ],
+            "mechanics": {
+              "crew": {
+                "label": "besättning",
+                "summary": "Bär stenar från högen till skopan. Slå ut dem för att stoppa katapulten."
+              },
+              "rocks": {
+                "label": "stenar",
+                "summary": "Varje katapult startar med ett fåtal stenar. En förbrukas vid varje laddning."
+              },
+              "interrupt": {
+                "label": "avbryt",
+                "summary": "En hård träff mot stommen under siktning spiller stenen."
+              },
+              "rubble": {
+                "label": "ruiner",
+                "summary": "En förstörd katapult lämnar ruiner efter sig. Ett reparationslag kan försöka bygga upp den igen."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "flytta upp till belägringslinjen"
+              },
+              "i1": {
+                "action": "slunga tegelsten mot operatören, sedan mot stommen"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "katapultens cykel"
+              },
+              "i1": {
+                "label": "stoppa ett skott"
+              }
+            },
+            "visuals": {
+              "catapult-crew": {
+                "label": "katapult och besättning"
+              },
+              "rock-pile": {
+                "label": "stenhög"
+              },
+              "rubble-heap": {
+                "label": "ruinhög"
+              },
+              "repair-crew": {
+                "label": "reparationslag"
+              }
+            }
+          },
+          "sabotage": {
+            "label": "sabotage",
+            "group": "sabotage",
+            "summary": "Anarkister placerar dynamit och kastar brandfacklor. Desarmera dynamiten, släck bränderna eller fäll anarkisten.",
+            "highlights": [
+              "Dynamit har en brinnande stubin: klicka på den eller tryck på Backsteg i sektionen",
+              "Varje ord fyller hinken: håll den redo och häll över elden"
+            ],
+            "details": [
+              "Dynamit tickar med tänd stubin på muren. Desarmera den genom att klicka eller trycka på Backsteg i dess sektion innan explosionen.",
+              "Eld sprider sig och försvagar murarna kontinuerligt. En sektion som rasar tar elden med sig ner i djupet.",
+              "Varje skrivet ord fyller hinken enligt sin tegelstyrka. Tryck på 0 med vald tegelsten eller klicka på stenen och sedan hinken. Tryck på 0 utan val för att hälla.",
+              "varje skrivet ord kan fylla hinken enligt sin tegelstyrka. Tryck på 0 med valda tegelstenar, eller klicka på en tegelsten och sedan hinken. Tryck på 0 utan val eller klicka på hinken och sedan på en brinnande sektion för att hälla. Esc ställer ner den."
+            ],
+            "mechanics": {
+              "anarchist": {
+                "label": "anarkist",
+                "summary": "Placerar dynamit eller kastar facklor i tät följd. Fäll den för att stoppa dess framfart."
+              },
+              "dynamite": {
+                "label": "dynamit",
+                "summary": "Brinnande stubin på mur eller torn. Förstör sektionen, intilliggande murar och vad som står vid foten."
+              },
+              "fire": {
+                "label": "eld",
+                "summary": "Bränner en grund eller kärntornet, och kan sprida sig till grannsektioner på svårare nivåer."
+              },
+              "bucket": {
+                "label": "hink",
+                "summary": "Varje ord fyller den enligt tegelstyrkan. En hällning släcker en brand."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "desarmera dynamiten på sektionen"
+              },
+              "i1": {
+                "action": "fyll hinken eller gör den redo att hälla"
+              },
+              "i2": {
+                "action": "häll över den brinnande sektionen"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "dynamit"
+              },
+              "i1": {
+                "label": "brandsläckning"
+              }
+            },
+            "visuals": {
+              "dynamite-fuse": {
+                "label": "dynamit och stubin"
+              },
+              "fire-flame": {
+                "label": "eld"
+              },
+              "water-bucket": {
+                "label": "vattenhink"
+              }
+            }
+          },
+          "defence": {
+            "label": "försvar",
+            "group": "försvar",
+            "summary": "De två baserna skickar ut vågor av soldater för att försvara murarna. Håll baserna intakta och se upp för egen eld.",
+            "highlights": [
+              "Soldater rycker ut från grunderna och binder anfallarna i närstrid",
+              "Håll grunderna intakta för att kalla på allt större förstärkningsvågor"
+            ],
+            "details": [
+              "De två baserna är grunderna bakom porten. Varje räknar ned, står redo och skickar en våg soldater vid fientligt anfall.",
+              "Soldaterna marscherar mot närmaste bängel, sappör eller anarkist och bekämpar den. Upptagna fiender slår på soldater istället för murarna.",
+              "En bas som förloras under nedräkningen förlorar den vågen. En bas som förstörs under utskick slutför de soldater som redan gett sig av.",
+              "På svår nivå skadar nedsläppta tegelstenar även egna soldater vid målets fot. Soldaterna återvänder hem när fienden viker."
+            ],
+            "mechanics": {
+              "bases": {
+                "label": "grundbaser",
+                "summary": "Bygger upp trupper och skickar stödvågor vid kontakt med fienden."
+              },
+              "soldiers": {
+                "label": "soldater",
+                "summary": "Bekämpar bänglar och sappörer för att avlasta trycket mot murarna."
+              },
+              "friendly_fire": {
+                "label": "egen eld",
+                "summary": "Endast på svår: nedsläppta tegelstenar skadar även egna soldater intill målet."
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "soldater rycker ut"
+              },
+              "i1": {
+                "label": "avleda fiender"
+              }
+            },
+            "visuals": {
+              "base-ring": {
+                "label": "bas och dess ring"
+              },
+              "soldier-helmet": {
+                "label": "soldat"
+              }
+            }
+          },
+          "climb": {
+            "label": "tornbestigningen",
+            "group": "tornbestigningen",
+            "summary": "Skurkar reser stegar och kastar änterhakar för att storma trapporna upp till kungen. Gå själv genom rummen, sikta med varje tegelsten och skydda kronan.",
+            "highlights": [
+              "Tornet i genomskärning: se skurkar ta sig in genom fönster och jaga den som för bort kungen",
+              "Rör dig själv i tornet: gå i trappor, gå ut och hämta vatten vid brunnen. Varje tegelsten siktas för hand"
+            ],
+            "details": [
+              "Tornet har flera våningsrum, en entréhall nertill med port utåt och kungen på sin tron högst upp. En skurk som tränger in via ett fönster rör sig mot trappan.",
+              "Om en skurk når kungen griper han honom och bär honom nerför trapporna mot utgången. Stoppa honom med tegelstenar: faller han tappar han kungen och du måste nå honom för att säkra honom.",
+              "Tegelstenar kastas för hand: mellanslag utrustar en, ett klick kastar mot markören. Skrivare kräver långa ord, slagskämpar hårda träffar, riddare både och; mordbrännare sätter eld och blötläggare gör golvet halt."
+            ],
+            "mechanics": {
+              "floors": {
+                "label": "våningar",
+                "summary": "Skurkarna klättrar mot det lägsta kvarvarande rummet. Når en toppen av trappan faller rummet för gott."
+              },
+              "ladders": {
+                "label": "stegar",
+                "summary": "Byggs vid foten och reses. Knuffa ner dem så att klättraren faller."
+              },
+              "grapples": {
+                "label": "änterhakar",
+                "summary": "En änterhake kastad mot fönsterbrädan. Kapa repet så störtar skurken."
+              },
+              "impacts": {
+                "label": "träffar",
+                "summary": "En tegelsten träffar enligt ordstyrka och hastighet; huvudträffar gör mer skada."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "gå (Skift spurtar); upp och ned tar trappor, dörrar och stegar"
+              },
+              "i1": {
+                "action": "mellanslag eller Retur tar tegelsten; klick kastar mot markören"
+              },
+              "i2": {
+                "action": "backsteg knuffar ner stege eller kapar rep vid ett närliggande fönster"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "knuffa ner stegar"
+              },
+              "i1": {
+                "label": "kapa rep"
+              },
+              "i2": {
+                "label": "våning rasar"
+              }
+            },
+            "visuals": {
+              "climb-tower": {
+                "label": "tornet"
+              },
+              "climb-rogue": {
+                "label": "skurk"
+              }
+            }
           }
         }
       },
@@ -836,6 +1362,17 @@
               },
               "i2": {
                 "label": "2 min"
+              }
+            }
+          },
+          "variant": {
+            "label": "variant",
+            "choices": {
+              "standard": {
+                "label": "standard"
+              },
+              "elite": {
+                "label": "elit"
               }
             }
           }
@@ -892,7 +1429,7 @@
           "surviving": {
             "label": "överlevnad",
             "group": "överlevnad",
-            "summary": "undvik skada, rensa fastkörningar, väj för asteroider och använd räddningsskepp för att reparera.",
+            "summary": "undvik skada, åtgärda vapenstopp, väj för asteroider och använd räddningsskepp för att reparera.",
             "highlights": [
               "skeppet har hälsa — träffar minskar den och noll avslutar spelet",
               "skriv ordet på ett grönt räddningsskepp för att reparera"
@@ -916,8 +1453,8 @@
                 "summary": "skeppets träffpoäng. noll betyder spelet är slut."
               },
               "jams": {
-                "label": "fastkörningar",
-                "summary": "ett fastkört vapen kan inte skjuta förrän det rensas. skrivfel och nonsens ökar risken."
+                "label": "vapenstopp",
+                "summary": "ett blockerat vapen kan inte avfyras förrän felet åtgärdats. skrivfel och nonsens ökar risken för vapenstopp."
               },
               "asteroids": {
                 "label": "asteroider",
@@ -933,12 +1470,12 @@
               },
               "jammer": {
                 "label": "störsändare",
-                "summary": "ökar risken för fastkörningar så länge den lever."
+                "summary": "ökar risken för vapenstopp så länge den är aktiv."
               }
             },
             "controls": {
               "i0": {
-                "action": "skrota det valda skottet (rensar en fastkörning)"
+                "action": "kassera det valda skottet (häver blockeringen)"
               }
             },
             "subDemos": {
@@ -957,7 +1494,7 @@
                 "label": "asteroidhinder"
               },
               "weapon-jam": {
-                "label": "vapenfastkörning"
+                "label": "vapenstopp"
               }
             }
           },
@@ -1037,7 +1574,8 @@
             "summary": "förstörda fiender tappar kraftbonusar. fånga dem, lagra dem och slå på dem.",
             "highlights": [
               "fånga en flytande kraftbonus för att lagra den",
-              "aktivera med skift+1–3 eller klicka på en plats"
+              "aktivera med skift+1–3 eller klicka på en plats",
+              "ackumulatorn är en bonus som samlar ord till en enda laddning: mellanslag lägger till ett ord, mellanslag utan text avfyrar det"
             ],
             "details": [
               "upp till tre kraftbonusar kan lagras. två sorter kan vara aktiva samtidigt; samma sort igen staplar tiden.",
@@ -1045,7 +1583,8 @@
               "kulspruta: varje skriven bokstav avfyrar en omedelbar blixt.",
               "sköld: en barriär absorberar träffar åt skeppet.",
               "automat: väljer automatiskt det bästa skottet mot det största hotet.",
-              "målsökande: avfyrade ord styr mot mål."
+              "målsökande: avfyrade ord styr mot mål.",
+              "ackumulatorn staplas inte och har ingen timer. Den avfyras aldrig av sig själv: förbi sin gräns överbelastas skeppet, förstör närliggande fiender och omgången tar slut. Ett stavfel avslutat med mellanslag hålls kvar tills du rättar det; Retur avfyrar det som det är."
             ],
             "mechanics": {
               "double": {
@@ -1067,6 +1606,10 @@
               "homing": {
                 "label": "målsökande",
                 "summary": "avfyrade ord styr dynamiskt mot mål."
+              },
+              "accumulator": {
+                "label": "ackumulator",
+                "summary": "Ord som avslutas med mellanslag bygger upp en laddning; mellanslag utan text avfyrar ett kraftfullt enkelskott."
               }
             },
             "controls": {
@@ -1078,6 +1621,9 @@
               },
               "i2": {
                 "action": "aktivera kraftbonus plats 3"
+              },
+              "i3": {
+                "action": "lägg till ett ord i laddningen, eller avfyra utan text"
               }
             },
             "visuals": {
@@ -1095,6 +1641,93 @@
               },
               "powerup-homing": {
                 "label": "målsökare"
+              },
+              "powerup-accumulator": {
+                "label": "ackumulatormätare"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "ackumulator"
+              },
+              "i1": {
+                "label": "överbelastning"
+              }
+            }
+          },
+          "boss": {
+            "label": "moderskeppet",
+            "group": "moderskeppet",
+            "summary": "Ett gigantiskt moderskepp anländer med eget ordkrav, två gatlings, stridsskepp och minor. Sänk det för att segra.",
+            "highlights": [
+              "Moderskeppet tar bara emot ord som matchar dess aktuella krav, vilket växlar med några sekunders mellanrum",
+              "Dess två gatlings tar vilket ord som helst: förstör en för att halvera kulregnet permanent",
+              "En tidsbestämd omgång slutar vid det sista moderskeppet: besegra det för att vinna utan tidsgräns",
+              "En elitomgång saknar segerdrag: moderskeppet kan inte sänkas, så skadan du vållar är din poäng",
+              "En förstörd gatling byggs upp igen efter en paus, vilket förvarnas med en synlig nedräkning"
+            ],
+            "details": [
+              "I en ändlös omgång dyker ett moderskepp upp efter ett antal vanliga vågor och återställer omgången när det faller. Varje skepp är lite segare än det förra.",
+              "I en tidsbestämd omgång finns ett moderskepp när tiden tar slut. Du vinner genom att besegra det; att förlora skeppet är ett nederlag.",
+              "Märket ovanför skeppet visar dess nuvarande krav. Vid byte gäller det förra en kort stund för att inte ogiltigförklara skott i luften.",
+              "Gatlingkulor bär inga bokstäver och kan inte skjutas ned: styr undan. En sköld absorberar en hel salva som en enda träff.",
+              "Stridsskepp slingrar sig över fältet och väjer för dina skott, men inte för explosioner. De rammar aldrig och har inga ordkrav.",
+              "Ordbomben skadar moderskeppet och dess kanoner ganska lite, men rensar robotar och kulor samt förstör stridsskepp. Ackumulatorskott ignorerar kravet.",
+              "Medan moderskeppet är här anländer bara asteroider av sig själva. Räddningskapslar fortsätter att komma.",
+              "En elitomgång börjar direkt med moderskeppet på plats och varar lika länge på alla svårighetsgrader. Att hålla ut tills tiden tar slut klarar utmaningen.",
+              "Mätaren bredvid ditt skepp räknar utdelad skada, inte återstående hälsa, och blir aldrig helt full.",
+              "En förstörd gatling förblir tyst en stund och visar sedan en kontur och en ring under 15 sekunder innan den öppnar eld igen. Svårare lägen reparerar snabbare."
+            ],
+            "mechanics": {
+              "mothership": {
+                "label": "moderskepp",
+                "summary": "Ett väldigt skepp med begränsad hälsa, visat som en mätare bredvid din egen."
+              },
+              "requirements": {
+                "label": "växlande krav",
+                "summary": "Ordet det kräver växlar med några sekunders mellanrum, snabbare på högre svårighetsgrad."
+              },
+              "gatlings": {
+                "label": "gatlings",
+                "summary": "Två kanoner som sprider salvor över rymden. Förstörda förblir tysta."
+              },
+              "dogfighters": {
+                "label": "stridsskepp",
+                "summary": "Små skepp utan bokstäver som väjer, undviker skott och skjuter korta salvor."
+              },
+              "milestones": {
+                "label": "milstolpar",
+                "summary": "Ändlösa omgångar möter ett moderskepp var femte eller tionde våg; tidsomgångar avslutas med det."
+              },
+              "elite": {
+                "label": "elitomgång",
+                "summary": "Moderskeppet kan inte sänkas. Överlev tills tiden är slut; vållad skada är din poäng."
+              },
+              "regeneration": {
+                "label": "gatlingreparation",
+                "summary": "En förstörd gatling återuppbyggs efter en paus med en synlig nedräkning."
+              }
+            },
+            "visuals": {
+              "mothership-hull": {
+                "label": "moderskepp och skrovmätare"
+              },
+              "boss-gatling": {
+                "label": "gatlingsalva"
+              },
+              "elite-meter": {
+                "label": "skademätare"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "moderskepp"
+              },
+              "i1": {
+                "label": "gatlings"
+              },
+              "i2": {
+                "label": "elitomgång"
               }
             }
           }
@@ -1323,14 +1956,503 @@
             }
           }
         }
-      }
-    },
-    "STRENGTH_MECHANIC": {
-      "strength": {
-        "label": "styrka",
-        "summary": "skrivträffsäkerheten avgör ordets styrka. 1 per bokstav, +1 för K V W Y, +2 för J Q X Z. på svår räknas nära varianter av nyliga ord mindre."
+      },
+      "marathon": {
+        "help": [
+          "En hel bok, sida för sida. Hitta varje inlagt fel (klicka på ett ord eller använd pilarna, sedan Retur) och rätta det på plats.",
+          "Varje reparation ger tid och varje falskt larm eller felaktigt försök drar av tid. När klockan når noll är omgången slut.",
+          "En sida är avklarad när alla dess fel är rättade eller visade; klara den sista sidan med tid kvar för att vinna."
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "komma igång",
+            "group": "komma igång",
+            "summary": "Korrekturläs en hel bok från ditt bibliotek, sida för sida, innan tiden rinner ut.",
+            "highlights": [
+              "Välj en bok mellan svårighetsgradens minimum och 5 000 ord",
+              "Varje sida klaras av så fort alla fel på den är rättade eller visade"
+            ],
+            "details": [
+              "Böcker hämtas från dina aktiverade datamängder; hela texten laddas ned en gång och sparas.",
+              "Det går inte att hoppa över: en sida ligger kvar tills alla dess fel har åtgärdats.",
+              "Att avsluta omgången i förtid räknas som en förlust."
+            ],
+            "mechanics": {
+              "pages": {
+                "label": "sidor",
+                "summary": "Cirka 150 ord per sida, med ett fel var 50:e, 40:e eller 30:e ord beroende på svårighetsgrad."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "flytta mellan ord"
+              },
+              "i1": {
+                "action": "flagga det markerade ordet eller bekräfta rättning"
+              }
+            },
+            "visuals": {
+              "page-progress": {
+                "label": "sidframsteg"
+              },
+              "time-bank": {
+                "label": "tidsbank"
+              }
+            }
+          },
+          "time-bank": {
+            "label": "tidsbank",
+            "group": "överleva",
+            "summary": "Klockan går bara under spelets gång. Reparationer ger tid, misstag drar av tid, och noll avslutar omgången omedelbart.",
+            "highlights": [
+              "En reparation lägger till 48, 34 eller 29 sekunder beroende på svårighetsgrad",
+              "Ett falskt larm eller en felaktig reparation kostar tid"
+            ],
+            "details": [
+              "Lätt börjar med 4 minuter, normal med 3 och svår med 2; banken rymmer högst 7, 5 eller 4 minuter.",
+              "Två felaktiga försök visar svaret: sidan kan gå vidare, men det räknas som en miss.",
+              "Att markera ord och flytta markören kostar aldrig tid."
+            ],
+            "mechanics": {
+              "reward": {
+                "label": "reparationer",
+                "summary": "Varje rättning lägger till tid, upp till bankens gräns."
+              },
+              "penalty": {
+                "label": "misstag",
+                "summary": "Ett falskt larm kostar 4, 9 eller 12 sekunder; en felaktig rättning 5, 12 eller 15."
+              }
+            },
+            "visuals": {
+              "time-gain": {
+                "label": "vunnen tid"
+              },
+              "time-loss": {
+                "label": "förlorad tid"
+              }
+            }
+          },
+          "scoring": {
+            "label": "poäng",
+            "group": "överleva",
+            "summary": "Poängen är av 1000: beror främst på hur rent du rättade boken, plus tiden du hade kvar.",
+            "highlights": [
+              "80 % för reparationer över alla fel, falska larm och felaktiga försök",
+              "20 % för tiden som återstår vid slutet"
+            ],
+            "details": [
+              "En perfekt omgång som avslutas med full tidsbank ger 1000 poäng.",
+              "Visade svar räknas som missar, inte reparationer.",
+              "Om tiden tar slut räknas poängen bara för den del av boken som klarades av."
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "kvalitet",
+                "summary": "Reparationer delat med inlagda fel, falska larm och felaktiga försök."
+              },
+              "time": {
+                "label": "tid",
+                "summary": "Tid kvar över bankens gräns; noll om omgången misslyckas."
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "slutpoäng"
+              }
+            }
+          }
+        }
+      },
+      "scroller": {
+        "help": [
+          "Korrekturläs ett stycke eller en hel bok medan den rullar uppåt. Hitta varje inlagt fel (klicka på ett ord eller använd pilarna, sedan Retur) och rätta det på plats innan dess rad korsar den övre linjen.",
+          "Du har fem liv. Ett falskt larm, en felaktig rättning eller ett fel som tillåts rulla bort kostar ett liv var.",
+          "Liv återfås genom sviter av rättningar, komplexa lagningar och glödande återhämtningsfel, ett i taget."
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "komma igång",
+            "group": "komma igång",
+            "summary": "Korrekturläs ett stycke eller en hel bok under upprullningen och rätta varje fel innan dess rad lämnar toppen.",
+            "highlights": [
+              "Ett orättat fel som passerar den övre linjen kostar ett liv",
+              "Du har fem liv och omgången avslutas så fort de är slut"
+            ],
+            "details": [
+              "Det finns ingen timer: texten rullar i jämn takt anpassad för svårighetsgraden och stannar under paus.",
+              "Välj ett ord och tryck på Retur för att flagga det, och rätta det sedan på plats.",
+              "Att avsluta omgången i förtid räknas som en förlust."
+            ],
+            "mechanics": {
+              "scrolling": {
+                "label": "rullning",
+                "summary": "Varje rad är synlig på skärmen lika länge, oavsett fönstrets storlek."
+              },
+              "boundary": {
+                "label": "övre linjen",
+                "summary": "Ett fel som passerar linjen utan att vara löst går förlorat för gott."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "flytta mellan ord"
+              },
+              "i1": {
+                "action": "flytta mellan rader"
+              },
+              "i2": {
+                "action": "flagga det markerade ordet eller bekräfta rättning"
+              }
+            },
+            "visuals": {
+              "boundary": {
+                "label": "övre linjen"
+              },
+              "lives": {
+                "label": "liv"
+              }
+            }
+          },
+          "lives-and-recovery": {
+            "label": "liv och återhämtning",
+            "group": "överleva",
+            "summary": "Du har fem liv. Alla kan återvinnas, men aldrig fler än ett per reparation.",
+            "highlights": [
+              "Ett falskt larm, en felaktig reparation eller ett bortrullat fel kostar ett liv var",
+              "Tio reparationer i rad, en komplex rättning eller ett återhämtningsfel ger ett liv tillbaka"
+            ],
+            "details": [
+              "Ett återhämtningsfel glöder. Rätta det på första försöket för att vinna ett liv; ett felaktigt försök förverkar chansen.",
+              "Varje förlorat liv nollställer sviten av reparationer.",
+              "Två felaktiga försök visar svaret; det felet drar inte längre av något liv när det rullar bort."
+            ],
+            "mechanics": {
+              "lives": {
+                "label": "liv",
+                "summary": "Högst fem. Noll avslutar omgången omedelbart."
+              },
+              "streak": {
+                "label": "svit",
+                "summary": "Tio reparationer i följd ger ett liv tillbaka om du har färre än fem."
+              },
+              "complex": {
+                "label": "komplexa rättningar",
+                "summary": "Ett fel som kräver fler än en redigering för att bli rätt ger ett liv tillbaka."
+              },
+              "recovery": {
+                "label": "återhämtningsfel",
+                "summary": "Sällsynta och glödande: rätta ett på första försöket för att få ett liv."
+              }
+            },
+            "visuals": {
+              "life-pips": {
+                "label": "livsmarkörer"
+              },
+              "recovery-aura": {
+                "label": "återhämtningsglöd"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "återhämtningschans"
+              }
+            }
+          },
+          "passages-and-books": {
+            "label": "stycken och böcker",
+            "group": "spela",
+            "summary": "Styckesläget spelar ett utdrag; bokläget spelar en hel bok från start till mål.",
+            "highlights": [
+              "Stycken turas om i ordningsföljd för varje omgång",
+              "Böcker väljs bland dem som passar svårighetsgraden"
+            ],
+            "details": [
+              "Ett stycke är autentisk text i sin egen ordning, anpassat efter svårighetsgraden.",
+              "En bok hämtas en gång och sparas, och spelas från dess första till dess sista ord.",
+              "En bok som inte längre passar byts inte ut under omgången."
+            ],
+            "mechanics": {
+              "passages": {
+                "label": "stycken",
+                "summary": "Inget val och inget hopp: nästa i turordning."
+              },
+              "books": {
+                "label": "böcker",
+                "summary": "En lång omgång: en hel bok, en timme eller mer."
+              }
+            },
+            "visuals": {
+              "source": {
+                "label": "källa"
+              }
+            }
+          },
+          "scoring": {
+            "label": "poäng",
+            "group": "överleva",
+            "summary": "Poängen är av 1000: beror på hur rent du rättade det du nådde, plus kvarvarande liv.",
+            "highlights": [
+              "80 % för reparationer över nådda fel, falska larm och felaktiga försök, skalat efter sträcka",
+              "20 % för liven som återstår vid slutet"
+            ],
+            "details": [
+              "Att klara hela källan ger full poäng; att misslyckas räknar bara vad som rullat förbi utan livbonus.",
+              "Visade svar och förlorade fel räknas aldrig som reparationer.",
+              "Det finns inga kombos eller multiplikatorer."
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "kvalitet",
+                "summary": "Reparationer delat med nådda fel, falska larm och felaktiga försök."
+              },
+              "lives": {
+                "label": "liv",
+                "summary": "Återstående liv av fem; noll vid misslyckad omgång."
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "slutpoäng"
+              }
+            }
+          }
+        }
       }
     },
     "minutes_choice": "{count} min"
+  },
+  "space_time": {
+    "powerups": {
+      "double": "dubbelskott",
+      "gatling": "kulspruta",
+      "shield": "sköld",
+      "automaton": "automat",
+      "homing": "målsökande",
+      "accumulator": "ackumulator"
+    },
+    "stored": "{name} lagrad · skift+{slot} för att använda",
+    "storage_full": "lagringen är full: {name} förlorad",
+    "nothing_stored": "inget lagrat där",
+    "busy": "två körs redan: {name} väntar",
+    "cant_use": "{name} kan inte användas",
+    "on": "{name} på",
+    "stacked": "{name} staplad",
+    "running": "{name} är redan igång"
+  },
+  "constraints": {
+    "min_length": "{value}+ bokstäver",
+    "min_length_need": "ett långt ord, {value} bokstäver eller fler",
+    "max_length": "högst {value} bokstäver",
+    "max_length_need": "ett kort ord, högst {value} bokstäver",
+    "starts_with": "börjar med {letter}",
+    "starts_with_need": "något som börjar med {letter}",
+    "ends_with": "slutar med {letter}",
+    "ends_with_need": "något som slutar på {letter}",
+    "contains": "har {letter}",
+    "contains_need": "något med {letter} i",
+    "min_strength": "styrka {value}+",
+    "min_strength_need": "ett starkt ord, styrka {value} eller mer",
+    "passage_length": "{min}–{max} ord",
+    "passage_length_need": "ett textavsnitt på minst {min} ord",
+    "any_word": "vilket ord som helst",
+    "want": "Jag vill ha {needs}.",
+    "want_any": "Jag vill ha vilket ord som helst."
+  },
+  "moods": {
+    "satisfied": "nöjd",
+    "hungry": "hungrig",
+    "very_hungry": "mycket hungrig",
+    "urgent": "brådskande",
+    "critical": "kritiskt"
+  },
+  "space_ui": {
+    "shot": {
+      "fired": "{word} · {power} skada",
+      "fired_typo": " (ett skrivfel: halva styrkan)",
+      "fired_one_left": " (1 kvar)",
+      "fired_automaton": " · automat → {target}",
+      "fighter_down": "jaktplan {word} nedskjutet",
+      "loaded": "{word} · laddat, {power}",
+      "fizzle": "{word} · inte ett ord, det fizzlade",
+      "fizzle_jam": "{word} · inte ett ord: det fizzlade och fastnade avtryckaren",
+      "scrap_armed": "backsteg igen för att skrota {word}",
+      "scrap_clear_jam": " och rensa fastkörningen",
+      "scrap_armed_jam": "tryck backsteg igen för att häva blockeringen",
+      "scrapped_word": "{word} skrotat",
+      "scrapped": "skrotat",
+      "jam_cleared_suffix": " · blockering hävd",
+      "rescue_hit": "försiktigt: du träffade räddningsskeppet ({word})",
+      "rescue_lost": "räddningsskeppet gick förlorat",
+      "jammed": "{word} blockerade avtryckaren · förblir laddat",
+      "locked": "avtryckaren har fastnat",
+      "full": "{word} · magasinet är fullt: skjut först",
+      "empty": "inget laddat: slutför ett ord först",
+      "cleared": "blockering hävd",
+      "intercepted": "robot {word} nedskjuten",
+      "repaired": "{word} · reparerade {healed}",
+      "bomb": "bomb!",
+      "bomb_not_ready": "bomben är inte laddad ännu",
+      "gatling": "snabbeld · {word}",
+      "shield_absorb": "skölden absorberade träffen från {source}!",
+      "accumulated": "{word} · lagt till i laddningen, +{power}",
+      "held_typo": "{word} · ett skrivfel hålls kvar: rätta det, eller tryck Enter för att avfyra som det är",
+      "pending": "{word} · rättat: tryck mellanslag igen för att skicka till magasinet",
+      "routed": "{word} · skickat till magasinet",
+      "released": "laddning avfyrad · {power} skada",
+      "nothing_charged": "inget laddat än: skriv ett ord först",
+      "overload": "överbelastning!",
+      "boss_incoming": "moderskeppet närmar sig",
+      "boss_requirement": "moderskeppet kräver nu {requirement}",
+      "boss_gatling_down": "{side} gatling förstörd",
+      "boss_defeated": "moderskeppet är besegrat",
+      "dogfighter_down": "jaktplan nedskjutet",
+      "boss_gatling_rebuilding": "{side} gatling återuppbyggs",
+      "boss_gatling_back": "{side} gatling är tillbaka",
+      "boss_survived": "tiden är ute: du höll ut mot moderskeppet"
+    },
+    "powerup_help": {
+      "double": "varje skott skjuter två gånger",
+      "gatling": "varje bokstav skjuter en blixt",
+      "shield": "tar några träffar åt dig",
+      "automaton": "skjutning väljer bästa skott mot det värsta hotet",
+      "homing": "avfyrade ord styr mot fiender",
+      "accumulator": "mellanslag lägger till ett ord i laddningen · mellanslag utan inskrivet ord avfyrar den"
+    },
+    "powerup_label": {
+      "double": "dubbel",
+      "gatling": "kulspruta",
+      "shield": "sköld",
+      "automaton": "automat",
+      "homing": "målsökande",
+      "accumulator": "ackumulator"
+    }
+  },
+  "castle_notes": {
+    "solid": "helt",
+    "patched": "lagat",
+    "cracked": "sprucket",
+    "mortar": "murbruk",
+    "rubble": "ruinmassa",
+    "stockpile_full": "lagret är fullt",
+    "no_bricks_yet": "inga tegel ännu",
+    "already_solid": "redan helt",
+    "wrong_kind_of_brick": "fel sorts tegel",
+    "nobody_to_drop_it_on": "ingen att släppa det på",
+    "bash_no_target": "ingen fiende tillräckligt nära för att slå",
+    "two_are_running_already": "två körs redan",
+    "nothing_stored_there": "inget lagrat där",
+    "crushed": {
+      "brute": "krossade en bängel",
+      "sapper": "krossade en sappör",
+      "catapult": "krossade en katapult",
+      "operator": "fällde en operatör",
+      "anarchist": "krossade en anarkist",
+      "giant": "fällde en jätte",
+      "rogue": "fällde en skurk"
+    },
+    "hit": {
+      "brute": "träffade en bängel",
+      "sapper": "träffade en sappör",
+      "catapult": "träffade en katapult",
+      "operator": "träffade en operatör",
+      "anarchist": "träffade en anarkist",
+      "giant": "träffade en jätte",
+      "rogue": "träffade en skurk"
+    },
+    "hit_stunned": {
+      "brute": "träffade en bängel · bedövad",
+      "sapper": "träffade en sappör · bedövad",
+      "catapult": "träffade en katapult · bedövad",
+      "operator": "träffade en operatör · bedövad",
+      "anarchist": "träffade en anarkist · bedövad",
+      "giant": "träffade en jätte · bedövad",
+      "rogue": "träffade en skurk · bedövad"
+    },
+    "dropped_stored": {
+      "brute": "bängeln tappade {label} · skift+{slot} för att använda",
+      "sapper": "sappören tappade {label} · skift+{slot} för att använda",
+      "catapult": "katapulten tappade {label} · skift+{slot} för att använda",
+      "operator": "operatören tappade {label} · skift+{slot} för att använda",
+      "anarchist": "anarkisten tappade {label} · skift+{slot} för att använda",
+      "giant": "jätten tappade {label} · skift+{slot} för att använda",
+      "rogue": "skurken tappade {label} · skift+{slot} för att använda"
+    },
+    "dropped_full": {
+      "brute": "bängeln tappade {label}, men förrådet är fullt",
+      "sapper": "sappören tappade {label}, men förrådet är fullt",
+      "catapult": "katapulten tappade {label}, men förrådet är fullt",
+      "operator": "operatören tappade {label}, men förrådet är fullt",
+      "anarchist": "anarkisten tappade {label}, men förrådet är fullt",
+      "giant": "jätten tappade {label}, men förrådet är fullt",
+      "rogue": "skurken tappade {label}, men förrådet är fullt"
+    },
+    "laid_many": "{count, plural, one {# tegelsten} other {# tegelstenar}}",
+    "powerup_on": "aktiv",
+    "powerup_stacked": "staplad",
+    "attackers_stunned": "{count, plural, one {# angripare bedövad} other {# angripare bedövade}}",
+    "section_mended": "{section} reparerad",
+    "shot_interrupted": "skott avbrutet",
+    "cannot_build": "inget kan byggas här ute",
+    "alert": {
+      "catapult_destroyed": "en katapult har förstörts",
+      "repair_crew": "ett reparationslag skyndar mot ruinerna",
+      "repair_done": "en katapult har återuppbyggts",
+      "repair_failed": "reparationslaget slogs ut: ruinerna förblir",
+      "dynamite_placed": "dynamit placerad vid: {section}",
+      "fire_started": "eld vid: {section}",
+      "critical_danger": "sektionen {section} är i fara",
+      "base_ready": "sektionen {section} är redo att skicka soldater",
+      "breach": "en skurk är inne",
+      "floor_lost": "en våning har fallit",
+      "king_in_danger": "kungen är i fara",
+      "king_captured": "kungen har förts bort: stoppa bäraren",
+      "king_dropped": "kungen ligger på golvet: nå fram till honom",
+      "king_escorting": "du har kungen: eskortera honom tillbaka till tronen",
+      "king_safe": "kungen är i säkerhet",
+      "blaze": "brand i rum {floor}"
+    },
+    "dynamite_disarmed": "dynamit desarmerad",
+    "water_filled": "+{added} vatten · {water}/{capacity}",
+    "water_overflow": "+{added} vatten · {lost} spillt · {water}/{capacity}",
+    "not_enough_water": "hinken behöver {cost} vatten för att hälla",
+    "nothing_burning": "inget brinner där",
+    "water_poured": "eld släckt",
+    "bucket_armed": "hink redo · mellanslag häller över en brinnande sektion",
+    "ladder_pushed": "stege knuffad av muren",
+    "ladder_broken": "stege krossad",
+    "grapple_cut": "änterhake kapad och fri",
+    "knocked_down": "nedknuffad",
+    "brick_missed": "missade",
+    "out_of_reach": "utom räckhåll",
+    "nothing_to_push": "inget att knuffa ner eller kapa här",
+    "resisted": "motstod: ordet eller kaststyrkan räckte inte till",
+    "reloaded": "en tegelsten i handen",
+    "already_holding": "du håller redan en tegelsten",
+    "empty_handed": "inget i handen: mellanslag eller retur tar en tegelsten",
+    "cannot_throw_now": "inte nu",
+    "picked_up": "upplockad",
+    "nothing_to_pick_up": "ingen tegelsten där",
+    "too_far": "för långt bort: gå närmare",
+    "no_stairs_here": "ingen trappa, dörr eller stege här",
+    "fell_from_line": "föll från repet",
+    "slipped": "halkade på det blöta golvet",
+    "no_bucket": "hämta hinken vid brunnen först",
+    "bucket_taken": "hink tagen: klicka på brunnen igen för att fylla",
+    "bucket_empty": "hinken är tom: fyll den vid brunnen",
+    "bucket_full": "hinken är full",
+    "bucket_filled": "hink full: bär den till elden",
+    "filling": "fyller: stå kvar vid brunnen",
+    "filling_stopped": "påfyllning avbröts: vattnet gick förlorat",
+    "doused": "eld släckt",
+    "nothing_to_pour_on": "inget brinner där",
+    "no_anchor_there": "ingen plats att bygga på där",
+    "barricade_started": "bygger: stå kvar bredvid",
+    "barricade_built": "barrikad byggd",
+    "barricade_broken": "en barrikad bröts",
+    "barricade_cleared": "barrikad nedmonterad",
+    "not_enough_bricks": "inte tillräckligt med tegelstenar i förrådet",
+    "king_escorting": "kungen eskorteras tillbaka till tronen",
+    "king_secured": "kungen är i säkerhet",
+    "king_needs_no_help": "kungen behöver ingen hjälp"
   }
 }

@@ -80,6 +80,9 @@
     "tickled": "faça cócegas no seu companheiro {count, plural, one {# vez} many {# vezes} other {# vezes}}",
     "pokedTooMuch": "cutuque seu companheiro oito vezes em rápida sucessão",
     "armLifted": "levante o braço pendurado na página sobre",
+    "petsToSleep": "acaricie seu companheiro para dormir {count, plural, one {# vez} many {# vezes} other {# vezes}}",
+    "earlyWakes": "acorde seu companheiro logo após ele adormecer {count, plural, one {# vez} many {# vezes} other {# vezes}}",
+    "overnightSleep": "deixe seu companheiro dormir por {hours, plural, one {# hora} many {# horas} other {# horas}} durante a noite na página sobre",
     "quickRestarts": "reinicie o Kalibre {count, plural, one {# vez} many {# vezes} other {# vezes}} em rápida sucessão, cutucando ou fazendo cócegas no seu companheiro entre uma e outra",
     "racesDone": "conclua {count, plural, one {# corrida} many {# corridas} other {# corridas}}",
     "raceWins": "vença uma {difficulty, select, easy {corrida } normal {corrida } hard {corrida difícil } other {}}{mode, select, sprint {sprint } endurance {de resistência } grand_prix {grand prix } other {}}{solo, select, true {sozinho} false {na sua rede} other {}}",
@@ -121,6 +124,9 @@
   "wpm-80": {
     "name": "veloz"
   },
+  "wpm-90": {
+    "name": "noventa palavras"
+  },
   "wpm-100": {
     "name": "três dígitos"
   },
@@ -154,6 +160,9 @@
   "words-10k": {
     "name": "dez mil palavras"
   },
+  "words-50k": {
+    "name": "cinquenta mil"
+  },
   "words-100k": {
     "name": "cem mil palavras"
   },
@@ -181,6 +190,9 @@
   "sustained-10": {
     "name": "fôlego"
   },
+  "sustained-15": {
+    "name": "quinze minutos"
+  },
   "sustained-20": {
     "name": "longa jornada"
   },
@@ -196,6 +208,9 @@
   "book-finished": {
     "name": "até a última página"
   },
+  "books-3": {
+    "name": "trilogia"
+  },
   "books-5": {
     "name": "nunca largou"
   },
@@ -208,6 +223,9 @@
   "mastered-25": {
     "name": "reparado"
   },
+  "mastered-50": {
+    "name": "cinquenta corrigidos"
+  },
   "mastered-100": {
     "name": "novinho em folha"
   },
@@ -219,6 +237,9 @@
   },
   "drills-10": {
     "name": "treinado"
+  },
+  "drills-25": {
+    "name": "sargento instrutor"
   },
   "drills-100": {
     "name": "a prática leva à perfeição"
@@ -344,34 +365,44 @@
     "name": "chefe da revisão"
   },
   "buffet-host": {
-    "name": "anfitrião do buffet"
+    "name": "anfitrião do buffet",
+    "says": "mantenha um bufê do Feed aberto por 5 minutos"
   },
   "full-house": {
-    "name": "casa cheia"
+    "name": "casa cheia",
+    "says": "atenda a 50 pedidos de bufê no Feed no total"
   },
   "no-hints": {
-    "name": "sem dicas necessárias"
+    "name": "sem dicas necessárias",
+    "says": "resista 3 minutos como comilão exigente no Feed sem alimentá-lo com palavras com dica"
   },
   "station-down": {
-    "name": "estação fora do ar"
+    "name": "estação fora do ar",
+    "says": "destrua uma estação espacial no Space"
   },
   "shrapnel-storm": {
-    "name": "tempestade de estilhaços"
+    "name": "tempestade de estilhaços",
+    "says": "destrua 3 inimigos com os estilhaços de uma mina terrestre no Space"
   },
   "stacked": {
-    "name": "empilhado"
+    "name": "empilhado",
+    "says": "ative dois poderes ao mesmo tempo no Space"
   },
   "autopilot-ace": {
-    "name": "ás do piloto automático"
+    "name": "ás do piloto automático",
+    "says": "destrua 10 inimigos com o autômato no Space no total"
   },
   "dazed": {
-    "name": "atordoado e confuso"
+    "name": "atordoado e confuso",
+    "says": "atordoe 25 atacantes no Castle no total"
   },
   "spoils-of-war": {
-    "name": "espólios de guerra"
+    "name": "espólios de guerra",
+    "says": "use 10 poderes no Castle no total"
   },
   "clean-sweep": {
-    "name": "varredura completa"
+    "name": "varredura completa",
+    "says": "corrija todos os erros de um trecho no Spot sem sinalizar palavras corretas"
   },
   "race-first": {
     "name": "aos seus lugares"
@@ -616,6 +647,15 @@
   "word-bomb": {
     "name": "indo para o nuclear"
   },
+  "sweet-dreams": {
+    "name": "bons sonhos"
+  },
+  "early-wake": {
+    "name": "já?"
+  },
+  "overnight-sleep": {
+    "name": "sono profundo"
+  },
   "achievement_badges": {
     "secret": "secreto",
     "kind": "{kind}",
@@ -639,5 +679,37 @@
     "badges": "distintivos",
     "extras": "extras",
     "sections_label": "seções de conquistas"
+  },
+  "siege-breaker": {
+    "name": "quebrador de cerco",
+    "says": "destrua 10 catapultas no Castle no total"
+  },
+  "bomb-disposal": {
+    "name": "desarme de bombas",
+    "says": "desarme 25 bananas de dinamite no Castle no total"
+  },
+  "bucket-brigade": {
+    "name": "brigada do balde",
+    "says": "apague 25 incêndios no Castle no total"
+  },
+  "giant-killer": {
+    "name": "matador de gigantes",
+    "says": "derrube um gigante no Castle"
+  },
+  "reinforcements": {
+    "name": "reforços",
+    "says": "envie 100 soldados no Castle no total"
+  },
+  "king-safe": {
+    "name": "rei a salvo",
+    "says": "vença uma escalada no Castle"
+  },
+  "off-the-wall": {
+    "name": "fora da muralha",
+    "says": "empurre 20 escadas da torre no Castle no total"
+  },
+  "cut-loose": {
+    "name": "cortar amarras",
+    "says": "corte 20 ganchos no Castle no total"
   }
 }

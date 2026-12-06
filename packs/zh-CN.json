@@ -14,9 +14,9 @@
       "sans-serif"
     ],
     "reviewed": "machine",
-    "revision": 11,
-    "version": "2026-11-23",
-    "changes": "Review status corrected from community to machine: all translations are machine authored"
+    "revision": 12,
+    "version": "2026-12-05",
+    "changes": "Completed all 5,558 messages (machine translation, not native-reviewed)"
   },
   "strings": {
     "about": {
@@ -86,6 +86,7 @@
         "stageMastered": "掌握第 {stage} 阶段的所有课程",
         "stageStarted": "开始第 {stage} 阶段的一节课程",
         "allLessons": "掌握所有课程",
+        "lastLessonDone": "完成“学习”中的最后一课",
         "stepsFinished": "完成 {count, plural, other {# 个课程步骤}}",
         "lessonsStepped": "在测试前进入 {count, plural, other {# 节课程}}的步骤",
         "stepsAllDoneLessons": "{count, plural, other {完成 # 节课程的所有步骤}}",
@@ -135,6 +136,9 @@
         "tickled": "挠你的伙伴 {count, plural, other {# 次}}",
         "pokedTooMuch": "快速连续戳你的伙伴八次",
         "armLifted": "在关于页面抬起悬挂的手臂",
+        "petsToSleep": "抚摸你的伙伴使其入睡 {count, plural, other {# 次}}",
+        "earlyWakes": "在你的伙伴刚入睡后将其唤醒 {count, plural, other {# 次}}",
+        "overnightSleep": "在“关于”页面让你的伙伴整夜睡眠 {hours, plural, other {# 小时}}",
         "quickRestarts": "快速连续重新开始 Kalibre {count, plural, other {# 次}}，并在中间戳或挠你的伙伴",
         "racesDone": "完成 {count, plural, other {# 场比赛}}",
         "raceWins": "赢得一场{difficulty, select, easy {简单} normal {普通} hard {困难} other {}}{mode, select, sprint {冲刺} endurance {耐力} grand_prix {大奖赛} other {}}比赛{solo, select, true {，单人} false {，局域网} other {}}",
@@ -176,6 +180,9 @@
       "wpm-80": {
         "name": "敏捷"
       },
+      "wpm-90": {
+        "name": "九十词"
+      },
       "wpm-100": {
         "name": "三位数"
       },
@@ -209,6 +216,9 @@
       "words-10k": {
         "name": "一万字"
       },
+      "words-50k": {
+        "name": "五万词"
+      },
       "words-100k": {
         "name": "十万字"
       },
@@ -236,6 +246,9 @@
       "sustained-10": {
         "name": "耐力"
       },
+      "sustained-15": {
+        "name": "十五分钟"
+      },
       "sustained-20": {
         "name": "长途跋涉"
       },
@@ -251,6 +264,9 @@
       "book-finished": {
         "name": "直到最后一页"
       },
+      "books-3": {
+        "name": "三部曲"
+      },
       "books-5": {
         "name": "爱不释手"
       },
@@ -263,6 +279,9 @@
       "mastered-25": {
         "name": "修补好了"
       },
+      "mastered-50": {
+        "name": "修复五十项"
+      },
       "mastered-100": {
         "name": "焕然一新"
       },
@@ -274,6 +293,9 @@
       },
       "drills-10": {
         "name": "训练有素"
+      },
+      "drills-25": {
+        "name": "训练教官"
       },
       "drills-100": {
         "name": "熟能生巧"
@@ -399,34 +421,44 @@
         "name": "首席校对员"
       },
       "buffet-host": {
-        "name": "自助餐主人"
+        "name": "自助餐主人",
+        "says": "在 Feed 中保持自助餐开放 5 分钟"
       },
       "full-house": {
-        "name": "满堂彩"
+        "name": "满堂彩",
+        "says": "在 Feed 中累计完成 50 份自助餐订单"
       },
       "no-hints": {
-        "name": "无需提示"
+        "name": "无需提示",
+        "says": "作为 Feed 中的挑食者坚持 3 分钟且不喂食任何带提示的单词"
       },
       "station-down": {
-        "name": "空间站摧毁"
+        "name": "空间站摧毁",
+        "says": "在 Space 中摧毁一座空间站"
       },
       "shrapnel-storm": {
-        "name": "弹片风暴"
+        "name": "弹片风暴",
+        "says": "在 Space 中用一枚地雷的弹片摧毁 3 个敌人"
       },
       "stacked": {
-        "name": "堆叠大师"
+        "name": "堆叠大师",
+        "says": "在 Space 中同时运行两个增强道具"
       },
       "autopilot-ace": {
-        "name": "自动驾驶王牌"
+        "name": "自动驾驶王牌",
+        "says": "在 Space 中累计使用自动机摧毁 10 个敌人"
       },
       "dazed": {
-        "name": "晕头转向"
+        "name": "晕头转向",
+        "says": "在 Castle 中累计击晕 25 名进攻者"
       },
       "spoils-of-war": {
-        "name": "战利品"
+        "name": "战利品",
+        "says": "在 Castle 中累计使用 10 个增强道具"
       },
       "clean-sweep": {
-        "name": "完美清除"
+        "name": "完美清除",
+        "says": "修复 Spot 段落中的所有错误且未标记任何正确单词"
       },
       "race-first": {
         "name": "各就各位"
@@ -671,6 +703,15 @@
       "word-bomb": {
         "name": "核爆"
       },
+      "sweet-dreams": {
+        "name": "美梦成真"
+      },
+      "early-wake": {
+        "name": "这么快？"
+      },
+      "overnight-sleep": {
+        "name": "安睡整夜"
+      },
       "achievement_badges": {
         "secret": "隐藏",
         "kind": "{kind}",
@@ -694,6 +735,38 @@
         "badges": "徽章",
         "extras": "额外",
         "sections_label": "成就分类"
+      },
+      "siege-breaker": {
+        "name": "攻城破除者",
+        "says": "在 Castle 中累计摧毁 10 辆投石车"
+      },
+      "bomb-disposal": {
+        "name": "炸弹拆除",
+        "says": "在 Castle 中累计拆除 25 根炸药棒"
+      },
+      "bucket-brigade": {
+        "name": "消防水桶队",
+        "says": "在 Castle 中累计扑灭 25 处火灾"
+      },
+      "giant-killer": {
+        "name": "巨人杀手",
+        "says": "在 Castle 中击倒一名巨人"
+      },
+      "reinforcements": {
+        "name": "援军抵达",
+        "says": "在 Castle 中累计派遣 100 名士兵"
+      },
+      "king-safe": {
+        "name": "国王安然无恙",
+        "says": "在 Castle 攀升模式中获胜"
+      },
+      "off-the-wall": {
+        "name": "推离城墙",
+        "says": "在 Castle 中累计将 20 架云梯推离塔楼"
+      },
+      "cut-loose": {
+        "name": "斩断抓钩",
+        "says": "在 Castle 中累计砍断 20 个抓钩"
       }
     },
     "cards": {
@@ -718,12 +791,19 @@
         "what_your_card_wears": "你的名片装扮",
         "colour": "{tokenLabel} 颜色",
         "theme_default_colour": "主题默认颜色",
+        "rotate_left": "向左旋转",
+        "rotate_right": "向右旋转",
+        "scale_smaller": "缩小",
+        "scale_bigger": "放大",
         "delete_sticker": "删除贴纸",
         "sticker_arrows_move_it_and": "{name} 贴纸：箭头移动，[ 和 ] 旋转，Delete 移除；选中可调整颜色和大小",
         "selected_sticker_s_colour": "选中贴纸的颜色",
+        "blend_into": "融入背景",
+        "showcase_achievements": "展示成就",
         "add_a_sticker": "添加 {name} 贴纸",
         "a_secret_sticker": "一个隐藏贴纸",
         "a_card_shows_at_most": "名片最多显示 {MAX_SHOWCASE} 个",
+        "a_card_holds_at_most_stickers": "名片最多容纳 {max} 个贴纸",
         "remove_every_sticker": "移除所有贴纸",
         "nothing_to_show_off_yet": "还没有可展示的成就。你获得的成就将会出现在这里。",
         "tabs": {
@@ -1034,7 +1114,8 @@
         "usual_livery_colour": "常用彩绘颜色",
         "livery_colour_2": "彩绘颜色",
         "this_is_your_car_on": "这是你的赛车在赛道上的样子，也是所有与你对战的人看到的。它只会佩戴你获得的部件。",
-        "your_race_car": "你的赛车"
+        "your_race_car": "你的赛车",
+        "open_garage": "打开车库"
       }
     },
     "chrome": {
@@ -1052,6 +1133,7 @@
       },
       "curtain": {
         "fetching": "正在获取书籍和词典，仅此一次",
+        "report_problem": "报告问题",
         "taking_longer": "这比平时更久……",
         "reload": "重新加载",
         "books_downloading": "书籍仍在下载。你可以现在开始使用，它们会在后台完成下载。",
@@ -1059,7 +1141,15 @@
         "still_loading": "仍在加载。请检查你的网络连接，然后重新加载。kalibre 在此处加载完成后，即可离线使用。",
         "older_tab": "kalibre 在另一个标签页中打开，版本较旧。关闭该标签页，此标签页将继续运行。",
         "couldnt_load": "kalibre 无法加载。请检查你的网络连接，然后重新加载。",
-        "browser_too_old": "此浏览器太旧，无法运行 kalibre。请使用最新版本的 Chrome、Edge、Firefox 或 Safari。"
+        "browser_too_old": "此浏览器太旧，无法运行 kalibre。请使用最新版本的 Chrome、Edge、Firefox 或 Safari。",
+        "go_back_to_previous": "返回到 v{version}",
+        "fact_label": "你知道吗？",
+        "fact_category_keyboards": "键盘",
+        "fact_category_typing": "打字",
+        "fact_category_linguistics": "语言学",
+        "fact_category_literature": "文学",
+        "fact_category_features": "kalibre",
+        "fact_category_general": "冷知识"
       },
       "footer": {
         "shortcuts": "键盘快捷键",
@@ -1080,6 +1170,13 @@
       "pwa": {
         "ios": "在 iPhone 和 iPad 上，将 kalibre 添加到主屏幕（在 Safari 中：分享 → 添加到主屏幕）。它将全屏打开并保留数据，而 Safari 标签页在 7 天未访问后可能会丢失数据。",
         "generic": "将 kalibre 添加到主屏幕（浏览器菜单 → 添加到主屏幕，或安装）。安装后，它将全屏打开，浏览器也更可能保留其数据。"
+      },
+      "device_gate": {
+        "document_title": "kalibre · 需要更大的屏幕",
+        "title": "kalibre 需要更大的屏幕",
+        "phone": "不支持手机设备。kalibre 的打字界面、练习工具和游戏所需要的空间超出了手机屏幕所能提供的范围。",
+        "platforms": "请使用电脑，或带有键盘的平板电脑。",
+        "keyboard": "建议使用实体键盘：盲打需要它，测试和游戏也会更公平。"
       },
       "misc": {
         "kalibre_about": "kalibre，关于",
@@ -1121,7 +1218,19 @@
         "badge_in_update": "在此更新中",
         "badge_current": "当前",
         "notes_not_yet": "此版本的说明会在安装后显示。",
-        "stays_at": "v{current} 暂时保留在 {link}；在那里打开备份以继续使用。"
+        "stays_at": "v{current} 暂时保留在 {link}；在那里打开备份以继续使用。",
+        "changelog_title": "更新日志",
+        "view_all_releases": "查看完整更新日志",
+        "view_latest_only": "仅查看最新更新",
+        "historical_releases_count": "{count, plural, other {更早的 # 个版本}}",
+        "update_ready_unknown": "有更新已准备就绪",
+        "update_available": "v{version} 可用 · 下载",
+        "updated_elsewhere": "kalibre 已在另一个标签页中更新 · 重新加载",
+        "download_to": "下载 v{version}",
+        "update_meta_not_downloaded": "下载大小：~{size} · 尚未下载，在你更新之前不会有任何变化。",
+        "update_meta_not_downloaded_unsized": "尚未下载，在你更新之前不会有任何变化。",
+        "downloading": "正在下载……",
+        "download_failed": "下载未完成。没有任何变化。"
       },
       "brand": {
         "kanary_preview_build_notice": "kanary 预览版通知",
@@ -1246,7 +1355,19 @@
         "select_the_details_below_to": "选择下方的详细信息进行复制",
         "kalibre_couldn_t_start": "kalibre 无法启动",
         "what_you_ve_saved_is": "你保存的内容仍在此浏览器中：重新启动不会影响它。",
-        "send_details": "如果持续发生，请将详细信息发送到 {address}。"
+        "send_details": "如果持续发生，请将详细信息发送到 {address}。",
+        "previous_version_available": "kalibre 的上一版本（v{version}）仍保存在此设备上。",
+        "rollback_keeps_data": "回退版本只会更改应用文件，不会影响您保存的数据。如果旧版本提示数据版本较新，请恢复更新前保存的备份副本。",
+        "go_back_to": "返回到 v{version}",
+        "confirm_go_back_to": "确认，返回到 v{version}",
+        "going_back": "正在回退……",
+        "couldn_t_go_back": "无法回退：{error}",
+        "previous_version_unavailable": "上一版本已不可用",
+        "previous_version_missing": "此设备上已不再保存 kalibre 的上一版本（v{version}），因此无法回退。",
+        "restored_build_note": "这份 kalibre 副本是从较早的版本恢复的，而你保存的数据比它能打开的更新。请回到最新版本以打开你的数据。",
+        "return_to_latest": "回到最新版本",
+        "returning": "正在回到最新版本……",
+        "couldn_t_return": "无法回到最新版本：{error}"
       },
       "update_gate": {
         "carry_on": "继续",
@@ -1277,6 +1398,10 @@
           "offline": "离线",
           "self-hosted": "自托管"
         }
+      },
+      "keyboard_note": {
+        "text": "kalibre 配合实体键盘使用效果最好。连上键盘后按任意键，这条提示就会消失。",
+        "dismiss": "关闭"
       }
     },
     "commands": {
@@ -1509,10 +1634,13 @@
       "modal": {
         "language_reload_title": "更换语言？",
         "language_reload_body": "kalibre 需要重新加载以更改语言。请先保存正在进行的内容：进行中的测试、正在编写的文本或未保存的主题编辑都将丢失。",
-        "close_named": "关闭 {title}"
+        "close_named": "关闭 {title}",
+        "headerless_accessible_name_required": "无标题模态框需要提供无障碍名称。"
       },
       "translation": {
-        "not_checked_yet": "(尚未由母语者审核)"
+        "not_checked_yet": "(尚未由母语者审核)",
+        "progress": "翻译进度：{percent}%",
+        "remaining": "{count, plural, other {还有 # 条消息为英文}}"
       },
       "colour_picker": {
         "saturation_and_brightness": "饱和度与亮度",
@@ -1797,6 +1925,22 @@
           "哦嘿！我是 Cal。眼睛亮晶晶，键帽闪闪闪。",
           "醒了！醒了。完全醒了。嗨，我是 Cal。"
         ],
+        "yawn": [
+          "*哈——欠*……好困啊……",
+          "*哈欠* 好暖和……眼皮在打架了……",
+          "*哈——欠*……你挠头的技术最棒了……"
+        ],
+        "earlyWake": [
+          "这么快？可我刚蜷起身子呢……",
+          "嗯……这么快又醒了？",
+          "咦——？可你刚才刚给我掖好被子！",
+          "这么快？我都还没来得及开始做梦呢……"
+        ],
+        "overnightSleep": [
+          "*呼噜*……嗯……还在熟睡中……多么宁静的夜晚……",
+          "*均匀的呼吸声*……七个小时的甜美梦乡……zzz……",
+          "Zzz……多么惬意的一夜……睡得好香……"
+        ],
         "pet": [
           "呼噜呼噜……",
           "嗯，就这里。",
@@ -1839,6 +1983,18 @@
           "呼噜……嘻嘻嘻……zzz",
           "Zzz……不要……嘻嘻……键帽……zzz"
         ],
+        "laughingFit": [
+          "哇哈哈！过载啦！缓冲区……溢出……正在关机……",
+          "啊哈哈！按键跳变临界！三、二、一，正在重启……*扑通*",
+          "哈哈哈！太痒啦！系统崩溃！*滋滋*",
+          "嘿嘿嘿！不行了——哈哈哈——我的电路在发麻！正在关机！"
+        ],
+        "reboot": [
+          "*提示音* 系统已恢复。我们假装刚才挠痒痒的事从没发生过吧。",
+          "哔哔嘟！全新重启完毕。请告诉我你已经挠够痒了。",
+          "重新上线！我的按键已重新校准，并且严格禁止挠痒。",
+          "哇哦。好刺激的一趟。随时准备好和你一起打字！"
+        ],
         "updateReady": [
           "嘿：v{version}已就绪。页脚有重载按钮，随时都行。",
           "哦，v{version}来了！想重载的话在页脚找，不着急。",
@@ -1859,6 +2015,30 @@
           "衣橱新成员：{item}。快，右键点我！",
           "那是{item}吗？可以吗？右键点我！"
         ],
+        "newItem_hat": [
+          "一顶新帽子：{item}！右键点击我来试戴。",
+          "哇，是{item}！帽子最棒了。快右键点击我！"
+        ],
+        "newItem_face": [
+          "一种新表情风格：{item}！右键点击我来试换。",
+          "看看这双眼睛！{item}！快右键点击我，快！"
+        ],
+        "newItem_necklace": [
+          "一条新项链：{item}！右键点击我来试戴。",
+          "哇，是{item}！太帅了。快右键点击我！"
+        ],
+        "newItem_bracelet": [
+          "一条新腕带：{item}！右键点击我来试戴。",
+          "哇，戴在我手腕上的{item}！快右键点击我！"
+        ],
+        "newItem_pants": [
+          "一条新裤子：{item}！右键点击我来试穿。",
+          "哇，{item}！全新的裤子。快右键点击我！"
+        ],
+        "newItem_background": [
+          "一块新背景瓦片：{item}！右键点击我来试用。",
+          "哇，{item}背景！快右键点击我，快！"
+        ],
         "newItems": [
           "哦，{count}件新东西要试穿！右键点我。",
           "我的衣橱来了{count}件新东西！右键点我。"
@@ -1874,6 +2054,26 @@
         "newCardItem": [
           "名片新装备：{name}！个人资料 → 我的名片。",
           "哦，{name}，给你的名片用的。去试试！"
+        ],
+        "newCardItem_border": [
+          "名片新边框：{name}！装点你的专属风格！",
+          "哇，{name}边框！快去在你的名片上试用一下！"
+        ],
+        "newCardItem_frame": [
+          "名片新相框：{name}！展示出来吧！",
+          "哇，{name}相框！快去在你的名片上试用一下！"
+        ],
+        "newCardItem_aura": [
+          "个人名片新光环：{name}！闪耀全场！",
+          "哇，{name}光环！快去在你的名片上试用一下！"
+        ],
+        "newCardItem_backdrop": [
+          "名片新背景布：{name}！快去个人资料看看。",
+          "哇，{name}背景布！为你的名片布置舞台！"
+        ],
+        "newCardItem_sticker": [
+          "名片新贴纸：{name}！贴上去吧！",
+          "哇，一张{name}贴纸！快去装饰你的名片！"
         ],
         "newCardItems": [
           "{count}件名片新东西！个人资料 → 我的名片。",
@@ -1894,6 +2094,26 @@
         "newCarPart": [
           "赛车新零件：{name}！个人资料 → 我的名片 → 车库。",
           "哦，{name}给你的赛车。去车库试试！"
+        ],
+        "newCarPart_body": [
+          "赛车新车身：{name}！把它开进车库吧！",
+          "哇，一辆新车：{name}！去车库兜一圈吧！"
+        ],
+        "newCarPart_paint": [
+          "赛车新车漆颜色：{name}！去车库看看。",
+          "哇，用于赛车的{name}车漆！去车库试喷一下！"
+        ],
+        "newCarPart_livery": [
+          "赛车新彩绘涂装：{name}！去车库看看。",
+          "哇，{name}涂装！快去车库给它做造型！"
+        ],
+        "newCarPart_wheels": [
+          "赛车新车轮：{name}！去车库试装吧。",
+          "哇，{name}轮毂！快开进车库看看！"
+        ],
+        "newCarPart_trail": [
+          "赛车新尾迹特效：{name}！快去车库试一下！",
+          "哇，赛车的{name}尾迹！让对手闻尾气去吧！"
         ],
         "newCarParts": [
           "赛车来了{count}件新零件！个人资料 → 我的名片 → 车库。",
@@ -2477,6 +2697,22 @@
           "嗯，你好。我是 Libby，很高兴见到你。",
           "嗨！我是 Libby，L 键。不好意思，我打了个盹。"
         ],
+        "yawn": [
+          "*哈欠*……我的眼皮好沉重……",
+          "*哈——欠*……如此温暖而宁静……",
+          "*哈欠*……已经在恍惚入梦了……"
+        ],
+        "earlyWake": [
+          "这么快？我刚刚才要睡着。",
+          "嗯？这么快就醒了？",
+          "这么快？我才刚刚阖眼片刻。",
+          "这就起来了？我的眼睛几乎还没闭上。"
+        ],
+        "overnightSleep": [
+          "*轻轻的呼噜声*……安详地度过了整整一夜……",
+          "*平缓的呼吸声*……整夜沉浸在甜美的梦乡中……",
+          "Zzz……七个小时不被打扰的静谧休息……"
+        ],
         "pet": [
           "呼噜……",
           "嗯，好极了。",
@@ -2519,6 +2755,18 @@
           "嗯……挠到了……zzz",
           "Zzz……噗……zzz"
         ],
+        "laughingFit": [
+          "噗——哈哈哈哈！停下！系统过载……正在断开连接……",
+          "哈哈哈！我的仪态……彻底瓦解……正在关机……",
+          "啊哈哈！受不了了！内部缓冲区已满……要崩溃了……",
+          "呵呵！别再挠了，求求你！安全模式……启动中……"
+        ],
+        "reboot": [
+          "系统已恢复。现在，让我们重新回到严谨的打字练习中，好吗？",
+          "重新上线。我已经对挠痒痒行为提交了正式抗议。",
+          "自检诊断一切正常。关于刚才的失态，我们休要再提。",
+          "提示音已响，坐姿已端正。随时听候您的吩咐。"
+        ],
         "updateReady": [
           "kalibre v{version}准备好了，页脚有重载，随时都行。",
           "新版本 v{version}在等着，方便的时候从页脚重载。",
@@ -2539,6 +2787,30 @@
           "新东西：{item}，请右键点我。",
           "我一直盯着那个{item}，右键点我！"
         ],
+        "newItem_hat": [
+          "一顶新帽子：{item}。右键点击我来试戴。",
+          "{item}。一顶优雅得体的帽子。"
+        ],
+        "newItem_face": [
+          "一种新表情风格：{item}。右键点击我来试换。",
+          "{item}。为我的面庞换上崭新的神采。"
+        ],
+        "newItem_necklace": [
+          "一条新项链：{item}。右键点击我来试戴。",
+          "{item}。想必会非常衬我。"
+        ],
+        "newItem_bracelet": [
+          "一条新腕带：{item}。右键点击我来试戴。",
+          "{item}。戴在手腕上的精美点缀。"
+        ],
+        "newItem_pants": [
+          "一条新裤子：{item}。右键点击我来试穿。",
+          "{item}。我想穿起来应该十分合身。"
+        ],
+        "newItem_background": [
+          "一块新背景瓦片：{item}。右键点击我来试用。",
+          "{item}背景。将周围衬托得格外清雅。"
+        ],
         "newItems": [
           "{count}件新东西要试穿！右键点我。",
           "{count}件衣橱新货！右键点我。"
@@ -2554,6 +2826,26 @@
         "newCardItem": [
           "名片新东西：{name}，个人资料 → 我的名片。",
           "{name}，给你的名片用，会很适合你的。"
+        ],
+        "newCardItem_border": [
+          "名片新边框：{name}。个人资料 → 个人名片。",
+          "{name}边框。为您的名片增添端庄雅致。"
+        ],
+        "newCardItem_frame": [
+          "名片新相框：{name}。个人资料 → 个人名片。",
+          "{name}相框。它能为您的肖像增色不少。"
+        ],
+        "newCardItem_aura": [
+          "名片新光环：{name}。个人资料 → 个人名片。",
+          "{name}光环。十分契合您的名片气度。"
+        ],
+        "newCardItem_backdrop": [
+          "名片新背景布：{name}。个人资料 → 个人名片。",
+          "{name}背景布。为您的名片铺陈出典雅氛围。"
+        ],
+        "newCardItem_sticker": [
+          "名片新贴纸：{name}。个人资料 → 个人名片。",
+          "{name}贴纸。点缀在名片上会非常别致。"
         ],
         "newCardItems": [
           "{count}件名片新东西，个人资料 → 我的名片。",
@@ -2574,6 +2866,26 @@
         "newCarPart": [
           "赛车新零件：{name}，个人资料 → 我的名片 → 车库。",
           "{name}，给你的赛车，会很适合的。"
+        ],
+        "newCarPart_body": [
+          "赛车新车身：{name}。个人资料 → 个人名片 → 车库。",
+          "{name}车身。在您的车库中定会格外引人瞩目。"
+        ],
+        "newCarPart_paint": [
+          "赛车新车漆颜色：{name}。个人资料 → 个人名片 → 车库。",
+          "{name}车漆。为您的爱车换上一抹清新色泽。"
+        ],
+        "newCarPart_livery": [
+          "赛车新彩绘涂装：{name}。个人资料 → 个人名片 → 车库。",
+          "{name}涂装。彰显不凡品味的全新格调。"
+        ],
+        "newCarPart_wheels": [
+          "赛车新车轮：{name}。个人资料 → 个人名片 → 车库。",
+          "{name}轮毂。与您的赛车堪称绝配。"
+        ],
+        "newCarPart_trail": [
+          "赛车新尾迹特效：{name}。个人资料 → 个人名片 → 车库。",
+          "{name}尾迹。疾驰在赛道上定会赏心悦目。"
         ],
         "newCarParts": [
           "赛车来了{count}件新零件，个人资料 → 我的名片 → 车库。",
@@ -2866,6 +3178,8 @@
         "passages_dataset_aria": "更改 {name} 保留的段落数量",
         "remove_dataset_aria": "移除 {name}",
         "put_back_dataset_aria": "恢复原始 {name}",
+        "view_details_aria": "查看 {name} 的详情",
+        "details": "详情",
         "update": "更新",
         "update_to": "更新到 {version}",
         "edit": "编辑",
@@ -2889,6 +3203,9 @@
         "downloading_progress": "正在下载“{name}”……{done} / {total}",
         "downloaded": "{status, select, update {已更新} other {已下载}}“{name}”。它已开启，现在可离线使用。",
         "download_failed": "无法下载“{name}”：{error}",
+        "rebuilding_started": "正在重建练习段落……",
+        "updating_started": "正在更新数据集……",
+        "removing_started": "正在移除数据集……",
         "licence": "许可证：{licence}",
         "version_passages": "版本 {version} · {count, plural, other {# 个段落}}",
         "library_from": "来自 {name}",
@@ -2901,6 +3218,8 @@
         "text_of_work": "{title} 的文本",
         "edit_draft": "编辑“{name}”",
         "check_before_installing": "安装前检查",
+        "maximum_recalculate_label": "最大范围重新计算段落（无限制 + 流式提取）",
+        "maximum_recalculate_hint": "跨越段落边界保留所有可能的练习段落，以获得最大的丰富度。需要占用更多存储空间。",
         "add_text": "添加 {title}"
       },
       "dataset_cap": {
@@ -2931,7 +3250,9 @@
         "rebuilt_summary": "已重建“{name}”：{passages}{size}，{cap}。",
         "size_suffix": "，{size}",
         "download": "下载",
-        "passages": "段落"
+        "passages": "段落",
+        "maximum_preset_btn": "最大化",
+        "incompatible_warning": "此数据集的语言与界面语言不匹配，因此不会包含在专项练习中。"
       },
       "dataset_install_flow": {
         "translator_optional": "译者（可选）",
@@ -2967,7 +3288,27 @@
         "each_file_must_be_under": "每个文件必须小于 20 MB。",
         "added": "已添加 {what}",
         "quoted_title": "“{title}”",
-        "added_some": "已添加 {texts}；未勾选，无可输入散文：{skipped}"
+        "added_some": "已添加 {texts}；未勾选，无可输入散文：{skipped}",
+        "language": "语言",
+        "language_hint": "此数据集的语言",
+        "from_wikipedia": "来自维基百科",
+        "wikipedia_heading": "从维基百科导入",
+        "wikipedia_articles_label": "文章标题或网址（每行一个）",
+        "wikipedia_articles_placeholder": "太阳系\nzh:阿尔伯特·爱因斯坦\nhttps://zh.wikipedia.org/wiki/地球",
+        "wikipedia_search_placeholder": "搜索维基百科文章……",
+        "wikipedia_search_button": "搜索",
+        "wikipedia_searching": "正在搜索维基百科……",
+        "wikipedia_no_search_results": "未找到匹配的文章",
+        "wikipedia_disambiguation_title": "为“{title}”选择文章",
+        "wikipedia_disambiguation_hint": "此标题为消歧义页面。请选择目标文章：",
+        "wikipedia_disambiguation_add": "添加所选文章",
+        "wikipedia_privacy_note": "此操作会向维基百科请求文章，因此维基媒体能看到您的 IP 地址以及您提供的标题或关键词。",
+        "wikipedia_licensing_notice": "大多数维基百科文本均在 CC BY-SA 4.0 和 GNU 自由文档许可证（GFDL）下提供，但可能存在例外情况和其他条款。kalibre 会提取并清理文章文本，因此提取结果可能与原文有所差异。在导出或分享之前，请保留文章的署名及许可证链接，指明修改之处，并遵守适用的“相同方式共享”条款。在分发之前，请检查每篇文章附带的许可证详情。维基百科和维基媒体基金会并未认可或代言 kalibre。",
+        "wikipedia_licensing_acknowledge": "我理解并同意",
+        "wikipedia_licensing_reopen": "许可证须知",
+        "wikipedia_fetch_button": "获取文章",
+        "wikipedia_cancel_button": "取消获取",
+        "wikipedia_skipped_summary": "{count, plural, other {已跳过 # 篇文章}}"
       },
       "library": {
         "looking_in_the_libraries": "正在书库中查找……",
@@ -2994,7 +3335,28 @@
         "has_no_texts": "“{name}”没有文本。",
         "is_too_large": "{id}/{path} 太大。",
         "has_files_its_checksum_list": "“{name}”包含其校验和列表未涵盖的文件，因此未下载。",
-        "is_too_large_to_download": "“{name}”太大，无法下载。"
+        "is_too_large_to_download": "“{name}”太大，无法下载。",
+        "already_added": "该库已存在于选择器中。",
+        "checking_library": "正在检查库……",
+        "chooser_hint": "选择一个库以浏览其包含的图书和引文集。每个库拥有独立的数据集列表。",
+        "chooser_count": "{count, plural, other {共 # 个可用库}}",
+        "downloadable_count": "{count, plural, other {共 # 个可下载的数据集}}",
+        "last_updated": "最后更新于 {date}",
+        "last_updated_unknown": "最后更新日期不可用",
+        "browse_datasets": "浏览数据集",
+        "open_library": "浏览 {name} 中的数据集",
+        "add_library_heading": "添加其他库",
+        "add_library_hint": "通过所有者/仓库或 HTTPS 地址添加公开的 Kalibre 库。其数据集将单独列出。",
+        "search_this_library": "搜索此库中的数据集",
+        "no_matching_datasets": "没有符合此搜索条件的数据集。",
+        "no_datasets_available": "此库暂无可用的数据集。",
+        "more_results": "{count, plural, other {还有 # 个数据集；请缩小搜索范围以查看}}",
+        "unavailable_count": "{count, plural, other {有 # 个库无法访问}}",
+        "third_party_disclaimer": "来自第三方库；Kalibre 尚未审核其内容。",
+        "browser_column": "数据集结果列",
+        "incompatible_warning": "此数据集的语言与界面语言不匹配，因此不会包含在专项练习中。",
+        "hide_incompatible_label": "隐藏其他语言的数据集",
+        "hidden_incompatible_count": "（{count, plural, other {已隐藏 # 个其他语言的数据集}}）"
       },
       "datasets": {
         "where_private_files": "此浏览器的私有文件存储",
@@ -3005,14 +3367,59 @@
         "storage_kept": "已安装的数据集保留在 {where} 中。",
         "installed_quotes": "已安装“{name}”：{count} 个引文（已移除重复项）。 ",
         "saved_summary": "已保存“{name}”：{texts}，{passages}。 ",
-        "installed_summary": "已安装“{name}”：{texts}，{passages}。 "
+        "installed_summary": "已安装“{name}”：{texts}，{passages}。 ",
+        "hide_incompatible_label": "隐藏其他语言的数据集",
+        "hidden_incompatible_count": "（{count, plural, other {已隐藏 # 个其他语言的数据集}}）"
       },
       "dataset_draft": {
         "untitled": "无标题"
       },
       "dataset_install": {
         "has_no_usable_prose_it": "“{title}”没有可用的散文（它需要句子，而不仅仅是标题或列表）。",
-        "this_file_is_not_a": "此文件不是 Kalibre 数据包。"
+        "this_file_is_not_a": "此文件不是 Kalibre 数据包。",
+        "language_required": "构建数据集必须指定语言。"
+      },
+      "search": {
+        "placeholder": "按标题、作者或许可证搜索数据集……",
+        "aria_label": "搜索数据集",
+        "clear": "清除",
+        "clear_aria": "清除搜索关键词",
+        "no_matches": "未找到匹配“{query}”的数据集",
+        "matching_count": "{count, plural, other {找到 # 个匹配的数据集}}"
+      },
+      "sort": {
+        "label": "排序方式",
+        "name": "名称",
+        "passages": "段落数",
+        "texts": "文本数",
+        "size": "大小",
+        "asc": "升序",
+        "desc": "降序",
+        "toggle_direction": "切换排序方向：当前为{direction}"
+      },
+      "pagination": {
+        "nav_aria": "数据集页面导航",
+        "prev": "上一页",
+        "next": "下一页",
+        "page_of": "第 {current} 页 / 共 {total} 页",
+        "total_count": "（{count, plural, other {共 # 个数据集}}）"
+      },
+      "details": {
+        "quotes_summary": "此合集中共包含 {count, plural, other {# 条引文}}",
+        "no_books": "在此数据集中未找到图书",
+        "table_title": "标题",
+        "table_words": "词数",
+        "table_passages": "段落数",
+        "table_composition": "构成比例",
+        "total_books": "总计（{count, plural, other {共 # 本书}}）",
+        "table_author": "作者",
+        "composition_sort_by": "按篇幅排序",
+        "composition_total": "段落总计",
+        "composition_small": "短篇",
+        "composition_medium": "中篇",
+        "composition_large": "长篇",
+        "composition_huge": "巨篇",
+        "composition_massive": "超大篇"
       }
     },
     "drills": {
@@ -3029,6 +3436,7 @@
         "manage_in_mistakes": "在错误中管理",
         "recommended": "推荐",
         "recommended_title": "勾选现在值得训练的错误，数量以训练能承受的为限",
+        "recommended_set": "推荐组合",
         "all": "全部",
         "none": "无",
         "train_and_drill_these": "训练并练习这些"
@@ -3048,6 +3456,8 @@
         "finding_quotes": "正在查找包含这些错误的引文……",
         "no_quotes_found": "此长度的引文中没有包含这些错误。尝试其他长度或单词训练。",
         "quotes_with_mistakes": "包含这些错误的引文",
+        "quotes_selected": "已选 {selected} / 共 {total} 条",
+        "recommended_set_title": "为这些错误选择最匹配的练习引文",
         "best_fit": "最匹配",
         "typed_lately": "最近输入过",
         "recommended_reason": "{recommended} 是推荐的：{reason}",
@@ -3059,13 +3469,34 @@
         "usual": "通常",
         "seen_not_trained": "已出现，尚未训练",
         "empty_nothing_in_training": "尚无训练中的内容。继续输入：Kalibre 会建议反复出现的错误。",
-        "empty_seen_not_trained": "尚无训练中的内容。这些已出现但尚未训练：勾选要处理的错误。"
+        "empty_seen_not_trained": "尚无训练中的内容。这些已出现但尚未训练：勾选要处理的错误。",
+        "drill_plan": "专项练习计划",
+        "drill_mode": "练习模式",
+        "selected_mistakes_count": "{count, plural, other {已选 # 项错误}}",
+        "selected_quotes_count": "{count, plural, other {已选 # 条引文}}",
+        "remove_mistake": "移除 {mistake}",
+        "show_all_chips": "显示全部 {count} 项",
+        "show_fewer_chips": "收起",
+        "show_full_list": "显示全部 {count} 项错误",
+        "hide_full_list": "隐藏完整列表",
+        "more_hits": "+{count} 项更多",
+        "show_fewer_hits": "收起",
+        "quote_progress": "引文 {current} / 共 {total}",
+        "drilling_targets": "正在专项练习 {targets}",
+        "drilling_mistakes": "正在针对你的错误进行专项练习",
+        "quote_mode": "引文练习",
+        "words_mode": "{count} 词专项练习",
+        "no_targets_selected": "请至少选择一项错误进行练习。",
+        "no_quotes_selected": "请至少选择一条引文进行练习。"
       },
       "status": {
         "training": "训练中",
         "improving": "改进中",
         "suggested": "建议",
         "watching": "观察中"
+      },
+      "errors": {
+        "aborted": "操作已取消"
       }
     },
     "games": {
@@ -3083,7 +3514,23 @@
         "fed_hinted": " （提示：时间减半）",
         "fed_yum": " · 好吃",
         "typo": "−{seconds}秒 · 拼写错误",
-        "typo_meant": " （你是说 {meant}？）"
+        "typo_meant": " （你是说 {meant}？）",
+        "serving_tray_label": "托盘",
+        "serving_tray_help": "点击勺子拿起，拖拽至生物以喂食",
+        "serving_tray_empty": "输入单词装满勺子",
+        "serving_tray_count": "托盘 {count}/{capacity}",
+        "serving_tray_full_state": "托盘已满 · 请先上餐",
+        "serving_queued": "{text} 已加入队列 · 托盘 {count}/{capacity}",
+        "serving_tray_full": "托盘已满 — 请先上餐",
+        "serving_wasted": " · −{seconds}秒 · {count, plural, other {# 个单词废弃}}",
+        "serving_served": "已供应 · 匹配 {matched}/{total}",
+        "serving_nothing_matched": "没有匹配的项目 — 损失时间",
+        "prepared": "{text} 已备好",
+        "cancelled": "食物已取消",
+        "carrying": "正在将食物送至生物",
+        "spoon_pickup": "点击并拖动以供应",
+        "no_match": "没有适合此顾客的菜品",
+        "returned": "托盘已返回工作台"
       },
       "castle": {
         "title": "城堡",
@@ -3129,7 +3576,236 @@
         "section_critical": "，危险",
         "section_needs": "，需要满足 {requirement} 的砖块",
         "news_line": "{label}：{note}",
-        "powerup": "道具"
+        "powerup": "道具",
+        "units": {
+          "brute": "蛮勇者",
+          "sapper": "工兵",
+          "catapult": "投石机",
+          "operator": "操作员",
+          "anarchist": "破坏者",
+          "giant": "巨人",
+          "soldier": "卫兵",
+          "rogue": "潜入者"
+        },
+        "sections": {
+          "west-tower": "西塔",
+          "west-wall": "西墙",
+          "inner-west-wall": "内西墙",
+          "gate": "城门",
+          "inner-east-wall": "内东墙",
+          "east-wall": "东墙",
+          "east-tower": "东塔",
+          "west-foundation": "西地基",
+          "keep": "主堡",
+          "east-foundation": "东地基"
+        },
+        "kinds": {
+          "wall": "城墙",
+          "tower": "箭塔",
+          "gate": "大门",
+          "foundation": "基地",
+          "keep": "要塞"
+        },
+        "marks": {
+          "critical": "告急",
+          "breach": "突破",
+          "requirement": "!"
+        },
+        "summary": {
+          "held": "坚守",
+          "overrun": "沦陷",
+          "waves": "进攻波次",
+          "bricks_laid": "砌筑砖块",
+          "crushed": "击溃敌人",
+          "strongest": "最强击",
+          "damage_taken": "承受伤害",
+          "sections_lost": "失守区域",
+          "catapults_destroyed": "摧毁投石机",
+          "fires_out": "扑灭火焰",
+          "soldiers_sent": "派出卫兵",
+          "floors_held": "守住楼层",
+          "climbers_downed": "击落攀爬者",
+          "breaches": "突破次数",
+          "ladders_pushed": "推翻云梯",
+          "ropes_cut": "割断绳索",
+          "defeated": "败于",
+          "defeat_guard": "守卫倒下了",
+          "defeat_king": "国王被掳走了"
+        },
+        "titles": {
+          "foe": {
+            "brute": "蛮勇者：点击或投掷砖块砸碎（{hp} 点生命）",
+            "sapper": "工兵：点击或投掷砖块砸碎（{hp} 点生命）",
+            "anarchist": "破坏者：点击或投掷砖块砸碎（{hp} 点生命）",
+            "giant": "巨人：只有强词才能击晕，弱砖会被弹开（{hp} 点生命）"
+          },
+          "catapult": "投石机：{state} · {ammo} · 结构 {percent}%",
+          "catapult_aiming": "，瞄准：{section}",
+          "operator": "操作员：点击或投掷砖块击倒（剩余 {hp}%）",
+          "rubble": "瓦砾：此处曾有一台投石机被摧毁",
+          "repair_crew": "维修小队：点击或投掷砖块阻止维修（剩余 {hp}% · 进度 {percent}%）",
+          "dynamite": "炸药：还剩 {seconds, plural, other {# 秒}} · 点击拆除",
+          "fire": "火情：燃烧剩余 {percent}% · 用水桶扑灭",
+          "strong_word": "需要强力词汇：脆弱的砖块难以伤及且无法击晕它"
+        },
+        "siege": {
+          "state": {
+            "arriving": "操作员步入阵地",
+            "setup": "架设中",
+            "carrying": "搬运滚石",
+            "loading": "装填中",
+            "aiming": "瞄准中",
+            "releasing": "投射中",
+            "unmanned": "无人操控",
+            "empty": "弹药耗尽",
+            "destroyed": "已损毁",
+            "repairing": "抢修中"
+          },
+          "ammo": "{count, plural, =0 {没有滚石了} other {还剩 # 块滚石}}"
+        },
+        "cursor": {
+          "site_catapult": "瞄准：投石机 · {state} · {ammo}",
+          "site_rubble": "瞄准：投石机残骸瓦砾",
+          "site_empty": "瞄准：攻城防线 · 此处空无一物"
+        },
+        "sabotage": {
+          "fuse": "{seconds} 秒"
+        },
+        "bucket": {
+          "label": "水桶",
+          "title": "水桶：储水 {water}/{capacity} · 点击水桶再点击火焰（或按 0 后按空格）",
+          "title_armed": "水桶就绪：点击火情或在其上方按空格（按 Esc 放下）",
+          "level": "{water}/{capacity}"
+        },
+        "garrison": {
+          "cooldown": "距就绪还剩 {seconds} 秒",
+          "ready": "随时可派遣卫兵",
+          "next_size": "下一批：{count, plural, other {# 名卫兵}}",
+          "deployed": "{count, plural, other {# 名卫兵在阵前}}",
+          "spawning": "派遣卫兵：{count, plural, =0 {最后一名已出动} other {还有 # 名卫兵就位}}",
+          "cancelled": "准备中的增援波次已随其一同损失",
+          "destroyed": "已沦陷：重建前无法派遣卫兵",
+          "friendly_fire_on": "友军伤害已开启"
+        },
+        "climb": {
+          "the_tower": "塔楼",
+          "hint": "点击从窗口投掷砖块 · 空格键下投 · 退格键推翻云梯或割断绳索 · 或直接点击云梯与绳索",
+          "king": "国王",
+          "side": {
+            "left": "左侧",
+            "right": "右侧"
+          },
+          "window_title": "{side}窗口，{floor} 楼",
+          "window_needs": " · 需要 {requirement}",
+          "cursor_window": "{side}窗口，{floor} 楼",
+          "rogue_title": "潜入者（{kit}） · {hp} 点生命",
+          "kit": {
+            "ladder": "云梯",
+            "grapple": "抓钩"
+          },
+          "limping": " · 步履蹒跚",
+          "ladder_title": "云梯 · 点击推离城墙",
+          "rope_title": "绳索 · 点击割断",
+          "floors_held": "守住楼层：{held}/{total}",
+          "breaches": "突破次数：{count}/{limit}",
+          "resolve_title": "潜入者的意志：只要塔内无人，其意志便会瓦解",
+          "interior": {
+            "label": "塔楼剖面与周围场地：房间、楼梯、门厅、水井、国王、守卫与入侵者",
+            "hint": "← → 移动 · ↑/↓ 楼梯 · Shift 冲刺 · 自动装备首块可用砖块 · 点击敌人投掷 · 点击物资库或按 1–9 切换 · 猛击工具用于近战",
+            "windows_need": "窗口需求：{needs}",
+            "inside": "{count, plural, =0 {塔内空无一人} other {塔内有 # 名潜入者}}",
+            "king_title": {
+              "calm": "国王沉着镇定",
+              "alarmed": "国王警觉：塔内有潜入者",
+              "danger": "国王身陷险境",
+              "captured": "国王被掳走：快阻止搬运者",
+              "dropped": "国王倒在地上：快去护送国王返回王座",
+              "escorting": "正在护送国王返回王座",
+              "safe": "国王安然无恙"
+            },
+            "guard_title": "你 · 生命 {health} · 气息 {breath}",
+            "intruder_title": "{name} 在内部 · {floor} 楼房间 · {hp} 点生命 · 距目标还剩 {left}",
+            "carrying_note": " · 正在掳走国王",
+            "variant": {
+              "rogue": "潜入者",
+              "scribe": "文书",
+              "bruiser": "壮汉",
+              "knight": "骑士",
+              "arsonist": "纵火者",
+              "soaker": "水枪手",
+              "runner": "快腿"
+            },
+            "needs_strength": "击打力度 {value}+",
+            "well_title": {
+              "well": "水井：切换至水工具后点击以取水桶",
+              "empty": "水井：切换至水工具后点击以给水桶注水",
+              "filling": "注水中：请留在水井旁",
+              "full": "水井：水桶已装满"
+            },
+            "exit_title": "逃生警戒线：入侵者一旦越过此线，国王将被彻底掳走",
+            "fire_title": "火情 · 还剩 {seconds} 秒",
+            "wet_title": "湿滑地面 · 还剩 {seconds} 秒",
+            "barricade_title": {
+              "building": "建造中的路障 · 请留在其旁边",
+              "intact": "完整的路障 · 剩余 {hp} 生命",
+              "damaged": "受损的路障 · 剩余 {hp} 生命",
+              "burning": "起火的路障 · 剩余 {hp} 生命"
+            },
+            "anchor_title": {
+              "stairs": "楼梯前的建造位置 · 需要 {cost} 块砖",
+              "landing": "楼梯顶端的建造位置 · 需要 {cost} 块砖",
+              "door": "门前的建造位置 · 需要 {cost} 块砖"
+            },
+            "loose_title": "{word} · 剩余 {left}/{of} 次投掷 · 靠近后点击即可拾起",
+            "tool": {
+              "combat": "投掷",
+              "bash": "猛击",
+              "water": "洒水",
+              "barricade": "路障"
+            },
+            "tool_help": {
+              "combat": "点击特定敌人投掷，或点击任意位置手动瞄准；无自动吸附功能",
+              "bash": "点击近处敌人用砖块猛击；强击可削弱其力量",
+              "water": "在水井旁点击即可取桶并装水；点击起火点即可洒水扑灭",
+              "barricade": "点击建造点后确认搭建"
+            },
+            "tools_label": "点击动作效果",
+            "reload": "取砖",
+            "reload_help": "首块可用砖块会自动装备；手空时按空格键或回车键也可装备",
+            "rescue": "护送国王",
+            "build": "建造",
+            "build_cost": "建造 · 需要 {cost} 块砖",
+            "clear": "拆除",
+            "health": "生命 {value}",
+            "breath": "气息 {value}",
+            "hand": "手持：{word} · {strength} · 剩余 {left}/{of} 次投掷",
+            "uses_left": "还剩 {left}/{of} 次投掷",
+            "hand_empty": "手中无物",
+            "bucket": {
+              "well": "水桶：在水井旁",
+              "empty": "水桶：空",
+              "filling": "水桶：注水中（{percent}%）",
+              "full": "水桶：已满"
+            },
+            "where": {
+              "room": "你身处第 {floor} 间房",
+              "lobby": "你身处前厅",
+              "outside": "你身处室外",
+              "behind": "你身处塔楼后方"
+            },
+            "prompt": {
+              "up": "↑ 上楼",
+              "down": "↓ 下楼",
+              "door_in": "↑ 进门入内",
+              "line_up": "↑ 沿绳爬上",
+              "line_down": "↓ 沿绳滑下",
+              "well": "在水井旁",
+              "pickup": "点击砖块将其拾起",
+              "rescue": "护送国王",
+              "push": "退格键推翻或割断"
+            }
+          }
+        }
       },
       "space": {
         "title": "太空",
@@ -3149,7 +3825,30 @@
         "score": "得分 {round}",
         "destroyed": "摧毁 {value}",
         "s_left": "剩余 {ceil}秒",
-        "trigger_jammed_type_or_backspace": "扳机卡壳 · 输入“{word}”，或按两次退格废弃子弹"
+        "trigger_jammed_type_or_backspace": "扳机卡壳 · 输入“{word}”，或按两次退格废弃子弹",
+        "accumulator": "充能弹头 {charge}/{capacity}",
+        "accumulator_meter": "蓄力器弹头",
+        "accumulator_warning": {
+          "near": "接近容量极限",
+          "over": "超出容量：小心",
+          "critical": "下一个词将导致过载"
+        },
+        "accumulator_pending": "{word} · 按空格键装入弹匣",
+        "boss": {
+          "meter": "母舰装甲",
+          "hull": "母舰 {percent}%",
+          "no_time_limit": "无时间限制",
+          "side": {
+            "left": "左翼",
+            "right": "右翼"
+          },
+          "damage": "已造成伤害 {damage}",
+          "elite_meter": "对母舰造成的伤害"
+        },
+        "summary": {
+          "bosses": "击败首领数",
+          "boss_damage": "母舰伤害"
+        }
       },
       "spot": {
         "title": "找错",
@@ -3165,8 +3864,111 @@
         "repairing": "{title} · 在原处修改（← → 移动）并按回车",
         "repairing_retry": " · 再试一次",
         "repairing_cancel": " · Esc 取消",
+        "editing_word": "正在编辑单词 · 按回车确认 · 按 Esc 取消",
         "find_mistake": "找出错误：点击单词或使用方向键选择，然后按回车",
         "paused_fix": "{title} · 按回车继续修改，或点击要开始编辑的位置"
+      },
+      "marathon": {
+        "title": "马拉松",
+        "blurb": "与时间赛跑校对一整本书：修复错误换取时间，出现差错消耗时间。",
+        "modes": {
+          "prompted": "校对一本书"
+        },
+        "setup": {
+          "source_label": "图书",
+          "loading": "正在寻找适合的图书……",
+          "none": "在 {difficulty} 难度下，您当前的数据集中没有符合 {min}–{max} 词的图书。“文本 → 数据集”的库中有更短的篇目。",
+          "unavailable": "无法加载该图书。请另选一本或重试。",
+          "words": "{count, plural, other {# 个单词}}",
+          "pages": "{count, plural, other {# 页}}",
+          "estimate": "约 {minutes} 分钟",
+          "by": "作者：{author}",
+          "list_aria": "篇幅足够马拉松练习的图书",
+          "details_aria": "所选图书"
+        },
+        "hud": {
+          "time_aria": "剩余时间",
+          "page": "第 {page} 页 / 共 {pages} 页",
+          "page_found": "本页已发现 {found} / 共 {total} 处",
+          "progress_aria": "全书已完成的比例",
+          "gained": "+{seconds}秒",
+          "lost": "−{seconds}秒"
+        },
+        "summary": {
+          "score": "得分",
+          "cleared": "已完成页数",
+          "time_left": "剩余时间",
+          "repaired": "已修复",
+          "missed": "已展示",
+          "penalties": "罚时",
+          "book": "图书",
+          "difficulty": "难度",
+          "pages": "{cleared}/{pages}"
+        }
+      },
+      "scroller": {
+        "title": "滚动挑战",
+        "blurb": "在文本向上滚动的过程中校对段落或整本书：在每一行离开顶部之前修复所有错误。",
+        "modes": {
+          "passage": "校对段落",
+          "book": "校对整本书"
+        },
+        "setup": {
+          "label_passage": "下一段落",
+          "label_book": "图书",
+          "loading_passage": "正在寻找下一段落……",
+          "loading_book": "正在寻找适合的图书……",
+          "none_passage": "在 {difficulty} 难度下，您的数据集中没有符合 {min}–{max} 词的段落。“文本 → 数据集”的库中有更多内容。",
+          "none_book": "您的数据集中没有符合 {min}–{max} 词的图书。“文本 → 数据集”的库中有更长的作品。",
+          "unavailable": "无法加载该文本来源。请重试或另选一本。",
+          "words": "{count, plural, other {# 个单词}}",
+          "estimate": "约 {minutes} 分钟",
+          "by": "作者：{author}",
+          "rotation": "段落轮流循环出现：每次运行进行下一篇。",
+          "passage_aria": "下一段落",
+          "list_aria": "适合的图书",
+          "details_aria": "所选图书"
+        },
+        "hud": {
+          "lives_aria": "生命值：{lives} / {max}",
+          "lost": "−1 生命 · {cause}",
+          "restored": "+1 生命 · {cause}",
+          "streak": "连击 {streak}/{goal}",
+          "progress_aria": "文本已滚动的比例",
+          "boundary_aria": "失败边界：错误所在的行一旦越过此线将扣除一条生命"
+        },
+        "causes": {
+          "falseFlag": "误报标记",
+          "wrongRepair": "错误修复",
+          "missed": "滚出屏幕",
+          "streak": "连续正确修复",
+          "complex": "复杂修复",
+          "recovery": "复活机会错误"
+        },
+        "status": {
+          "find": "在每一行到达顶部之前捕捉每个错误：点击单词或使用方向键，然后按回车",
+          "missed": "{count, plural, other {# 处错误滚出屏幕}}",
+          "out_of_lives": "生命耗尽",
+          "finished": "已完成"
+        },
+        "recovery": {
+          "aria": "复活机会：一次修复成功即可挽回一条生命"
+        },
+        "summary": {
+          "score": "得分",
+          "progress": "进度",
+          "progress_passage": "段落的 {percent}%",
+          "progress_book": "全书的 {percent}%",
+          "finished": "已完成",
+          "lives": "剩余生命",
+          "lives_value": "{lives}/{max}",
+          "repaired": "已修复",
+          "missed": "漏打",
+          "penalties": "扣分",
+          "restored": "生命恢复",
+          "source": "文本来源",
+          "difficulty": "难度"
+        }
       },
       "ui": {
         "pause": "暂停",
@@ -3188,6 +3990,8 @@
         "main": "主页",
         "demo_caption": "演示 · 悬停以游玩",
         "play_game": "游玩 {title}",
+        "needs_keyboard": "城堡攀升需要使用实体键盘操作：用方向键控制守卫走动，通过键入砖块文本攀爬。按下键盘按键以解锁",
+        "needs_keyboard_note": "攀升挑战需要实体键盘。按下任意按键以解锁",
         "all_games": "所有游戏",
         "demo_aria": "{title}：{label} 演示",
         "no_passages": "没有可供校对的段落。请在“文本”→“数据集”中启用数据集。",
@@ -3204,6 +4008,7 @@
         "heading": "{title} 结果",
         "status_failed": "游戏结束",
         "status_aborted": "提前结束",
+        "abandoned_completion_note": "提前结束 · 不计入通关成就",
         "status_done": "完成",
         "play_again": "再玩一次",
         "change_setup": "更改设置",
@@ -3274,7 +4079,9 @@
         "mechanic_visuals": "机制视觉效果",
         "mechanics_contexts": "机制情境",
         "more": "更多 ▾",
-        "demonstration_variants": "演示变体"
+        "demonstration_variants": "演示变体",
+        "game_information": "游戏信息",
+        "game_configuration": "游戏设置"
       },
       "ghost_shelf": {
         "kalibre_can_t_reach_your": "kalibre 无法访问你的文件夹：请在“设置”→“数据”中允许它",
@@ -3293,7 +4100,8 @@
       },
       "powerup_tray": {
         "shift": "{label}：{help}（Shift+{value}）",
-        "powerups_two_at_once": "道具 {length}/{storage} · 同时使用两个"
+        "powerups_two_at_once": "道具 {length}/{storage} · 同时使用两个",
+        "running": "运行中"
       },
       "race_card": {
         "ghost": "幽灵",
@@ -3328,6 +4136,19 @@
         },
         "GAMES": {
           "feed": {
+            "options": {
+              "serving": {
+                "label": "上菜托盘",
+                "choices": {
+                  "off": {
+                    "label": "关闭"
+                  },
+                  "on": {
+                    "label": "开启"
+                  }
+                }
+              }
+            },
             "contexts": {
               "getting-started": {
                 "label": "入门",
@@ -3488,6 +4309,49 @@
                     "label": "满意度底线"
                   }
                 }
+              },
+              "serving": {
+                "label": "实体投喂",
+                "group": "新手入门",
+                "summary": "将词汇装入勺中，亲自端送给异兽进行喂食。",
+                "highlights": [
+                  "输入词汇以将其装入勺中",
+                  "点击勺子，将其拖动至异兽处，松开即可完成投喂"
+                ],
+                "details": [
+                  "匹配的词汇能喂饱异兽并恢复时间；错误的词汇会扣除时间。",
+                  "在异兽范围外释放可保留食物并重新尝试。",
+                  "按 Esc 键可取消勺中的食物。"
+                ],
+                "mechanics": {
+                  "spoon": {
+                    "label": "勺子",
+                    "summary": "正确输入的词汇会装入勺中。点击并拖动以完成投喂。"
+                  },
+                  "targeting": {
+                    "label": "瞄准",
+                    "summary": "悬停于异兽上方使其高亮，松开即可送入食物。"
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "装填勺子"
+                  },
+                  "i1": {
+                    "action": "端送投喂"
+                  },
+                  "i2": {
+                    "action": "取消食物"
+                  }
+                },
+                "visuals": {
+                  "loaded-spoon": {
+                    "label": "已装填的勺子"
+                  },
+                  "creature-highlight": {
+                    "label": "目标高亮"
+                  }
+                }
               }
             }
           },
@@ -3498,6 +4362,17 @@
                 "choices": {
                   "endless": {
                     "label": "无尽"
+                  }
+                }
+              },
+              "variant": {
+                "label": "玩法版本",
+                "choices": {
+                  "siege": {
+                    "label": "城墙防守战"
+                  },
+                  "climb": {
+                    "label": "塔楼保卫战"
                   }
                 }
               }
@@ -3614,12 +4489,14 @@
                 "group": "战斗",
                 "highlights": [
                   "Shift+回车 将砖块丢在目标攻击者身上",
-                  "暴徒撞击，工兵凿击，投石机从远处投掷巨石"
+                  "暴徒撞击，工兵凿击，投石机从远处投掷巨石",
+                  "巨人必须使用强词方能击破"
                 ],
                 "details": [
                   "丢砖块造成等于砖块强度的伤害。",
                   "未被砸碎的敌人可能会被短暂眩晕。",
-                  "投石机驻扎在远处：虚线弧线显示其瞄准位置。"
+                  "投石机驻扎在远处：虚线弧线显示其瞄准位置。",
+                  "巨人拥有高得多的生命值。脆弱的砖块击中几乎毫无伤害且无法将其击晕：唯有强力词汇方能奏效。"
                 ],
                 "mechanics": {
                   "brute": {
@@ -3631,7 +4508,8 @@
                     "summary": "凿击部分。在目标之间游荡。"
                   },
                   "catapult": {
-                    "label": "投石机"
+                    "label": "投石机",
+                    "about": "与操作员及弹药堆驻扎在阵地后方，沿抛物线轰砸巨石。向其投射飞砖以遏制其猛攻。"
                   },
                   "stun": {
                     "label": "眩晕",
@@ -3640,6 +4518,10 @@
                   "drops": {
                     "label": "丢砖块",
                     "summary": "将砖块丢在敌人身上以伤害或砸碎它。"
+                  },
+                  "giant": {
+                    "label": "巨人",
+                    "summary": "永不知疲倦的庞大攻城锤。只有强词砖块方可奏效：软弱词块击中几乎毫无伤害，更无法将其击晕。"
                   }
                 },
                 "controls": {
@@ -3653,6 +4535,9 @@
                 "subDemos": {
                   "i0": {
                     "label": "丢砖块"
+                  },
+                  "i1": {
+                    "label": "狂暴巨人"
                   }
                 },
                 "visuals": {
@@ -3667,8 +4552,12 @@
                   },
                   "boulder-arc": {
                     "label": "巨石弧线"
+                  },
+                  "giant-stomp": {
+                    "label": "巨人（重踏）"
                   }
-                }
+                },
+                "intro": "向入侵者当头掷砖予以粉碎，并向原野深处的投石机猛投飞砖。"
               },
               "powering-up": {
                 "label": "强化",
@@ -3725,6 +4614,239 @@
                     "label": "战场修补（修复）"
                   }
                 }
+              },
+              "siege": {
+                "label": "攻城防线",
+                "group": "攻城要塞",
+                "summary": "投石机与操纵人员在战场后方运转。消灭操纵人员、砸烂机械支架，或耗尽其滚石库存。",
+                "highlights": [
+                  "操纵人员搬运巨石并装填投石机：留意其抛物弹道",
+                  "向操纵人员或机械框架投掷飞砖：点击目标，或向上移标并按 Shift+回车"
+                ],
+                "details": [
+                  "每台投石机配备一名操作员与一处滚石堆。操作员搬运巨石、装填、瞄准并发射。",
+                  "击倒操作员，投石机即刻瘫痪。已装填完毕的滚石会留在兜中，但无人能够发射。",
+                  "在瞄准阶段狠狠击中机械框架，可震落已装填的巨石。彻底破坏框架可将其砸成瓦砾废墟。",
+                  "后续波次可能会派遣维修工赶往瓦砾堆修复。阻止维修工，残骸废墟便无法重现。"
+                ],
+                "mechanics": {
+                  "crew": {
+                    "label": "操纵人员",
+                    "summary": "将巨石从碎石堆搬运至发射兜。击倒操纵人员以令投石机停摆。"
+                  },
+                  "rocks": {
+                    "label": "攻城滚石",
+                    "summary": "每台投石机起始携带少量滚石。每次装填发射均会消耗一颗。"
+                  },
+                  "interrupt": {
+                    "label": "打断装填",
+                    "summary": "在瞄准阶段对框架施以重击，可将待发巨石震落。"
+                  },
+                  "rubble": {
+                    "label": "机械残骸",
+                    "summary": "彻底摧毁的投石机会沦为残垣瓦砾。敌方工程维修队可能会赶来抢修。"
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "向上推进至攻城防线"
+                  },
+                  "i1": {
+                    "action": "向操作员投掷飞砖，随后猛击机械框架"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "投石机循环"
+                  },
+                  "i1": {
+                    "label": "拦截射击"
+                  }
+                },
+                "visuals": {
+                  "catapult-crew": {
+                    "label": "投石机与操纵人员"
+                  },
+                  "rock-pile": {
+                    "label": "滚石堆"
+                  },
+                  "rubble-heap": {
+                    "label": "残骸瓦砾堆"
+                  },
+                  "repair-crew": {
+                    "label": "工程维修队"
+                  }
+                }
+              },
+              "sabotage": {
+                "label": "破坏活动",
+                "group": "敌后破坏",
+                "summary": "破坏者安放烈性炸药并投掷燃烧火把。拆除炸药、扑灭火灾，或直接击毙破坏者。",
+                "highlights": [
+                  "炸药带有燃烧引信：点击引信，或在对应防区按退格键",
+                  "任何词汇均能注水：备好水桶并浇向火情区域"
+                ],
+                "details": [
+                  "城墙上的炸药引信正咝咝燃烧。在引爆前点击或在所在防区按退格键将其拆除。",
+                  "大火蔓延会不断消磨城墙耐久。某处城墙一旦崩塌，也会连带扑灭其上的火势。",
+                  "输入的任何词汇均可按其词力水准填充水桶。选中砖块后按 0 键，或先点砖块再点水桶。手空时按 0 即可洒水。",
+                  "输入的任何词汇均可按其成砖力度注入水桶。选中砖块后按 0 键，或先点砖块再点水桶。手空时按 0 键或点击水桶后再点击起火区域即可泼水灭火。按 Esc 键可将水桶放下。"
+                ],
+                "mechanics": {
+                  "anarchist": {
+                    "label": "破坏者",
+                    "summary": "接二连三地安放炸药或投掷火种。尽快将其击倒以绝后患。"
+                  },
+                  "dynamite": {
+                    "label": "烈性炸药",
+                    "summary": "城墙或塔楼上点燃的引信。爆炸会摧毁所在防区、相邻墙体及墙脚目标。"
+                  },
+                  "fire": {
+                    "label": "火灾",
+                    "summary": "灼烧要塞基地或主堡核心，并在较高难度下蔓延至相邻区域。"
+                  },
+                  "bucket": {
+                    "label": "水桶",
+                    "summary": "任何词汇均可按其成砖力度注入水桶。一次泼洒扑灭一处明火。"
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "拆除防区上的烈性炸药"
+                  },
+                  "i1": {
+                    "action": "给水桶注水，或备水准备泼洒"
+                  },
+                  "i2": {
+                    "action": "泼向起火的城墙防区"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "炸药拆除"
+                  },
+                  "i1": {
+                    "label": "消防灭火"
+                  }
+                },
+                "visuals": {
+                  "dynamite-fuse": {
+                    "label": "炸药与引信"
+                  },
+                  "fire-flame": {
+                    "label": "火焰"
+                  },
+                  "water-bucket": {
+                    "label": "消防水桶"
+                  }
+                }
+              },
+              "defence": {
+                "label": "驻防防守",
+                "group": "要塞驻防",
+                "summary": "两座基地派出成批卫兵誓死防卫城垣。维护基地的完好，并警惕投掷时的友军误伤。",
+                "highlights": [
+                  "卫兵从地基中出动，在白刃战中缠住攻城先锋",
+                  "保持地基地基完好，以召唤规模更加庞大的援军波次"
+                ],
+                "details": [
+                  "两座基地即大门后方的坚固地基。各自倒计时蓄力，一旦敌军来犯便派出一波卫兵迎敌。后续波次规模逐次壮大。",
+                  "卫兵会奔向最近的蛮勇者、工兵或破坏者展开肉搏。缠斗中的敌人会专心攻击卫兵而非破坏城墙。",
+                  "在倒计时蓄力期间沦陷的基地将丧失该批卫兵。若在派遣中途被毁，则已出动的卫兵会战斗到底。",
+                  "在困难模式下，当头砸下的飞砖会波及敌人身边的己方卫兵。击退敌人后，残存卫兵将凯旋归营。"
+                ],
+                "mechanics": {
+                  "bases": {
+                    "label": "地基驻防基地",
+                    "summary": "集结兵力，并在遭遇敌军威胁时派出一波波增援。"
+                  },
+                  "soldiers": {
+                    "label": "卫兵部队",
+                    "summary": "近身肉搏迎击蛮勇者与工兵，减轻城墙所受的正面冲击。"
+                  },
+                  "friendly_fire": {
+                    "label": "友军误伤",
+                    "summary": "仅在困难模式生效：投下的飞砖会伤及目标身旁的己方卫兵。"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "卫兵出动"
+                  },
+                  "i1": {
+                    "label": "牵制敌军"
+                  }
+                },
+                "visuals": {
+                  "base-ring": {
+                    "label": "基地与战术环"
+                  },
+                  "soldier-helmet": {
+                    "label": "卫兵"
+                  }
+                }
+              },
+              "climb": {
+                "label": "塔楼保卫战",
+                "group": "塔楼保卫战",
+                "summary": "潜入者架设云梯、抛掷抓钩，企图沿阶而上掳走国王。穿行于各楼层间，亲手瞄准掷砖，力保国王无虞。",
+                "highlights": [
+                  "剖面俯瞰塔楼：紧盯破窗而入的潜入者，全力阻击企图掳走国王的贼寇",
+                  "亲力亲为穿行各处：攀登阶梯，出前门到水井取水。每一块飞砖皆需手动瞄准"
+                ],
+                "details": [
+                  "塔楼由层层房间纵向叠成，底部为通往地面的前厅，国王端坐于塔顶王座。潜入者破窗而入后会穿过房间奔向楼梯。",
+                  "潜入者若触及国王，便会将其扛起，沿阶而下奔向外门。用飞砖将其击倒：倒地时国王会掉落原地，你须赶去护送回位。若被其越过逃生线则宣告失败。",
+                  "飞砖徒手投掷：空格键取砖，点击朝指针方向投出。文书需要长词，壮汉需要重击，骑士兼而有之；纵火者四处点火，水枪手泼洒湿地滑倒快腿。"
+                ],
+                "mechanics": {
+                  "floors": {
+                    "label": "楼层防御",
+                    "summary": "潜入者会攻打当前最低尚存的楼层。一旦有人登顶其阶梯，该楼层便彻底失守。"
+                  },
+                  "ladders": {
+                    "label": "攻城云梯",
+                    "summary": "在塔脚组装并竖起。将其推离城墙即可使攀爬者坠地。"
+                  },
+                  "grapples": {
+                    "label": "飞檐抓钩",
+                    "summary": "抛向窗台的绳索抓钩。割断绳索即可叫攀登贼匪跌落摔伤。"
+                  },
+                  "impacts": {
+                    "label": "投掷威力",
+                    "summary": "飞砖命中威力取决于词长与出手速度；爆头打击造成的杀伤尤为显著。"
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "走动（按住 Shift 冲刺）；上下键穿行楼梯、外门及梯子"
+                  },
+                  "i1": {
+                    "action": "空格键或回车键取砖；点击朝指针方向投掷"
+                  },
+                  "i2": {
+                    "action": "在近旁窗口按退格键推翻云梯或割断抓钩绳索"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "推翻云梯"
+                  },
+                  "i1": {
+                    "label": "割断绳索"
+                  },
+                  "i2": {
+                    "label": "楼层沦陷"
+                  }
+                },
+                "visuals": {
+                  "climb-tower": {
+                    "label": "塔楼"
+                  },
+                  "climb-rogue": {
+                    "label": "潜入者"
+                  }
+                }
               }
             }
           },
@@ -3741,6 +4863,17 @@
                   },
                   "i2": {
                     "label": "2 分钟"
+                  }
+                }
+              },
+              "variant": {
+                "label": "战斗模式",
+                "choices": {
+                  "standard": {
+                    "label": "标准战役"
+                  },
+                  "elite": {
+                    "label": "精英攻防"
                   }
                 }
               }
@@ -3942,7 +5075,8 @@
                 "summary": "被摧毁的敌人掉落道具。接住它们，储存它们，并开启它们。",
                 "highlights": [
                   "接住漂浮的道具以储存它",
-                  "用 Shift+1-3 激活或点击槽位"
+                  "用 Shift+1-3 激活或点击槽位",
+                  "蓄力器是一种将词汇凝聚为单发弹头的强化道具：空格键加入词汇，无输入时按空格即可释放"
                 ],
                 "details": [
                   "最多可储存三个道具。一次可激活两种类型；再次激活相同类型会叠加其计时器。",
@@ -3950,7 +5084,8 @@
                   "加特林：输入的每个字母都会发射瞬时能量束。",
                   "护盾：屏障为飞船吸收击中。",
                   "自动机：自动为最大威胁选择最佳子弹。",
-                  "追踪：发射的单词向目标转向。"
+                  "追踪：发射的单词向目标转向。",
+                  "蓄力器无法叠加且没有倒计时限制。它绝不会自行开火：一旦超出承载上限战机就会过载并引发近身自爆，导致挑战终局。以空格收尾的错词会被暂扣直至你将其修正；按回车键则会直接原样发射。"
                 ],
                 "mechanics": {
                   "double": {
@@ -3972,6 +5107,10 @@
                   "homing": {
                     "label": "追踪",
                     "summary": "发射的单词动态地向目标转向。"
+                  },
+                  "accumulator": {
+                    "label": "蓄力器",
+                    "summary": "以空格键完结的词汇将凝聚成蓄力负载；在无文字输入时按空格即可射出单发强袭重炮。"
                   }
                 },
                 "controls": {
@@ -3983,6 +5122,9 @@
                   },
                   "i2": {
                     "action": "激活道具槽 3"
+                  },
+                  "i3": {
+                    "action": "将词汇装入弹头负载，或在无输入时直接释放"
                   }
                 },
                 "visuals": {
@@ -4000,6 +5142,93 @@
                   },
                   "powerup-homing": {
                     "label": "追踪寻的者"
+                  },
+                  "powerup-accumulator": {
+                    "label": "蓄力器能量槽"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "蓄力器"
+                  },
+                  "i1": {
+                    "label": "过载超频"
+                  }
+                }
+              },
+              "boss": {
+                "label": "母舰降临",
+                "group": "母舰降临",
+                "summary": "庞大的母舰携专属词汇要求、双联格林炮、缠斗战机与太空地雷轰然降临。将其击溃以打破僵局。",
+                "highlights": [
+                  "母舰仅接受符合当前要求的词汇，且该要求每隔几秒即会改变",
+                  "两座格林机枪接受任意词汇：击毁其一即可永久解除半数弹幕威胁",
+                  "限时模式终局将迎战母舰：将其击毁即可赢得彻底胜利，此后不再受时间限制",
+                  "精英模式无法彻底击毁母舰：坚守至最后，你造成的全部伤害即为最终战报积分",
+                  "被摧毁的机枪在静默后会重新修复，重生前会有明显的倒计时预警"
+                ],
+                "details": [
+                  "在无尽模式中，母舰在经过若干常规波次后登场，击坠后战场恢复平静。随后的每一艘母舰都更为坚固。",
+                  "在限时战役中，时间归零时将迎来终极母舰。击坠母舰方可获胜；在此之前或同归于尽均算失败。",
+                  "母舰上方的徽标指示其当前词汇要求。切换之时，前一要求仍有短暂缓冲，确保飞在空中的弹道依然生效。",
+                  "格林机枪弹幕不带字母且无法拦截：请机动规避。护盾可将整道弹幕抵御为单次命中伤害。",
+                  "缠斗战机在场上蛇形穿梭并闪避射击，但无法躲避范围爆炸。它们绝不撞击，且不带词汇限制。",
+                  "文字炸弹对母舰及其机枪伤害有限，但能清理飞弹与子弹，并歼灭缠斗战机。蓄力炮无视一切词汇要求。",
+                  "母舰在场期间，只有陨石会自行产生。救援飞船依然会如期巡弋。",
+                  "精英攻防模式开局即与母舰交锋，在各难度下时长一致。坚持至时间耗尽即算胜利。",
+                  "战机侧面的能量槽显示的是累计造成的伤害总量，而非剩余血量，且永远不会真正填满。",
+                  "被摧毁的机枪会沉寂片刻，随后出现轮廓与 15 秒充能环，充能完毕后恢复开火。更高难度下修复更快。"
+                ],
+                "mechanics": {
+                  "mothership": {
+                    "label": "母舰主体",
+                    "summary": "拥有有限血量的庞然巨舰，其耐久度显示在你的战机侧边槽位上。"
+                  },
+                  "requirements": {
+                    "label": "轮换词汇要求",
+                    "summary": "所需词汇每隔数秒更换一次，难度越高轮转越快。"
+                  },
+                  "gatlings": {
+                    "label": "格林机枪",
+                    "summary": "横扫整个星域的两门转管速射机枪。被摧毁后便暂时哑火。"
+                  },
+                  "dogfighters": {
+                    "label": "缠斗战机",
+                    "summary": "不带字母的小型敏捷战机，灵活走位并射出短促点射。"
+                  },
+                  "milestones": {
+                    "label": "攻防节点",
+                    "summary": "无尽对决每隔若干波次迎战母舰；限时战役则以母舰作为压轴终局。"
+                  },
+                  "elite": {
+                    "label": "精英对决",
+                    "summary": "母舰无法被彻底摧毁。在限时内奋勇生存；你造成的伤害总量即为战绩得分。"
+                  },
+                  "regeneration": {
+                    "label": "机枪修复再生",
+                    "summary": "被毁机枪在短暂沉寂后开始重建，并带有直观的倒计时读秒。"
+                  }
+                },
+                "visuals": {
+                  "mothership-hull": {
+                    "label": "母舰与装甲槽"
+                  },
+                  "boss-gatling": {
+                    "label": "机枪连射弹幕"
+                  },
+                  "elite-meter": {
+                    "label": "伤害累计槽"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "母舰主体"
+                  },
+                  "i1": {
+                    "label": "格林机枪"
+                  },
+                  "i2": {
+                    "label": "精英对决"
                   }
                 }
               }
@@ -4228,6 +5457,267 @@
                 }
               }
             }
+          },
+          "marathon": {
+            "help": [
+              "一整本书，逐页校对。找出每个植入的错误（点击词汇或使用方向键，随后按回车键）并在原地修正。",
+              "每次成功纠错都会增加时间，每一次误报或错改都会扣除时间。当计时归零，挑战立即结束。",
+              "当一页上的所有错误都被修正或揭晓后，该页即告通过；在剩余时间内通过最后一页即可获胜。"
+            ],
+            "contexts": {
+              "getting-started": {
+                "label": "新手入门",
+                "group": "新手入门",
+                "summary": "在时间耗尽前，逐页校对你书库中的整本著作。",
+                "highlights": [
+                  "挑选一本篇幅在难度下限与 5,000 词之间的书籍",
+                  "页面上的所有错误均被修正或揭示后即可翻页"
+                ],
+                "details": [
+                  "书籍来自你已启用的数据集合；完整文本仅获取一次并本地保存。",
+                  "无法跳过：某一页上的错误全部处理完毕前，该页将持续显示。",
+                  "中途退出算作挑战失败。"
+                ],
+                "mechanics": {
+                  "pages": {
+                    "label": "页面",
+                    "summary": "每页约 150 个词汇，按难度每 50、40 或 30 个词植入一个错误。"
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "在词汇之间移动"
+                  },
+                  "i1": {
+                    "action": "标记所选词汇，或提交修改"
+                  }
+                },
+                "visuals": {
+                  "page-progress": {
+                    "label": "翻页进度"
+                  },
+                  "time-bank": {
+                    "label": "时间银行"
+                  }
+                }
+              },
+              "time-bank": {
+                "label": "时间银行",
+                "group": "生存防线",
+                "summary": "时钟仅在操作期间计时。纠错增加时间，失误扣除时间，归零则立即终局。",
+                "highlights": [
+                  "依难度不同，每次纠错增加 48、34 或 29 秒",
+                  "误报或错改均会扣除时间"
+                ],
+                "details": [
+                  "简单模式起始 4 分钟，普通模式 3 分钟，困难模式 2 分钟；银行最多储存 7、5 或 4 分钟。",
+                  "两次尝试错误会揭晓正确答案：页面可以继续推进，但该题计为失误。",
+                  "选中词汇与移动光标绝不消耗时间。"
+                ],
+                "mechanics": {
+                  "reward": {
+                    "label": "纠错奖励",
+                    "summary": "每次成功修正均会补充时间，直至达到银行上限。"
+                  },
+                  "penalty": {
+                    "label": "失误惩罚",
+                    "summary": "误报扣除 4、9 或 12 秒；错改扣除 5、12 或 15 秒。"
+                  }
+                },
+                "visuals": {
+                  "time-gain": {
+                    "label": "增加时间"
+                  },
+                  "time-loss": {
+                    "label": "扣除时间"
+                  }
+                }
+              },
+              "scoring": {
+                "label": "评分规则",
+                "group": "生存防线",
+                "summary": "满分为 1000 分：主要取决于校对书籍的准确度，辅以终局所剩的时间。",
+                "highlights": [
+                  "80% 分数取决于纠错数相对于全部错误、误报与错改的比率",
+                  "20% 分数取决于通关时剩余的时间"
+                ],
+                "details": [
+                  "以饱满的时间银行完成完美通关，将斩获 1000 满分。",
+                  "系统揭晓的答案视作失误，不计为纠错。",
+                  "若中途超时，则仅按已校对完成的书籍部分结算得分。"
+                ],
+                "mechanics": {
+                  "quality": {
+                    "label": "校对质量",
+                    "summary": "修正次数除以植入错误、误报及错改的总和。"
+                  },
+                  "time": {
+                    "label": "剩余时间",
+                    "summary": "剩余时间占银行上限的比例；挑战失败则计为零。"
+                  }
+                },
+                "visuals": {
+                  "final-score": {
+                    "label": "最终得分"
+                  }
+                }
+              }
+            }
+          },
+          "scroller": {
+            "help": [
+              "在文本向上滚动的同时，校对文段或整本书籍。找出每个植入的错误（点击词汇或按方向键，随后按回车键），并在其所在行越过顶端分界线前就地修正。",
+              "你拥有五次生命机会。误报、错改或任由错误随行滚出视野，均会扣除一次生命。",
+              "连续正确纠错、完成复杂修正以及捕获泛光的恢复型错误，均可逐次赢回生命。"
+            ],
+            "contexts": {
+              "getting-started": {
+                "label": "新手入门",
+                "group": "新手入门",
+                "summary": "在文段或整本书籍向上滚动时进行校对，在所在行离开视野前修正每个错误。",
+                "highlights": [
+                  "未解决的错误越过顶端分界线将损失一次生命",
+                  "你拥有五次生命，生命耗尽的瞬间挑战即告结束"
+                ],
+                "details": [
+                  "没有倒计时限制：文本根据难度以匀速滚动，暂停时静止。",
+                  "选定词汇并按回车键进行标记，随后在原地完成修正。",
+                  "中途退出算作挑战失败。"
+                ],
+                "mechanics": {
+                  "scrolling": {
+                    "label": "文本滚动",
+                    "summary": "无论窗口尺寸如何，每一行文字在屏幕上的停留时间均保持一致。"
+                  },
+                  "boundary": {
+                    "label": "顶端标线",
+                    "summary": "凡是越过顶端标线时仍未解决的错误，均视为彻底丢失。"
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "在词汇之间移动"
+                  },
+                  "i1": {
+                    "action": "在行距之间移动"
+                  },
+                  "i2": {
+                    "action": "标记所选词汇，或提交修改"
+                  }
+                },
+                "visuals": {
+                  "boundary": {
+                    "label": "顶端标线"
+                  },
+                  "lives": {
+                    "label": "生命数"
+                  }
+                }
+              },
+              "lives-and-recovery": {
+                "label": "生命与恢复",
+                "group": "生存防线",
+                "summary": "你拥有五次生命。每条生命均可赢回，但单次修正绝不会恢复超过一次生命。",
+                "highlights": [
+                  "误报、错改或漏看错失，均各扣除一次生命",
+                  "连续十次成功修正、一次多步复杂修正或命中恢复型错误，均可赢回一次生命"
+                ],
+                "details": [
+                  "恢复型错误会泛起微光。初次尝试即命中即可赢得生命；首次尝试错误将错失良机。",
+                  "任何生命损失都会重置连击修正计数。",
+                  "两次尝试错误将显示正确答案；该错误此后滚出屏幕将不再扣除生命。"
+                ],
+                "mechanics": {
+                  "lives": {
+                    "label": "生命数",
+                    "summary": "上限为五次。归零时挑战立即告负。"
+                  },
+                  "streak": {
+                    "label": "连击连胜",
+                    "summary": "生命不满五次时，连续十次成功纠错可赢回一次生命。"
+                  },
+                  "complex": {
+                    "label": "多步复杂修正",
+                    "summary": "需要多步编辑方能恢复原貌的复杂错误，修正后可直接赢回一次生命。"
+                  },
+                  "recovery": {
+                    "label": "恢复型错误",
+                    "summary": "罕见且带有光晕：初次尝试即正确修正可奖赏一次生命。"
+                  }
+                },
+                "visuals": {
+                  "life-pips": {
+                    "label": "生命指示标"
+                  },
+                  "recovery-aura": {
+                    "label": "恢复光晕"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "恢复契机"
+                  }
+                }
+              },
+              "passages-and-books": {
+                "label": "段落与全书",
+                "group": "玩法模式",
+                "summary": "段落模式校对单篇节选；全书模式则自始至终完整校对整部著作。",
+                "highlights": [
+                  "文段在每轮对局中依序轮换",
+                  "书籍在符合难度要求的作品中精心挑选"
+                ],
+                "details": [
+                  "文段属于依难度选取的真实文本，保留原书语序。",
+                  "书籍只需拉取一次即可保存在本地，从首字贯穿至末尾。",
+                  "不再适用的书籍在运行中绝不会被随意替换。"
+                ],
+                "mechanics": {
+                  "passages": {
+                    "label": "文段",
+                    "summary": "无法挑拣也无法跳过：下一篇如期而至。"
+                  },
+                  "books": {
+                    "label": "书籍",
+                    "summary": "漫长的持久战：整本书籍，历时一小时甚至更久。"
+                  }
+                },
+                "visuals": {
+                  "source": {
+                    "label": "文本源"
+                  }
+                }
+              },
+              "scoring": {
+                "label": "评分规则",
+                "group": "生存防线",
+                "summary": "满分为 1000 分：主要考量校对已过文本的准确度，外加终局存留的生命。",
+                "highlights": [
+                  "80% 分数取决于触及错误的修正率，并随行进距离等比折算",
+                  "20% 分数取决于通关时保留的剩余生命"
+                ],
+                "details": [
+                  "通读全本可获得完整行程结算；途中溃败则仅按已滚过字数折算，且无存活加分。",
+                  "揭示答案与遗漏流失的错误绝不计入纠错数。",
+                  "本模式不设连击倍率乘数。"
+                ],
+                "mechanics": {
+                  "quality": {
+                    "label": "校对质量",
+                    "summary": "修正次数除以所触及错误、误报与错改之和。"
+                  },
+                  "lives": {
+                    "label": "剩余生命",
+                    "summary": "在五次生命中的留存比例；若挑战告负则计为零。"
+                  }
+                },
+                "visuals": {
+                  "final-score": {
+                    "label": "最终得分"
+                  }
+                }
+              }
+            }
           }
         },
         "minutes_choice": "{count} 分钟"
@@ -4238,13 +5728,17 @@
           "gatling": "加特林",
           "shield": "护盾",
           "automaton": "自动机",
-          "homing": "追踪"
+          "homing": "追踪",
+          "accumulator": "蓄力器"
         },
         "stored": "已储存 {name} · Shift+{slot} 使用",
         "storage_full": "储备已满：{name} 丢失",
         "nothing_stored": "那里没有储存任何东西",
         "busy": "已经有两个在运行：{name} 等待中",
-        "cant_use": "无法使用 {name}"
+        "cant_use": "无法使用 {name}",
+        "on": "{name} 开启",
+        "stacked": "{name} 叠加",
+        "running": "{name} 已在运行中"
       },
       "constraints": {
         "min_length": "{value}+ 个字母",
@@ -4300,21 +5794,38 @@
           "bomb": "炸弹！",
           "bomb_not_ready": "炸弹尚未充能",
           "gatling": "快速开火 · {word}",
-          "shield_absorb": "护盾吸收了 {source} 击中！"
+          "shield_absorb": "护盾吸收了 {source} 击中！",
+          "accumulated": "{word} · 已装入弹头，+{power}",
+          "held_typo": "{word} · 存在未修正的错字：修正它，或直接按回车发射",
+          "pending": "{word} · 已修正：再次按空格键装入弹匣",
+          "routed": "{word} · 已送至弹匣",
+          "released": "弹头已释放 · 造成 {power} 点伤害",
+          "nothing_charged": "尚未蓄力：请先输入一个单词",
+          "overload": "过载！",
+          "boss_incoming": "母舰逼近中",
+          "boss_requirement": "母舰当前防御弱点为 {requirement}",
+          "boss_gatling_down": "{side}格林机炮已被摧毁",
+          "boss_defeated": "母舰已被击沉",
+          "dogfighter_down": "缠斗机已被击落",
+          "boss_gatling_rebuilding": "{side}格林机炮正在重构",
+          "boss_gatling_back": "{side}格林机炮已恢复运转",
+          "boss_survived": "时间到：您成功抵御住了母舰的猛攻"
         },
         "powerup_help": {
           "double": "每发子弹开火两次",
           "gatling": "每个字母发射能量束",
           "shield": "为你承受几次击中",
           "automaton": "开火为最严重的威胁选择最佳子弹",
-          "homing": "发射的单词向敌人转向"
+          "homing": "发射的单词向敌人转向",
+          "accumulator": "空格键将单词蓄入弹头 · 未输入字符时按空格释放弹头"
         },
         "powerup_label": {
           "double": "双重",
           "gatling": "加特林",
           "shield": "护盾",
           "automaton": "自动机",
-          "homing": "追踪"
+          "homing": "追踪",
+          "accumulator": "蓄力器"
         }
       },
       "castle_notes": {
@@ -4328,8 +5839,122 @@
         "already_solid": "已经坚固",
         "wrong_kind_of_brick": "砖块类型错误",
         "nobody_to_drop_it_on": "无人可丢",
+        "bash_no_target": "周围没有可以近身猛击的敌人",
         "two_are_running_already": "已经有两个在运行",
-        "nothing_stored_there": "那里没有储存任何东西"
+        "nothing_stored_there": "那里没有储存任何东西",
+        "crushed": {
+          "brute": "砸碎了一名蛮勇者",
+          "sapper": "砸碎了一名工兵",
+          "catapult": "砸毁了一台投石机",
+          "operator": "击倒了一名操作员",
+          "anarchist": "砸碎了一名破坏者",
+          "giant": "击倒了一名巨人",
+          "rogue": "击倒了一名潜入者"
+        },
+        "hit": {
+          "brute": "命中了蛮勇者",
+          "sapper": "命中了工兵",
+          "catapult": "命中了投石机",
+          "operator": "命中了操作员",
+          "anarchist": "命中了破坏者",
+          "giant": "命中了巨人",
+          "rogue": "命中了潜入者"
+        },
+        "hit_stunned": {
+          "brute": "命中蛮勇者 · 击晕",
+          "sapper": "命中工兵 · 击晕",
+          "catapult": "命中投石机 · 击晕",
+          "operator": "命中操作员 · 击晕",
+          "anarchist": "命中破坏者 · 击晕",
+          "giant": "命中巨人 · 击晕",
+          "rogue": "命中潜入者 · 击晕"
+        },
+        "dropped_stored": {
+          "brute": "蛮勇者掉落了 {label} · 按 Shift+{slot} 使用",
+          "sapper": "工兵掉落了 {label} · 按 Shift+{slot} 使用",
+          "catapult": "投石机掉落了 {label} · 按 Shift+{slot} 使用",
+          "operator": "操作员掉落了 {label} · 按 Shift+{slot} 使用",
+          "anarchist": "破坏者掉落了 {label} · 按 Shift+{slot} 使用",
+          "giant": "巨人掉落了 {label} · 按 Shift+{slot} 使用",
+          "rogue": "潜入者掉落了 {label} · 按 Shift+{slot} 使用"
+        },
+        "dropped_full": {
+          "brute": "蛮勇者掉落了 {label}，但物资储量已满",
+          "sapper": "工兵掉落了 {label}，但物资储量已满",
+          "catapult": "投石机掉落了 {label}，但物资储量已满",
+          "operator": "操作员掉落了 {label}，但物资储量已满",
+          "anarchist": "破坏者掉落了 {label}，但物资储量已满",
+          "giant": "巨人掉落了 {label}，但物资储量已满",
+          "rogue": "潜入者掉落了 {label}，但物资储量已满"
+        },
+        "laid_many": "{count, plural, other {# 块砖}}",
+        "powerup_on": "生效中",
+        "powerup_stacked": "已叠加",
+        "attackers_stunned": "{count, plural, other {# 名袭击者被击晕}}",
+        "section_mended": "{section} 已修复",
+        "shot_interrupted": "射击被中断",
+        "cannot_build": "室外空地无法建造",
+        "alert": {
+          "catapult_destroyed": "一台投石机被摧毁",
+          "repair_crew": "一支维修小队正赶往残骸",
+          "repair_done": "一台投石机已完成重建",
+          "repair_failed": "维修小队被歼灭：残骸瓦砾仍留存",
+          "dynamite_placed": "{section} 被安放了炸药",
+          "fire_started": "{section} 发生火情",
+          "critical_danger": "{section} 告急",
+          "base_ready": "{section} 已就绪，可派遣卫兵",
+          "breach": "一名潜入者破入了塔内",
+          "floor_lost": "一层楼已失守",
+          "king_in_danger": "国王身陷险境",
+          "king_captured": "国王被掳走：快阻止搬运者",
+          "king_dropped": "国王倒在地上：快去救援",
+          "king_escorting": "你已接应到国王：快护送其返回王座",
+          "king_safe": "国王已安全",
+          "blaze": "{floor} 楼房间发生大火"
+        },
+        "dynamite_disarmed": "炸药已拆除",
+        "water_filled": "储水 +{added} · {water}/{capacity}",
+        "water_overflow": "储水 +{added} · 溢出洒出 {lost} · {water}/{capacity}",
+        "not_enough_water": "水桶需储水达到 {cost} 方可泼洒",
+        "nothing_burning": "此处没有起火",
+        "water_poured": "火焰已扑灭",
+        "bucket_armed": "水桶就绪 · 按空格键浇向起火区域",
+        "ladder_pushed": "云梯已被推离城墙",
+        "ladder_broken": "云梯已被砸烂",
+        "grapple_cut": "抓钩已被割断",
+        "knocked_down": "已击落",
+        "brick_missed": "未命中",
+        "out_of_reach": "超出攻击距离",
+        "nothing_to_push": "此处没有可推翻或割断之物",
+        "resisted": "被招架抵挡：词汇或力度不足",
+        "reloaded": "手持一块砖",
+        "already_holding": "手中已有砖块",
+        "empty_handed": "两手空空：按空格键或回车键拾取砖块",
+        "cannot_throw_now": "此时无法投掷",
+        "picked_up": "已拾起",
+        "nothing_to_pick_up": "此处无砖块可拾",
+        "too_far": "距离太远：请走近些",
+        "no_stairs_here": "此处没有楼梯、门或爬梯",
+        "fell_from_line": "从绳索上坠落",
+        "slipped": "在湿滑的地面上滑倒了",
+        "no_bucket": "请先前往水井取水桶",
+        "bucket_taken": "已取水桶：再次点击水井即可注水",
+        "bucket_empty": "水桶已空：请到水井注水",
+        "bucket_full": "水桶已装满",
+        "bucket_filled": "水桶装满：快运往起火点",
+        "filling": "注水中：请留在水井旁",
+        "filling_stopped": "注水中断：水已流失",
+        "doused": "火焰已扑灭",
+        "nothing_to_pour_on": "此处没有起火",
+        "no_anchor_there": "此处无法进行搭建",
+        "barricade_started": "搭建中：请留在路障旁",
+        "barricade_built": "路障已建成",
+        "barricade_broken": "一道路障已被破坏",
+        "barricade_cleared": "路障已拆除",
+        "not_enough_bricks": "物资库中砖块不足",
+        "king_escorting": "正在护送国王返回王座",
+        "king_secured": "国王安然无恙",
+        "king_needs_no_help": "国王平安无事，无需协助"
       }
     },
     "learn": {
@@ -4458,11 +6083,35 @@
         "keys": {
           "title": "独立练习新键"
         },
+        "pairs": {
+          "title": "键对与按键组合"
+        },
+        "vowels": {
+          "title": "元音与常用字母"
+        },
+        "reaches": {
+          "title": "从基准行延伸按键"
+        },
         "mix": {
           "title": "结合其他键练习新键"
         }
       },
+      "tiers": {
+        "bronze": "青铜",
+        "silver": "白银",
+        "gold": "黄金",
+        "diamond": "钻石"
+      },
       "ui": {
+        "step_count": "{count, plural, other {# 个步骤}}",
+        "lesson_steps_badge": "{count, plural, other {# 个步骤}}",
+        "result_tier_achieved": "达成 {tier} 等级：{id} {title}",
+        "tier_next_heading": "要达到 {nextTier}，目标为：",
+        "tier_diamond_achieved": "★ 钻石级完美：{id} {title}！",
+        "preview_step_1": "步骤 1",
+        "preview_step_2": "步骤 2",
+        "preview_all": "全部",
+        "preview_keys_label": "课程按键预览",
         "the_steps_again": "再次练习这些步骤",
         "steps_first": "先进行 {count} 个简短步骤：先在模式中学习新键，然后结合已知的键练习。最后是测试。",
         "steps_title": "针对新键的 {count} 个简短步骤，然后是测试",
@@ -4739,7 +6388,10 @@
       "mascot": {
         "open_wardrobe": "{name}：打开{companion, select, cal {他} libby {她} other {它}}的衣橱",
         "open_s_wardrobe": "{name}：打开 {name2} 的衣橱",
-        "asleep_label": "{name}，睡着了：唤醒{companion, select, cal {他} libby {她} other {它}}"
+        "asleep_label": "{name}，睡着了：唤醒{companion, select, cal {他} libby {她} other {它}}",
+        "shutdown_label": "{name}已关机：点击以重新启动{companion, select, cal {他} libby {她} other {它}}",
+        "booting_label": "{name}正在启动…",
+        "dismiss_message": "激活以关闭此消息"
       },
       "numpad_tape": {
         "entries": "条目",
@@ -4939,6 +6591,12 @@
         "drill": "练习",
         "drill_aria": "练习 {mistake}",
         "drill_all": "练习我的训练错误",
+        "train_selected": "练习所选项",
+        "train_all": "练习全部",
+        "select_mistake": "选择 {mistake}",
+        "select_all": "全选",
+        "view_trend": "查看 {mistake} 的趋势",
+        "view_trend_title": "检查 {mistake} 的趋势",
         "stop": "停止",
         "stop_aria": "停止训练 {mistake}",
         "export": "导出",
@@ -4967,7 +6625,8 @@
         "pager_aria": "错误表格页面",
         "no_qualifiers_mistakes": "尚无 {qualifiers} 错误{inSection, select, true {在 {section} 中} other {}}。",
         "no_in_section": "在 {section} 中尚无错误。",
-        "training_words_note": "训练中有 {count, plural, other {# 个单词}} 存在一致错误。"
+        "training_words_note": "训练中有 {count, plural, other {# 个单词}} 存在一致错误。",
+        "selected_count": "{count, plural, other {已选 # 项}}"
       },
       "mistake_map": {
         "mistakes_click_to_isolate": "{label} 错误——单击以隔离",
@@ -4984,7 +6643,24 @@
         "rate_over_tests": "{count, plural, other {# 次测试}}中的错误率 {from} → {to}",
         "mark_label": "{mistake}：{rate} 的时间",
         "started_at": "{summary} · 在 {rate} 时开始训练",
-        "keyboard_label": "键盘上绘制了 {count, plural, other {# 个错误}}。下面的列表包含相同的错误。"
+        "keyboard_label": "键盘上绘制了 {count, plural, other {# 个错误}}。下面的列表包含相同的错误。",
+        "key_with_mistakes": "{key}（{count, plural, other {# 项错误}}）– 点击以单独查看",
+        "key_no_mistakes": "{key}（未记录错误）",
+        "key_isolated": "按键 {key}",
+        "key_isolated_summary": "{count, plural, other {此按键上或偏移至此按键的 # 项错误}}",
+        "show_all_keys": "显示所有按键",
+        "show_all_keys_aria": "清除按键独立显示并查看所有错误",
+        "no_key_mistakes": "未记录 {key} 的错误。",
+        "no_words_for_key": "未记录包含 {key} 的单词或空格。",
+        "illustrates_mistake": "在 {mistake} 中",
+        "rel_outgoing": "本应为 {expected} → 误按为 {typed}",
+        "rel_incoming": "来自 {expected} 的偏移",
+        "rel_missed": "漏打",
+        "rel_extra": "多余",
+        "rel_shift": "Shift",
+        "rel_swapped": "与 {other} 互换",
+        "rel_persistent": "顽固错误",
+        "space_key_name": "空格键"
       },
       "mistakes": {
         "actions": "操作",
@@ -5048,6 +6724,22 @@
         "hesitation_before": "在 {expected} 前停顿",
         "hesitation": "犹豫",
         "tricky": "棘手：{expected}"
+      },
+      "trend_detail": {
+        "trend_title": "{mistake} · 错误率趋势",
+        "table_caption": "{mistake} 的测试历史与错误率",
+        "test_column_date": "日期",
+        "test_column_source": "测试",
+        "test_column_exposures": "输入次数",
+        "test_column_errors": "错误数",
+        "test_column_rate": "错误率",
+        "point_info": "{date} · {source} · {errors} / {exposures} 处错误（{rate}）",
+        "started_baseline": "初始为 {rate}",
+        "goal_improving": "改善中（{rate}）",
+        "goal_mastered": "已掌握（{rate}）",
+        "zoom": "缩放",
+        "no_data": "此错误尚无足够的测试历史",
+        "test_source_default": "测试"
       }
     },
     "profiles": {
@@ -5201,7 +6893,16 @@
         "shrinking": "正在缩小……",
         "change_picture": "更改图片",
         "add_a_picture": "添加图片",
-        "optional_shrunk_to_a_small": "可选。缩小为小正方形并保留在此浏览器中。"
+        "optional_shrunk_to_a_small": "可选。缩小为小正方形并保留在此浏览器中。",
+        "take_photo": "拍摄照片",
+        "capture_photo": "拍摄",
+        "retake_photo": "重拍",
+        "use_photo": "使用照片",
+        "camera_preview": "相机预览",
+        "camera_not_available": "此浏览器无法使用相机。",
+        "camera_permission_denied": "相机访问权限被拒绝。",
+        "camera_not_found": "在此设备上未找到相机。",
+        "camera_error": "无法访问相机。"
       },
       "profile_import": {
         "import_a_profile_file": "导入个人资料文件",
@@ -5317,7 +7018,35 @@
         "auto_accept_yes": "是，自动添加",
         "language_detail": {
           "en-US": "美式拼写",
-          "zh-CN": "简体中文"
+          "fr-FR": "法语（法国）",
+          "zh-CN": "简体中文",
+          "da-DK": "丹麦语",
+          "de-DE": "德语",
+          "es-ES": "西班牙语（西班牙）",
+          "it-IT": "意大利语",
+          "nb-NO": "挪威博克马尔语",
+          "nl-NL": "荷兰语（荷兰）",
+          "pt-BR": "葡萄牙语（巴西）",
+          "sv-SE": "瑞典语"
+        },
+        "back": "上一步",
+        "next": "下一步",
+        "finish": "完成",
+        "downloads_note": "正在后台获取书籍，{percent}%",
+        "intro": {
+          "loading": "加载中",
+          "begin": "点击任意位置或按任意键开始",
+          "begin_touch": "轻触任意位置开始",
+          "logo_alt": "仲夏夜",
+          "skip": "跳过开场",
+          "continue": "继续",
+          "saving_icon": "kalibre 保存时，会显示这个图标。",
+          "keep_open": "请保持此标签页打开，直到它消失。"
+        },
+        "outro": {
+          "hope_you_enjoy": "希望你喜欢 kalibre。",
+          "fetching": "仍在获取书籍和词典",
+          "start_without_waiting": "不等待，直接开始"
         }
       },
       "passkey_utils": {
@@ -5583,6 +7312,9 @@
         "mode_sustained": "持续",
         "ghost_off": "无幽灵",
         "ghost_wpm": "{wpm} wpm",
+        "ghost_pace_survived": "{wpm} wpm · 坚持了 {time}",
+        "ghost_accuracy_survived": "{accuracy} · 坚持了 {time}",
+        "ghost_survived": "坚持了 {time}",
         "ghost_when": " · {date}",
         "ghost_best": "你的最佳",
         "ghost_last": "你的上次运行",
@@ -5899,6 +7631,8 @@
             "cream": "奶油",
             "rose": "玫瑰",
             "harbour": "港口",
+            "nordic": "北欧",
+            "copper": "黄铜",
             "contrast": "高对比度"
           }
         },
@@ -5912,6 +7646,8 @@
             "forest": "森林",
             "plum": "李子",
             "slate": "石板",
+            "cyber": "赛博",
+            "amber": "琥珀",
             "terminal": "终端",
             "contrast-night": "高对比度夜间"
           }
@@ -5932,6 +7668,10 @@
             "forest": "森林",
             "plum": "李子",
             "slate": "石板",
+            "nordic": "北欧",
+            "copper": "黄铜",
+            "cyber": "赛博",
+            "amber": "琥珀",
             "terminal": "终端",
             "contrast": "高对比度",
             "contrast-night": "高对比度夜间"
@@ -5939,6 +7679,9 @@
         },
         "customThemes": {
           "label": "自定义主题"
+        },
+        "customVisionProfiles": {
+          "label": "自定义视觉配色方案"
         },
         "typingFontSize": {
           "label": "打字文本大小",
@@ -5951,11 +7694,15 @@
           "label": "打字字体粗细",
           "description": "打字文本的粗细程度",
           "option": {
+            "100": "纤细",
+            "200": "超细",
             "300": "300",
             "400": "400",
             "500": "500",
             "600": "600",
-            "700": "700"
+            "700": "700",
+            "800": "特粗",
+            "900": "浓黑"
           }
         },
         "typingLineHeight": {
@@ -6164,6 +7911,7 @@
         },
         "language": {
           "label": "语言",
+          "picker_title": "选择语言",
           "description": "界面语言；更改后请重新加载",
           "option": {
             "en-GB": "English (UK)",
@@ -6200,6 +7948,9 @@
         },
         "libraries": {
           "label": "数据集库"
+        },
+        "hideIncompatibleDatasets": {
+          "label": "隐藏其他语言的数据集"
         },
         "wordFilter": {
           "label": "过滤不当单词"
@@ -6242,6 +7993,21 @@
         },
         "calArmLifts": {
           "label": "{companion}手臂被抬起的次数"
+        },
+        "calPetsToSleep": {
+          "label": "抚摸 {companion} 使其入睡的次数"
+        },
+        "calEarlyWakes": {
+          "label": "过早唤醒 {companion} 的次数"
+        },
+        "calOvernightSleep": {
+          "label": "{companion} 整夜睡眠进度"
+        },
+        "calOvernightDone": {
+          "label": "伙伴整夜睡眠成就已达成"
+        },
+        "calShutdown": {
+          "label": "{companion} 关机状态"
         },
         "restartRun": {
           "label": "上次开始"
@@ -6321,6 +8087,53 @@
         },
         "numpadConfig": {
           "label": "十键测试设置"
+        },
+        "autoDownloadUpdates": {
+          "label": "自动下载更新",
+          "description": "新版本会在后台下载并等待；在你批准之前，kalibre 不会切换版本。关闭后，只有在你要求时才会下载"
+        },
+        "passageCacheMb": {
+          "label": "段落内存",
+          "description": "最近读过的文本有多少留在内存中；调小更省内存，调大则更少读取书库",
+          "option": {
+            "8": "8 MB",
+            "16": "16 MB",
+            "32": "32 MB",
+            "64": "64 MB",
+            "128": "128 MB"
+          }
+        },
+        "quoteReadsAhead": {
+          "label": "同时读取的作品数",
+          "description": "查找引文时同时读取多少作品；调小对较慢的电脑更友好",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4",
+            "8": "8"
+          }
+        },
+        "drillSuggestions": {
+          "label": "训练引文建议",
+          "description": "训练页面建议多少条引文",
+          "option": {
+            "5": "5",
+            "10": "10",
+            "20": "20"
+          }
+        },
+        "drillIndexesKept": {
+          "label": "保留的训练句子索引",
+          "description": "每次更改数据集、拼写或词语过滤都会新建一个索引（使用主书库时约 10–15 MB）；较旧的索引会被释放",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4"
+          }
+        },
+        "pauseHiddenWork": {
+          "label": "在隐藏的标签页中暂停后台工作",
+          "description": "更新检查、连接检查、任务复查和演示动画都会等你回到标签页后再进行"
         }
       },
       "actions": {
@@ -6392,7 +8205,10 @@
         "export_first": "请先导出",
         "kalibre_is_using_of_the": "Kalibre 正在使用此浏览器允许的 {formatSize2} 中的 {formatSize}。",
         "kalibre_is_using_about": "Kalibre 大约使用了 {formatSize}。",
-        "couldn_t_measure": "无法测量：{message}"
+        "couldn_t_measure": "无法测量：{message}",
+        "profile_breakdown": "此配置文件的构成",
+        "downloaded_from_libraries": "从库下载",
+        "imported_by_you": "由您导入"
       },
       "theme_editor": {
         "sample_of_this_theme": "此主题的示例",
@@ -6420,6 +8236,7 @@
           "textDim": "淡化文本",
           "accent": "强调色",
           "correct": "已输入的文本",
+          "corrected": "首次更正",
           "incorrect": "错误",
           "extra": "多余字母",
           "caret": "光标",
@@ -6460,11 +8277,124 @@
         "content": "内容",
         "training": "训练",
         "accessibility": "无障碍",
-        "data": "数据"
+        "data": "数据",
+        "updates": "更新",
+        "manage-data": "管理数据",
+        "versions": "版本",
+        "advanced": "高级"
       },
       "stepper": {
         "decrease": "减少 {label}",
         "increase": "增加 {label}"
+      },
+      "vision_tester": {
+        "open_tester": "测试面板与自定义方案",
+        "title": "色彩视觉测试面板",
+        "modes_heading": "视觉模式与滤镜",
+        "current_mode": "当前生效：{name}",
+        "previewing_mode": "预览中：{name}",
+        "apply": "应用模式",
+        "cancel": "取消",
+        "close": "关闭",
+        "custom_profiles": "自定义方案",
+        "create_profile": "新建自定义方案",
+        "edit_profile": "编辑方案",
+        "delete_profile": "删除方案",
+        "profile_name": "方案名称",
+        "export": "导出方案",
+        "import": "导入方案",
+        "import_error": "导入失败：{reason}",
+        "import_invalid_json": "无效的 JSON 格式",
+        "import_invalid_envelope": "无效的格式包装",
+        "import_unsupported_version": "不支持的方案版本：{version}",
+        "imported": "已导入方案“{name}”",
+        "sample_heading": "实时语义示例",
+        "sample_caption": "示例展示真实的打字文本、错误、多余字符、图表曲线、热力渐变及状态指示器。",
+        "disclaimer": "调整仅用于改善界面的无障碍体验与色彩区分度，不具备任何诊断或治疗视觉疾患的功能。",
+        "validation_error": "无法保存方案：{reason}",
+        "duplicate_name": "已存在名为“{name}”的方案。",
+        "monotonic_hint": "热力渐变必须保持严格有序的亮度递变。",
+        "monochrome_hint": "核心界面元素必须保持清晰可辨。",
+        "status_ok": "正常",
+        "status_warn": "待检查",
+        "status_fail": "异常",
+        "tap_to_preview": "预览",
+        "reset_to_preset": "重置"
+      },
+      "updates_panel": {
+        "available": "v{version} 可用。它尚未下载，因此没有任何变化。",
+        "download": "下载 v{version}",
+        "downloading": "正在下载……",
+        "download_failed": "下载未完成。没有任何变化；你可以再试一次。",
+        "downloaded": "v{version} 已下载并在等待。在你更新之前不会有任何变化。",
+        "held": "v{version} 已下载到此设备，但在你更新之前，kalibre 会继续运行 v{current}。",
+        "update_refused": "该版本尚未下载完成，因此暂时无法使用。",
+        "recovery_heading": "上一版本",
+        "recovery_none": "此设备上没有保存更早的版本，因此无法回退。",
+        "recovery_reverted": "你已回退到更早的版本。较新的版本仍然保存着；准备好后再更新到它。",
+        "recovery_held": "kalibre 正在运行你上次批准的版本。较新的版本在等待你在上方批准。",
+        "recovery_unavailable": "kalibre 目前无法连接其更新服务，因此无法判断是否保存了更早的版本。请重新加载页面后再查看。"
+      },
+      "versions_panel": {
+        "explain": "这些是 kalibre 自身的副本，保留下来是为了在更新出问题时可以回退。你自己的数据是分开的：恢复或删除某个版本都不会改变它。",
+        "looking": "正在查找……",
+        "not_available_here": "此处不可用。kalibre 仅在通过 Service Worker 运行时才保留较早的版本，而此页面没有使用它。",
+        "none": "此设备上尚未保存较早的版本。每次 kalibre 更新时会保留一个。",
+        "none_unavailable": "没有保存任何版本，也无法恢复任何版本。",
+        "limit": "kalibre 最多保留 {count} 个较早的版本。",
+        "status_quota": "此设备空间不足，无法全部保留，因此可能缺少一些较早的版本。",
+        "status_unavailable": "此浏览器不允许 kalibre 保存较早的版本，因此无法恢复任何版本。",
+        "status_unknown": "kalibre 无法判断是否成功保留了较早的版本，因此下面的列表就是当前保存的内容。",
+        "storage_using": "kalibre 及其保存的版本正在使用 {quota} 中的 {used}。",
+        "persisted": "浏览器已同意不自动清除它们。",
+        "keep_safe": "保护已保存的版本，避免被自动清除",
+        "persist_done": "完成。浏览器不会自行清除它们；但如果你自己清除网站数据，它们仍会被删除。",
+        "persist_refused": "浏览器暂时拒绝了。设备空间不足时，已保存的版本仍可能被清除。",
+        "pinned_line": "你正在运行 v{version}，这是一个较早的版本。较新的版本会一直等你回到最新版本。",
+        "return_to_latest": "回到最新版本",
+        "returning": "正在回到最新版本……",
+        "return_failed": "暂时无法回到最新版本。没有任何变化；请再试一次。",
+        "version": "v{version}",
+        "build": "构建 {build}",
+        "state_verified": "已验证",
+        "state_unverified": "未验证的副本",
+        "state_damaged": "已损坏",
+        "state_incompatible": "与你的数据不兼容",
+        "kept_because": "无法删除：{reason}。",
+        "protected_in_use": "正在使用",
+        "protected_way_back": "你的退路",
+        "protected_held": "等待你确认",
+        "protected_known_good": "最后已知可用的版本",
+        "restore": "恢复",
+        "restore_title": "恢复 v{version}？",
+        "restore_body": "kalibre 将重新加载为 v{version}。你的数据保持不变，你随时可以在这里回到最新版本。",
+        "restore_confirm": "恢复并重新加载",
+        "restoring": "正在恢复……",
+        "reloading": "已恢复。正在重新加载为 v{version}……",
+        "restore_disabled_here": "你已经在运行这个版本。",
+        "delete": "删除",
+        "delete_title": "删除 v{version}？",
+        "delete_body": "这会把 v{version} 从可回退的版本中移除。你的数据不会受到影响。清除此浏览器的网站数据则会移除所有已保存的版本。",
+        "delete_confirm": "删除",
+        "delete_disabled": "无法删除：{reason}。",
+        "deleted": "已删除 v{version}。",
+        "refused_not_found": "该版本已不再保存。",
+        "refused_not_ready": "该版本尚未保存完成。",
+        "refused_corrupt": "该副本已损坏，无法使用。",
+        "refused_incompatible": "你保存的数据比该版本能理解的更新，因此无法恢复。",
+        "refused_unsupported": "该版本太旧，kalibre 无法恢复。",
+        "refused_unknown_data_version": "kalibre 无法判断该版本如何存储数据，因此不会恢复它。",
+        "refused_unknown_data": "kalibre 目前无法判断你保存的数据有多新，因此不会恢复任何内容。",
+        "refused_current": "这就是你正在运行的版本。",
+        "refused_protected": "该版本正在使用中，或是你的退路，因此无法删除。",
+        "refused_unavailable": "kalibre 目前无法连接其更新服务。请重新加载页面后再查看。",
+        "refused_failed": "操作没有成功。没有任何变化。"
+      },
+      "advanced_warning": {
+        "text": "这些设置适合熟悉原理的人。默认值适合大多数电脑；更改后可能让 kalibre 变慢或占用更多内存。",
+        "dismiss": "知道了",
+        "hide_session": "本次使用期间不再显示",
+        "label": "关于高级设置"
       }
     },
     "stats": {
@@ -6747,7 +8677,12 @@
         "deleted": "引文已删除",
         "unknown": "— 未知",
         "too_short": " · 对于测试来说太短（需 {min}+ 个字符）",
-        "empty": "添加你喜欢的引文；它们会出现在引文和混合测试中。引文合集（如 quotes.json 文件）可在数据集中安装。"
+        "empty": "添加你喜欢的引文；它们会出现在引文和混合测试中。引文合集（如 quotes.json 文件）可在数据集中安装。",
+        "options_aria": "引文选项",
+        "previous_page": "上一页",
+        "next_page": "下一页",
+        "page_status": "第 {page} 页 / 共 {pages} 页",
+        "pagination_aria": "我的引文页面"
       },
       "github_import": {
         "github_s_limit_for_downloads": "GitHub 未登录状态下的下载限制已达到。请一小时后重试。",
@@ -6758,6 +8693,21 @@
         "the_files_couldn_t_be": "无法下载这些文件。",
         "listing_files": "正在列出文件……",
         "downloading_progress": "正在下载 {current} / {total}……"
+      },
+      "wikipedia_import": {
+        "checking_wikipedia": "正在检查 wikipedia……",
+        "downloading_progress": "正在提取《{title}》（第 {current} 篇 / 共 {total} 篇）……",
+        "rate_limited": "维基百科正在限制请求速率，正在暂停……",
+        "server_lagged": "维基百科服务器繁忙，正在暂停……",
+        "request_failed": "维基百科返回了 {status}。",
+        "network_error": "无法连接到维基百科。请检查您的网络连接。",
+        "no_articles_found": "未找到匹配的维基百科文章。",
+        "no_prose_in_article": "《{title}》中不包含可用的正文段落。",
+        "disambiguation_detected": "《{title}》是一个消歧义页面。",
+        "cancelled": "导入已取消。",
+        "unsupported_edition": "不支持该维基百科版本“{wiki}”。",
+        "mixed_editions_declined": "数据集不能混用不同语言的维基百科版本。“{current}”无法与“{incoming}”合并。",
+        "export_blocked_licence": "导出已阻止：该数据集包含许可证条款未明确或不完整的维基百科材料。在分发之前，请检查每篇文章的许可证详情。"
       },
       "importers": {
         "doesn_t_look_like_a": "{name} 看起来不像文本文件。",
@@ -6785,6 +8735,7 @@
         "dim_text": "弱化文本",
         "accent": "强调色",
         "typed_text": "已输入文本",
+        "corrected": "首次更正",
         "mistakes": "错误",
         "extra_letters": "多余字母",
         "caret": "光标"
@@ -6943,6 +8894,18 @@
         },
         "contrast-night": {
           "name": "高对比度夜间"
+        },
+        "nordic": {
+          "name": "北欧"
+        },
+        "copper": {
+          "name": "黄铜"
+        },
+        "cyber": {
+          "name": "赛博"
+        },
+        "amber": {
+          "name": "琥珀"
         }
       },
       "checks": {
@@ -6951,6 +8914,7 @@
         "textDim_bg": "页面弱化文本",
         "textDim_surface": "面板弱化文本",
         "correct_bg": "已输入文本",
+        "corrected_bg": "首次更正",
         "incorrect_bg": "错误",
         "correct_textDim": "已输入文本与待输入文本的对比",
         "accent_bg": "强调色",

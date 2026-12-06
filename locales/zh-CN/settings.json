@@ -175,6 +175,8 @@
         "cream": "奶油",
         "rose": "玫瑰",
         "harbour": "港口",
+        "nordic": "北欧",
+        "copper": "黄铜",
         "contrast": "高对比度"
       }
     },
@@ -188,6 +190,8 @@
         "forest": "森林",
         "plum": "李子",
         "slate": "石板",
+        "cyber": "赛博",
+        "amber": "琥珀",
         "terminal": "终端",
         "contrast-night": "高对比度夜间"
       }
@@ -208,6 +212,10 @@
         "forest": "森林",
         "plum": "李子",
         "slate": "石板",
+        "nordic": "北欧",
+        "copper": "黄铜",
+        "cyber": "赛博",
+        "amber": "琥珀",
         "terminal": "终端",
         "contrast": "高对比度",
         "contrast-night": "高对比度夜间"
@@ -215,6 +223,9 @@
     },
     "customThemes": {
       "label": "自定义主题"
+    },
+    "customVisionProfiles": {
+      "label": "自定义视觉配色方案"
     },
     "typingFontSize": {
       "label": "打字文本大小",
@@ -227,11 +238,15 @@
       "label": "打字字体粗细",
       "description": "打字文本的粗细程度",
       "option": {
+        "100": "纤细",
+        "200": "超细",
         "300": "300",
         "400": "400",
         "500": "500",
         "600": "600",
-        "700": "700"
+        "700": "700",
+        "800": "特粗",
+        "900": "浓黑"
       }
     },
     "typingLineHeight": {
@@ -440,6 +455,7 @@
     },
     "language": {
       "label": "语言",
+      "picker_title": "选择语言",
       "description": "界面语言；更改后请重新加载",
       "option": {
         "en-GB": "English (UK)",
@@ -476,6 +492,9 @@
     },
     "libraries": {
       "label": "数据集库"
+    },
+    "hideIncompatibleDatasets": {
+      "label": "隐藏其他语言的数据集"
     },
     "wordFilter": {
       "label": "过滤不当单词"
@@ -518,6 +537,21 @@
     },
     "calArmLifts": {
       "label": "{companion}手臂被抬起的次数"
+    },
+    "calPetsToSleep": {
+      "label": "抚摸 {companion} 使其入睡的次数"
+    },
+    "calEarlyWakes": {
+      "label": "过早唤醒 {companion} 的次数"
+    },
+    "calOvernightSleep": {
+      "label": "{companion} 整夜睡眠进度"
+    },
+    "calOvernightDone": {
+      "label": "伙伴整夜睡眠成就已达成"
+    },
+    "calShutdown": {
+      "label": "{companion} 关机状态"
     },
     "restartRun": {
       "label": "上次开始"
@@ -597,6 +631,53 @@
     },
     "numpadConfig": {
       "label": "十键测试设置"
+    },
+    "autoDownloadUpdates": {
+      "label": "自动下载更新",
+      "description": "新版本会在后台下载并等待；在你批准之前，kalibre 不会切换版本。关闭后，只有在你要求时才会下载"
+    },
+    "passageCacheMb": {
+      "label": "段落内存",
+      "description": "最近读过的文本有多少留在内存中；调小更省内存，调大则更少读取书库",
+      "option": {
+        "8": "8 MB",
+        "16": "16 MB",
+        "32": "32 MB",
+        "64": "64 MB",
+        "128": "128 MB"
+      }
+    },
+    "quoteReadsAhead": {
+      "label": "同时读取的作品数",
+      "description": "查找引文时同时读取多少作品；调小对较慢的电脑更友好",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4",
+        "8": "8"
+      }
+    },
+    "drillSuggestions": {
+      "label": "训练引文建议",
+      "description": "训练页面建议多少条引文",
+      "option": {
+        "5": "5",
+        "10": "10",
+        "20": "20"
+      }
+    },
+    "drillIndexesKept": {
+      "label": "保留的训练句子索引",
+      "description": "每次更改数据集、拼写或词语过滤都会新建一个索引（使用主书库时约 10–15 MB）；较旧的索引会被释放",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4"
+      }
+    },
+    "pauseHiddenWork": {
+      "label": "在隐藏的标签页中暂停后台工作",
+      "description": "更新检查、连接检查、任务复查和演示动画都会等你回到标签页后再进行"
     }
   },
   "actions": {
@@ -668,7 +749,10 @@
     "export_first": "请先导出",
     "kalibre_is_using_of_the": "Kalibre 正在使用此浏览器允许的 {formatSize2} 中的 {formatSize}。",
     "kalibre_is_using_about": "Kalibre 大约使用了 {formatSize}。",
-    "couldn_t_measure": "无法测量：{message}"
+    "couldn_t_measure": "无法测量：{message}",
+    "profile_breakdown": "此配置文件的构成",
+    "downloaded_from_libraries": "从库下载",
+    "imported_by_you": "由您导入"
   },
   "theme_editor": {
     "sample_of_this_theme": "此主题的示例",
@@ -696,6 +780,7 @@
       "textDim": "淡化文本",
       "accent": "强调色",
       "correct": "已输入的文本",
+      "corrected": "首次更正",
       "incorrect": "错误",
       "extra": "多余字母",
       "caret": "光标",
@@ -736,10 +821,123 @@
     "content": "内容",
     "training": "训练",
     "accessibility": "无障碍",
-    "data": "数据"
+    "data": "数据",
+    "updates": "更新",
+    "manage-data": "管理数据",
+    "versions": "版本",
+    "advanced": "高级"
   },
   "stepper": {
     "decrease": "减少 {label}",
     "increase": "增加 {label}"
+  },
+  "vision_tester": {
+    "open_tester": "测试面板与自定义方案",
+    "title": "色彩视觉测试面板",
+    "modes_heading": "视觉模式与滤镜",
+    "current_mode": "当前生效：{name}",
+    "previewing_mode": "预览中：{name}",
+    "apply": "应用模式",
+    "cancel": "取消",
+    "close": "关闭",
+    "custom_profiles": "自定义方案",
+    "create_profile": "新建自定义方案",
+    "edit_profile": "编辑方案",
+    "delete_profile": "删除方案",
+    "profile_name": "方案名称",
+    "export": "导出方案",
+    "import": "导入方案",
+    "import_error": "导入失败：{reason}",
+    "import_invalid_json": "无效的 JSON 格式",
+    "import_invalid_envelope": "无效的格式包装",
+    "import_unsupported_version": "不支持的方案版本：{version}",
+    "imported": "已导入方案“{name}”",
+    "sample_heading": "实时语义示例",
+    "sample_caption": "示例展示真实的打字文本、错误、多余字符、图表曲线、热力渐变及状态指示器。",
+    "disclaimer": "调整仅用于改善界面的无障碍体验与色彩区分度，不具备任何诊断或治疗视觉疾患的功能。",
+    "validation_error": "无法保存方案：{reason}",
+    "duplicate_name": "已存在名为“{name}”的方案。",
+    "monotonic_hint": "热力渐变必须保持严格有序的亮度递变。",
+    "monochrome_hint": "核心界面元素必须保持清晰可辨。",
+    "status_ok": "正常",
+    "status_warn": "待检查",
+    "status_fail": "异常",
+    "tap_to_preview": "预览",
+    "reset_to_preset": "重置"
+  },
+  "updates_panel": {
+    "available": "v{version} 可用。它尚未下载，因此没有任何变化。",
+    "download": "下载 v{version}",
+    "downloading": "正在下载……",
+    "download_failed": "下载未完成。没有任何变化；你可以再试一次。",
+    "downloaded": "v{version} 已下载并在等待。在你更新之前不会有任何变化。",
+    "held": "v{version} 已下载到此设备，但在你更新之前，kalibre 会继续运行 v{current}。",
+    "update_refused": "该版本尚未下载完成，因此暂时无法使用。",
+    "recovery_heading": "上一版本",
+    "recovery_none": "此设备上没有保存更早的版本，因此无法回退。",
+    "recovery_reverted": "你已回退到更早的版本。较新的版本仍然保存着；准备好后再更新到它。",
+    "recovery_held": "kalibre 正在运行你上次批准的版本。较新的版本在等待你在上方批准。",
+    "recovery_unavailable": "kalibre 目前无法连接其更新服务，因此无法判断是否保存了更早的版本。请重新加载页面后再查看。"
+  },
+  "versions_panel": {
+    "explain": "这些是 kalibre 自身的副本，保留下来是为了在更新出问题时可以回退。你自己的数据是分开的：恢复或删除某个版本都不会改变它。",
+    "looking": "正在查找……",
+    "not_available_here": "此处不可用。kalibre 仅在通过 Service Worker 运行时才保留较早的版本，而此页面没有使用它。",
+    "none": "此设备上尚未保存较早的版本。每次 kalibre 更新时会保留一个。",
+    "none_unavailable": "没有保存任何版本，也无法恢复任何版本。",
+    "limit": "kalibre 最多保留 {count} 个较早的版本。",
+    "status_quota": "此设备空间不足，无法全部保留，因此可能缺少一些较早的版本。",
+    "status_unavailable": "此浏览器不允许 kalibre 保存较早的版本，因此无法恢复任何版本。",
+    "status_unknown": "kalibre 无法判断是否成功保留了较早的版本，因此下面的列表就是当前保存的内容。",
+    "storage_using": "kalibre 及其保存的版本正在使用 {quota} 中的 {used}。",
+    "persisted": "浏览器已同意不自动清除它们。",
+    "keep_safe": "保护已保存的版本，避免被自动清除",
+    "persist_done": "完成。浏览器不会自行清除它们；但如果你自己清除网站数据，它们仍会被删除。",
+    "persist_refused": "浏览器暂时拒绝了。设备空间不足时，已保存的版本仍可能被清除。",
+    "pinned_line": "你正在运行 v{version}，这是一个较早的版本。较新的版本会一直等你回到最新版本。",
+    "return_to_latest": "回到最新版本",
+    "returning": "正在回到最新版本……",
+    "return_failed": "暂时无法回到最新版本。没有任何变化；请再试一次。",
+    "version": "v{version}",
+    "build": "构建 {build}",
+    "state_verified": "已验证",
+    "state_unverified": "未验证的副本",
+    "state_damaged": "已损坏",
+    "state_incompatible": "与你的数据不兼容",
+    "kept_because": "无法删除：{reason}。",
+    "protected_in_use": "正在使用",
+    "protected_way_back": "你的退路",
+    "protected_held": "等待你确认",
+    "protected_known_good": "最后已知可用的版本",
+    "restore": "恢复",
+    "restore_title": "恢复 v{version}？",
+    "restore_body": "kalibre 将重新加载为 v{version}。你的数据保持不变，你随时可以在这里回到最新版本。",
+    "restore_confirm": "恢复并重新加载",
+    "restoring": "正在恢复……",
+    "reloading": "已恢复。正在重新加载为 v{version}……",
+    "restore_disabled_here": "你已经在运行这个版本。",
+    "delete": "删除",
+    "delete_title": "删除 v{version}？",
+    "delete_body": "这会把 v{version} 从可回退的版本中移除。你的数据不会受到影响。清除此浏览器的网站数据则会移除所有已保存的版本。",
+    "delete_confirm": "删除",
+    "delete_disabled": "无法删除：{reason}。",
+    "deleted": "已删除 v{version}。",
+    "refused_not_found": "该版本已不再保存。",
+    "refused_not_ready": "该版本尚未保存完成。",
+    "refused_corrupt": "该副本已损坏，无法使用。",
+    "refused_incompatible": "你保存的数据比该版本能理解的更新，因此无法恢复。",
+    "refused_unsupported": "该版本太旧，kalibre 无法恢复。",
+    "refused_unknown_data_version": "kalibre 无法判断该版本如何存储数据，因此不会恢复它。",
+    "refused_unknown_data": "kalibre 目前无法判断你保存的数据有多新，因此不会恢复任何内容。",
+    "refused_current": "这就是你正在运行的版本。",
+    "refused_protected": "该版本正在使用中，或是你的退路，因此无法删除。",
+    "refused_unavailable": "kalibre 目前无法连接其更新服务。请重新加载页面后再查看。",
+    "refused_failed": "操作没有成功。没有任何变化。"
+  },
+  "advanced_warning": {
+    "text": "这些设置适合熟悉原理的人。默认值适合大多数电脑；更改后可能让 kalibre 变慢或占用更多内存。",
+    "dismiss": "知道了",
+    "hide_session": "本次使用期间不再显示",
+    "label": "关于高级设置"
   }
 }

@@ -7,9 +7,9 @@
     "fallback": "en-GB",
     "lowercaseDates": true,
     "reviewed": "machine",
-    "revision": 6,
-    "version": "2026-10-22",
-    "changes": "Completed Danish translations; added adaptive passage-budget settings"
+    "revision": 7,
+    "version": "2026-12-05",
+    "changes": "Translated the update approval and previous-version strings (24), completing all 5,558 messages; corrected the physical key charm and a few companion settings labels"
   },
   "strings": {
     "about": {
@@ -1126,6 +1126,7 @@
       },
       "curtain": {
         "fetching": "henter bøgerne og ordbogen, kun denne ene gang",
+        "report_problem": "rapportér et problem",
         "taking_longer": "dette tager længere tid end normalt…",
         "reload": "genindlæs",
         "books_downloading": "bøgerne bliver stadig downloadet. du kan starte nu, og de bliver færdige i baggrunden.",
@@ -1134,7 +1135,6 @@
         "older_tab": "kalibre er åben i en anden fane, på en ældre version. luk den fane, så fortsætter denne.",
         "couldnt_load": "kalibre kunne ikke indlæses. kontrollér din forbindelse, og genindlæs.",
         "browser_too_old": "denne browser er for gammel til kalibre. en nyere version af Chrome, Edge, Firefox eller Safari fungerer.",
-        "report_problem": "rapportér et problem",
         "go_back_to_previous": "gå tilbage til v{version}",
         "fact_label": "vidste du det?",
         "fact_category_keyboards": "tastaturer",
@@ -1163,6 +1163,13 @@
       "pwa": {
         "ios": "På iPhone og iPad kan du føje kalibre til din hjemmeskærm (i Safari: del → føj til hjemmeskærm). Det åbner i fuldskærm og beholder sine data, mens en Safari-fane kan miste dem efter 7 dage uden besøg.",
         "generic": "Føj kalibre til din hjemmeskærm (browserens menu → føj til hjemmeskærm, eller installer). Når det er installeret, åbner det i fuldskærm, og browseren er bedre til at beholde dine data."
+      },
+      "device_gate": {
+        "document_title": "kalibre · større skærm påkrævet",
+        "title": "kalibre kræver en større skærm",
+        "phone": "mobiltelefoner understøttes ikke. kalibres skriveflade, værktøjer og spil kræver mere plads, end en telefon kan tilbyde.",
+        "platforms": "brug en computer eller en tablet med tastatur.",
+        "keyboard": "et fysisk tastatur anbefales: touch typing kræver et, og tests og spil er mere retfærdige med et."
       },
       "misc": {
         "kalibre_about": "kalibre, om",
@@ -1208,7 +1215,15 @@
         "changelog_title": "ændringslog",
         "view_all_releases": "se hele ændringsloggen",
         "view_latest_only": "se kun seneste opdatering",
-        "historical_releases_count": "{count} tidligere {count, plural, one {udgivelse} other {udgivelser}}"
+        "historical_releases_count": "{count} tidligere {count, plural, one {udgivelse} other {udgivelser}}",
+        "update_ready_unknown": "en opdatering er klar",
+        "update_available": "v{version} er tilgængelig · download",
+        "updated_elsewhere": "kalibre blev opdateret i en anden fane · genindlæs",
+        "download_to": "download v{version}",
+        "update_meta_not_downloaded": "downloadstørrelse: ~{size} · den er ikke downloadet endnu, og intet ændres, før du opdaterer.",
+        "update_meta_not_downloaded_unsized": "den er ikke downloadet endnu, og intet ændres, før du opdaterer.",
+        "downloading": "downloader…",
+        "download_failed": "downloadet blev ikke færdigt. intet er ændret."
       },
       "brand": {
         "kanary_preview_build_notice": "meddelelse om Kanary-forhåndsvisningsversion",
@@ -1340,7 +1355,12 @@
         "confirm_go_back_to": "ja, gå tilbage til v{version}",
         "going_back": "går tilbage…",
         "couldn_t_go_back": "kunne ikke gå tilbage: {error}",
-        "previous_version_unavailable": "den forrige version er ikke længere tilgængelig"
+        "previous_version_unavailable": "den forrige version er ikke længere tilgængelig",
+        "previous_version_missing": "den forrige kalibre-version (v{version}) er ikke længere gemt på denne enhed, så der er intet at gå tilbage til.",
+        "restored_build_note": "denne kopi af kalibre blev gendannet fra en tidligere version, og dine gemte data er nyere, end den kan åbne. gå tilbage til den nyeste version for at åbne dine data.",
+        "return_to_latest": "gå tilbage til den nyeste version",
+        "returning": "går tilbage til den nyeste version…",
+        "couldn_t_return": "kunne ikke gå tilbage til den nyeste version: {error}"
       },
       "update_gate": {
         "carry_on": "fortsæt",
@@ -1372,12 +1392,9 @@
           "self-hosted": "selvhostet"
         }
       },
-      "device_gate": {
-        "document_title": "kalibre · større skærm påkrævet",
-        "title": "kalibre kræver en større skærm",
-        "phone": "mobiltelefoner understøttes ikke. kalibres skriveflade, værktøjer og spil kræver mere plads, end en telefon kan tilbyde.",
-        "platforms": "brug en computer, en iPad med iPadOS eller en Android-tablet. en liggende visning passer bedst.",
-        "keyboard": "et fysisk tastatur anbefales til længere skrivesessioner, men er ikke påkrævet. skærmtastaturer understøttes fortsat på tablets."
+      "keyboard_note": {
+        "text": "kalibre fungerer bedst med et fysisk tastatur. tilslut et, og tryk på en vilkårlig tast, så forsvinder denne note.",
+        "dismiss": "afvis"
       }
     },
     "commands": {
@@ -6059,9 +6076,6 @@
         "keys": {
           "title": "de nye taster hver for sig"
         },
-        "mix": {
-          "title": "de nye taster sammen med resten"
-        },
         "pairs": {
           "title": "tastpar og mønstre"
         },
@@ -6070,9 +6084,27 @@
         },
         "reaches": {
           "title": "rækkevidde fra udgangsstillingen"
+        },
+        "mix": {
+          "title": "de nye taster sammen med resten"
         }
       },
+      "tiers": {
+        "bronze": "bronze",
+        "silver": "sølv",
+        "gold": "guld",
+        "diamond": "diamant"
+      },
       "ui": {
+        "step_count": "{count, plural, one {# trin} other {# trin}}",
+        "lesson_steps_badge": "{count, plural, one {# trin} other {# trin}}",
+        "result_tier_achieved": "{tier} opnået: {id} {title}",
+        "tier_next_heading": "For at nå {nextTier}, sigt efter:",
+        "tier_diamond_achieved": "★ diamant-perfektion: {id} {title}!",
+        "preview_step_1": "trin 1",
+        "preview_step_2": "trin 2",
+        "preview_all": "alle",
+        "preview_keys_label": "Forhåndsvisning af lektionstaster",
         "the_steps_again": "stegen igen",
         "steps_first": "{count} korte steg først: de nye tastene i mønster, siden med tastene du kan. Siden testet.",
         "steps_title": "De {count} korte stegen med de nye tastene, siden testet",
@@ -6152,23 +6184,14 @@
         "level_progress": " · lv {level} · {remaining} igen",
         "goal_met": "✓ daglig matl oppnattt · {amount} idag",
         "goal_progress": "daglig matl · {done} av {target} idag",
-        "round_summary": "runda {round}: {wpm} wpm · {accuracy}% — mellemrum for næste runda",
-        "hints_prep": "esc hoppar til testet · mellemrum næste {unit}",
-        "hints_normal": "esc pausa · mellemrum næste {unit}",
         "runner_finish": "avslutt",
         "runner_resume": "fortsæt",
         "runner_paused": "pauset",
         "runner_restart": "start igen ",
         "runner_quit": "avslutt uden å gem ",
-        "step_count": "{count, plural, one {# trin} other {# trin}}",
-        "lesson_steps_badge": "{count, plural, one {# trin} other {# trin}}",
-        "result_tier_achieved": "{tier} opnået: {id} {title}",
-        "tier_next_heading": "For at nå {nextTier}, sigt efter:",
-        "tier_diamond_achieved": "★ diamant-perfektion: {id} {title}!",
-        "preview_step_1": "trin 1",
-        "preview_step_2": "trin 2",
-        "preview_all": "alle",
-        "preview_keys_label": "Forhåndsvisning af lektionstaster"
+        "round_summary": "runda {round}: {wpm} wpm · {accuracy}% — mellemrum for næste runda",
+        "hints_prep": "esc hoppar til testet · mellemrum næste {unit}",
+        "hints_normal": "esc pausa · mellemrum næste {unit}"
       },
       "cal_wardrobe": {
         "whose_wardrobe": "vems garderobe",
@@ -6326,7 +6349,7 @@
       "learn_till": {
         "till": "kasse",
         "customers_queue_at_your_till": "Kunder står i kø ved din kasse. Hver har betalt med en seddel: regn byttepengene ud, tast dem på det numeriske tastatur og tryk på enter. Kundernes tålmodighed svinder, mens de venter, så hurtig og præcis betjening sender dem videre og bringer den næste frem. Et forkert svar koster tålmodighed, og når tre har forladt butikken, lukker kassen. Byttepengene er altid nøjagtige på øren.",
-        "your_best_customers_served_in": "dit beste: {best} Kunder betjente i en rad",
+        "your_best_customers_served_in": "dit bedste: {best} kunder betjent i træk",
         "no_shifts_yet": "ingen skift ennå",
         "open_the_till": "åpne kassen",
         "the_customer_s_patience": "kundens tålmodighed",
@@ -6357,7 +6380,7 @@
       },
       "mascot": {
         "open_wardrobe": "{name}: åpne {companion, select, cal {hans} libby {hennes} other {deras}} garderobe",
-        "open_s_wardrobe": "{name}: åpne {name2}s garderobe",
+        "open_s_wardrobe": "{name}: åbn {name2}s garderobe",
         "asleep_label": "{name}, sover: väck {companion, select, cal {honom} libby {henne} other {dem}}",
         "shutdown_label": "{name}, lukket ned: tryk for at genstarte {companion, select, cal {ham} libby {hende} other {dem}}",
         "booting_label": "{name}, starter op",
@@ -6491,12 +6514,6 @@
           "divide": "divisjon",
           "percent": "prosent"
         }
-      },
-      "tiers": {
-        "bronze": "bronze",
-        "silver": "sølv",
-        "gold": "guld",
-        "diamond": "diamant"
       }
     },
     "mistakes": {
@@ -6995,7 +7012,34 @@
         "language_detail": {
           "en-US": "anpassad staving",
           "fr-FR": "franska (Frankrike)",
-          "zh-CN": "forenklet kinesisk"
+          "zh-CN": "forenklet kinesisk",
+          "da-DK": "dansk",
+          "de-DE": "tysk",
+          "es-ES": "spansk (Spanien)",
+          "it-IT": "italiensk",
+          "nb-NO": "norsk bokmål",
+          "nl-NL": "nederlandsk (Nederlandene)",
+          "pt-BR": "portugisisk (Brasilien)",
+          "sv-SE": "svensk"
+        },
+        "back": "tilbage",
+        "next": "næste",
+        "finish": "færdig",
+        "downloads_note": "henter bøger i baggrunden, {percent}%",
+        "intro": {
+          "loading": "indlæser",
+          "begin": "klik hvor som helst, eller tryk på en tast for at begynde",
+          "begin_touch": "tryk hvor som helst for at begynde",
+          "logo_alt": "midnatssommer",
+          "skip": "spring introen over",
+          "continue": "fortsæt",
+          "saving_icon": "dette ikon vises, mens kalibre gemmer.",
+          "keep_open": "lad denne fane være åben, indtil den forsvinder."
+        },
+        "outro": {
+          "hope_you_enjoy": "vi håber, du bliver glad for kalibre.",
+          "fetching": "henter stadig bøgerne og ordbogen",
+          "start_without_waiting": "start uden at vente"
         }
       },
       "passkey_utils": {
@@ -7580,9 +7624,9 @@
             "cream": "cream",
             "rose": "rose",
             "harbour": "harbour",
-            "contrast": "høj kontrast",
             "nordic": "nordisk",
-            "copper": "kobber"
+            "copper": "kobber",
+            "contrast": "høj kontrast"
           }
         },
         "themeDark": {
@@ -7595,10 +7639,10 @@
             "forest": "forest",
             "plum": "plum",
             "slate": "slate",
-            "terminal": "terminal",
-            "contrast-night": "høj nattkontrast",
             "cyber": "cyber",
-            "amber": "rav"
+            "amber": "rav",
+            "terminal": "terminal",
+            "contrast-night": "høj nattkontrast"
           }
         },
         "theme": {
@@ -7617,17 +7661,20 @@
             "forest": "forest",
             "plum": "plum",
             "slate": "slate",
-            "terminal": "terminal",
-            "contrast": "høj kontrast",
-            "contrast-night": "høj nattkontrast",
             "nordic": "nordisk",
             "copper": "kobber",
             "cyber": "cyber",
-            "amber": "rav"
+            "amber": "rav",
+            "terminal": "terminal",
+            "contrast": "høj kontrast",
+            "contrast-night": "høj nattkontrast"
           }
         },
         "customThemes": {
           "label": "dine temaer"
+        },
+        "customVisionProfiles": {
+          "label": "tilpassede synsprofiler"
         },
         "typingFontSize": {
           "label": "skriftstørrelse i skriveområdet",
@@ -7857,6 +7904,7 @@
         },
         "language": {
           "label": "spratk",
+          "picker_title": "sprogvalg",
           "description": "gränssnittsspratk; last inn igen efter ændring",
           "option": {
             "en-GB": "English (UK)",
@@ -7864,8 +7912,7 @@
             "zh-CN": "简体中文 (Chinese Simplified)",
             "qps": "pseudo",
             "qps-wide": "pseudo wide"
-          },
-          "picker_title": "sprogvalg"
+          }
         },
         "backupFrequency": {
           "label": "automatiske sikkerhedskopier",
@@ -7879,7 +7926,7 @@
           }
         },
         "updateCheck": {
-          "label": "søk efter opdateringer",
+          "label": "søg efter opdateringer",
           "description": "hvor ofte kalibre søger efter en ny version; den venter under alle omstændigheder på dig",
           "option": {
             "5min": "hver 5. minut",
@@ -7894,6 +7941,9 @@
         },
         "libraries": {
           "label": "datasetbibliotek"
+        },
+        "hideIncompatibleDatasets": {
+          "label": "skjul datasæt på andre sprog"
         },
         "wordFilter": {
           "label": "filtrera stötande ord"
@@ -7911,7 +7961,7 @@
           "label": "sidste besøket"
         },
         "calSeen": {
-          "label": "{companion}s gjenstand Sett"
+          "label": "{companion}s sete ting"
         },
         "calPets": {
           "label": "ganger {companion} klappats"
@@ -7932,10 +7982,25 @@
           "label": "sist Sett version"
         },
         "updateTold": {
-          "label": "opdatering nevnt"
+          "label": "opdatering nævnt"
         },
         "calArmLifts": {
-          "label": "ganger {companion}s arm lyfts"
+          "label": "antal gange {companion}s arm er blevet løftet"
+        },
+        "calPetsToSleep": {
+          "label": "antal gange {companion} blev klappet i søvn"
+        },
+        "calEarlyWakes": {
+          "label": "antal gange {companion} blev vækket tidligt"
+        },
+        "calOvernightSleep": {
+          "label": "fremskridt for {companion}s nattesøvn"
+        },
+        "calOvernightDone": {
+          "label": "præstation for ledsagers nattesøvn opnået"
+        },
+        "calShutdown": {
+          "label": "nedlukningstilstand for {companion}"
         },
         "restartRun": {
           "label": "sidste start"
@@ -8016,26 +8081,52 @@
         "numpadConfig": {
           "label": "tiotangentstestets konfiguration"
         },
-        "customVisionProfiles": {
-          "label": "tilpassede synsprofiler"
+        "autoDownloadUpdates": {
+          "label": "download opdateringer automatisk",
+          "description": "nye versioner downloades i baggrunden og venter; kalibre skifter aldrig, før du godkender det. slået fra downloades de kun, når du beder om det"
         },
-        "hideIncompatibleDatasets": {
-          "label": "skjul datasæt på andre sprog"
+        "passageCacheMb": {
+          "label": "hukommelse til afsnit",
+          "description": "hvor meget nyligt læst tekst der bliver i hukommelsen; mindre sparer hukommelse, mere læser biblioteket sjældnere",
+          "option": {
+            "8": "8 MB",
+            "16": "16 MB",
+            "32": "32 MB",
+            "64": "64 MB",
+            "128": "128 MB"
+          }
         },
-        "calPetsToSleep": {
-          "label": "antal gange {companion} blev klappet i søvn"
+        "quoteReadsAhead": {
+          "label": "værker læst samtidig",
+          "description": "hvor mange værker der læses samtidig, mens der ledes efter citater; færre er skånsomt for langsommere computere",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4",
+            "8": "8"
+          }
         },
-        "calEarlyWakes": {
-          "label": "antal gange {companion} blev vækket tidligt"
+        "drillSuggestions": {
+          "label": "foreslåede citater til øvelse",
+          "description": "hvor mange citater der foreslås på øvelsessiden",
+          "option": {
+            "5": "5",
+            "10": "10",
+            "20": "20"
+          }
         },
-        "calOvernightSleep": {
-          "label": "fremskridt for {companion}s nattesøvn"
+        "drillIndexesKept": {
+          "label": "gemte sætningsindekser til øvelser",
+          "description": "hver ændring af datasæt, stavning eller ordfilter bygger et nyt indeks (cirka 10–15 MB med hovedbiblioteket); ældre indekser frigives",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4"
+          }
         },
-        "calOvernightDone": {
-          "label": "præstation for ledsagers nattesøvn opnået"
-        },
-        "calShutdown": {
-          "label": "nedlukningstilstand for {companion}"
+        "pauseHiddenWork": {
+          "label": "sæt baggrundsarbejde på pause i skjulte faner",
+          "description": "opdateringstjek, forbindelsestjek, gentjek af opgaver og demoanimationer venter, til du vender tilbage til fanen"
         }
       },
       "actions": {
@@ -8101,16 +8192,16 @@
         "sections_label": "inställningssektioner"
       },
       "storage_screen": {
-        "profile_breakdown": "hvad denne profil består af",
-        "downloaded_from_libraries": "downloadet fra biblioteker",
-        "imported_by_you": "importeret af dig",
         "measuring": "måler…",
         "space_used": "pladsforbrug",
         "yes": "ja, {label}",
         "export_first": "eksportér først",
         "kalibre_is_using_of_the": "kalibre bruger {formatSize} af de {formatSize2}, denne browser tillader.",
         "kalibre_is_using_about": "kalibre bruger cirka {formatSize}.",
-        "couldn_t_measure": "kunne ikke måle: {message}"
+        "couldn_t_measure": "kunne ikke måle: {message}",
+        "profile_breakdown": "hvad denne profil består af",
+        "downloaded_from_libraries": "downloadet fra biblioteker",
+        "imported_by_you": "importeret af dig"
       },
       "theme_editor": {
         "sample_of_this_theme": "eksempel på dette temat",
@@ -8138,6 +8229,7 @@
           "textDim": "nedtonad tekst",
           "accent": "accent",
           "correct": "skrevet tekst",
+          "corrected": "første rettelse",
           "incorrect": "fejl",
           "extra": "ekstra bogstaver",
           "caret": "markør",
@@ -8147,8 +8239,7 @@
           "heat1": "tangentvärme 1",
           "heat2": "tangentvärme 2",
           "heat3": "tangentvärme 3",
-          "heat4": "tangentvärme 4",
-          "corrected": "første rettelse"
+          "heat4": "tangentvärme 4"
         },
         "sample_correct": "quick brown ",
         "sample_incorrect": "fxo",
@@ -8180,7 +8271,10 @@
         "training": "trening",
         "accessibility": "tillgänglighet",
         "data": "data",
-        "manage-data": "administrer data"
+        "updates": "opdateringer",
+        "manage-data": "administrer data",
+        "versions": "versioner",
+        "advanced": "avanceret"
       },
       "stepper": {
         "decrease": "reduser {label}",
@@ -8219,6 +8313,81 @@
         "status_fail": "problem",
         "tap_to_preview": "forhåndsvis",
         "reset_to_preset": "nulstil"
+      },
+      "updates_panel": {
+        "available": "v{version} er tilgængelig. den er ikke downloadet, så intet er ændret.",
+        "download": "download v{version}",
+        "downloading": "downloader…",
+        "download_failed": "downloadet blev ikke færdigt. intet er ændret; du kan prøve igen.",
+        "downloaded": "v{version} er downloadet og venter. intet ændres, før du opdaterer.",
+        "held": "v{version} er downloadet på denne enhed, men kalibre kører v{current}, indtil du opdaterer.",
+        "update_refused": "den version er ikke færdig med at downloade, så den kan ikke bruges endnu.",
+        "recovery_heading": "forrige version",
+        "recovery_none": "der er ingen tidligere version gemt på denne enhed, så der er intet at gå tilbage til.",
+        "recovery_reverted": "du gik tilbage til en tidligere version. den nyere er stadig gemt; opdater til den, når du er klar.",
+        "recovery_held": "kalibre kører den version, du sidst godkendte. den nyere venter på din godkendelse ovenfor.",
+        "recovery_unavailable": "kalibre kan ikke nå sin opdateringstjeneste lige nu, så den kan ikke se, om en tidligere version er gemt. genindlæs siden og kig igen."
+      },
+      "versions_panel": {
+        "explain": "dette er kopier af kalibre selv, gemt så du kan gå tilbage, hvis en opdatering driller. dine egne data er adskilt: at gendanne eller slette en version ændrer dem aldrig.",
+        "looking": "leder…",
+        "not_available_here": "ikke tilgængelig her. kalibre gemmer kun tidligere versioner, når den kører via sin service worker, og det gør denne side ikke.",
+        "none": "der er endnu ikke gemt tidligere versioner på denne enhed. der gemmes én, hver gang kalibre opdateres.",
+        "none_unavailable": "der er intet gemt, og intet kan gendannes.",
+        "limit": "kalibre gemmer op til {count} tidligere versioner.",
+        "status_quota": "der er ikke plads nok på denne enhed til at gemme dem alle, så nogle tidligere versioner kan mangle.",
+        "status_unavailable": "denne browser tillader ikke, at kalibre gemmer tidligere versioner, så ingen kan gendannes.",
+        "status_unknown": "kalibre kan ikke afgøre, om det er lykkedes at gemme tidligere versioner, så listen nedenfor viser, hvad der er gemt lige nu.",
+        "storage_using": "kalibre og dens gemte versioner bruger {used} af {quota}.",
+        "persisted": "browseren har accepteret, at de ikke ryddes automatisk.",
+        "keep_safe": "beskyt de gemte versioner mod automatisk rydning",
+        "persist_done": "færdig. browseren rydder dem ikke af sig selv; rydder du selv webstedsdata, forsvinder de stadig.",
+        "persist_refused": "browseren sagde nej for nu. gemte versioner kan stadig blive ryddet, når enheden mangler plads.",
+        "pinned_line": "du kører v{version}, en tidligere version. nyere versioner venter, til du vender tilbage til den nyeste.",
+        "return_to_latest": "gå tilbage til den nyeste",
+        "returning": "går tilbage til den nyeste version…",
+        "return_failed": "kunne ikke gå tilbage til den nyeste version lige nu. intet er ændret; prøv igen.",
+        "version": "v{version}",
+        "build": "build {build}",
+        "state_verified": "verificeret",
+        "state_unverified": "ikke verificeret kopi",
+        "state_damaged": "beskadiget",
+        "state_incompatible": "uforenelig med dine data",
+        "kept_because": "kan ikke slettes: {reason}.",
+        "protected_in_use": "i brug",
+        "protected_way_back": "din vej tilbage",
+        "protected_held": "venter på din godkendelse",
+        "protected_known_good": "sidste version, der vides at virke",
+        "restore": "gendan",
+        "restore_title": "gendan v{version}?",
+        "restore_body": "kalibre genindlæses i v{version}. dine data forbliver, som de er, og du kan når som helst gå tilbage til den nyeste version her.",
+        "restore_confirm": "gendan og genindlæs",
+        "restoring": "gendanner…",
+        "reloading": "gendannet. genindlæser i v{version}…",
+        "restore_disabled_here": "du kører allerede denne version.",
+        "delete": "slet",
+        "delete_title": "slet v{version}?",
+        "delete_body": "dette fjerner v{version} som en version, du kan gå tilbage til. dine data berøres ikke. rydder du browserens webstedsdata, fjernes alle gemte versioner også.",
+        "delete_confirm": "slet den",
+        "delete_disabled": "kan ikke slettes: {reason}.",
+        "deleted": "v{version} er slettet.",
+        "refused_not_found": "den version er ikke længere gemt.",
+        "refused_not_ready": "den version er ikke færdig med at blive gemt.",
+        "refused_corrupt": "den kopi er beskadiget, så den kan ikke bruges.",
+        "refused_incompatible": "dine gemte data er nyere, end den version forstår, så den kan ikke gendannes.",
+        "refused_unsupported": "den version er for gammel til, at kalibre kan gendanne den.",
+        "refused_unknown_data_version": "kalibre kan ikke afgøre, hvordan den version gemmer data, så den gendanner den ikke.",
+        "refused_unknown_data": "kalibre kan ikke afgøre, hvor nye dine gemte data er lige nu, så den gendanner intet.",
+        "refused_current": "det er den version, du kører.",
+        "refused_protected": "den version er i brug eller er din vej tilbage, så den kan ikke slettes.",
+        "refused_unavailable": "kalibre kan ikke få fat i sin opdateringstjeneste lige nu. genindlæs siden, og kig igen.",
+        "refused_failed": "det virkede ikke. intet er ændret."
+      },
+      "advanced_warning": {
+        "text": "disse indstillinger er for folk, der ved, hvad de laver. standardværdierne passer til de fleste computere; ændrer du dem, kan kalibre blive langsommere eller bruge mere hukommelse.",
+        "dismiss": "forstået",
+        "hide_session": "vis ikke igen i denne session",
+        "label": "om avancerede indstillinger"
       }
     },
     "stats": {
@@ -9171,7 +9340,7 @@
         "name": "note"
       },
       "heart-key": {
-        "name": "tast"
+        "name": "nøgle"
       },
       "heart-paw": {
         "name": "pote"

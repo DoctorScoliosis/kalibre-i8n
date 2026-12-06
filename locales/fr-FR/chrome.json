@@ -13,6 +13,7 @@
   },
   "curtain": {
     "fetching": "récupération des livres et du dictionnaire, une seule fois",
+    "report_problem": "signaler un problème",
     "taking_longer": "cela prend plus de temps que d'habitude…",
     "reload": "recharger",
     "books_downloading": "les livres sont encore en téléchargement. vous pouvez commencer maintenant, ils finiront en arrière-plan.",
@@ -20,7 +21,15 @@
     "still_loading": "toujours en cours de chargement. vérifiez votre connexion, puis rechargez. une fois que kalibre est chargé ici, il fonctionne hors ligne.",
     "older_tab": "kalibre est ouvert dans un autre onglet, sur une version plus ancienne. fermez cet onglet et celui-ci continuera.",
     "couldnt_load": "kalibre n'a pas pu se charger. vérifiez votre connexion, puis rechargez.",
-    "browser_too_old": "ce navigateur est trop ancien pour kalibre. une version récente de chrome, edge, firefox ou safari est requise."
+    "browser_too_old": "ce navigateur est trop ancien pour kalibre. une version récente de chrome, edge, firefox ou safari est requise.",
+    "go_back_to_previous": "revenir à la v{version}",
+    "fact_label": "le saviez-vous ?",
+    "fact_category_keyboards": "claviers",
+    "fact_category_typing": "frappe",
+    "fact_category_linguistics": "linguistique",
+    "fact_category_literature": "littérature",
+    "fact_category_features": "kalibre",
+    "fact_category_general": "anecdotes"
   },
   "footer": {
     "shortcuts": "raccourcis clavier",
@@ -41,6 +50,13 @@
   "pwa": {
     "ios": "sur iphone et ipad, ajoutez kalibre à votre écran d'accueil (dans safari : partager → ajouter à l'écran d'accueil). il s'ouvre en plein écran et conserve ses données, contrairement à un onglet safari qui peut les perdre après 7 jours sans visite.",
     "generic": "ajoutez kalibre à votre écran d'accueil (menu du navigateur → ajouter à l'écran d'accueil, ou installer). une fois installé, il s'ouvre en plein écran, et le navigateur est plus susceptible de conserver ses données."
+  },
+  "device_gate": {
+    "document_title": "kalibre · écran plus grand requis",
+    "title": "kalibre a besoin d’un écran plus grand",
+    "phone": "les téléphones ne sont pas pris en charge. l’espace de frappe, les outils et les jeux de kalibre nécessitent plus d’espace qu’un téléphone ne peut en offrir.",
+    "platforms": "utilisez un ordinateur, ou une tablette avec un clavier.",
+    "keyboard": "un clavier physique est recommandé : la frappe sans regarder en a besoin, et les tests et les jeux n’en sont que plus équitables."
   },
   "misc": {
     "kalibre_about": "kalibre, à propos",
@@ -82,7 +98,19 @@
     "badge_in_update": "dans cette mise à jour",
     "badge_current": "actuel",
     "notes_not_yet": "les notes pour cette version s'affichent une fois installée.",
-    "stays_at": "v{current} reste à {link} pendant un certain temps ; ouvrez une sauvegarde là-bas pour continuer à l'utiliser."
+    "stays_at": "v{current} reste à {link} pendant un certain temps ; ouvrez une sauvegarde là-bas pour continuer à l'utiliser.",
+    "changelog_title": "journal des modifications",
+    "view_all_releases": "afficher tout le journal des modifications",
+    "view_latest_only": "afficher uniquement la dernière mise à jour",
+    "historical_releases_count": "{count} {count, plural, one {version précédente} many {versions précédentes} other {versions précédentes}}",
+    "update_ready_unknown": "une mise à jour est prête",
+    "update_available": "v{version} est disponible · télécharger",
+    "updated_elsewhere": "kalibre a été mis à jour dans un autre onglet · recharger",
+    "download_to": "télécharger v{version}",
+    "update_meta_not_downloaded": "taille du téléchargement : ~{size} · elle n’est pas encore téléchargée, et rien ne change tant que vous ne mettez pas à jour.",
+    "update_meta_not_downloaded_unsized": "elle n’est pas encore téléchargée, et rien ne change tant que vous ne mettez pas à jour.",
+    "downloading": "téléchargement…",
+    "download_failed": "le téléchargement ne s’est pas terminé. rien n’a changé."
   },
   "brand": {
     "kanary_preview_build_notice": "avis de version d'aperçu kanary",
@@ -207,7 +235,19 @@
     "select_the_details_below_to": "sélectionnez les détails ci-dessous pour les copier",
     "kalibre_couldn_t_start": "kalibre n'a pas pu démarrer",
     "what_you_ve_saved_is": "ce que vous avez enregistré est toujours dans ce navigateur : recommencer n'y touche pas.",
-    "send_details": "si cela continue à se produire, envoyez les détails à {address}."
+    "send_details": "si cela continue à se produire, envoyez les détails à {address}.",
+    "previous_version_available": "la version précédente de kalibre (v{version}) est toujours téléchargée sur cet appareil.",
+    "rollback_keeps_data": "revenir en arrière modifie les fichiers de l’application, pas vos données enregistrées. si l’ancienne version indique que vos données sont plus récentes, restaurez la copie d’avant la mise à jour.",
+    "go_back_to": "revenir à la v{version}",
+    "confirm_go_back_to": "oui, revenir à la v{version}",
+    "going_back": "retour en cours…",
+    "couldn_t_go_back": "impossible de revenir en arrière : {error}",
+    "previous_version_unavailable": "la version précédente n’est plus disponible",
+    "previous_version_missing": "la version précédente de kalibre (v{version}) n’est plus conservée sur cet appareil, il n’y a donc rien à restaurer.",
+    "restored_build_note": "cette copie de kalibre a été restaurée à partir d’une version antérieure, et vos données enregistrées sont plus récentes que ce qu’elle peut ouvrir. revenez à la dernière version pour ouvrir vos données.",
+    "return_to_latest": "revenir à la dernière version",
+    "returning": "retour à la dernière version…",
+    "couldn_t_return": "impossible de revenir à la dernière version : {error}"
   },
   "update_gate": {
     "carry_on": "continuer",
@@ -238,5 +278,9 @@
       "offline": "hors ligne",
       "self-hosted": "auto-hébergé"
     }
+  },
+  "keyboard_note": {
+    "text": "kalibre fonctionne mieux avec un clavier physique. connectez-en un et appuyez sur n’importe quelle touche : cette note disparaîtra.",
+    "dismiss": "ignorer"
   }
 }
