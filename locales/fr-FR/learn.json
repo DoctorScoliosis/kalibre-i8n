@@ -124,11 +124,35 @@
     "keys": {
       "title": "les nouvelles touches seules"
     },
+    "pairs": {
+      "title": "paires de touches et combinaisons"
+    },
+    "vowels": {
+      "title": "voyelles et lettres fréquentes"
+    },
+    "reaches": {
+      "title": "extensions depuis la rangée de base"
+    },
     "mix": {
       "title": "les nouvelles touches avec les autres"
     }
   },
+  "tiers": {
+    "bronze": "bronze",
+    "silver": "argent",
+    "gold": "or",
+    "diamond": "diamant"
+  },
   "ui": {
+    "step_count": "{count, plural, one {# étape} many {# étapes} other {# étapes}}",
+    "lesson_steps_badge": "{count, plural, one {# étape} many {# étapes} other {# étapes}}",
+    "result_tier_achieved": "{tier} atteint : {id} {title}",
+    "tier_next_heading": "Pour atteindre {nextTier}, visez :",
+    "tier_diamond_achieved": "★ perfection diamant : {id} {title} !",
+    "preview_step_1": "étape 1",
+    "preview_step_2": "étape 2",
+    "preview_all": "tout",
+    "preview_keys_label": "Aperçu des touches de la leçon",
     "the_steps_again": "les étapes à nouveau",
     "steps_first": "{count} courtes étapes d'abord : les nouvelles touches en motifs, puis avec les touches que tu connais. Ensuite le test.",
     "steps_title": "Les {count} courtes étapes sur les nouvelles touches, puis le test",
@@ -242,6 +266,10 @@
     "diagram_label": "clavier : les touches de la leçon {id}",
     "new_keys_fingers": " · {fingers}",
     "list_separator": ", "
+  },
+  "key_coach": {
+    "other_hand": "vous avez atteint {key} avec l'autre main : gardez-le sur votre main {hand}",
+    "wrong_finger": "vous avez tapé {typed} pour {key} : utilisez le doigt indiqué, ne changez pas"
   },
   "learn_numpad_run": {
     "num_lock_is_off_the": "verrouillage numérique désactivé : le pavé envoie des flèches. Appuie sur verrouillage numérique sur le pavé.",
@@ -401,7 +429,10 @@
   "mascot": {
     "open_wardrobe": "{name} : ouvrir {companion, select, cal {sa} libby {sa} other {sa}} garde-robe",
     "open_s_wardrobe": "{name} : ouvrir la garde-robe de {name2}",
-    "asleep_label": "{name}, endormi : réveiller {companion, select, cal {le} libby {la} other {le/la}}"
+    "asleep_label": "{name}, endormi : réveiller {companion, select, cal {le} libby {la} other {le/la}}",
+    "shutdown_label": "{name}, éteint : appuyez pour {companion, select, cal {le} libby {la} other {le}} redémarrer",
+    "booting_label": "{name}, démarrage en cours…",
+    "dismiss_message": "activer pour fermer ce message"
   },
   "numpad_tape": {
     "entries": "entrées",
@@ -531,9 +562,5 @@
       "divide": "division",
       "percent": "pourcentages"
     }
-  },
-  "key_coach": {
-    "other_hand": "vous avez atteint {key} avec l'autre main : gardez-le sur votre main {hand}",
-    "wrong_finger": "vous avez tapé {typed} pour {key} : utilisez le doigt indiqué, ne changez pas"
   }
 }

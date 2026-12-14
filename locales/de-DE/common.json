@@ -36,10 +36,13 @@
   "modal": {
     "language_reload_title": "Sprache ändern?",
     "language_reload_body": "Kalibre wird neu geladen, um die Sprache zu ändern. Speichern Sie alles, an dem Sie zuerst arbeiten: Ein Test in Arbeit, ein Text, den Sie schreiben, oder Themenbearbeitungen, die nicht gespeichert sind, gehen verloren.",
-    "close_named": "Nah{title}"
+    "close_named": "{title} schließen",
+    "headerless_accessible_name_required": "Modale Dialoge ohne Kopfzeile erfordern einen Barrierefreiheitsnamen."
   },
   "translation": {
-    "not_checked_yet": "(Noch nicht von einem Muttersprachler überprüft)"
+    "not_checked_yet": "(Noch nicht von einem Muttersprachler überprüft)",
+    "progress": "Übersetzungsfortschritt: {percent} %",
+    "remaining": "{count, plural, one {# Nachricht noch auf Englisch} other {# Nachrichten noch auf Englisch}}"
   },
   "colour_picker": {
     "saturation_and_brightness": "Sättigung und Helligkeit",
@@ -50,8 +53,8 @@
     "pick_a_colour_from_the": "Wählen Sie eine Farbe aus dem Bildschirm",
     "pick_from_the_screen": "Pick vom Bildschirm",
     "colours_in_this_theme": "Farben in diesem Thema",
-    "colour": "{label}Farbe",
-    "choose_a_colour": "{label}: {hex}Wählen Sie eine Farbe"
+    "colour": "{label}-Farbe",
+    "choose_a_colour": "{label}: {hex}, Farbe auswählen"
   },
   "theme_mode": {
     "theme_appearance_mode": "Thema Erscheinungsmodus",
@@ -72,35 +75,35 @@
     "no_books_to_read_enable": "Keine Bücher zum Lesen. Aktivieren Sie einen Buchdatensatz in Texten → Datensätzen."
   },
   "datasetmanager": {
-    "http": "{path}: HTTP{status}",
-    "unknown_dataset": "Unbekannter Datensatz{datasetId}",
-    "unknown_work": "Unbekannte Arbeit{key}",
+    "http": "{path}: HTTP {status}",
+    "unknown_dataset": "Unbekannter Datensatz {datasetId}",
+    "unknown_work": "Unbekanntes Werk {key}",
     "datasets_cannot_be_stored_in": "Datensätze können in diesem Browser nicht gespeichert werden.",
     "the_number_of_passages_has": "Die Anzahl der Passagen muss eine ganze Zahl über 0 sein.",
     "only_datasets_installed_in_this": "Nur in diesem Browser installierte Datensätze können hier entfernt werden.",
-    "doesn_t_let_other_sites": "{host}Lässt keine anderen Websites ihre Dateien herunterladen. Laden Sie die Datei selbst herunter und installieren Sie sie stattdessen von Ihrem Computer.",
-    "returned": "{url}Zurückgelegt{status}."
+    "doesn_t_let_other_sites": "{host} erlaubt es anderen Websites nicht, seine Dateien herunterzuladen. Laden Sie die Datei selbst herunter und installieren Sie sie stattdessen von Ihrem Computer.",
+    "returned": "{url} hat {status} zurückgegeben."
   },
   "datasetstore": {
     "this_browser_can_t_read": "Dieser Browser kann die komprimierten Datensatzdateien nicht lesen.",
-    "missing_dataset_file": "Fehlende Datensatzdatei{path}"
+    "missing_dataset_file": "Datensatzdatei {path} fehlt"
   },
   "drillprovider": {
     "nothing_to_drill_yet_accept": "Noch nichts zu bohren. Akzeptieren Sie zuerst einen Vorschlag auf der Fehlerseite.",
     "that_quote_isn_t_available": "Dieses Zitat ist nicht mehr verfügbar (sein Datensatz ist möglicherweise ausgeschaltet). Wählen Sie eine andere auf der Bohrseite."
   },
   "fontlibrary": {
-    "fonts_must_be_files": "{name}: Schriften müssen{FONT_ACCEPT}Dateien.",
-    "is_larger_than_8_mb": "{name}Ist größer als 8 MB.",
-    "couldn_t_be_read_as": "{name}Man konnte es nicht als Schrift lesen."
+    "fonts_must_be_files": "{name}: Schriften müssen {FONT_ACCEPT}-Dateien sein.",
+    "is_larger_than_8_mb": "{name} ist größer als 8 MB.",
+    "couldn_t_be_read_as": "{name} konnte nicht als Schrift gelesen werden."
   },
   "mistakebank": {
-    "unknown_mistake": "Unbekannter Fehler{id}"
+    "unknown_mistake": "Unbekannter Fehler {id}"
   },
   "profilemanager": {
     "the_profile_file_is_damaged": "Die Profildatei ist beschädigt (Tastenanschläge).",
     "a_guest_can_t_have": "Ein Gast kann kein Passwort haben.",
-    "unknown_profile": "Unbekanntes Profil{profileId}",
+    "unknown_profile": "Unbekanntes Profil {profileId}",
     "that_picture_can_t_be": "Dieses Bild kann nicht verwendet werden.",
     "a_locked_profile_can_t": "Ein gesperrtes Profil kann kein Gast werden.",
     "this_profile_isn_t_a": "Dieses Profil ist kein Gast.",
@@ -109,7 +112,7 @@
     "the_current_password_is_not": "Das aktuelle Passwort stimmt nicht.",
     "set_a_password_first_a": "Legen Sie zuerst ein Passwort fest; Ein Passkey ist eine schnellere Möglichkeit, es einzugeben.",
     "that_passkey_couldn_t_be": "Dieser Passkey konnte nicht gerettet werden.",
-    "a_profile_can_have_up": "Ein Profil kann bis zu{MAX_PASSKEYS}Passschlüssel.",
+    "a_profile_can_have_up": "Ein Profil kann bis zu {MAX_PASSKEYS} Passkeys haben.",
     "a_passkey_needs_a_name": "Ein Passkey braucht einen Namen.",
     "the_last_profile_cannot_be": "Das letzte Profil kann nicht gelöscht werden.",
     "that_file_isn_t_a": "Diese Datei ist kein Kalibre Profilexport.",
@@ -117,7 +120,7 @@
     "the_profile_file_has_an": "Die Profildatei hat eine ungültige Passwortsperre."
   },
   "quoteprovider": {
-    "no_quotes_are_available_enable": "Nein{category}Zitate sind verfügbar. Aktivieren Sie einen Dataset in Texten → Datasets."
+    "no_quotes_are_available_enable": "Keine Zitate der Kategorie {category} verfügbar. Aktivieren Sie einen Datensatz unter Texte → Datensätze."
   },
   "raceprovider": {
     "the_race_has_no_text": "Das Rennen hat noch keinen Text.",
@@ -130,7 +133,7 @@
     "records_in_must_have_a": "Aufzeichnungen in \"{storeName}\" Muss eine profileId haben",
     "is_profile_scoped_use_getallforprofile": "\"{storeName}\" Ist profilscoped; verwenden Sie getAllForProfile()",
     "indexeddb_is_not_available_in": "IndexedDB ist in diesem Browser nicht verfügbar",
-    "your_saved_data_couldn_t": "Ihre gespeicherten Daten konnten nicht auf den neuesten Stand gebracht werden (aus Version){from}Bis{version}): {value}",
+    "your_saved_data_couldn_t": "Ihre gespeicherten Daten konnten nicht aktualisiert werden (von Version {from} auf {version}): {value}",
     "that_copy_isn_t_there": "Diese Kopie ist nicht mehr da.",
     "transaction_aborted": "Abgebrochene Transaktion"
   },

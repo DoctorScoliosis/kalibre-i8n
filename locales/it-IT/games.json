@@ -75,7 +75,236 @@
     "section_critical": ", critico",
     "section_needs": ", servono mattoni che {requirement}",
     "news_line": "{label}: {note}",
-    "powerup": "potenziamento"
+    "powerup": "potenziamento",
+    "units": {
+      "brute": "bruto",
+      "sapper": "guastatore",
+      "catapult": "catapulta",
+      "operator": "operatore",
+      "anarchist": "anarchico",
+      "giant": "gigante",
+      "soldier": "soldato",
+      "rogue": "brigante"
+    },
+    "sections": {
+      "west-tower": "torre ovest",
+      "west-wall": "mura ovest",
+      "inner-west-wall": "mura ovest interne",
+      "gate": "porta",
+      "inner-east-wall": "mura est interne",
+      "east-wall": "mura est",
+      "east-tower": "torre est",
+      "west-foundation": "fondamenta ovest",
+      "keep": "mastio",
+      "east-foundation": "fondamenta est"
+    },
+    "kinds": {
+      "wall": "mura",
+      "tower": "torre",
+      "gate": "porta",
+      "foundation": "base",
+      "keep": "mastio"
+    },
+    "marks": {
+      "critical": "critico",
+      "breach": "breccia",
+      "requirement": "!"
+    },
+    "summary": {
+      "held": "difeso",
+      "overrun": "sopraffatto",
+      "waves": "ondate",
+      "bricks_laid": "mattoni posati",
+      "crushed": "schiacciati",
+      "strongest": "più forte",
+      "damage_taken": "danni subiti",
+      "sections_lost": "sezioni perse",
+      "catapults_destroyed": "catapulte distrutte",
+      "fires_out": "incendi spenti",
+      "soldiers_sent": "soldati inviati",
+      "floors_held": "piani difesi",
+      "climbers_downed": "scalatori abbattuti",
+      "breaches": "brecce",
+      "ladders_pushed": "scale respinte",
+      "ropes_cut": "corde tagliate",
+      "defeated": "sconfitto da",
+      "defeat_guard": "la guardia è caduta",
+      "defeat_king": "il re è fuggito"
+    },
+    "titles": {
+      "foe": {
+        "brute": "bruto: fai clic o rilascia un mattone per schiacciarlo ({hp} PV)",
+        "sapper": "guastatore: fai clic o rilascia un mattone per schiacciarlo ({hp} PV)",
+        "anarchist": "anarchico: fai clic o rilascia un mattone per schiacciarlo ({hp} PV)",
+        "giant": "gigante: solo una parola forte lo stordisce; i mattoni deboli rimbalzano ({hp} PV)"
+      },
+      "catapult": "catapulta: {state} · {ammo} · telaio {percent}%",
+      "catapult_aiming": ", mira a: {section}",
+      "operator": "operatore: fai clic o lancia un mattone per abbatterlo ({hp}% rimasto)",
+      "rubble": "macerie: qui è stata distrutta una catapulta",
+      "repair_crew": "squadra di riparazione: fai clic o lancia un mattone per fermare i lavori ({hp}% rimasto · {percent}% completato)",
+      "dynamite": "dinamite: {seconds, plural, one {# secondo rimasto} many {# secondi rimasti} other {# secondi rimasti}} · fai clic per disinnescare",
+      "fire": "incendio: {percent}% di combustione rimasta · spegni con il secchio",
+      "strong_word": "serve una parola forte: i mattoni deboli infliggono pochi danni e non stordiscono"
+    },
+    "siege": {
+      "state": {
+        "arriving": "gli operatori avanzano",
+        "setup": "allestimento",
+        "carrying": "trasporta un masso",
+        "loading": "caricamento",
+        "aiming": "mira",
+        "releasing": "lancio",
+        "unmanned": "senza equipaggio",
+        "empty": "senza massi",
+        "destroyed": "distrutta",
+        "repairing": "in riparazione"
+      },
+      "ammo": "{count, plural, =0 {nessun masso rimasto} one {# masso rimasto} many {# massi rimasti} other {# massi rimasti}}"
+    },
+    "cursor": {
+      "site_catapult": "mira: catapulta · {state} · {ammo}",
+      "site_rubble": "mira: macerie di una catapulta",
+      "site_empty": "mira: linea d'assedio · nulla qui"
+    },
+    "sabotage": {
+      "fuse": "{seconds} s"
+    },
+    "bucket": {
+      "label": "secchio",
+      "title": "secchio: {water}/{capacity} d'acqua · fai clic sul secchio e poi sul fuoco (o premi 0, poi spazio)",
+      "title_armed": "secchio pronto: fai clic su un incendio o premi spazio su di esso (esc per posarlo)",
+      "level": "{water}/{capacity}"
+    },
+    "garrison": {
+      "cooldown": "{seconds} s finché non è pronto",
+      "ready": "pronto a inviare soldati",
+      "next_size": "prossimo: {count, plural, one {# soldato} many {# soldati} other {# soldati}}",
+      "deployed": "{count, plural, one {# soldato schierato} many {# soldati schierati} other {# soldati schierati}}",
+      "spawning": "invio soldati: {count, plural, =0 {l'ultimo è uscito} one {ancora # in arrivo} many {ancora # in arrivo} other {ancora # in arrivo}}",
+      "cancelled": "l'ondata che stava preparando è andata perduta",
+      "destroyed": "perduto: nessun soldato finché non viene ricostruito",
+      "friendly_fire_on": "fuoco amico attivo"
+    },
+    "climb": {
+      "the_tower": "la torre",
+      "hint": "Fai clic per lanciare un mattone dalla finestra · Spazio ne lascia cadere uno · Backspace respinge una scala o taglia una corda · oppure fai clic sulla scala o corda",
+      "king": "il re",
+      "side": {
+        "left": "sinistra",
+        "right": "destra"
+      },
+      "window_title": "finestra {side}, piano {floor}",
+      "window_needs": " · richiede {requirement}",
+      "cursor_window": "la finestra {side}, piano {floor}",
+      "rogue_title": "brigante ({kit}) · {hp} punti vita",
+      "kit": {
+        "ladder": "scala",
+        "grapple": "rampino"
+      },
+      "limping": " · zoppica",
+      "ladder_title": "scala · fai clic per respingerla dal muro",
+      "rope_title": "corda · fai clic per tagliarla",
+      "floors_held": "piani difesi: {held}/{total}",
+      "breaches": "brecce: {count}/{limit}",
+      "resolve_title": "Determinazione dei briganti: cala finché nessuno è all'interno",
+      "interior": {
+        "label": "sezione della torre e dintorni: stanze, scale, atrio, pozzo, re, guardia e intrusi",
+        "hint": "← → cammina · ↑/↓ scale · Maiusc scatta · il primo mattone si equipaggia da solo · fai clic su un nemico per lanciare · scorta o 1–9 per cambiare · colpo per corpo a corpo",
+        "windows_need": "le finestre richiedono: {needs}",
+        "inside": "{count, plural, =0 {nessuno all'interno} one {# brigante all'interno} many {# briganti all'interno} other {# briganti all'interno}}",
+        "king_title": {
+          "calm": "il re è tranquillo",
+          "alarmed": "il re è allarmato: un brigante è all'interno",
+          "danger": "il re è in pericolo",
+          "captured": "il re è stato rapito: ferma chi lo trasporta",
+          "dropped": "il re è a terra: raggiungilo e scortalo al trono",
+          "escorting": "il re viene scortato al trono",
+          "safe": "il re è al sicuro"
+        },
+        "guard_title": "tu · salute {health} · respiro {breath}",
+        "intruder_title": "{name} all'interno · stanza {floor} · {hp} punti vita · a {left} dall'obiettivo",
+        "carrying_note": " · trasporta il re",
+        "variant": {
+          "rogue": "brigante",
+          "scribe": "scriba",
+          "bruiser": "attaccabrighe",
+          "knight": "cavaliere",
+          "arsonist": "incendiario",
+          "soaker": "bagnatore",
+          "runner": "corridore"
+        },
+        "needs_strength": "colpo {value}+",
+        "well_title": {
+          "well": "il pozzo: con lo strumento dell'acqua, fai clic per prendere il secchio",
+          "empty": "il pozzo: fai clic con lo strumento dell'acqua per riempire il secchio",
+          "filling": "riempimento: rimani vicino al pozzo",
+          "full": "il pozzo: il tuo secchio è pieno"
+        },
+        "exit_title": "linea di fuga: se il portatore la supera, il re è perduto",
+        "fire_title": "fuoco · {seconds} s rimasti",
+        "wet_title": "pavimento bagnato · {seconds} s rimasti",
+        "barricade_title": {
+          "building": "barricata in costruzione · resta accanto",
+          "intact": "una barricata · {hp} PV rimasti",
+          "damaged": "una barricata danneggiata · {hp} PV rimasti",
+          "burning": "una barricata in fiamme · {hp} PV rimasti"
+        },
+        "anchor_title": {
+          "stairs": "spazio edificabile, davanti alle scale · {cost} mattoni",
+          "landing": "spazio edificabile, in cima alle scale · {cost} mattoni",
+          "door": "spazio edificabile, davanti alla porta · {cost} mattoni"
+        },
+        "loose_title": "{word} · {left} di {of} lanci rimasti · fai clic per raccogliere quando sei vicino",
+        "tool": {
+          "combat": "lancia",
+          "bash": "colpisci",
+          "water": "acqua",
+          "barricade": "barricata"
+        },
+        "tool_help": {
+          "combat": "fai clic su un nemico per mirare, o su un punto per mirare a mano; niente mira automatica al più vicino",
+          "bash": "fai clic su un nemico vicino per colpirlo con il mattone; un colpo forte lo logora",
+          "water": "un clic al pozzo prende il secchio e lo riempie; un clic su un incendio versa acqua",
+          "barricade": "fai clic su un punto edificabile e conferma"
+        },
+        "tools_label": "azione di ogni clic",
+        "reload": "prendi un mattone",
+        "reload_help": "il primo mattone disponibile si equipaggia automaticamente; spazio o invio ne equipaggia uno se hai la mano vuota",
+        "rescue": "scorta il re",
+        "build": "costruisci",
+        "build_cost": "costruisci · {cost} mattoni",
+        "clear": "smantella",
+        "health": "salute {value}",
+        "breath": "respiro {value}",
+        "hand": "in mano: {word} · {strength} · {left} di {of} lanci rimasti",
+        "uses_left": "{left}/{of} lanci rimasti",
+        "hand_empty": "nulla in mano",
+        "bucket": {
+          "well": "secchio: al pozzo",
+          "empty": "secchio: vuoto",
+          "filling": "secchio: in riempimento ({percent}%)",
+          "full": "secchio: pieno"
+        },
+        "where": {
+          "room": "sei nella stanza {floor}",
+          "lobby": "sei nell'atrio",
+          "outside": "sei all'esterno",
+          "behind": "sei dietro la torre"
+        },
+        "prompt": {
+          "up": "↑ sali le scale",
+          "down": "↓ scendi le scale",
+          "door_in": "↑ entra dalla porta",
+          "line_up": "↑ arrampicati",
+          "line_down": "↓ scendi arrampicandoti",
+          "well": "al pozzo",
+          "pickup": "fai clic su un mattone per raccoglierlo",
+          "rescue": "scorta il re",
+          "push": "backspace respinge o taglia"
+        }
+      }
+    }
   },
   "space": {
     "title": "spazio",
@@ -95,7 +324,30 @@
     "score": "punteggio {round}",
     "destroyed": "distrutto {value}",
     "s_left": "rimangono {ceil}s",
-    "trigger_jammed_type_or_backspace": "grilletto inceppato · digita “{word}” oppure premi backspace due volte per scartare il colpo"
+    "trigger_jammed_type_or_backspace": "grilletto inceppato · digita “{word}” oppure premi backspace due volte per scartare il colpo",
+    "accumulator": "carico {charge}/{capacity}",
+    "accumulator_meter": "carico dell’accumulatore",
+    "accumulator_warning": {
+      "near": "vicino alla capienza",
+      "over": "sovracapacità: attenzione",
+      "critical": "la prossima parola sovraccarica"
+    },
+    "accumulator_pending": "{word} · spazio per inviare al caricatore",
+    "boss": {
+      "meter": "scafo della nave madre",
+      "hull": "nave madre {percent}%",
+      "no_time_limit": "nessun limite di tempo",
+      "side": {
+        "left": "sinistra",
+        "right": "destra"
+      },
+      "damage": "danno inflitto {damage}",
+      "elite_meter": "danno inflitto alla nave madre"
+    },
+    "summary": {
+      "bosses": "boss abbattuti",
+      "boss_damage": "danni alla nave madre"
+    }
   },
   "spot": {
     "title": "spot",
@@ -111,8 +363,111 @@
     "repairing": "{title} · correggilo qui (← → muovi) e premi invio",
     "repairing_retry": " · un altro tentativo",
     "repairing_cancel": " · esc per annullare",
+    "editing_word": "modifica parola · premi Invio per confermare · Esc per annullare",
     "find_mistake": "trova un errore: fai clic su una parola o usa le frecce, poi premi invio",
     "paused_fix": "{title} · premi invio per continuare a correggerlo, oppure fai clic dove vuoi iniziare"
+  },
+  "marathon": {
+    "title": "maratona",
+    "blurb": "Correggi le bozze di un intero libro contro il tempo: le correzioni danno tempo, gli errori ne tolgono.",
+    "modes": {
+      "prompted": "correggere un libro"
+    },
+    "setup": {
+      "source_label": "libro",
+      "loading": "ricerca di libri adatti in corso…",
+      "none": "nessun libro nei tuoi set di dati ha {min}–{max} parole per la difficoltà {difficulty}. la libreria in testi → set di dati contiene opere più brevi.",
+      "unavailable": "impossibile caricare questo libro. scegline un altro o riprova.",
+      "words": "{count, plural, one {# parola} many {# parole} other {# parole}}",
+      "pages": "{count, plural, one {# pagina} many {# pagine} other {# pagine}}",
+      "estimate": "circa {minutes} min",
+      "by": "di {author}",
+      "list_aria": "libri abbastanza lunghi per una maratona",
+      "details_aria": "il libro scelto"
+    },
+    "hud": {
+      "time_aria": "tempo rimasto",
+      "page": "pagina {page} di {pages}",
+      "page_found": "trovati {found} di {total} su questa pagina",
+      "progress_aria": "quanto del libro è stato completato",
+      "gained": "+{seconds}s",
+      "lost": "−{seconds}s"
+    },
+    "summary": {
+      "score": "punteggio",
+      "cleared": "pagine",
+      "time_left": "tempo rimasto",
+      "repaired": "corretti",
+      "missed": "mostrati",
+      "penalties": "penalità",
+      "book": "libro",
+      "difficulty": "difficoltà",
+      "pages": "{cleared}/{pages}"
+    }
+  },
+  "scroller": {
+    "title": "scroller",
+    "blurb": "Correggi un brano o un intero libro mentre scorre verso l’alto: correggi ogni errore prima che la riga superi la cima.",
+    "modes": {
+      "passage": "correggi un brano",
+      "book": "correggi un libro"
+    },
+    "setup": {
+      "label_passage": "brano successivo",
+      "label_book": "libro",
+      "loading_passage": "ricerca del prossimo brano…",
+      "loading_book": "ricerca di libri adatti in corso…",
+      "none_passage": "nessun brano nei tuoi set di dati ha {min}–{max} parole per la difficoltà {difficulty}. la libreria in testi → set di dati ne ha altri.",
+      "none_book": "nessun libro nei tuoi set di dati ha {min}–{max} parole. la libreria in testi → set di dati contiene opere più lunghe.",
+      "unavailable": "impossibile caricare questa fonte. riprova o scegline un’altra.",
+      "words": "{count, plural, one {# parola} many {# parole} other {# parole}}",
+      "estimate": "circa {minutes} min",
+      "by": "di {author}",
+      "rotation": "i brani si alternano a turno: ogni sessione propone il successivo.",
+      "passage_aria": "il prossimo brano",
+      "list_aria": "libri adatti",
+      "details_aria": "il libro scelto"
+    },
+    "hud": {
+      "lives_aria": "vite: {lives} di {max}",
+      "lost": "−1 vita · {cause}",
+      "restored": "+1 vita · {cause}",
+      "streak": "serie {streak}/{goal}",
+      "progress_aria": "quanto del testo è già scorso",
+      "boundary_aria": "confine di errore: un errore la cui riga lo attraversa costa una vita"
+    },
+    "causes": {
+      "falseFlag": "falso allarme",
+      "wrongRepair": "correzione errata",
+      "missed": "scorso via",
+      "streak": "correzioni di fila",
+      "complex": "correzione complessa",
+      "recovery": "errore di recupero"
+    },
+    "status": {
+      "find": "individua ciascun errore prima che la riga raggiunga la cima: clicca una parola o usa le frecce, poi premi Invio",
+      "missed": "{count, plural, one {un errore è scorso via} many {# errori sono scorsi via} other {# errori sono scorsi via}}",
+      "out_of_lives": "vite esaurite",
+      "finished": "finito"
+    },
+    "recovery": {
+      "aria": "opportunità di recupero: correggi al primo tentativo per riconquistare una vita"
+    },
+    "summary": {
+      "score": "punteggio",
+      "progress": "progresso",
+      "progress_passage": "{percent}% del brano",
+      "progress_book": "{percent}% del libro",
+      "finished": "finito",
+      "lives": "vite rimaste",
+      "lives_value": "{lives}/{max}",
+      "repaired": "corretti",
+      "missed": "mancati",
+      "penalties": "penalità",
+      "restored": "vite ripristinate",
+      "source": "fonte",
+      "difficulty": "difficoltà"
+    }
   },
   "ui": {
     "pause": "pausa",
@@ -134,6 +489,8 @@
     "main": "principale",
     "demo_caption": "demo · passa sopra per giocare",
     "play_game": "gioca a {title}",
+    "needs_keyboard": "la scalata si gioca con tastiera fisica: la guardia si muove con le frecce e i mattoni si digitano. premi un tasto per sbloccare",
+    "needs_keyboard_note": "la scalata richiede una tastiera fisica. premi un tasto qualsiasi per sbloccarla",
     "all_games": "tutti i giochi",
     "demo_aria": "{title}: demo {label}",
     "no_passages": "Nessun brano da correggere. Attiva un dataset in testi → dataset.",
@@ -150,6 +507,7 @@
     "heading": "risultati di {title}",
     "status_failed": "fine della partita",
     "status_aborted": "terminata in anticipo",
+    "abandoned_completion_note": "interrotto in anticipo · non conta per gli obiettivi di completamento",
     "status_done": "fatto",
     "play_again": "gioca di nuovo",
     "change_setup": "cambia impostazioni",
@@ -220,7 +578,9 @@
     "mechanic_visuals": "elementi visivi delle meccaniche",
     "mechanics_contexts": "contesti delle meccaniche",
     "more": "altro ▾",
-    "demonstration_variants": "varianti della dimostrazione"
+    "demonstration_variants": "varianti della dimostrazione",
+    "game_information": "informazioni di gioco",
+    "game_configuration": "configurazione di gioco"
   },
   "ghost_shelf": {
     "kalibre_can_t_reach_your": "kalibre non può raggiungere la tua cartella: autorizzalo in impostazioni → dati",
@@ -239,7 +599,8 @@
   },
   "powerup_tray": {
     "shift": "{label}: {help} (maiusc+{value})",
-    "powerups_two_at_once": "potenziamenti {length}/{storage} · due alla volta"
+    "powerups_two_at_once": "potenziamenti {length}/{storage} · due alla volta",
+    "running": "in esecuzione"
   },
   "race_card": {
     "ghost": "fantasma",
@@ -274,6 +635,19 @@
     },
     "GAMES": {
       "feed": {
+        "options": {
+          "serving": {
+            "label": "vassoio da portata",
+            "choices": {
+              "off": {
+                "label": "disattivato"
+              },
+              "on": {
+                "label": "attivato"
+              }
+            }
+          }
+        },
         "contexts": {
           "getting-started": {
             "label": "per iniziare",
@@ -436,28 +810,37 @@
             }
           },
           "serving": {
-            "label": "servizio fisico",
+            "label": "portata fisica",
             "group": "per iniziare",
-            "summary": "carica le parole sul cucchiaio e portale fisicamente alla creatura per servirle.",
+            "summary": "Carica le parole sul cucchiaio e portale fisicamente alla creatura per nutrirla.",
+            "highlights": [
+              "Digita una parola per caricarla sul cucchiaio",
+              "Fai clic sul cucchiaio, trascinalo verso la creatura e rilascia per servire"
+            ],
+            "details": [
+              "Le parole corrette nutrono la creatura e restituiscono tempo; quelle errate ne consumano.",
+              "Rilascia fuori dalla creatura per conservare il cibo e riprovare.",
+              "Premi Esc per annullare il cibo sul cucchiaio."
+            ],
             "mechanics": {
               "spoon": {
                 "label": "cucchiaio",
-                "summary": "una parola valida digitata carica il cucchiaio. fai clic e trascina per servire."
+                "summary": "Una parola valida digitata carica il cucchiaio. Fai clic e trascina per servire."
               },
               "targeting": {
                 "label": "puntamento",
-                "summary": "passa il cursore sulla creatura per evidenziarla, poi rilascia per consegnare il cibo."
+                "summary": "Passa sopra la creatura per evidenziarla, poi rilascia per consegnare il cibo."
               }
             },
             "controls": {
               "i0": {
-                "action": "carica il cucchiaio"
+                "action": "carica cucchiaio"
               },
               "i1": {
                 "action": "porta e servi"
               },
               "i2": {
-                "action": "annulla il cibo"
+                "action": "annulla cibo"
               }
             },
             "visuals": {
@@ -466,19 +849,6 @@
               },
               "creature-highlight": {
                 "label": "bersaglio evidenziato"
-              }
-            }
-          }
-        },
-        "options": {
-          "serving": {
-            "label": "vassoio di servizio",
-            "choices": {
-              "off": {
-                "label": "disattivato"
-              },
-              "on": {
-                "label": "attivato"
               }
             }
           }
@@ -491,6 +861,17 @@
             "choices": {
               "endless": {
                 "label": "senza fine"
+              }
+            }
+          },
+          "variant": {
+            "label": "versione",
+            "choices": {
+              "siege": {
+                "label": "l'assedio"
+              },
+              "climb": {
+                "label": "la scalata"
               }
             }
           }
@@ -607,12 +988,14 @@
             "group": "combattere",
             "highlights": [
               "maiusc+invio lascia cadere un mattone sull'attaccante bersagliato",
-              "i bruti sfondano, i guastatori rosicchiano, le catapulte lanciano massi da lontano"
+              "i bruti sfondano, i guastatori rosicchiano, le catapulte lanciano massi da lontano",
+              "un gigante richiede una parola forte"
             ],
             "details": [
               "un mattone lasciato cadere infligge danni pari alla sua forza.",
               "un nemico non schiacciato può essere stordito per un momento.",
-              "le catapulte stanno a distanza: un arco tratteggiato mostra dove stanno mirando."
+              "le catapulte stanno a distanza: un arco tratteggiato mostra dove stanno mirando.",
+              "un gigante possiede molta più salute. I mattoni deboli lo scalfiscono appena e non lo stordiscono: solo una parola forte può farlo."
             ],
             "mechanics": {
               "brute": {
@@ -624,7 +1007,8 @@
                 "summary": "danneggia le sezioni. si sposta tra i bersagli."
               },
               "catapult": {
-                "label": "catapulta"
+                "label": "catapulta",
+                "about": "Posizionata in fondo con equipaggio e massi, scaglia proiettili ad arco parabolico. Lancia un mattone contro l'arma o il suo operatore per fermarla."
               },
               "stun": {
                 "label": "stordimento",
@@ -633,6 +1017,10 @@
               "drops": {
                 "label": "lanci di mattoni",
                 "summary": "lascia cadere un mattone su un nemico per danneggiarlo o schiacciarlo."
+              },
+              "giant": {
+                "label": "gigante",
+                "summary": "Un ariete titanico instancabile. Richiede una parola forte: i mattoni deboli lo scalfiscono appena e non lo stordiscono."
               }
             },
             "controls": {
@@ -646,6 +1034,9 @@
             "subDemos": {
               "i0": {
                 "label": "lanci di mattoni"
+              },
+              "i1": {
+                "label": "un gigante"
               }
             },
             "visuals": {
@@ -660,8 +1051,12 @@
               },
               "boulder-arc": {
                 "label": "arco del masso"
+              },
+              "giant-stomp": {
+                "label": "gigante (pestamento)"
               }
-            }
+            },
+            "intro": "Lascia cadere mattoni sugli assalitori per schiacciarli, e scaglia mattoni contro le catapulte nella pianura."
           },
           "powering-up": {
             "label": "potenziarsi",
@@ -718,6 +1113,239 @@
                 "label": "riparazione sul campo"
               }
             }
+          },
+          "siege": {
+            "label": "assedio",
+            "group": "assedio",
+            "summary": "Le catapulte e i loro operatori agiscono in fondo al campo. Ferma gli operatori, distruggi il telaio o lascia che i massi si esauriscano.",
+            "highlights": [
+              "Gli operatori portano massi e caricano la catapulta: osserva l'arco di tiro",
+              "Lancia un mattone all'operatore o al telaio: fai clic o sposta il cursore in alto e premi Maiusc+Invio"
+            ],
+            "details": [
+              "Ogni catapulta ha un operatore e una pila di massi. L'operatore porta un masso, carica, mira e scaglia.",
+              "Abbatti l'operatore e la catapulta si fermerà. Un masso già caricato rimarrà in posizione, ma nessuno potrà spararlo.",
+              "Un colpo forte al telaio mentre prende la mira farà cadere il masso. Distruggi il telaio per ridurlo in macerie.",
+              "Ondate successive possono inviare squadre di riparazione tra le macerie. Fermale affinché le macerie rimangano tali."
+            ],
+            "mechanics": {
+              "crew": {
+                "label": "equipaggio",
+                "summary": "Trasporta i massi dalla pila alla coppa. Neutralizzalo per fermare la catapulta."
+              },
+              "rocks": {
+                "label": "massi",
+                "summary": "Ogni catapulta parte con una scorta limitata. Un masso si consuma a ogni caricamento."
+              },
+              "interrupt": {
+                "label": "interruzione",
+                "summary": "Un colpo violento al telaio mentre prende la mira fa cadere il masso."
+              },
+              "rubble": {
+                "label": "macerie",
+                "summary": "Una catapulta distrutta lascia macerie. Una squadra di riparazione potrebbe tentare di ricostruirla."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "avanza verso la linea d'assedio"
+              },
+              "i1": {
+                "action": "scaglia un mattone all'operatore, poi al telaio"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "ciclo della catapulta"
+              },
+              "i1": {
+                "label": "interrompere un colpo"
+              }
+            },
+            "visuals": {
+              "catapult-crew": {
+                "label": "catapulta ed equipaggio"
+              },
+              "rock-pile": {
+                "label": "pila di massi"
+              },
+              "rubble-heap": {
+                "label": "cumulo di macerie"
+              },
+              "repair-crew": {
+                "label": "squadra di riparazione"
+              }
+            }
+          },
+          "sabotage": {
+            "label": "sabotaggio",
+            "group": "sabotaggio",
+            "summary": "Gli anarchici piazzano dinamite e lanciano torce incendiarie. Disinnesca la dinamite, spegni gli incendi o abbatti l'anarchico.",
+            "highlights": [
+              "La dinamite ha la miccia accesa: fai clic o premi Backspace sulla sua sezione",
+              "Qualsiasi parola riempie il secchio: preparalo e versalo su un incendio"
+            ],
+            "details": [
+              "La dinamite brucia con una miccia sul muro. Disinnescala facendo clic o premendo Backspace sulla sua sezione prima che esploda.",
+              "Il fuoco si propaga e indebolisce costantemente le mura. Una sezione che crolla trascina con sé le proprie fiamme.",
+              "Qualsiasi parola digitata riempie il secchio in base alla sua forza. Premi 0 con mattone selezionato o fai clic sul mattone e poi sul secchio. Premi 0 a vuoto per versare.",
+              "qualsiasi parola digitata riempie il secchio in base alla sua forza come mattone. Premi 0 con mattoni selezionati, o fai clic su un mattone e poi sul secchio. Premi 0 a vuoto o fai clic sul secchio e poi su una sezione in fiamme per versare. Esc lo posa."
+            ],
+            "mechanics": {
+              "anarchist": {
+                "label": "anarchico",
+                "summary": "Piazza dinamite o scaglia torce una dopo l'altra. Abbattilo per fermare le sue azioni."
+              },
+              "dynamite": {
+                "label": "dinamite",
+                "summary": "Miccia accesa su mura o torre. Devasta la sezione, quelle vicine e ciò che sta alla base."
+              },
+              "fire": {
+                "label": "incendio",
+                "summary": "Brucia una base o il mastio, e può propagarsi alle sezioni adiacenti a difficoltà più alte."
+              },
+              "bucket": {
+                "label": "secchio",
+                "summary": "Qualsiasi parola lo riempie in base alla forza del mattone. Un getto estingue un incendio."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "disinnesca la dinamite sulla sezione"
+              },
+              "i1": {
+                "action": "riempi il secchio o preparalo a versare"
+              },
+              "i2": {
+                "action": "versa sulla sezione in fiamme"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "dinamite"
+              },
+              "i1": {
+                "label": "lotta agli incendi"
+              }
+            },
+            "visuals": {
+              "dynamite-fuse": {
+                "label": "dinamite e miccia"
+              },
+              "fire-flame": {
+                "label": "fuoco"
+              },
+              "water-bucket": {
+                "label": "secchio d'acqua"
+              }
+            }
+          },
+          "defence": {
+            "label": "difesa",
+            "group": "difesa",
+            "summary": "Le due basi inviano ondate di soldati per difendere le mura. Preservale e fai attenzione al fuoco amico.",
+            "highlights": [
+              "I soldati escono dalle fondamenta e intrattengono gli assalitori in combattimento",
+              "Conserva intatte le fondamenta per schierare ondate di supporto sempre più consistenti"
+            ],
+            "details": [
+              "Le due basi sono le fondamenta dietro la porta. Ciascuna conta alla rovescia, si prepara e schiera soldati all'arrivo dei nemici.",
+              "I soldati avanzano verso il bruto, guastatore o anarchico più vicino e lo affrontano. I nemici impegnati colpiscono i soldati invece delle mura.",
+              "Una base perduta durante il conto alla rovescia annulla la propria ondata. Una base distrutta durante lo schieramento completa i soldati già usciti.",
+              "In modalità difficile, i mattoni lasciati cadere feriscono anche i soldati alleati alla base del bersaglio. I soldati rientrano quando il nemico si ritira."
+            ],
+            "mechanics": {
+              "bases": {
+                "label": "basi delle fondamenta",
+                "summary": "Arruolano truppe e inviano ondate di supporto a contatto col nemico."
+              },
+              "soldiers": {
+                "label": "soldati",
+                "summary": "Combattono bruti e guastatori per alleggerire la pressione sulle mura."
+              },
+              "friendly_fire": {
+                "label": "fuoco amico",
+                "summary": "Solo in difficile: i mattoni caduti feriscono anche i soldati alleati vicini al bersaglio."
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "schieramento soldati"
+              },
+              "i1": {
+                "label": "distrarre nemici"
+              }
+            },
+            "visuals": {
+              "base-ring": {
+                "label": "base e il suo anello"
+              },
+              "soldier-helmet": {
+                "label": "soldato"
+              }
+            }
+          },
+          "climb": {
+            "label": "la scalata",
+            "group": "la scalata",
+            "summary": "I briganti innalzano scale e lanciano rampini per salire le scale verso il re. Percorri le stanze, mira con ciascun mattone e difendi la corona.",
+            "highlights": [
+              "La torre in sezione: osserva i briganti entrare dalle finestre e insegui chi tenta di rapire il re",
+              "Muoviti di persona: sali le scale, esci dalla porta per attingere acqua al pozzo. Ogni mattone è mirato a mano"
+            ],
+            "details": [
+              "La torre è composta da stanze sovrapposte, un atrio inferiore con porta verso l'esterno e il re sul trono in cima. Un brigante entrato da una finestra attraversa la stanza verso le scale.",
+              "Se un brigante raggiunge il re, lo afferra e scende le scale verso l'uscita. Fermalo coi mattoni: cadendo lascerà il re e dovrai raggiungerlo per metterlo al sicuro.",
+              "I mattoni si scagliano a mano: spazio ne equipaggia uno, un clic lancia verso il cursore. Gli scribi esigono parole lunghe, gli attaccabrighe colpi duri, i cavalieri entrambi; gli incendiari appiccano il fuoco e i bagnatori bagnano il pavimento."
+            ],
+            "mechanics": {
+              "floors": {
+                "label": "piani",
+                "summary": "I briganti scalano verso la stanza inferiore ancora in piedi. Se uno raggiunge la cima della scala, conquista la stanza per sempre."
+              },
+              "ladders": {
+                "label": "scale",
+                "summary": "Costruite alla base della torre e poi innalzate. Respingile per far cadere lo scalatore."
+              },
+              "grapples": {
+                "label": "rampini",
+                "summary": "Un gancio lanciato al davanzale. Taglia la corda per far precipitare il brigante."
+              },
+              "impacts": {
+                "label": "impatti",
+                "summary": "Un mattone colpisce in base alla lunghezza della parola e alla velocità; colpire alla testa infligge danni maggiori."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "cammina (Maiusc scatta); su e giù usano scale, porte e scale a pioli"
+              },
+              "i1": {
+                "action": "spazio o Invio prende mattone; clic lancia verso il puntatore"
+              },
+              "i2": {
+                "action": "backspace respinge la scala o taglia la corda alla finestra vicina"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "respingere le scale"
+              },
+              "i1": {
+                "label": "tagliare le corde"
+              },
+              "i2": {
+                "label": "caduta di un piano"
+              }
+            },
+            "visuals": {
+              "climb-tower": {
+                "label": "la torre"
+              },
+              "climb-rogue": {
+                "label": "brigante"
+              }
+            }
           }
         }
       },
@@ -734,6 +1362,17 @@
               },
               "i2": {
                 "label": "2 min"
+              }
+            }
+          },
+          "variant": {
+            "label": "variante",
+            "choices": {
+              "standard": {
+                "label": "standard"
+              },
+              "elite": {
+                "label": "élite"
               }
             }
           }
@@ -935,7 +1574,8 @@
             "summary": "i nemici distrutti lasciano potenziamenti. raccoglili, conservali e attivali.",
             "highlights": [
               "raccogli un potenziamento fluttuante per conservarlo",
-              "attiva con maiusc+1–3 o fai clic su uno spazio"
+              "attiva con maiusc+1–3 o fai clic su uno spazio",
+              "l'accumulatore è un potenziamento che raccoglie parole in un unico carico: spazio aggiunge una parola, spazio a vuoto la rilascia"
             ],
             "details": [
               "puoi conservare fino a tre potenziamenti. due tipi possono essere attivi insieme; riottenere lo stesso tipo accumula il suo timer.",
@@ -943,7 +1583,8 @@
               "gatling: ogni lettera digitata spara un dardo istantaneo.",
               "scudo: una barriera assorbe i colpi per la nave.",
               "automa: sceglie automaticamente il colpo migliore per la minaccia più grande.",
-              "inseguimento: le parole sparate si dirigono verso i bersagli."
+              "inseguimento: le parole sparate si dirigono verso i bersagli.",
+              "l'accumulatore non si accumula e non ha timer. Non spara mai da solo: oltre il limite la nave si sovraccarica distruggendo i nemici vicini, e la partita finisce. Un refuso terminato con spazio resta bloccato finché non lo correggi; Invio lo spara così com'è."
             ],
             "mechanics": {
               "double": {
@@ -965,6 +1606,10 @@
               "homing": {
                 "label": "inseguimento",
                 "summary": "le parole sparate si dirigono dinamicamente verso i bersagli."
+              },
+              "accumulator": {
+                "label": "accumulatore",
+                "summary": "Le parole completate con spazio accumulano carica; premere spazio senza testo rilascia un devastante colpo singolo."
               }
             },
             "controls": {
@@ -976,6 +1621,9 @@
               },
               "i2": {
                 "action": "attiva il potenziamento nello spazio 3"
+              },
+              "i3": {
+                "action": "aggiungi una parola al carico, o rilascialo senza digitare nulla"
               }
             },
             "visuals": {
@@ -993,6 +1641,93 @@
               },
               "powerup-homing": {
                 "label": "inseguitore"
+              },
+              "powerup-accumulator": {
+                "label": "indicatore dell'accumulatore"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "accumulatore"
+              },
+              "i1": {
+                "label": "sovraccarico"
+              }
+            }
+          },
+          "boss": {
+            "label": "la nave madre",
+            "group": "la nave madre",
+            "summary": "Un'enorme nave madre sopraggiunge con il proprio requisito di parole, due mitragliatrici, caccia e mine. Abbattila per vincere lo scontro.",
+            "highlights": [
+              "La nave madre accetta solo parole conformi al requisito corrente, che cambia ogni pochi secondi",
+              "Le sue due mitragliatrici accettano qualsiasi parola: distruggerne una elimina la metà dei proiettili",
+              "Una partita a tempo termina con la nave madre finale: sconfiggila per vincere senza limiti di tempo",
+              "Una partita élite non permette di abbattere la nave madre: sopravvivi e il danno inflitto sarà il tuo punteggio",
+              "Una mitragliatrice distrutta viene ricostruita dopo una pausa, segnalata da un conteggio visibile"
+            ],
+            "details": [
+              "Nella modalità senza fine, una nave madre appare dopo diverse ondate ordinarie e il gioco riprende quando cade. Ciascuna è più resistente della precedente.",
+              "Nella modalità a tempo, c'è una sola nave madre allo scadere del tempo. Sconfiggerla conferisce la vittoria; la distruzione della propria nave è una sconfitta.",
+              "Il distintivo sopra la nave indica il requisito attuale. Al cambio, il precedente resta valido un istante per convalidare i colpi già in volo.",
+              "I proiettili delle mitragliatrici non hanno lettere e non si possono abbattere: scansali. Uno scudo assorbe un'intera raffica come un colpo singolo.",
+              "I caccia serpeggiano sul campo e schivano i tuoi tiri, ma non le esplosioni. Non speronano mai e non hanno requisiti.",
+              "La bomba di parole danneggia poco la nave madre e le torrette, ma ripulisce missili e proiettili e distrugge i caccia. La carica dell'accumulatore ignora i requisiti.",
+              "Mentre la nave madre è presente, solo gli asteroidi compaiono spontaneamente. Le navette di soccorso continuano ad arrivare.",
+              "Una partita élite inizia direttamente con la nave madre e dura lo stesso tempo per ogni difficoltà. Resistere fino alla fine supera la sfida.",
+              "L'indicatore accanto alla tua nave misura il danno inflitto, non la salute residua, e non si riempie mai del tutto.",
+              "Una mitragliatrice distrutta resta inattiva un tempo e poi mostra un conteggio di 15 secondi prima di fare fuoco di nuovo. Difficoltà maggiori riparano prima."
+            ],
+            "mechanics": {
+              "mothership": {
+                "label": "nave madre",
+                "summary": "Una nave mastodontica dalla salute limitata, mostrata in un indicatore accanto al tuo."
+              },
+              "requirements": {
+                "label": "requisito mutevole",
+                "summary": "La parola richiesta cambia ogni pochi secondi, più velocemente a difficoltà superiori."
+              },
+              "gatlings": {
+                "label": "mitragliatrici",
+                "summary": "Due bocche da fuoco che sparano raffiche sull'area. Una volta distrutte, smettono di sparare."
+              },
+              "dogfighters": {
+                "label": "caccia da scontro",
+                "summary": "Piccole navi senza lettere che virano, schivano i colpi e sparano brevi raffiche."
+              },
+              "milestones": {
+                "label": "traguardi",
+                "summary": "Le partite senza fine incontrano una nave madre ogni poche ondate; quelle a tempo terminano con essa."
+              },
+              "elite": {
+                "label": "partita élite",
+                "summary": "La nave madre è indistruttibile. Sopravvivi fino allo scadere del tempo; il danno inflitto è il tuo punteggio."
+              },
+              "regeneration": {
+                "label": "ricostruzione mitragliatrice",
+                "summary": "Una mitragliatrice distrutta viene riparata dopo una pausa accompagnata da un conto alla rovescia visibile."
+              }
+            },
+            "visuals": {
+              "mothership-hull": {
+                "label": "nave madre e indicatore scafo"
+              },
+              "boss-gatling": {
+                "label": "raffica di mitragliatrice"
+              },
+              "elite-meter": {
+                "label": "indicatore danno inflitto"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "nave madre"
+              },
+              "i1": {
+                "label": "mitragliatrici"
+              },
+              "i2": {
+                "label": "partita élite"
               }
             }
           }
@@ -1221,6 +1956,267 @@
             }
           }
         }
+      },
+      "marathon": {
+        "help": [
+          "Un libro intero, pagina dopo pagina. Trova ogni errore inserito (fai clic su una parola o usa le frecce, poi Invio) e correggilo sul posto.",
+          "Ogni correzione aggiunge tempo e ogni falso allarme o tentativo errato ne toglie. Quando l'orologio segna zero, la partita finisce.",
+          "Una pagina si supera quando tutti i suoi errori sono corretti o mostrati; supera l'ultima pagina prima dello scadere del tempo per vincere."
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "per iniziare",
+            "group": "per iniziare",
+            "summary": "Correggi un intero libro dalla tua libreria, pagina dopo pagina, prima che scada il tempo.",
+            "highlights": [
+              "Scegli un libro tra la lunghezza minima della difficoltà e 5.000 parole",
+              "Ogni pagina si conclude quando tutti i suoi errori sono corretti o rivelati"
+            ],
+            "details": [
+              "I libri provengono dalle tue raccolte attive; il testo integrale viene scaricato una volta e conservato.",
+              "Non è possibile saltare: una pagina rimane finché tutti i suoi errori non vengono risolti.",
+              "Terminare la partita prima del tempo conta come sconfitta."
+            ],
+            "mechanics": {
+              "pages": {
+                "label": "pagine",
+                "summary": "Circa 150 parole per pagina, con un errore ogni 50, 40 o 30 parole in base alla difficoltà."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "muoviti tra le parole"
+              },
+              "i1": {
+                "action": "segnala la parola selezionata o conferma correzione"
+              }
+            },
+            "visuals": {
+              "page-progress": {
+                "label": "progresso della pagina"
+              },
+              "time-bank": {
+                "label": "banca del tempo"
+              }
+            }
+          },
+          "time-bank": {
+            "label": "banca del tempo",
+            "group": "sopravvivenza",
+            "summary": "L'orologio scorre solo durante il gioco. Le correzioni aggiungono tempo, gli errori ne tolgono, e raggiungere lo zero conclude la partita all'istante.",
+            "highlights": [
+              "Una correzione aggiunge 48, 34 o 29 secondi in base alla difficoltà",
+              "Un falso allarme o una correzione errata toglie tempo"
+            ],
+            "details": [
+              "Facile inizia con 4 minuti, normale con 3 e difficile con 2; la riserva contiene al massimo 7, 5 o 4 minuti.",
+              "Due tentativi errati mostrano la soluzione: la pagina avanza, ma conta come fallimento.",
+              "Selezionare parole e muovere il cursore non consuma mai tempo."
+            ],
+            "mechanics": {
+              "reward": {
+                "label": "correzioni",
+                "summary": "Ogni riparazione aggiunge tempo, fino al limite della riserva."
+              },
+              "penalty": {
+                "label": "errori",
+                "summary": "Un falso allarme costa 4, 9 o 12 secondi; un tentativo errato 5, 12 o 15."
+              }
+            },
+            "visuals": {
+              "time-gain": {
+                "label": "tempo guadagnato"
+              },
+              "time-loss": {
+                "label": "tempo perso"
+              }
+            }
+          },
+          "scoring": {
+            "label": "punteggio",
+            "group": "sopravvivenza",
+            "summary": "Il punteggio è su 1000: premia la precisione delle tue correzioni e il tempo rimasto al termine.",
+            "highlights": [
+              "80% per correzioni rispetto al totale di errori, falsi allarmi e tentativi errati",
+              "20% per il tempo rimasto al termine"
+            ],
+            "details": [
+              "Una partita perfetta conclusa a riserva piena vale 1000 punti.",
+              "Le soluzioni mostrate contano come fallimenti, non come correzioni.",
+              "Se il tempo si esaurisce, il punteggio calcola solo la porzione di libro completata."
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "qualità",
+                "summary": "Correzioni divise per errori inseriti, falsi allarmi e tentativi errati."
+              },
+              "time": {
+                "label": "tempo",
+                "summary": "Tempo residuo oltre la riserva; zero in caso di fallimento."
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "punteggio finale"
+              }
+            }
+          }
+        }
+      },
+      "scroller": {
+        "help": [
+          "Correggi una lettura o un libro intero mentre scorre verso l'alto. Trova ogni errore (fai clic su una parola o usa le frecce, poi Invio) e correggilo prima che la sua riga superi la linea superiore.",
+          "Hai cinque vite. Un falso allarme, una correzione errata o un errore lasciato scorrere via costa una vita ciascuno.",
+          "Le vite tornano con serie di successi, correzioni complesse ed errori luminosi di recupero, una alla volta."
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "per iniziare",
+            "group": "per iniziare",
+            "summary": "Correggi una lettura o un libro intero durante la salita e risolvi ogni errore prima che la riga esca in alto.",
+            "highlights": [
+              "Un errore non risolto che supera la linea superiore costa una vita",
+              "Hai cinque vite e la partita termina non appena si esauriscono"
+            ],
+            "details": [
+              "Non c'è timer: il testo scorre alla velocità fissa della difficoltà e si ferma in pausa.",
+              "Seleziona una parola e premi Invio per segnalarla, poi correggila direttamente sul posto.",
+              "Terminare la partita prima del tempo conta come sconfitta."
+            ],
+            "mechanics": {
+              "scrolling": {
+                "label": "scorrimento",
+                "summary": "Ogni riga resta sullo schermo per lo stesso tempo, a prescindere dalle dimensioni della finestra."
+              },
+              "boundary": {
+                "label": "linea superiore",
+                "summary": "Un errore che supera la linea senza essere risolto è definitivamente perso."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "muoviti tra le parole"
+              },
+              "i1": {
+                "action": "muoviti tra le righe"
+              },
+              "i2": {
+                "action": "segnala la parola selezionata o conferma correzione"
+              }
+            },
+            "visuals": {
+              "boundary": {
+                "label": "linea superiore"
+              },
+              "lives": {
+                "label": "vite"
+              }
+            }
+          },
+          "lives-and-recovery": {
+            "label": "vite e recupero",
+            "group": "sopravvivenza",
+            "summary": "Hai cinque vite. Ciascuna può essere recuperata, ma mai più di una per singola correzione.",
+            "highlights": [
+              "Falso allarme, correzione errata o errore fuggito costano una vita ciascuno",
+              "Dieci correzioni di fila, una correzione complessa o un errore di recupero restituiscono una vita"
+            ],
+            "details": [
+              "Un errore di recupero brilla. Risolvilo al primo tentativo per ottenere una vita; un errore perde l'occasione.",
+              "Ogni vita persa azzera la serie di correzioni consecutive.",
+              "Due tentativi errati mostrano la soluzione; quell'errore non toglierà più vita uscendo dallo schermo."
+            ],
+            "mechanics": {
+              "lives": {
+                "label": "vite",
+                "summary": "Cinque al massimo. Zero conclude immediatamente la partita."
+              },
+              "streak": {
+                "label": "serie",
+                "summary": "Dieci correzioni consecutive restituiscono una vita se ne hai meno di cinque."
+              },
+              "complex": {
+                "label": "correzioni complesse",
+                "summary": "Un errore che richiede più modifiche per essere risolto restituisce una vita."
+              },
+              "recovery": {
+                "label": "errori di recupero",
+                "summary": "Rari e luminosi: risolvine uno al primo colpo per guadagnare una vita."
+              }
+            },
+            "visuals": {
+              "life-pips": {
+                "label": "indicatori di vita"
+              },
+              "recovery-aura": {
+                "label": "alone di recupero"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "occasione di recupero"
+              }
+            }
+          },
+          "passages-and-books": {
+            "label": "brani e libri",
+            "group": "gioco",
+            "summary": "La modalità brano riproduce un estratto; la modalità libro riproduce un intero volume dall'inizio alla fine.",
+            "highlights": [
+              "I brani si susseguono a turno in ogni partita",
+              "I libri vengono scelti tra quelli adatti alla difficoltà"
+            ],
+            "details": [
+              "Un brano è un testo autentico nel suo ordine originale, scelto in base alla difficoltà.",
+              "Un libro viene scaricato una sola volta e giocato dalla prima all'ultima parola.",
+              "Un libro divenuto non compatibile non viene sostituito in corsa."
+            ],
+            "mechanics": {
+              "passages": {
+                "label": "brani",
+                "summary": "Nessuna scelta né salto: il successivo a turno."
+              },
+              "books": {
+                "label": "libri",
+                "summary": "Una partita lunga: un libro intero, per un'ora o più."
+              }
+            },
+            "visuals": {
+              "source": {
+                "label": "fonte"
+              }
+            }
+          },
+          "scoring": {
+            "label": "punteggio",
+            "group": "sopravvivenza",
+            "summary": "Il punteggio è su 1000: calcola la precisione delle correzioni e le vite rimaste al termine.",
+            "highlights": [
+              "80% per correzioni rispetto a errori incontrati, falsi allarmi e tentativi errati, pesato sul percorso",
+              "20% per le vite rimaste al termine"
+            ],
+            "details": [
+              "Completare l'intero testo assegna il massimo; fallire calcola solo la porzione percorsa senza bonus vite.",
+              "Le soluzioni rivelate e gli errori perduti non contano mai come correzioni.",
+              "Non esistono combo o moltiplicatori."
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "qualità",
+                "summary": "Correzioni divise per errori incontrati, falsi allarmi e tentativi errati."
+              },
+              "lives": {
+                "label": "vite",
+                "summary": "Vite rimaste su cinque; zero in caso di fallimento."
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "punteggio finale"
+              }
+            }
+          }
+        }
       }
     },
     "minutes_choice": "{count} min"
@@ -1231,13 +2227,17 @@
       "gatling": "gatling",
       "shield": "scudo",
       "automaton": "automa",
-      "homing": "inseguimento"
+      "homing": "inseguimento",
+      "accumulator": "accumulatore"
     },
     "stored": "{name} conservato · maiusc+{slot} per usarlo",
     "storage_full": "deposito pieno: {name} perso",
     "nothing_stored": "nulla conservato qui",
     "busy": "ce ne sono già due attivi: {name} aspetta",
-    "cant_use": "{name} non può essere usato"
+    "cant_use": "{name} non può essere usato",
+    "on": "{name} attivo",
+    "stacked": "{name} cumulato",
+    "running": "{name} è già attivo"
   },
   "constraints": {
     "min_length": "{value}+ lettere",
@@ -1293,21 +2293,38 @@
       "bomb": "bomba!",
       "bomb_not_ready": "la bomba non è ancora carica",
       "gatling": "fuoco rapido · {word}",
-      "shield_absorb": "lo scudo ha assorbito il colpo di {source}!"
+      "shield_absorb": "lo scudo ha assorbito il colpo di {source}!",
+      "accumulated": "{word} · aggiunto al carico, +{power}",
+      "held_typo": "{word} · refuso trattenuto: correggilo o premi Invio per spararlo così com’è",
+      "pending": "{word} · corretto: premere di nuovo spazio lo invia al caricatore",
+      "routed": "{word} · inviato al caricatore",
+      "released": "carico rilasciato · {power} danni",
+      "nothing_charged": "ancora nulla di caricato: digita prima una parola",
+      "overload": "sovraccarico!",
+      "boss_incoming": "la nave madre si avvicina",
+      "boss_requirement": "la nave madre ora richiede {requirement}",
+      "boss_gatling_down": "gatling {side} distrutta",
+      "boss_defeated": "la nave madre è stata distrutta",
+      "dogfighter_down": "caccia distrutto",
+      "boss_gatling_rebuilding": "gatling {side} in ricostruzione",
+      "boss_gatling_back": "la gatling {side} è tornata",
+      "boss_survived": "tempo scaduto: hai resistito contro la nave madre"
     },
     "powerup_help": {
       "double": "ogni colpo viene sparato due volte",
       "gatling": "ogni lettera spara un dardo",
       "shield": "assorbe alcuni colpi al posto tuo",
       "automaton": "sparare sceglie il colpo migliore contro la minaccia peggiore",
-      "homing": "le parole sparate seguono i nemici"
+      "homing": "le parole sparate seguono i nemici",
+      "accumulator": "spazio aggiunge una parola al carico · spazio senza nulla di digitato lo rilascia"
     },
     "powerup_label": {
       "double": "doppio",
       "gatling": "gatling",
       "shield": "scudo",
       "automaton": "automa",
-      "homing": "inseguimento"
+      "homing": "inseguimento",
+      "accumulator": "accumulatore"
     }
   },
   "castle_notes": {
@@ -1321,7 +2338,121 @@
     "already_solid": "già solido",
     "wrong_kind_of_brick": "tipo di mattone sbagliato",
     "nobody_to_drop_it_on": "non c'è nessuno su cui lasciarlo cadere",
+    "bash_no_target": "nessun nemico abbastanza vicino da colpire",
     "two_are_running_already": "ce ne sono già due attivi",
-    "nothing_stored_there": "nulla conservato qui"
+    "nothing_stored_there": "nulla conservato qui",
+    "crushed": {
+      "brute": "ha schiacciato un bruto",
+      "sapper": "ha schiacciato un guastatore",
+      "catapult": "ha distrutto una catapulta",
+      "operator": "ha abbattuto un operatore",
+      "anarchist": "ha schiacciato un anarchico",
+      "giant": "ha abbattuto un gigante",
+      "rogue": "ha abbattuto un brigante"
+    },
+    "hit": {
+      "brute": "ha colpito un bruto",
+      "sapper": "ha colpito un guastatore",
+      "catapult": "ha colpito una catapulta",
+      "operator": "ha colpito un operatore",
+      "anarchist": "ha colpito un anarchico",
+      "giant": "ha colpito un gigante",
+      "rogue": "ha colpito un brigante"
+    },
+    "hit_stunned": {
+      "brute": "ha colpito un bruto · stordito",
+      "sapper": "ha colpito un guastatore · stordito",
+      "catapult": "ha colpito una catapulta · stordita",
+      "operator": "ha colpito un operatore · stordito",
+      "anarchist": "ha colpito un anarchico · stordito",
+      "giant": "ha colpito un gigante · stordito",
+      "rogue": "ha colpito un brigante · stordito"
+    },
+    "dropped_stored": {
+      "brute": "il bruto ha lasciato cadere {label} · maiusc+{slot} per usare",
+      "sapper": "il guastatore ha lasciato cadere {label} · maiusc+{slot} per usare",
+      "catapult": "la catapulta ha lasciato cadere {label} · maiusc+{slot} per usare",
+      "operator": "l'operatore ha lasciato cadere {label} · maiusc+{slot} per usare",
+      "anarchist": "l'anarchico ha lasciato cadere {label} · maiusc+{slot} per usare",
+      "giant": "il gigante ha lasciato cadere {label} · maiusc+{slot} per usare",
+      "rogue": "il brigante ha lasciato cadere {label} · maiusc+{slot} per usare"
+    },
+    "dropped_full": {
+      "brute": "il bruto ha lasciato cadere {label}, ma il deposito è pieno",
+      "sapper": "il guastatore ha lasciato cadere {label}, ma il deposito è pieno",
+      "catapult": "la catapulta ha lasciato cadere {label}, ma il deposito è pieno",
+      "operator": "l'operatore ha lasciato cadere {label}, ma il deposito è pieno",
+      "anarchist": "l'anarchico ha lasciato cadere {label}, ma il deposito è pieno",
+      "giant": "il gigante ha lasciato cadere {label}, ma il deposito è pieno",
+      "rogue": "il brigante ha lasciato cadere {label}, ma il deposito è pieno"
+    },
+    "laid_many": "{count, plural, one {# mattone} many {# mattoni} other {# mattoni}}",
+    "powerup_on": "attivo",
+    "powerup_stacked": "cumulato",
+    "attackers_stunned": "{count, plural, one {# assalitore stordito} many {# assalitori storditi} other {# assalitori storditi}}",
+    "section_mended": "{section} riparata",
+    "shot_interrupted": "colpo interrotto",
+    "cannot_build": "nulla da costruire qui fuori",
+    "alert": {
+      "catapult_destroyed": "una catapulta è stata distrutta",
+      "repair_crew": "una squadra si dirige alle macerie",
+      "repair_done": "una catapulta è stata ricostruita",
+      "repair_failed": "la squadra di riparazione è caduta: le macerie rimangono",
+      "dynamite_placed": "dinamite piazzata a: {section}",
+      "fire_started": "incendio a: {section}",
+      "critical_danger": "la {section} è in pericolo",
+      "base_ready": "la {section} è pronta a inviare soldati",
+      "breach": "un brigante è all'interno",
+      "floor_lost": "un piano è caduto",
+      "king_in_danger": "il re è in pericolo",
+      "king_captured": "il re è stato rapito: ferma chi lo trasporta",
+      "king_dropped": "il re è a terra: raggiungilo",
+      "king_escorting": "hai il re: scortalo di nuovo al trono",
+      "king_safe": "il re è al sicuro",
+      "blaze": "incendio nella stanza {floor}"
+    },
+    "dynamite_disarmed": "dinamite disinnescata",
+    "water_filled": "+{added} d'acqua · {water}/{capacity}",
+    "water_overflow": "+{added} d'acqua · {lost} versata · {water}/{capacity}",
+    "not_enough_water": "il secchio necessita di {cost} d'acqua per versare",
+    "nothing_burning": "nulla brucia lì",
+    "water_poured": "incendio spento",
+    "bucket_armed": "secchio pronto · spazio versa su una sezione in fiamme",
+    "ladder_pushed": "scala respinta dal muro",
+    "ladder_broken": "scala distrutta",
+    "grapple_cut": "rampino tagliato e liberato",
+    "knocked_down": "buttato giù",
+    "brick_missed": "mancato",
+    "out_of_reach": "fuori portata",
+    "nothing_to_push": "nulla da respingere o tagliare qui",
+    "resisted": "ha resistito: parola o forza insufficiente",
+    "reloaded": "un mattone in mano",
+    "already_holding": "stai già tenendo un mattone",
+    "empty_handed": "nulla in mano: spazio o invio prende un mattone",
+    "cannot_throw_now": "non ora",
+    "picked_up": "raccolto",
+    "nothing_to_pick_up": "nessun mattone lì",
+    "too_far": "troppo lontano: avvicinati",
+    "no_stairs_here": "nessuna scala, porta o scala a pioli qui",
+    "fell_from_line": "caduto dalla corda",
+    "slipped": "scivolato sul pavimento bagnato",
+    "no_bucket": "prendi prima il secchio al pozzo",
+    "bucket_taken": "secchio preso: fai clic sul pozzo per riempirlo",
+    "bucket_empty": "il secchio è vuoto: riempilo al pozzo",
+    "bucket_full": "il secchio è pieno",
+    "bucket_filled": "secchio pieno: portalo all'incendio",
+    "filling": "riempimento: rimani vicino al pozzo",
+    "filling_stopped": "riempimento interrotto: l'acqua è andata perduta",
+    "doused": "incendio spento",
+    "nothing_to_pour_on": "nulla brucia lì",
+    "no_anchor_there": "nessun punto edificabile lì",
+    "barricade_started": "costruzione iniziata: rimani accanto",
+    "barricade_built": "barricata costruita",
+    "barricade_broken": "una barricata si è rotta",
+    "barricade_cleared": "barricata smantellata",
+    "not_enough_bricks": "mattoni insufficienti nella scorta",
+    "king_escorting": "scorta del re verso il trono",
+    "king_secured": "il re è al sicuro",
+    "king_needs_no_help": "il re non ha bisogno d'aiuto"
   }
 }

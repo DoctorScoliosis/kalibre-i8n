@@ -147,6 +147,22 @@
       "Mm, olá. Sou a Libby. Que bom ver você.",
       "Oi! Libby, a tecla L. Desculpe, cochilei."
     ],
+    "yawn": [
+      "*bocejo*… minhas pálpebras estão pesadas…",
+      "*boceeejo*… tão calmo e acolhedor…",
+      "*bocejo*… já estou adormecendo…"
+    ],
+    "earlyWake": [
+      "Já? Eu estava começando a pegar no sono.",
+      "Mmh? Acordada tão cedo?",
+      "Já? Eu tinha acabado de cochilar.",
+      "De pé já? Meus olhos mal tinham se fechado."
+    ],
+    "overnightSleep": [
+      "*ronronar suave*… descansando em paz a noite toda…",
+      "*respiração serena*… sono profundo durante toda a noite…",
+      "Zzz… sete horas de descanso ininterrupto…"
+    ],
     "pet": [
       "Prrr…",
       "Mm, que gostoso.",
@@ -189,6 +205,18 @@
       "Mm… isso faz cócegas… zzz",
       "Zzz… pfft… zzz"
     ],
+    "laughingFit": [
+      "Pfft— hahahaha! Pare! Sobrecarga do sistema… ficando offline…",
+      "Hahaha! Minha compostura… totalmente arruinada… desligando…",
+      "Ahaha! É demais! Buffer interno cheio… desmoronando…",
+      "Hehe! Chega, eu lhe imploro! Modo de segurança… ativando…"
+    ],
+    "reboot": [
+      "Sistema restaurado. Agora vamos voltar à digitação correta, por favor?",
+      "De volta à ativa. Registrei um protesto formal contra cócegas.",
+      "Diagnósticos normais. Nunca mais falaremos sobre esse episódio.",
+      "Sino tocou, postura alinhada. Pronta quando você quiser."
+    ],
     "updateReady": [
       "o kalibre v{version} está pronto. O recarregamento está no rodapé, quando quiser.",
       "Uma nova versão, v{version}, está esperando. Recarregue pelo rodapé quando for conveniente.",
@@ -209,6 +237,30 @@
       "Algo novo: o {item}. Clique com o botão direito em mim, por favor.",
       "Eu estava de olho no {item}. Clique com o botão direito em mim!"
     ],
+    "newItem_hat": [
+      "Um chapéu novo: o {item}. Clique com o botão direito em mim para experimentar.",
+      "O {item}. Um chapéu adorável para usar."
+    ],
+    "newItem_face": [
+      "Um novo estilo de rosto: {item}. Clique com o botão direito em mim para experimentar.",
+      "O {item}. Um visual renovado para o meu rosto."
+    ],
+    "newItem_necklace": [
+      "Um colar novo: o {item}. Clique com o botão direito em mim para experimentar.",
+      "O {item}. Combinaria perfeitamente comigo."
+    ],
+    "newItem_bracelet": [
+      "Uma pulseira nova: a {item}. Clique com o botão direito em mim para experimentar.",
+      "A {item}. Um belo detalhe para o meu pulso."
+    ],
+    "newItem_pants": [
+      "Calças novas: {item}. Clique com o botão direito em mim para experimentar.",
+      "{item}. Acredito que ficariam muito elegantes em mim."
+    ],
+    "newItem_background": [
+      "Um novo ladrilho de fundo: {item}. Clique com o botão direito em mim para experimentar.",
+      "O fundo {item}. Ele emoldura o ambiente com elegância."
+    ],
     "newItems": [
       "{count} coisas novas para experimentar! Clique com o botão direito em mim.",
       "{count} coisas novas para o meu guarda-roupa! Clique com o botão direito em mim."
@@ -224,6 +276,26 @@
     "newCardItem": [
       "Algo novo para seu cartão: o {name}. Seu perfil → seu cartão.",
       "O {name}, para seu cartão de perfil. Vai combinar com você."
+    ],
+    "newCardItem_border": [
+      "Uma borda nova para o seu cartão: a {name}. Seu perfil → seu cartão.",
+      "A borda {name}. Ela emoldura seu cartão com muita elegância."
+    ],
+    "newCardItem_frame": [
+      "Uma moldura de foto nova para o seu cartão: a {name}. Seu perfil → seu cartão.",
+      "A moldura {name}. Ficaria excelente em seu retrato."
+    ],
+    "newCardItem_aura": [
+      "Uma aura nova para o seu cartão: a {name}. Seu perfil → seu cartão.",
+      "A aura {name}. Combinaria muito bem com o seu cartão."
+    ],
+    "newCardItem_backdrop": [
+      "Um cenário novo para o seu cartão: o {name}. Seu perfil → seu cartão.",
+      "O cenário {name}. Ele valoriza seu cartão com sofisticação."
+    ],
+    "newCardItem_sticker": [
+      "Uma figurinha nova para o seu cartão: a {name}. Seu perfil → seu cartão.",
+      "A figurinha {name}. Daria um toque charmoso ao seu cartão."
     ],
     "newCardItems": [
       "{count} coisas novas para seu cartão. Seu perfil → seu cartão.",
@@ -244,6 +316,26 @@
     "newCarPart": [
       "Algo novo para seu carro de corrida: o {name}. Seu perfil → seu cartão → garagem.",
       "O {name}, para seu carro. Vai combinar com você."
+    ],
+    "newCarPart_body": [
+      "Uma carroceria nova: a {name}. Seu perfil → seu cartão → garagem.",
+      "A carroceria {name}. Faria muito bonito na sua garagem."
+    ],
+    "newCarPart_paint": [
+      "Uma nova cor de pintura: {name}. Seu perfil → seu cartão → garagem.",
+      "A pintura {name}. Uma tonalidade refinada para o seu carro."
+    ],
+    "newCarPart_livery": [
+      "Um novo grafismo: {name}. Seu perfil → seu cartão → garagem.",
+      "O grafismo {name}. Um estilo distinto para o seu carro."
+    ],
+    "newCarPart_wheels": [
+      "Novas rodas para o seu carro: {name}. Seu perfil → seu cartão → garagem.",
+      "As rodas {name}. Elas assentariam muito bem no seu carro."
+    ],
+    "newCarPart_trail": [
+      "Um novo rastro para o seu carro: {name}. Seu perfil → seu cartão → garagem.",
+      "O rastro {name}. Ficaria deslumbrante atrás do seu carro."
     ],
     "newCarParts": [
       "{count} peças novas para seu carro de corrida. Seu perfil → seu cartão → garagem.",

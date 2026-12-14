@@ -16,9 +16,9 @@
       "sans-serif"
     ],
     "reviewed": "machine",
-    "revision": 6,
-    "version": "2026-10-21",
-    "changes": "Translated adaptive passage-budget settings"
+    "revision": 7,
+    "version": "2026-12-05",
+    "changes": "Completed all 5,558 messages (machine translation, not native-reviewed); corrected the physical key charm to llave"
   },
   "strings": {
     "about": {
@@ -138,6 +138,9 @@
         "tickled": "haz cosquillas a tu compañero {count, plural, one {# vez} many {# veces} other {# veces}}",
         "pokedTooMuch": "da ocho toques seguidos a tu compañero rápidamente",
         "armLifted": "levanta el brazo colgante de la página «Acerca de»",
+        "petsToSleep": "acaricia a tu compañero para que se duerma {count, plural, one {# vez} many {# veces} other {# veces}}",
+        "earlyWakes": "despierta a tu compañero poco después de dormirse {count, plural, one {# vez} many {# veces} other {# veces}}",
+        "overnightSleep": "deja dormir a tu compañero durante {hours, plural, one {# hora} many {# horas} other {# horas}} por la noche en la página de información",
         "quickRestarts": "reinicia Kalibre {count, plural, one {# vez} many {# veces} other {# veces}} rápidamente, dando toques o haciendo cosquillas a tu compañero entre medias",
         "racesDone": "termina {count, plural, one {# carrera} many {# carreras} other {# carreras}}",
         "raceWins": "gana una {difficulty, select, easy {carrera fácil } normal {carrera normal } hard {carrera difícil } other {carrera }}{mode, select, sprint {sprint} endurance {de resistencia} grand_prix {gran premio} other {}} {solo, select, true {en solitario} false {en tu red} other {}}",
@@ -179,6 +182,9 @@
       "wpm-80": {
         "name": "veloz"
       },
+      "wpm-90": {
+        "name": "noventa palabras"
+      },
       "wpm-100": {
         "name": "tres cifras"
       },
@@ -212,6 +218,9 @@
       "words-10k": {
         "name": "diez mil palabras"
       },
+      "words-50k": {
+        "name": "cincuenta mil"
+      },
       "words-100k": {
         "name": "cien mil palabras"
       },
@@ -239,6 +248,9 @@
       "sustained-10": {
         "name": "resistencia"
       },
+      "sustained-15": {
+        "name": "quince minutos"
+      },
       "sustained-20": {
         "name": "el largo recorrido"
       },
@@ -254,6 +266,9 @@
       "book-finished": {
         "name": "hasta la última página"
       },
+      "books-3": {
+        "name": "trilogía"
+      },
       "books-5": {
         "name": "nunca lo soltaste"
       },
@@ -266,6 +281,9 @@
       "mastered-25": {
         "name": "remendado"
       },
+      "mastered-50": {
+        "name": "cincuenta corregidos"
+      },
       "mastered-100": {
         "name": "como nuevo"
       },
@@ -277,6 +295,9 @@
       },
       "drills-10": {
         "name": "practicado"
+      },
+      "drills-25": {
+        "name": "sargento de instrucción"
       },
       "drills-100": {
         "name": "la práctica hace"
@@ -402,34 +423,44 @@
         "name": "corrector jefe"
       },
       "buffet-host": {
-        "name": "anfitrión del bufé"
+        "name": "anfitrión del bufé",
+        "says": "mantén un bufé de Feed abierto durante 5 minutos"
       },
       "full-house": {
-        "name": "casa llena"
+        "name": "casa llena",
+        "says": "completa 50 pedidos del bufé en Feed en total"
       },
       "no-hints": {
-        "name": "sin pistas"
+        "name": "sin pistas",
+        "says": "aguanta 3 minutos como comensal exigente en Feed sin darle una palabra con pista"
       },
       "station-down": {
-        "name": "estación abatida"
+        "name": "estación abatida",
+        "says": "destruye una estación espacial en Space"
       },
       "shrapnel-storm": {
-        "name": "tormenta de metralla"
+        "name": "tormenta de metralla",
+        "says": "destruye 3 enemigos con la metralla de una mina en Space"
       },
       "stacked": {
-        "name": "acumulado"
+        "name": "acumulado",
+        "says": "activa dos mejoras a la vez en Space"
       },
       "autopilot-ace": {
-        "name": "as del piloto automático"
+        "name": "as del piloto automático",
+        "says": "destruye 10 enemigos con el autómata en Space en total"
       },
       "dazed": {
-        "name": "aturdido y confundido"
+        "name": "aturdido y confundido",
+        "says": "aturde a 25 atacantes en Castle en total"
       },
       "spoils-of-war": {
-        "name": "botín de guerra"
+        "name": "botín de guerra",
+        "says": "usa 10 mejoras en Castle en total"
       },
       "clean-sweep": {
-        "name": "limpieza total"
+        "name": "limpieza total",
+        "says": "corrige todos los errores de un texto en Spot sin señalar ninguna palabra correcta"
       },
       "race-first": {
         "name": "en sus marcas"
@@ -674,6 +705,15 @@
       "word-bomb": {
         "name": "a lo grande"
       },
+      "sweet-dreams": {
+        "name": "dulces sueños"
+      },
+      "early-wake": {
+        "name": "¿ya?"
+      },
+      "overnight-sleep": {
+        "name": "profundamente dormido"
+      },
       "achievement_badges": {
         "secret": "secreto",
         "kind": "{kind}",
@@ -697,6 +737,38 @@
         "badges": "insignias",
         "extras": "extras",
         "sections_label": "secciones de logros"
+      },
+      "siege-breaker": {
+        "name": "rompedor de asedios",
+        "says": "destruye 10 catapultas en Castle en total"
+      },
+      "bomb-disposal": {
+        "name": "desactivación de bombas",
+        "says": "desarma 25 cartuchos de dinamita en Castle en total"
+      },
+      "bucket-brigade": {
+        "name": "cadena de cubos",
+        "says": "apaga 25 fuegos en Castle en total"
+      },
+      "giant-killer": {
+        "name": "matagigantes",
+        "says": "derriba a un gigante en Castle"
+      },
+      "reinforcements": {
+        "name": "refuerzos",
+        "says": "envía a 100 soldados en Castle en total"
+      },
+      "king-safe": {
+        "name": "rey a salvo",
+        "says": "gana una escalada en Castle"
+      },
+      "off-the-wall": {
+        "name": "fuera del muro",
+        "says": "empuja 20 escaleras fuera de la torre en Castle en total"
+      },
+      "cut-loose": {
+        "name": "soltar amarras",
+        "says": "corta 20 ganchos de agarre en Castle en total"
       }
     },
     "cards": {
@@ -721,12 +793,19 @@
         "what_your_card_wears": "lo que lleva tu tarjeta",
         "colour": "color de {tokenLabel}",
         "theme_default_colour": "color predeterminado del tema",
+        "rotate_left": "girar a la izquierda",
+        "rotate_right": "girar a la derecha",
+        "scale_smaller": "más pequeño",
+        "scale_bigger": "más grande",
         "delete_sticker": "eliminar pegatina",
         "sticker_arrows_move_it_and": "pegatina de {name}: las flechas la mueven, [ y ] la giran, Supr la quita; selecciónala para cambiar su color y tamaño",
         "selected_sticker_s_colour": "color de la pegatina seleccionada",
+        "blend_into": "fundir con",
+        "showcase_achievements": "mostrar logros",
         "add_a_sticker": "añadir una pegatina de {name}",
         "a_secret_sticker": "una pegatina secreta",
         "a_card_shows_at_most": "una tarjeta muestra como máximo {MAX_SHOWCASE}",
+        "a_card_holds_at_most_stickers": "una tarjeta admite como máximo {max} pegatinas",
         "remove_every_sticker": "quitar todas las pegatinas",
         "nothing_to_show_off_yet": "Todavía no hay nada que presumir. Tus logros aparecerán aquí a medida que los consigas.",
         "tabs": {
@@ -1037,7 +1116,8 @@
         "usual_livery_colour": "color habitual de la decoración",
         "livery_colour_2": "color de la decoración",
         "this_is_your_car_on": "Este es tu coche en la pista y para todo el mundo que compite contigo. Solo lleva piezas que hayas conseguido.",
-        "your_race_car": "tu coche de carreras"
+        "your_race_car": "tu coche de carreras",
+        "open_garage": "abrir garaje"
       }
     },
     "chrome": {
@@ -1055,6 +1135,7 @@
       },
       "curtain": {
         "fetching": "descargando los libros y el diccionario, solo esta vez",
+        "report_problem": "notificar un problema",
         "taking_longer": "esto está tardando más de lo habitual…",
         "reload": "recargar",
         "books_downloading": "los libros todavía se están descargando. puedes empezar ya y terminarán en segundo plano.",
@@ -1062,7 +1143,15 @@
         "still_loading": "todavía está cargando. comprueba la conexión y vuelve a cargar. una vez cargado aquí, kalibre funciona sin conexión.",
         "older_tab": "kalibre está abierto en otra pestaña, con una versión anterior. cierra esa pestaña y esta continuará.",
         "couldnt_load": "kalibre no ha podido cargar. comprueba la conexión y vuelve a cargar.",
-        "browser_too_old": "este navegador es demasiado antiguo para kalibre. una versión reciente de Chrome, Edge, Firefox o Safari funcionará."
+        "browser_too_old": "este navegador es demasiado antiguo para kalibre. una versión reciente de Chrome, Edge, Firefox o Safari funcionará.",
+        "go_back_to_previous": "volver a v{version}",
+        "fact_label": "¿sabías que…?",
+        "fact_category_keyboards": "teclados",
+        "fact_category_typing": "mecanografía",
+        "fact_category_linguistics": "lingüística",
+        "fact_category_literature": "literatura",
+        "fact_category_features": "kalibre",
+        "fact_category_general": "curiosidades"
       },
       "footer": {
         "shortcuts": "atajos de teclado",
@@ -1083,6 +1172,13 @@
       "pwa": {
         "ios": "En iPhone y iPad, añade kalibre a la pantalla de inicio (en Safari: compartir → añadir a pantalla de inicio). Se abre a pantalla completa y conserva sus datos, mientras que una pestaña de Safari puede perderlos después de 7 días sin visitarla.",
         "generic": "Añade kalibre a la pantalla de inicio (menú del navegador → añadir a pantalla de inicio, o instalar). Una vez instalado, se abre a pantalla completa y el navegador está más preparado para conservar sus datos."
+      },
+      "device_gate": {
+        "document_title": "kalibre · se necesita una pantalla más grande",
+        "title": "kalibre necesita una pantalla más grande",
+        "phone": "los teléfonos no son compatibles. la superficie de mecanografía, las herramientas y los juegos de kalibre necesitan más espacio del que puede ofrecer un teléfono.",
+        "platforms": "usa un ordenador, o una tableta con teclado.",
+        "keyboard": "se recomienda un teclado físico: la mecanografía a ciegas lo necesita, y las pruebas y los juegos son más justos con uno."
       },
       "misc": {
         "kalibre_about": "kalibre, acerca de",
@@ -1124,7 +1220,19 @@
         "badge_in_update": "en esta actualización",
         "badge_current": "actual",
         "notes_not_yet": "las notas de esta versión aparecerán cuando esté instalada.",
-        "stays_at": "v{current} permanece en {link} durante un tiempo; abre allí una copia de seguridad para seguir usándola."
+        "stays_at": "v{current} permanece en {link} durante un tiempo; abre allí una copia de seguridad para seguir usándola.",
+        "changelog_title": "registro de cambios",
+        "view_all_releases": "ver registro de cambios completo",
+        "view_latest_only": "ver solo la última actualización",
+        "historical_releases_count": "{count} {count, plural, one {versión anterior} many {versiones anteriores} other {versiones anteriores}}",
+        "update_ready_unknown": "hay una actualización lista",
+        "update_available": "v{version} está disponible · descargar",
+        "updated_elsewhere": "kalibre se ha actualizado en otra pestaña · recargar",
+        "download_to": "descargar v{version}",
+        "update_meta_not_downloaded": "tamaño de la descarga: ~{size} · todavía no está descargada, y no cambia nada hasta que actualices.",
+        "update_meta_not_downloaded_unsized": "todavía no está descargada, y no cambia nada hasta que actualices.",
+        "downloading": "descargando…",
+        "download_failed": "la descarga no se completó. no ha cambiado nada."
       },
       "brand": {
         "kanary_preview_build_notice": "aviso de la versión preliminar de kanary",
@@ -1249,7 +1357,19 @@
         "select_the_details_below_to": "selecciona los detalles de abajo para copiarlos",
         "kalibre_couldn_t_start": "kalibre no ha podido iniciarse",
         "what_you_ve_saved_is": "lo que has guardado sigue en este navegador: volver a iniciar no lo toca.",
-        "send_details": "si sigue ocurriendo, envía los detalles a {address}."
+        "send_details": "si sigue ocurriendo, envía los detalles a {address}.",
+        "previous_version_available": "la versión anterior de kalibre (v{version}) todavía está descargada en este dispositivo.",
+        "rollback_keeps_data": "volver atrás cambia los archivos de la app, no tus datos guardados. si la versión anterior indica que tus datos son más recientes, restaura la copia previa a la actualización.",
+        "go_back_to": "volver a v{version}",
+        "confirm_go_back_to": "sí, volver a v{version}",
+        "going_back": "volviendo atrás…",
+        "couldn_t_go_back": "no se pudo volver atrás: {error}",
+        "previous_version_unavailable": "la versión anterior ya no está disponible",
+        "previous_version_missing": "la versión anterior de kalibre (v{version}) ya no está guardada en este dispositivo, así que no hay nada a lo que volver.",
+        "restored_build_note": "esta copia de kalibre se ha restaurado desde una versión anterior, y tus datos guardados son más recientes de lo que puede abrir. vuelve a la última versión para abrir tus datos.",
+        "return_to_latest": "volver a la última versión",
+        "returning": "volviendo a la última versión…",
+        "couldn_t_return": "no se pudo volver a la última versión: {error}"
       },
       "update_gate": {
         "carry_on": "continuar",
@@ -1280,6 +1400,10 @@
           "offline": "sin conexión",
           "self-hosted": "autoalojado"
         }
+      },
+      "keyboard_note": {
+        "text": "kalibre funciona mejor con un teclado físico. conecta uno y pulsa cualquier tecla: esta nota desaparecerá.",
+        "dismiss": "descartar"
       }
     },
     "commands": {
@@ -1512,10 +1636,13 @@
       "modal": {
         "language_reload_title": "¿cambiar de idioma?",
         "language_reload_body": "kalibre se recarga para cambiar de idioma. guarda antes lo que estés haciendo: una prueba en curso, un texto que estés escribiendo o cambios de tema que no se hayan guardado se perderán.",
-        "close_named": "cerrar {title}"
+        "close_named": "cerrar {title}",
+        "headerless_accessible_name_required": "Los modales sin encabezado requieren un nombre accesible."
       },
       "translation": {
-        "not_checked_yet": "(todavía no revisado por un hablante nativo)"
+        "not_checked_yet": "(todavía no revisado por un hablante nativo)",
+        "progress": "progreso de la traducción: {percent}%",
+        "remaining": "{count, plural, one {# mensaje aún en inglés} many {# mensajes aún en inglés} other {# mensajes aún en inglés}}"
       },
       "colour_picker": {
         "saturation_and_brightness": "saturación y brillo",
@@ -1800,6 +1927,22 @@
           "¡Hola! Cal al habla. Despejado y con buena tecla.",
           "¡Despierto! Despierto. Totalmente despierto. Hola, soy Cal."
         ],
+        "yawn": [
+          "*bostezo*… me está entrando mucho sueño…",
+          "*bostezo* Qué a gusto… se me cierran los ojos…",
+          "*bosteezo*… das las mejores caricias en la cabeza…"
+        ],
+        "earlyWake": [
+          "¿Ya? Pero si me acababa de acurrucar…",
+          "Mmm… ¿despierto otra vez tan pronto?",
+          "¿Cómo—? ¡Pero si me acabas de arropar!",
+          "¿Ya? Apenas me dio tiempo a empezar a soñar…"
+        ],
+        "overnightSleep": [
+          "*ronquido*… mmm… sigo profundamente dormido… qué noche tan tranquila…",
+          "*respiración suave*… siete horas de dulces sueños… zzz…",
+          "Zzz… qué noche tan reparadora… profundamente dormido…"
+        ],
         "pet": [
           "Prrrr…",
           "Mmm, justo ahí.",
@@ -1842,6 +1985,18 @@
           "Ronquido… jejeje… zzz",
           "Zzz… no la… jeje… tecla… zzz"
         ],
+        "laughingFit": [
+          "¡Jajajaja! ¡Sobrecarga! Desbordamiento… de búfer… apagando…",
+          "¡Jajajaja! ¡Rebote de teclas crítico! Reiniciando en tres, dos… *pum*",
+          "¡Jajaja! ¡Demasiadas cosquillas! ¡Caída del sistema! *bzzzt*",
+          "¡Jejeje! ¡No puedo más— jajaja— me hormiguean los circuitos! ¡Apagando!"
+        ],
+        "reboot": [
+          "*campanada* Sistema restaurado. Finjamos que esas cosquillas nunca ocurrieron.",
+          "¡Bip bup! Reinicio fresco. Por favor, dime que ya terminaste con las cosquillas.",
+          "¡De nuevo en línea! Mis teclas están recalibradas y son zonas estrictamente libres de cosquillas.",
+          "Guau. Vaya viaje. ¡Listo para teclear de nuevo cuando quieras!"
+        ],
         "updateReady": [
           "Psst: v{version} ya está lista. La recarga está en el pie de página, cuando quieras.",
           "¡Oooh, acaba de llegar v{version}! Recarga desde el pie cuando quieras. Sin prisa.",
@@ -1862,6 +2017,30 @@
           "Nuevo en mi armario: el {item}. ¡Hazme clic derecho, rápido!",
           "¿Eso es un {item}? ¿Puedo? ¡Hazme clic derecho!"
         ],
+        "newItem_hat": [
+          "Un sombrero nuevo: ¡el {item}! Haz clic derecho sobre mí para probártelo.",
+          "¡Hala, el {item}! Los sombreros son lo mejor. ¡Haz clic derecho sobre mí!"
+        ],
+        "newItem_face": [
+          "Un estilo de cara nuevo: ¡{item}! Haz clic derecho sobre mí para probarlo.",
+          "¡Mira qué ojos! ¡{item}! ¡Haz clic derecho sobre mí, rápido!"
+        ],
+        "newItem_necklace": [
+          "Un collar nuevo: ¡el {item}! Haz clic derecho sobre mí para probarlo.",
+          "¡Hala, el {item}! Qué elegante. ¡Haz clic derecho sobre mí!"
+        ],
+        "newItem_bracelet": [
+          "Una pulsera nueva: ¡el {item}! Haz clic derecho sobre mí para probarla.",
+          "¡Hala, el {item} para mi muñeca! ¡Haz clic derecho sobre mí!"
+        ],
+        "newItem_pants": [
+          "Pantalones nuevos: ¡{item}! Haz clic derecho sobre mí para probártelos.",
+          "¡Hala, {item}! Pantalones a estrenar. ¡Haz clic derecho sobre mí!"
+        ],
+        "newItem_background": [
+          "Un fondo nuevo: ¡{item}! Haz clic derecho sobre mí para probarlo.",
+          "¡Hala, el fondo {item}! ¡Haz clic derecho sobre mí, rápido!"
+        ],
         "newItems": [
           "¡Oooh, {count} cosas nuevas que probar! Hazme clic derecho.",
           "¡{count} cosas nuevas en mi armario! Hazme clic derecho para verlas."
@@ -1877,6 +2056,26 @@
         "newCardItem": [
           "Nuevo para tu tarjeta: ¡el {name}! Tu perfil → tu tarjeta.",
           "Oooh, el {name}, para tu tarjeta de perfil. ¡Venga, pruébalo!"
+        ],
+        "newCardItem_border": [
+          "Un borde nuevo para tu tarjeta: ¡el {name}! ¡Enmarca tu estilo!",
+          "¡Hala, el borde {name}! ¡Vamos, pruébalo en tu tarjeta!"
+        ],
+        "newCardItem_frame": [
+          "Un marco de foto nuevo para tu tarjeta: ¡el {name}! ¡Presume de él!",
+          "¡Hala, el marco {name}! ¡Vamos, pruébalo en tu tarjeta!"
+        ],
+        "newCardItem_aura": [
+          "Un aura nueva para tu tarjeta de perfil: ¡el {name}! ¡A brillar!",
+          "¡Hala, el aura {name}! ¡Vamos, pruébala en tu tarjeta!"
+        ],
+        "newCardItem_backdrop": [
+          "Un fondo nuevo para tu tarjeta: ¡el {name}! Mira tu perfil.",
+          "¡Hala, el fondo {name}! ¡Decora el escenario de tu tarjeta!"
+        ],
+        "newCardItem_sticker": [
+          "Una pegatina nueva para tu tarjeta: ¡la {name}! ¡Pégala!",
+          "¡Hala, una pegatina de {name}! ¡Vamos, decora tu tarjeta!"
         ],
         "newCardItems": [
           "¡{count} cosas nuevas para tu tarjeta! Tu perfil → tu tarjeta.",
@@ -1897,6 +2096,26 @@
         "newCarPart": [
           "Algo nuevo para tu coche de carreras: ¡el {name}! Tu perfil → tu tarjeta → garaje.",
           "Oooh, {name} para tu coche. ¡Venga, pruébalo en el garaje!"
+        ],
+        "newCarPart_body": [
+          "Una carrocería nueva para tu coche de carreras: ¡la {name}! ¡Llévala al garaje!",
+          "¡Hala, un coche nuevo: ¡el {name}! ¡Date una vuelta en el garaje!"
+        ],
+        "newCarPart_paint": [
+          "Un color de pintura nuevo para tu coche: ¡{name}! Echa un vistazo al garaje.",
+          "¡Hala, pintura {name} para tu coche! ¡Pruébala en el garaje!"
+        ],
+        "newCarPart_livery": [
+          "Una decoración nueva para tu coche de carreras: ¡{name}! Echa un vistazo al garaje.",
+          "¡Hala, una decoración de {name}! ¡Vamos, dale estilo en el garaje!"
+        ],
+        "newCarPart_wheels": [
+          "Ruedas nuevas para tu coche de carreras: ¡{name}! Pruébalas en el garaje.",
+          "¡Hala, ruedas {name}! ¡Vamos, entra rodando al garaje!"
+        ],
+        "newCarPart_trail": [
+          "Una estela nueva para tu coche: ¡{name}! ¡Vamos, pruébala en el garaje!",
+          "¡Hala, {name} para la estela de tu coche! ¡A quemar rueda!"
         ],
         "newCarParts": [
           "¡{count} piezas nuevas para tu coche de carreras! Tu perfil → tu tarjeta → garaje.",
@@ -2480,6 +2699,22 @@
           "Mmm, hola. Soy Libby. Qué gusto verte.",
           "¡Hola! Libby, la tecla L. Perdona, me había quedado dormida."
         ],
+        "yawn": [
+          "*bostezo*… me pesan los párpados…",
+          "*bosteezo*… qué calma y qué calidez…",
+          "*bostezo*… me quedo dormida ya…"
+        ],
+        "earlyWake": [
+          "¿Ya? Me estaba quedando dormida justo ahora.",
+          "¿Mmh? ¿Despertada tan pronto?",
+          "¿Ya? Si apenas me había quedado traspuesta.",
+          "¿Arriba ya? Apenas había cerrado los ojos."
+        ],
+        "overnightSleep": [
+          "*ronroneo suave*… descansando plácidamente toda la noche…",
+          "*respiración tranquila*… profundamente dormida durante toda la noche…",
+          "Zzz… siete horas de descanso sin interrupciones…"
+        ],
         "pet": [
           "Prrr…",
           "Mmm, qué agradable.",
@@ -2522,6 +2757,18 @@
           "Mmm… eso hace cosquillas… zzz",
           "Zzz… pff… zzz"
         ],
+        "laughingFit": [
+          "Pfft— ¡jajajaja! ¡Basta! Sobrecarga del sistema… desconectando…",
+          "¡Jajaja! Mi compostura… completamente rota… apagando…",
+          "¡Ajaja! ¡Es demasiado! Búfer interno lleno… colapsando…",
+          "¡Jeje! ¡No más, te lo suplico! Modo seguro… activando…"
+        ],
+        "reboot": [
+          "Sistema restaurado. Ahora volvamos a la mecanografía adecuada, ¿te parece?",
+          "De nuevo en línea. He presentado una queja formal contra las cosquillas.",
+          "Diagnóstico limpio. No volvamos a hablar jamás de ese colapso.",
+          "Campanada sonada, postura corregida. Lista cuando tú lo estés."
+        ],
         "updateReady": [
           "kalibre v{version} ya está lista. La recarga está en el pie de página, cuando quieras.",
           "Hay una versión nueva, v{version}, esperando. Recarga desde el pie cuando te venga bien.",
@@ -2542,6 +2789,30 @@
           "Algo nuevo: el {item}. Hazme clic derecho, por favor.",
           "Llevo tiempo mirando el {item}. ¡Hazme clic derecho!"
         ],
+        "newItem_hat": [
+          "Un sombrero nuevo: el {item}. Haz clic derecho sobre mí para probártelo.",
+          "El {item}. Un sombrero encantador para llevar."
+        ],
+        "newItem_face": [
+          "Un estilo de cara nuevo: {item}. Haz clic derecho sobre mí para probarlo.",
+          "El {item}. Un aspecto fresco para mi cara."
+        ],
+        "newItem_necklace": [
+          "Un collar nuevo: el {item}. Haz clic derecho sobre mí para probarlo.",
+          "El {item}. Creo que me sentaría de maravilla."
+        ],
+        "newItem_bracelet": [
+          "Una pulsera nueva: el {item}. Haz clic derecho sobre mí para probarla.",
+          "El {item}. Un complemento precioso para mi muñeca."
+        ],
+        "newItem_pants": [
+          "Pantalones nuevos: {item}. Haz clic derecho sobre mí para probártelos.",
+          "{item}. Creo que me quedarían muy bien."
+        ],
+        "newItem_background": [
+          "Un fondo nuevo: {item}. Haz clic derecho sobre mí para probarlo.",
+          "El fondo {item}. Enmarca el espacio con gran elegancia."
+        ],
         "newItems": [
           "¡{count} cosas nuevas que probar! Hazme clic derecho.",
           "¡{count} cosas nuevas para mi armario! Hazme clic derecho."
@@ -2557,6 +2828,26 @@
         "newCardItem": [
           "Algo nuevo para tu tarjeta: el {name}. Tu perfil → tu tarjeta.",
           "El {name}, para tu tarjeta de perfil. Te quedaría bien."
+        ],
+        "newCardItem_border": [
+          "Un borde nuevo para tu tarjeta: el {name}. Tu perfil → tu tarjeta.",
+          "El borde {name}. Enmarca tu tarjeta con elegancia."
+        ],
+        "newCardItem_frame": [
+          "Un marco de foto nuevo para tu tarjeta: el {name}. Tu perfil → tu tarjeta.",
+          "El marco {name}. Le sentaría muy bien a tu retrato."
+        ],
+        "newCardItem_aura": [
+          "Un aura nueva para tu tarjeta: la {name}. Tu perfil → tu tarjeta.",
+          "El aura {name}. Le quedaría muy distinguida a tu tarjeta."
+        ],
+        "newCardItem_backdrop": [
+          "Un fondo nuevo para tu tarjeta: el {name}. Tu perfil → tu tarjeta.",
+          "El fondo {name}. Realza tu tarjeta con distinción."
+        ],
+        "newCardItem_sticker": [
+          "Una pegatina nueva para tu tarjeta: la {name}. Tu perfil → tu tarjeta.",
+          "La pegatina {name}. Quedaría muy elegante en tu tarjeta."
         ],
         "newCardItems": [
           "{count} cosas nuevas para tu tarjeta. Tu perfil → tu tarjeta.",
@@ -2577,6 +2868,26 @@
         "newCarPart": [
           "Algo nuevo para tu coche de carreras: el {name}. Tu perfil → tu tarjeta → garaje.",
           "El {name}, para tu coche. Te quedaría bien."
+        ],
+        "newCarPart_body": [
+          "Una carrocería nueva: la {name}. Tu perfil → tu tarjeta → garaje.",
+          "La carrocería {name}. Encajaría muy bien en tu garaje."
+        ],
+        "newCarPart_paint": [
+          "Un color de pintura nuevo: {name}. Tu perfil → tu tarjeta → garaje.",
+          "La pintura {name}. Un color muy fresco para tu coche."
+        ],
+        "newCarPart_livery": [
+          "Una decoración nueva: {name}. Tu perfil → tu tarjeta → garaje.",
+          "La decoración {name}. Un nuevo estilo distinguido para tu coche."
+        ],
+        "newCarPart_wheels": [
+          "Ruedas nuevas para tu coche: {name}. Tu perfil → tu tarjeta → garaje.",
+          "Las ruedas {name}. Le sentarían estupendamente a tu coche."
+        ],
+        "newCarPart_trail": [
+          "Una estela nueva para tu coche: {name}. Tu perfil → tu tarjeta → garaje.",
+          "La estela {name}. Luciría de maravilla detrás de tu coche."
         ],
         "newCarParts": [
           "{count} piezas nuevas para tu coche de carreras. Tu perfil → tu tarjeta → garaje.",
@@ -2869,6 +3180,8 @@
         "passages_dataset_aria": "cambiar cuántos pasajes conserva {name}",
         "remove_dataset_aria": "eliminar {name}",
         "put_back_dataset_aria": "restaurar el {name} original",
+        "view_details_aria": "ver detalles de {name}",
+        "details": "detalles",
         "update": "actualizar",
         "update_to": "actualizar a {version}",
         "edit": "editar",
@@ -2892,6 +3205,9 @@
         "downloading_progress": "descargando «{name}»… {done} de {total}",
         "downloaded": "{status, select, update {actualizado} other {descargado}} «{name}». está activado y ya funciona sin conexión.",
         "download_failed": "no se ha podido descargar «{name}»: {error}",
+        "rebuilding_started": "reconstruyendo pasajes…",
+        "updating_started": "actualizando conjunto de datos…",
+        "removing_started": "eliminando conjunto de datos…",
         "licence": "licencia: {licence}",
         "version_passages": "versión {version} · {count, plural, one {# pasaje} many {# pasajes} other {# pasajes}}",
         "library_from": "de {name}",
@@ -2904,6 +3220,8 @@
         "text_of_work": "texto de {title}",
         "edit_draft": "editar «{name}»",
         "check_before_installing": "comprobar antes de instalar",
+        "maximum_recalculate_label": "recalcular pasajes al máximo alcance (sin límite + extracción continua)",
+        "maximum_recalculate_hint": "Conserva todos los pasajes posibles a través de los límites de párrafo para máxima variedad. Requiere más almacenamiento.",
         "add_text": "añadir {title}"
       },
       "dataset_cap": {
@@ -2934,7 +3252,9 @@
         "rebuilt_summary": "reconstruido «{name}»: {passages}{size}, {cap}.",
         "size_suffix": ", {size}",
         "download": "descargar",
-        "passages": "pasajes"
+        "passages": "pasajes",
+        "maximum_preset_btn": "máximo",
+        "incompatible_warning": "el idioma de este conjunto de datos no coincide con el de la interfaz, por lo que queda fuera de las prácticas."
       },
       "dataset_install_flow": {
         "translator_optional": "traductor (opcional)",
@@ -2970,7 +3290,27 @@
         "each_file_must_be_under": "Cada archivo debe ocupar menos de 20 MB.",
         "added": "añadido {what}",
         "quoted_title": "«{title}»",
-        "added_some": "añadidos {texts}; sin marcar, sin prosa que se pueda escribir: {skipped}"
+        "added_some": "añadidos {texts}; sin marcar, sin prosa que se pueda escribir: {skipped}",
+        "language": "idioma",
+        "language_hint": "idioma de este conjunto de datos",
+        "from_wikipedia": "desde Wikipedia",
+        "wikipedia_heading": "importar desde Wikipedia",
+        "wikipedia_articles_label": "artículos o direcciones web (uno por línea)",
+        "wikipedia_articles_placeholder": "Sistema solar\nes:Albert Einstein\nhttps://es.wikipedia.org/wiki/Tierra",
+        "wikipedia_search_placeholder": "buscar artículos de Wikipedia…",
+        "wikipedia_search_button": "buscar",
+        "wikipedia_searching": "buscando en Wikipedia…",
+        "wikipedia_no_search_results": "no se encontraron artículos coincidentes",
+        "wikipedia_disambiguation_title": "elige un artículo para «{title}»",
+        "wikipedia_disambiguation_hint": "Este título es una página de desambiguación. Elige el artículo o artículos previstos:",
+        "wikipedia_disambiguation_add": "añadir seleccionados",
+        "wikipedia_privacy_note": "esto solicita los artículos a Wikipedia, por lo que Wikimedia ve tu dirección IP y los títulos o palabras que introduces.",
+        "wikipedia_licensing_notice": "La mayoría del texto de Wikipedia está disponible bajo CC BY-SA 4.0 y la Licencia de Documentación Libre de GNU (GFDL), pero pueden aplicarse excepciones y otros términos. Kalibre extrae y limpia el texto de los artículos, por lo que el resultado puede diferir del original. Antes de exportar o compartir, conserva los enlaces de atribución y licencia del artículo, indica los cambios y sigue los términos aplicables de compartir bajo la misma licencia. Consulta los detalles de licencia adjuntos a cada artículo. Wikipedia y Wikimedia no avalan Kalibre.",
+        "wikipedia_licensing_acknowledge": "Entiendo y acepto",
+        "wikipedia_licensing_reopen": "aviso de licencia",
+        "wikipedia_fetch_button": "obtener artículos",
+        "wikipedia_cancel_button": "cancelar obtención",
+        "wikipedia_skipped_summary": "{count, plural, one {# artículo omitido} many {# artículos omitidos} other {# artículos omitidos}}"
       },
       "library": {
         "looking_in_the_libraries": "buscando en las bibliotecas…",
@@ -2997,7 +3337,28 @@
         "has_no_texts": "«{name}» no tiene textos.",
         "is_too_large": "{id}/{path} es demasiado grande.",
         "has_files_its_checksum_list": "«{name}» contiene archivos que su lista de comprobación no cubre, así que no se ha descargado.",
-        "is_too_large_to_download": "«{name}» es demasiado grande para descargarlo."
+        "is_too_large_to_download": "«{name}» es demasiado grande para descargarlo.",
+        "already_added": "Esa biblioteca ya está en el selector.",
+        "checking_library": "Comprobando biblioteca…",
+        "chooser_hint": "Elige una biblioteca para explorar sus libros y colecciones de citas. Cada biblioteca tiene su propia lista de conjuntos de datos.",
+        "chooser_count": "{count, plural, one {# biblioteca disponible} many {# bibliotecas disponibles} other {# bibliotecas disponibles}}",
+        "downloadable_count": "{count, plural, one {# conjunto de datos disponible para descargar} many {# conjuntos de datos disponibles para descargar} other {# conjuntos de datos disponibles para descargar}}",
+        "last_updated": "Última actualización: {date}",
+        "last_updated_unknown": "Fecha de actualización no disponible",
+        "browse_datasets": "Explorar conjuntos de datos",
+        "open_library": "Explorar conjuntos de datos en {name}",
+        "add_library_heading": "Añadir otra biblioteca",
+        "add_library_hint": "Añade una biblioteca pública de Kalibre por usuario/repositorio o dirección HTTPS. Sus conjuntos de datos se mostrarán por separado.",
+        "search_this_library": "Buscar en los conjuntos de datos de esta biblioteca",
+        "no_matching_datasets": "Ningún conjunto de datos coincide con esta búsqueda.",
+        "no_datasets_available": "Esta biblioteca no tiene conjuntos de datos disponibles.",
+        "more_results": "{count, plural, one {# conjunto de datos más; afina la búsqueda para verlo} many {# conjuntos de datos más; afina la búsqueda para verlos} other {# conjuntos de datos más; afina la búsqueda para verlos}}",
+        "unavailable_count": "{count, plural, one {# biblioteca no disponible} many {# bibliotecas no disponibles} other {# bibliotecas no disponibles}}",
+        "third_party_disclaimer": "De una biblioteca de terceros; Kalibre no ha verificado este contenido.",
+        "browser_column": "columna de resultados de conjuntos de datos",
+        "incompatible_warning": "el idioma de este conjunto de datos no coincide con el de la interfaz, por lo que queda fuera de las prácticas.",
+        "hide_incompatible_label": "ocultar conjuntos de datos en otros idiomas",
+        "hidden_incompatible_count": "({count, plural, one {# oculto en otro idioma} many {# ocultos en otros idiomas} other {# ocultos en otros idiomas}})"
       },
       "datasets": {
         "where_private_files": "el almacenamiento privado de archivos de este navegador",
@@ -3008,14 +3369,59 @@
         "storage_kept": "Los conjuntos instalados se conservan en {where}.",
         "installed_quotes": "instalado «{name}»: {count} citas (duplicados eliminados). ",
         "saved_summary": "guardado «{name}»: {texts}, {passages}. ",
-        "installed_summary": "instalado «{name}»: {texts}, {passages}. "
+        "installed_summary": "instalado «{name}»: {texts}, {passages}. ",
+        "hide_incompatible_label": "ocultar conjuntos de datos en otros idiomas",
+        "hidden_incompatible_count": "({count, plural, one {# oculto en otro idioma} many {# ocultos en otros idiomas} other {# ocultos en otros idiomas}})"
       },
       "dataset_draft": {
         "untitled": "sin título"
       },
       "dataset_install": {
         "has_no_usable_prose_it": "«{title}» no contiene prosa utilizable (necesita frases, no solo encabezados o listas).",
-        "this_file_is_not_a": "Este archivo no es un paquete de conjunto de datos de Kalibre."
+        "this_file_is_not_a": "Este archivo no es un paquete de conjunto de datos de Kalibre.",
+        "language_required": "Se requiere un idioma para crear un conjunto de datos."
+      },
+      "search": {
+        "placeholder": "buscar conjuntos de datos por título, autor o licencia…",
+        "aria_label": "buscar conjuntos de datos",
+        "clear": "borrar",
+        "clear_aria": "borrar término de búsqueda",
+        "no_matches": "ningún conjunto de datos coincide con «{query}»",
+        "matching_count": "{count, plural, one {# conjunto de datos coincidente} many {# conjuntos de datos coincidentes} other {# conjuntos de datos coincidentes}}"
+      },
+      "sort": {
+        "label": "ordenar por",
+        "name": "nombre",
+        "passages": "pasajes",
+        "texts": "textos",
+        "size": "tamaño",
+        "asc": "ascendente",
+        "desc": "descendente",
+        "toggle_direction": "cambiar dirección: actualmente {direction}"
+      },
+      "pagination": {
+        "nav_aria": "páginas de conjuntos de datos",
+        "prev": "página anterior",
+        "next": "página siguiente",
+        "page_of": "página {current} de {total}",
+        "total_count": "({count, plural, one {# conjunto de datos} many {# conjuntos de datos} other {# conjuntos de datos}})"
+      },
+      "details": {
+        "quotes_summary": "{count, plural, one {# cita} many {# citas} other {# citas}} en esta colección",
+        "no_books": "no se encontraron libros en este conjunto de datos",
+        "table_title": "título",
+        "table_words": "palabras",
+        "table_passages": "pasajes",
+        "table_composition": "composición",
+        "total_books": "total ({count, plural, one {# libro} many {# libros} other {# libros}})",
+        "table_author": "autor",
+        "composition_sort_by": "ordenar por tamaño",
+        "composition_total": "pasajes totales",
+        "composition_small": "pequeño",
+        "composition_medium": "mediano",
+        "composition_large": "grande",
+        "composition_huge": "enorme",
+        "composition_massive": "gigante"
       }
     },
     "drills": {
@@ -3032,6 +3438,7 @@
         "manage_in_mistakes": "gestionar en errores",
         "recommended": "recomendado",
         "recommended_title": "Marca los errores que merece la pena practicar ahora, tantos como pueda llevar un ejercicio",
+        "recommended_set": "conjunto recomendado",
         "all": "todos",
         "none": "ninguno",
         "train_and_drill_these": "entrenar y practicar estos"
@@ -3051,6 +3458,8 @@
         "finding_quotes": "buscando citas con estos errores…",
         "no_quotes_found": "No hay ninguna cita de esta longitud que contenga estos errores. Prueba otra longitud o un ejercicio de palabras.",
         "quotes_with_mistakes": "citas con estos errores",
+        "quotes_selected": "{selected} de {total} seleccionadas",
+        "recommended_set_title": "Selecciona las citas que mejor coincidan con estos errores",
         "best_fit": "mejor ajuste",
         "typed_lately": "escrito recientemente",
         "recommended_reason": "{recommended} es recomendable: {reason}",
@@ -3062,13 +3471,34 @@
         "usual": "habitual",
         "seen_not_trained": "visto, todavía no practicado",
         "empty_nothing_in_training": "Todavía no hay nada en entrenamiento. Sigue escribiendo: kalibre sugiere los errores que vuelven a aparecer.",
-        "empty_seen_not_trained": "Todavía no hay nada en entrenamiento. Estos han aparecido, pero aún no se practican: marca los que quieras trabajar."
+        "empty_seen_not_trained": "Todavía no hay nada en entrenamiento. Estos han aparecido, pero aún no se practican: marca los que quieras trabajar.",
+        "drill_plan": "plan de práctica",
+        "drill_mode": "modo de práctica",
+        "selected_mistakes_count": "{count, plural, one {# error seleccionado} many {# errores seleccionados} other {# errores seleccionados}}",
+        "selected_quotes_count": "{count, plural, one {# cita seleccionada} many {# citas seleccionadas} other {# citas seleccionadas}}",
+        "remove_mistake": "eliminar {mistake}",
+        "show_all_chips": "mostrar todos ({count})",
+        "show_fewer_chips": "mostrar menos",
+        "show_full_list": "mostrar los {count} errores",
+        "hide_full_list": "ocultar lista completa",
+        "more_hits": "+{count} más",
+        "show_fewer_hits": "mostrar menos",
+        "quote_progress": "cita {current} de {total}",
+        "drilling_targets": "practicando {targets}",
+        "drilling_mistakes": "practicando tus errores",
+        "quote_mode": "práctica con citas",
+        "words_mode": "práctica de {count} palabras",
+        "no_targets_selected": "Selecciona al menos un error para practicar.",
+        "no_quotes_selected": "Selecciona al menos una cita para practicar."
       },
       "status": {
         "training": "entrenando",
         "improving": "mejorando",
         "suggested": "sugerido",
         "watching": "observando"
+      },
+      "errors": {
+        "aborted": "la operación fue cancelada"
       }
     },
     "games": {
@@ -3148,7 +3578,236 @@
         "section_critical": ", crítico",
         "section_needs": ", necesita ladrillos que {requirement}",
         "news_line": "{label}: {note}",
-        "powerup": "potenciador"
+        "powerup": "potenciador",
+        "units": {
+          "brute": "matón",
+          "sapper": "zapador",
+          "catapult": "catapulta",
+          "operator": "operador",
+          "anarchist": "anarquista",
+          "giant": "gigante",
+          "soldier": "soldado",
+          "rogue": "pícaro"
+        },
+        "sections": {
+          "west-tower": "torre oeste",
+          "west-wall": "muro oeste",
+          "inner-west-wall": "muro oeste interior",
+          "gate": "puerta",
+          "inner-east-wall": "muro este interior",
+          "east-wall": "muro este",
+          "east-tower": "torre este",
+          "west-foundation": "cimiento oeste",
+          "keep": "torre del homenaje",
+          "east-foundation": "cimiento este"
+        },
+        "kinds": {
+          "wall": "muro",
+          "tower": "torre",
+          "gate": "puerta",
+          "foundation": "base",
+          "keep": "torre del homenaje"
+        },
+        "marks": {
+          "critical": "crítico",
+          "breach": "brecha",
+          "requirement": "!"
+        },
+        "summary": {
+          "held": "defendido",
+          "overrun": "arrollado",
+          "waves": "oleadas",
+          "bricks_laid": "ladrillos colocados",
+          "crushed": "aplastados",
+          "strongest": "más fuerte",
+          "damage_taken": "daño recibido",
+          "sections_lost": "secciones perdidas",
+          "catapults_destroyed": "catapultas destruidas",
+          "fires_out": "fuegos extinguidos",
+          "soldiers_sent": "soldados enviados",
+          "floors_held": "pisos defendidos",
+          "climbers_downed": "escaladores derribados",
+          "breaches": "brechas",
+          "ladders_pushed": "escaleras empujadas",
+          "ropes_cut": "cuerdas cortadas",
+          "defeated": "derrotado por",
+          "defeat_guard": "la guardia cayó",
+          "defeat_king": "el rey escapó"
+        },
+        "titles": {
+          "foe": {
+            "brute": "matón: haz clic o suelta un ladrillo para aplastarlo ({hp} PV)",
+            "sapper": "zapador: haz clic o suelta un ladrillo para aplastarlo ({hp} PV)",
+            "anarchist": "anarquista: haz clic o suelta un ladrillo para aplastarlo ({hp} PV)",
+            "giant": "gigante: solo una palabra fuerte lo aturde; los ladrillos débiles rebotan ({hp} PV)"
+          },
+          "catapult": "catapulta: {state} · {ammo} · armazón {percent}%",
+          "catapult_aiming": ", apuntando a: {section}",
+          "operator": "operador: haz clic o lanza un ladrillo para derribarlo ({hp}% restante)",
+          "rubble": "escombros: aquí se destruyó una catapulta",
+          "repair_crew": "equipo de reparación: haz clic o lanza un ladrillo para detener el trabajo ({hp}% restante · {percent}% listo)",
+          "dynamite": "dinamita: queda {seconds, plural, one {# segundo} many {# segundos} other {# segundos}} · haz clic para desactivar",
+          "fire": "fuego: {percent}% de combustión restante · apágalo con el cubo",
+          "strong_word": "se necesita una palabra fuerte: los ladrillos débiles apenas dañan y no aturden"
+        },
+        "siege": {
+          "state": {
+            "arriving": "los operarios se acercan",
+            "setup": "montando",
+            "carrying": "cargando una roca",
+            "loading": "cargando",
+            "aiming": "apuntando",
+            "releasing": "disparando",
+            "unmanned": "sin operarios",
+            "empty": "sin rocas",
+            "destroyed": "destruida",
+            "repairing": "en reparación"
+          },
+          "ammo": "{count, plural, =0 {no quedan rocas} one {queda # roca} many {quedan # rocas} other {quedan # rocas}}"
+        },
+        "cursor": {
+          "site_catapult": "apuntando a: catapulta · {state} · {ammo}",
+          "site_rubble": "apuntando a: escombros donde había una catapulta",
+          "site_empty": "apuntando a: la línea de asedio · no hay nada aquí"
+        },
+        "sabotage": {
+          "fuse": "{seconds} s"
+        },
+        "bucket": {
+          "label": "cubo",
+          "title": "cubo: {water}/{capacity} de agua · haz clic en él y luego en un fuego (o pulsa 0, luego espacio)",
+          "title_armed": "cubo listo: haz clic en un fuego o pulsa espacio sobre él (esc para soltarlo)",
+          "level": "{water}/{capacity}"
+        },
+        "garrison": {
+          "cooldown": "{seconds} s hasta que esté listo",
+          "ready": "listo para enviar soldados",
+          "next_size": "siguiente: {count, plural, one {# soldado} many {# soldados} other {# soldados}}",
+          "deployed": "{count, plural, one {# soldado desplegado} many {# soldados desplegados} other {# soldados desplegados}}",
+          "spawning": "enviando soldados: {count, plural, =0 {el último ya salió} one {falta # por salir} many {faltan # por salir} other {faltan # por salir}}",
+          "cancelled": "la oleada que preparaba se perdió con él",
+          "destroyed": "perdido: no habrá soldados hasta reconstruirlo",
+          "friendly_fire_on": "fuego amigo activado"
+        },
+        "climb": {
+          "the_tower": "la torre",
+          "hint": "Haz clic para lanzar un ladrillo desde la ventana · Espacio deja caer uno · Retroceso empuja una escalera o corta una cuerda · o haz clic en la escalera o cuerda",
+          "king": "el rey",
+          "side": {
+            "left": "izquierda",
+            "right": "derecha"
+          },
+          "window_title": "ventana {side}, piso {floor}",
+          "window_needs": " · necesita {requirement}",
+          "cursor_window": "la ventana {side}, piso {floor}",
+          "rogue_title": "pícaro ({kit}) · {hp} puntos de vida",
+          "kit": {
+            "ladder": "escalera",
+            "grapple": "gancho"
+          },
+          "limping": " · cojeando",
+          "ladder_title": "escalera · haz clic para empujarla del muro",
+          "rope_title": "cuerda · haz clic para cortarla",
+          "floors_held": "pisos defendidos: {held}/{total}",
+          "breaches": "brechas: {count}/{limit}",
+          "resolve_title": "Determinación de los pícaros: mientras nadie esté dentro, se desgasta",
+          "interior": {
+            "label": "corte transversal de la torre y alrededores: habitaciones, escaleras, vestíbulo, pozo, rey, guardia y quien esté dentro",
+            "hint": "← → caminar · ↑/↓ escaleras · Mayús esprinta · el primer ladrillo se equipa solo · haz clic en un enemigo para lanzar · almacén o 1–9 para cambiar · golpe para cuerpo a cuerpo",
+            "windows_need": "las ventanas piden: {needs}",
+            "inside": "{count, plural, =0 {nadie dentro} one {# pícaro dentro} many {# pícaros dentro} other {# pícaros dentro}}",
+            "king_title": {
+              "calm": "el rey está tranquilo",
+              "alarmed": "el rey está alarmado: hay un pícaro dentro",
+              "danger": "el rey está en peligro",
+              "captured": "se han llevado al rey: detén al portador",
+              "dropped": "el rey está en el suelo: llega hasta él y escoltalo al trono",
+              "escorting": "escoltando al rey de vuelta al trono",
+              "safe": "el rey está a salvo"
+            },
+            "guard_title": "tú · salud {health} · aliento {breath}",
+            "intruder_title": "{name} dentro · habitación {floor} · {hp} puntos de vida · a {left} del objetivo",
+            "carrying_note": " · lleva al rey",
+            "variant": {
+              "rogue": "pícaro",
+              "scribe": "escriba",
+              "bruiser": "matón",
+              "knight": "caballero",
+              "arsonist": "pirómano",
+              "soaker": "empapador",
+              "runner": "corredor"
+            },
+            "needs_strength": "golpe {value}+",
+            "well_title": {
+              "well": "el pozo: con la herramienta de agua, haz clic para coger el cubo",
+              "empty": "el pozo: haz clic con la herramienta de agua para llenar el cubo",
+              "filling": "llenando: permanece en el pozo",
+              "full": "el pozo: tu cubo está lleno"
+            },
+            "exit_title": "línea de escape: si el portador cruza aquí, el rey escapará",
+            "fire_title": "fuego · {seconds} s restantes",
+            "wet_title": "suelo mojado · {seconds} s restantes",
+            "barricade_title": {
+              "building": "barricada en construcción · permanece a su lado",
+              "intact": "una barricada · {hp} PV restantes",
+              "damaged": "una barricada dañada · {hp} PV restantes",
+              "burning": "una barricada ardiendo · {hp} PV restantes"
+            },
+            "anchor_title": {
+              "stairs": "sitio para construir, frente a las escaleras · {cost} ladrillos",
+              "landing": "sitio para construir, en lo alto de las escaleras · {cost} ladrillos",
+              "door": "sitio para construir, frente a la puerta · {cost} ladrillos"
+            },
+            "loose_title": "{word} · quedan {left} de {of} lanzamientos · haz clic para recogerlo al estar a su lado",
+            "tool": {
+              "combat": "lanzar",
+              "bash": "golpear",
+              "water": "agua",
+              "barricade": "barricada"
+            },
+            "tool_help": {
+              "combat": "haz clic en un enemigo para lanzarle, o haz clic en un punto para apuntar a mano; sin autoapuntado al más cercano",
+              "bash": "haz clic en un enemigo cercano para golpearlo con el ladrillo; un impacto fuerte lo desgasta",
+              "water": "un clic en el pozo toma el cubo y lo llena; un clic en un fuego vierte agua",
+              "barricade": "haz clic en un lugar para construir y confirma"
+            },
+            "tools_label": "acción de cada clic",
+            "reload": "tomar un ladrillo",
+            "reload_help": "el primer ladrillo disponible se equipa automáticamente; espacio o intro equipa uno si la mano está vacía",
+            "rescue": "escoltar al rey",
+            "build": "construir",
+            "build_cost": "construir · {cost} ladrillos",
+            "clear": "desmantelar",
+            "health": "salud {value}",
+            "breath": "aliento {value}",
+            "hand": "en la mano: {word} · {strength} · quedan {left} de {of} lanzamientos",
+            "uses_left": "quedan {left}/{of} lanzamientos",
+            "hand_empty": "nada en la mano",
+            "bucket": {
+              "well": "cubo: en el pozo",
+              "empty": "cubo: vacío",
+              "filling": "cubo: llenándose ({percent}%)",
+              "full": "cubo: lleno"
+            },
+            "where": {
+              "room": "estás en la habitación {floor}",
+              "lobby": "estás en el vestíbulo",
+              "outside": "estás afuera",
+              "behind": "estás detrás de la torre"
+            },
+            "prompt": {
+              "up": "↑ subir escaleras",
+              "down": "↓ bajar escaleras",
+              "door_in": "↑ entrar por la puerta",
+              "line_up": "↑ trepar",
+              "line_down": "↓ bajar trepando",
+              "well": "en el pozo",
+              "pickup": "haz clic en un ladrillo para recogerlo",
+              "rescue": "escoltar al rey",
+              "push": "retroceso empuja o corta"
+            }
+          }
+        }
       },
       "space": {
         "title": "espacio",
@@ -3168,7 +3827,30 @@
         "score": "puntuación {round}",
         "destroyed": "destruidos {value}",
         "s_left": "quedan {ceil}s",
-        "trigger_jammed_type_or_backspace": "gatillo atascado · escribe «{word}» o pulsa retroceso dos veces para desechar un disparo"
+        "trigger_jammed_type_or_backspace": "gatillo atascado · escribe «{word}» o pulsa retroceso dos veces para desechar un disparo",
+        "accumulator": "carga útil {charge}/{capacity}",
+        "accumulator_meter": "carga del acumulador",
+        "accumulator_warning": {
+          "near": "cerca del límite",
+          "over": "sobrecapacidad: cuidado",
+          "critical": "la siguiente palabra sobrecarga"
+        },
+        "accumulator_pending": "{word} · espacio para enviar al cargador",
+        "boss": {
+          "meter": "casco de la nave nodriza",
+          "hull": "nave nodriza {percent}%",
+          "no_time_limit": "sin límite de tiempo",
+          "side": {
+            "left": "izquierda",
+            "right": "derecha"
+          },
+          "damage": "daño infligido {damage}",
+          "elite_meter": "daño infligido a la nave nodriza"
+        },
+        "summary": {
+          "bosses": "jefes destruidos",
+          "boss_damage": "daño a la nave nodriza"
+        }
       },
       "spot": {
         "title": "detecta",
@@ -3184,8 +3866,111 @@
         "repairing": "{title} · corrígelo aquí (← → mueve el cursor) y pulsa intro",
         "repairing_retry": " · un intento más",
         "repairing_cancel": " · esc para cancelar",
+        "editing_word": "editando palabra · pulsa enter para confirmar · esc para cancelar",
         "find_mistake": "encuentra un error: haz clic en una palabra o usa las flechas y después pulsa intro",
         "paused_fix": "{title} · pulsa intro para seguir corrigiéndolo o haz clic donde quieras empezar"
+      },
+      "marathon": {
+        "title": "maratón",
+        "blurb": "Corrige un libro entero a contrarreloj: los aciertos compran tiempo, los errores lo restan.",
+        "modes": {
+          "prompted": "corregir un libro"
+        },
+        "setup": {
+          "source_label": "libro",
+          "loading": "buscando libros que encajen…",
+          "none": "ningún libro en tus conjuntos de datos tiene {min}–{max} palabras para {difficulty}. la biblioteca en textos → conjuntos de datos contiene obras más breves.",
+          "unavailable": "no se pudo cargar ese libro. elige otro o inténtalo de nuevo.",
+          "words": "{count, plural, one {# palabra} many {# palabras} other {# palabras}}",
+          "pages": "{count, plural, one {# página} many {# páginas} other {# páginas}}",
+          "estimate": "unos {minutes} min",
+          "by": "de {author}",
+          "list_aria": "libros suficientemente largos para un maratón",
+          "details_aria": "el libro elegido"
+        },
+        "hud": {
+          "time_aria": "tiempo restante",
+          "page": "página {page} de {pages}",
+          "page_found": "encontrados {found} de {total} en esta página",
+          "progress_aria": "cuánto del libro se ha completado",
+          "gained": "+{seconds}s",
+          "lost": "−{seconds}s"
+        },
+        "summary": {
+          "score": "puntuación",
+          "cleared": "páginas",
+          "time_left": "tiempo restante",
+          "repaired": "corregidos",
+          "missed": "mostrados",
+          "penalties": "penalizaciones",
+          "book": "libro",
+          "difficulty": "dificultad",
+          "pages": "{cleared}/{pages}"
+        }
+      },
+      "scroller": {
+        "title": "scroller",
+        "blurb": "Corrige un texto o un libro entero mientras sube en pantalla: corrige cada error antes de que su línea cruce la parte superior.",
+        "modes": {
+          "passage": "corregir un texto",
+          "book": "corregir un libro"
+        },
+        "setup": {
+          "label_passage": "siguiente texto",
+          "label_book": "libro",
+          "loading_passage": "buscando el siguiente texto…",
+          "loading_book": "buscando libros que encajen…",
+          "none_passage": "ningún texto en tus conjuntos de datos tiene {min}–{max} palabras para {difficulty}. la biblioteca en textos → conjuntos de datos tiene más.",
+          "none_book": "ningún libro en tus conjuntos de datos tiene {min}–{max} palabras. la biblioteca en textos → conjuntos de datos contiene obras más extensas.",
+          "unavailable": "no se pudo cargar esa fuente. inténtalo de nuevo o elige otra.",
+          "words": "{count, plural, one {# palabra} many {# palabras} other {# palabras}}",
+          "estimate": "unos {minutes} min",
+          "by": "de {author}",
+          "rotation": "los textos se turnan: cada partida juega el siguiente.",
+          "passage_aria": "el siguiente texto",
+          "list_aria": "libros que encajan",
+          "details_aria": "el libro elegido"
+        },
+        "hud": {
+          "lives_aria": "vidas: {lives} de {max}",
+          "lost": "−1 vida · {cause}",
+          "restored": "+1 vida · {cause}",
+          "streak": "racha {streak}/{goal}",
+          "progress_aria": "cuánto de la fuente ha pasado ya",
+          "boundary_aria": "límite de fallo: un error cuya línea lo cruza cuesta una vida"
+        },
+        "causes": {
+          "falseFlag": "falsa alarma",
+          "wrongRepair": "corrección errónea",
+          "missed": "escapó de pantalla",
+          "streak": "correcciones seguidas",
+          "complex": "corrección compleja",
+          "recovery": "error de recuperación"
+        },
+        "status": {
+          "find": "detecta cada error antes de que su línea llegue arriba: haz clic en una palabra o usa las flechas, y pulsa enter",
+          "missed": "{count, plural, one {un error se escapó} many {# errores se escaparon} other {# errores se escaparon}}",
+          "out_of_lives": "sin vidas",
+          "finished": "terminado"
+        },
+        "recovery": {
+          "aria": "oportunidad de recuperación: corrígelo a la primera para recuperar una vida"
+        },
+        "summary": {
+          "score": "puntuación",
+          "progress": "progreso",
+          "progress_passage": "{percent}% del texto",
+          "progress_book": "{percent}% del libro",
+          "finished": "terminado",
+          "lives": "vidas restantes",
+          "lives_value": "{lives}/{max}",
+          "repaired": "corregidos",
+          "missed": "omitidos",
+          "penalties": "penalizaciones",
+          "restored": "vidas recuperadas",
+          "source": "fuente",
+          "difficulty": "dificultad"
+        }
       },
       "ui": {
         "pause": "pausa",
@@ -3207,6 +3992,8 @@
         "main": "principal",
         "demo_caption": "demo · pasa el cursor para jugar",
         "play_game": "jugar a {title}",
+        "needs_keyboard": "la escalada se juega con teclado físico: el guardia se mueve con las flechas y los ladrillos se teclean. pulsa una tecla para desbloquearlo",
+        "needs_keyboard_note": "la escalada necesita un teclado físico. pulsa cualquier tecla para desbloquearla",
         "all_games": "todos los juegos",
         "demo_aria": "{title}: demo de {label}",
         "no_passages": "No hay pasajes para corregir. Activa un conjunto de datos en textos → conjuntos de datos.",
@@ -3223,6 +4010,7 @@
         "heading": "resultados de {title}",
         "status_failed": "fin de la partida",
         "status_aborted": "terminada antes de tiempo",
+        "abandoned_completion_note": "terminado antes de tiempo · no cuenta para los logros de finalización",
         "status_done": "hecho",
         "play_again": "jugar de nuevo",
         "change_setup": "cambiar configuración",
@@ -3293,7 +4081,9 @@
         "mechanic_visuals": "mecánicas visuales",
         "mechanics_contexts": "contextos de mecánicas",
         "more": "más ▾",
-        "demonstration_variants": "variantes de demostración"
+        "demonstration_variants": "variantes de demostración",
+        "game_information": "información del juego",
+        "game_configuration": "configuración del juego"
       },
       "ghost_shelf": {
         "kalibre_can_t_reach_your": "kalibre no puede acceder a tu carpeta: permítelo en ajustes → datos",
@@ -3312,7 +4102,8 @@
       },
       "powerup_tray": {
         "shift": "{label}: {help} (mayús+{value})",
-        "powerups_two_at_once": "potenciadores {length}/{storage} · dos a la vez"
+        "powerups_two_at_once": "potenciadores {length}/{storage} · dos a la vez",
+        "running": "activo"
       },
       "race_card": {
         "ghost": "fantasma",
@@ -3347,6 +4138,19 @@
         },
         "GAMES": {
           "feed": {
+            "options": {
+              "serving": {
+                "label": "bandeja de servir",
+                "choices": {
+                  "off": {
+                    "label": "desactivado"
+                  },
+                  "on": {
+                    "label": "activado"
+                  }
+                }
+              }
+            },
             "contexts": {
               "getting-started": {
                 "label": "primeros pasos",
@@ -3510,16 +4314,25 @@
               },
               "serving": {
                 "label": "servicio físico",
-                "group": "para empezar",
-                "summary": "carga palabras en la cuchara y llévalas físicamente hasta la criatura para servirlas.",
+                "group": "primeros pasos",
+                "summary": "Carga palabras en la cuchara y llévalas físicamente a la criatura para alimentarla.",
+                "highlights": [
+                  "Escribe una palabra para cargarla en la cuchara",
+                  "Haz clic en la cuchara, arrástrala hacia la criatura y suelta para servir"
+                ],
+                "details": [
+                  "Las palabras correctas alimentan a la criatura y restauran tiempo; las incorrectas restan tiempo.",
+                  "Suelta fuera de la criatura para conservar la comida e intentarlo de nuevo.",
+                  "Pulsa Escape para cancelar la comida en la cuchara."
+                ],
                 "mechanics": {
                   "spoon": {
                     "label": "cuchara",
-                    "summary": "una palabra válida escrita carga la cuchara. haz clic y arrastra para servir."
+                    "summary": "Una palabra válida escrita carga la cuchara. Haz clic y arrastra para servir."
                   },
                   "targeting": {
-                    "label": "objetivo",
-                    "summary": "pasa el cursor sobre la criatura para resaltarla y suelta para entregar la comida."
+                    "label": "apuntar",
+                    "summary": "Pasa el cursor sobre la criatura para resaltarla y suelta para entregar la comida."
                   }
                 },
                 "controls": {
@@ -3542,19 +4355,6 @@
                   }
                 }
               }
-            },
-            "options": {
-              "serving": {
-                "label": "bandeja de servicio",
-                "choices": {
-                  "off": {
-                    "label": "desactivado"
-                  },
-                  "on": {
-                    "label": "activado"
-                  }
-                }
-              }
             }
           },
           "castle": {
@@ -3564,6 +4364,17 @@
                 "choices": {
                   "endless": {
                     "label": "sin fin"
+                  }
+                }
+              },
+              "variant": {
+                "label": "versión",
+                "choices": {
+                  "siege": {
+                    "label": "el asedio"
+                  },
+                  "climb": {
+                    "label": "la ascensión"
                   }
                 }
               }
@@ -3680,12 +4491,14 @@
                 "group": "combate",
                 "highlights": [
                   "mayús+intro lanza un ladrillo contra el atacante seleccionado",
-                  "los brutos embisten, los zapadores desgastan y las catapultas lanzan piedras desde lejos"
+                  "los brutos embisten, los zapadores desgastan y las catapultas lanzan piedras desde lejos",
+                  "un gigante necesita una palabra fuerte"
                 ],
                 "details": [
                   "un ladrillo lanzado inflige un daño igual a su fuerza.",
                   "un enemigo que no queda aplastado puede quedar aturdido un instante.",
-                  "las catapultas se colocan a distancia: un arco discontinuo muestra hacia dónde apuntan."
+                  "las catapultas se colocan a distancia: un arco discontinuo muestra hacia dónde apuntan.",
+                  "un gigante tiene mucha más salud. Los ladrillos débiles apenas le dañan y no lo aturden: solo una palabra fuerte lo logrará."
                 ],
                 "mechanics": {
                   "brute": {
@@ -3697,7 +4510,8 @@
                     "summary": "desgasta las secciones. se mueve entre objetivos."
                   },
                   "catapult": {
-                    "label": "catapulta"
+                    "label": "catapulta",
+                    "about": "Situada al fondo con tripulación y rocas, arroja proyectiles en arco parabólico. Lanza un ladrillo a ella o a su tripulación para pararla."
                   },
                   "stun": {
                     "label": "aturdir",
@@ -3706,6 +4520,10 @@
                   "drops": {
                     "label": "lanzamientos de ladrillos",
                     "summary": "lanza un ladrillo contra un enemigo para dañarlo o aplastarlo."
+                  },
+                  "giant": {
+                    "label": "gigante",
+                    "summary": "Un ariete colosal que nunca se cansa. Requiere una palabra fuerte: los ladrillos débiles apenas lo dañan y no lo aturden."
                   }
                 },
                 "controls": {
@@ -3719,6 +4537,9 @@
                 "subDemos": {
                   "i0": {
                     "label": "lanzamientos de ladrillos"
+                  },
+                  "i1": {
+                    "label": "un gigante"
                   }
                 },
                 "visuals": {
@@ -3733,8 +4554,12 @@
                   },
                   "boulder-arc": {
                     "label": "arco de la piedra"
+                  },
+                  "giant-stomp": {
+                    "label": "gigante (pisoteo)"
                   }
-                }
+                },
+                "intro": "Deja caer ladrillos sobre los asaltantes para aplastarlos y lanza ladrillos a las catapultas en el campo."
               },
               "powering-up": {
                 "label": "potenciarse",
@@ -3791,6 +4616,239 @@
                     "label": "reparación de campaña"
                   }
                 }
+              },
+              "siege": {
+                "label": "asedio",
+                "group": "asedio",
+                "summary": "Las catapultas y sus operarios actúan al fondo del campo. Detén a los operarios, destroza el armazón o agota sus rocas.",
+                "highlights": [
+                  "Los operarios cargan rocas en la catapulta: vigila la parábola de disparo",
+                  "Lanza un ladrillo al operario o al armazón: haz clic o sube el cursor y pulsa Mayús+Intro"
+                ],
+                "details": [
+                  "Cada catapulta tiene un operario y una pila de rocas. El operario carga una roca, apunta y dispara.",
+                  "Derriba al operario y la catapulta se detendrá. Una roca ya cargada permanecerá lista, pero nadie podrá dispararla.",
+                  "Un impacto fuerte en el armazón mientras apunta derramará la roca. Destroza el armazón para convertirlo en escombros.",
+                  "Oleadas posteriores pueden enviar equipos de reparación a los escombros. Detenlos para mantener los escombros."
+                ],
+                "mechanics": {
+                  "crew": {
+                    "label": "tripulación",
+                    "summary": "Lleva rocas desde la pila hasta la cuchara. Derriba al operario para parar la catapulta."
+                  },
+                  "rocks": {
+                    "label": "rocas",
+                    "summary": "Cada catapulta empieza con pocas rocas. Se gasta una en cada carga."
+                  },
+                  "interrupt": {
+                    "label": "interrupción",
+                    "summary": "Un golpe fuerte al armazón mientras apunta hace caer la roca."
+                  },
+                  "rubble": {
+                    "label": "escombros",
+                    "summary": "Una catapulta destrozada deja escombros. Un equipo de reparación podría volver a por ellos."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "subir a la línea de asedio"
+                  },
+                  "i1": {
+                    "action": "lanzar un ladrillo al operario, luego al armazón"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "ciclo de la catapulta"
+                  },
+                  "i1": {
+                    "label": "detener un disparo"
+                  }
+                },
+                "visuals": {
+                  "catapult-crew": {
+                    "label": "catapulta y tripulación"
+                  },
+                  "rock-pile": {
+                    "label": "pila de rocas"
+                  },
+                  "rubble-heap": {
+                    "label": "montón de escombros"
+                  },
+                  "repair-crew": {
+                    "label": "equipo de reparación"
+                  }
+                }
+              },
+              "sabotage": {
+                "label": "sabotaje",
+                "group": "sabotaje",
+                "summary": "Los anarquistas colocan dinamita y arrojan teas encendidas. Desactiva la dinamita, apaga los fuegos o derriba al anarquista.",
+                "highlights": [
+                  "La dinamita tiene mecha encendida: haz clic o pulsa retroceso en su sección",
+                  "Cualquier palabra llena el cubo: prepáralo y viértelo sobre el fuego"
+                ],
+                "details": [
+                  "La dinamita tiene una mecha encendida en el muro. Desactívala haciendo clic o pulsando retroceso en su sección antes de que estalle.",
+                  "El fuego se propaga y debilita los muros. Una sección que cae arrastra su fuego consigo.",
+                  "Cualquier palabra escrita llena el cubo según su fuerza. Pulsa 0 con ladrillo seleccionado o haz clic en el ladrillo y luego en el cubo. Pulsa 0 sin selección para verter.",
+                  "cualquier palabra escrita llena el cubo según su fuerza de ladrillo. Pulsa 0 con ladrillos seleccionados, o haz clic en un ladrillo y luego en el cubo. Pulsa 0 sin selección o haz clic en el cubo y luego en una sección en llamas para verter. Esc lo suelta."
+                ],
+                "mechanics": {
+                  "anarchist": {
+                    "label": "anarquista",
+                    "summary": "Coloca dinamita o arroja teas una tras otra. Derribalo para detener sus acciones."
+                  },
+                  "dynamite": {
+                    "label": "dinamita",
+                    "summary": "Mecha encendida en muro o torre. Destruye la sección, las adyacentes y lo que esté a sus pies."
+                  },
+                  "fire": {
+                    "label": "fuego",
+                    "summary": "Quema una base o la torre del homenaje y puede propagarse a secciones vecinas."
+                  },
+                  "bucket": {
+                    "label": "cubo",
+                    "summary": "Cualquier palabra lo llena según su fuerza. Un vertido extingue un fuego."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "desactivar la dinamita en la sección"
+                  },
+                  "i1": {
+                    "action": "llenar el cubo o prepararlo para verter"
+                  },
+                  "i2": {
+                    "action": "verter sobre la sección en llamas"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "dinamita"
+                  },
+                  "i1": {
+                    "label": "lucha contra el fuego"
+                  }
+                },
+                "visuals": {
+                  "dynamite-fuse": {
+                    "label": "dinamita y mecha"
+                  },
+                  "fire-flame": {
+                    "label": "fuego"
+                  },
+                  "water-bucket": {
+                    "label": "cubo de agua"
+                  }
+                }
+              },
+              "defence": {
+                "label": "defensa",
+                "group": "defensa",
+                "summary": "Las dos bases envían oleadas de soldados para defender los muros. Mantenlas en pie y cuida a tus tropas del fuego amigo.",
+                "highlights": [
+                  "Los soldados salen de los cimientos y entretienen a los asaltantes en combate",
+                  "Conserva los cimientos para desplegar oleadas de refuerzo cada vez mayores"
+                ],
+                "details": [
+                  "Las dos bases son los cimientos tras la puerta. Cada una realiza una cuenta atrás y envía una oleada de soldados al iniciarse un ataque enemigo. Cada oleada es mayor.",
+                  "Los soldados marchan hacia el matón, zapador o anarquista más cercano y combaten contra él. Los atacantes enzarzados atacan a soldados en vez de a los muros.",
+                  "Si una base cae durante la cuenta atrás, se pierde esa oleada. Si cae mientras despliega, completa los soldados que ya salieron.",
+                  "En difícil, los ladrillos lanzados también dañan a los soldados aliados que estén junto al enemigo. Los soldados regresan cuando el enemigo se retira."
+                ],
+                "mechanics": {
+                  "bases": {
+                    "label": "bases de cimientos",
+                    "summary": "Reclutan tropas y envían oleadas de apoyo ante el enemigo."
+                  },
+                  "soldiers": {
+                    "label": "soldados",
+                    "summary": "Combaten a matones y zapadores para aliviar la presión sobre los muros."
+                  },
+                  "friendly_fire": {
+                    "label": "fuego amigo",
+                    "summary": "Solo en difícil: los ladrillos arrojados dañan a los soldados situados junto al objetivo."
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "salida de soldados"
+                  },
+                  "i1": {
+                    "label": "distraer enemigos"
+                  }
+                },
+                "visuals": {
+                  "base-ring": {
+                    "label": "base y su anillo"
+                  },
+                  "soldier-helmet": {
+                    "label": "soldado"
+                  }
+                }
+              },
+              "climb": {
+                "label": "la ascensión",
+                "group": "la ascensión",
+                "summary": "Los pícaros levantan escaleras y arrojan ganchos a la torre para alcanzar al rey por las escaleras. Recorre las habitaciones, apunta cada ladrillo y protege al monarca.",
+                "highlights": [
+                  "La torre en sección: observa a los pícaros entrar por ventanas y persigue a quien intente huir con el rey",
+                  "Camina tú mismo: sube escaleras, sal por la puerta al pozo a por agua. Cada ladrillo se apunta a mano"
+                ],
+                "details": [
+                  "La torre consta de habitaciones superpuestas, un vestíbulo con puerta al exterior y el rey en su trono en lo más alto. Un pícaro que entre cruzará la sala hacia las escaleras.",
+                  "Si un pícaro alcanza al rey, lo cargará escaleras abajo hacia la puerta exterior. Frénalo con ladrillos: al caer soltará al rey y deberás alcanzarlo para ponerlo a salvo.",
+                  "Los ladrillos se lanzan a mano: espacio toma uno, un clic lo lanza hacia el cursor. Los escribas piden palabras largas, los matones golpes fuertes, los caballeros ambas cosas; los pirómanos prenden fuego y los empapadores mojan el suelo."
+                ],
+                "mechanics": {
+                  "floors": {
+                    "label": "pisos",
+                    "summary": "Los pícaros escalan hasta la habitación inferior en pie. Si uno llega arriba de su escalera, captura esa sala para siempre."
+                  },
+                  "ladders": {
+                    "label": "escaleras",
+                    "summary": "Se construyen a los pies de la torre y se elevan. Empújalas para que el escalador caiga."
+                  },
+                  "grapples": {
+                    "label": "ganchos",
+                    "summary": "Un gancho lanzado al alféizar. Corta la cuerda para que el pícaro caiga."
+                  },
+                  "impacts": {
+                    "label": "impactos",
+                    "summary": "Un ladrillo golpea según la fuerza de su palabra y su velocidad; impactar en la cabeza causa mayor daño."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "caminar (Mayús corre); arriba y abajo usan escaleras, puertas y escalas"
+                  },
+                  "i1": {
+                    "action": "espacio o Intro toma ladrillo; clic lanza hacia el puntero"
+                  },
+                  "i2": {
+                    "action": "retroceso empuja escalera o corta cuerda en una ventana cercana"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "empujar escaleras"
+                  },
+                  "i1": {
+                    "label": "cortar cuerdas"
+                  },
+                  "i2": {
+                    "label": "caída de un piso"
+                  }
+                },
+                "visuals": {
+                  "climb-tower": {
+                    "label": "la torre"
+                  },
+                  "climb-rogue": {
+                    "label": "pícaro"
+                  }
+                }
               }
             }
           },
@@ -3807,6 +4865,17 @@
                   },
                   "i2": {
                     "label": "2 min"
+                  }
+                }
+              },
+              "variant": {
+                "label": "modalidad",
+                "choices": {
+                  "standard": {
+                    "label": "estándar"
+                  },
+                  "elite": {
+                    "label": "élite"
                   }
                 }
               }
@@ -4008,7 +5077,8 @@
                 "summary": "los enemigos destruidos dejan potenciadores. recógelos, guárdalos y actívalos.",
                 "highlights": [
                   "recoge un potenciador flotante para guardarlo",
-                  "actívalo con mayús+1–3 o haz clic en una ranura"
+                  "actívalo con mayús+1–3 o haz clic en una ranura",
+                  "el acumulador es una mejora que reúne palabras en una sola carga: espacio añade una palabra, espacio sin escribir nada la libera"
                 ],
                 "details": [
                   "puedes guardar hasta tres potenciadores. dos tipos pueden estar activos a la vez; volver a conseguir el mismo acumula su temporizador.",
@@ -4016,7 +5086,8 @@
                   "gatling: cada letra escrita dispara un proyectil instantáneo.",
                   "escudo: una barrera absorbe impactos para la nave.",
                   "autómata: elige automáticamente el mejor tiro para la mayor amenaza.",
-                  "perseguidor: las palabras disparadas se dirigen hacia los objetivos."
+                  "perseguidor: las palabras disparadas se dirigen hacia los objetivos.",
+                  "el acumulador no se acumula ni tiene temporizador. Nunca dispara por sí solo: al superar el límite la nave se sobrecarga, destruyendo enemigos cercanos y terminando la partida. Un error terminado con espacio se retiene hasta corregirlo; Intro lo dispara tal cual."
                 ],
                 "mechanics": {
                   "double": {
@@ -4038,6 +5109,10 @@
                   "homing": {
                     "label": "perseguidor",
                     "summary": "las palabras disparadas se dirigen dinámicamente hacia los objetivos."
+                  },
+                  "accumulator": {
+                    "label": "acumulador",
+                    "summary": "Las palabras terminadas con espacio acumulan carga; pulsar espacio sin escribir dispara un potente disparo único."
                   }
                 },
                 "controls": {
@@ -4049,6 +5124,9 @@
                   },
                   "i2": {
                     "action": "activar el potenciador de la ranura 3"
+                  },
+                  "i3": {
+                    "action": "añadir una palabra a la carga, o liberarla sin escribir nada"
                   }
                 },
                 "visuals": {
@@ -4066,6 +5144,93 @@
                   },
                   "powerup-homing": {
                     "label": "perseguidor"
+                  },
+                  "powerup-accumulator": {
+                    "label": "indicador de acumulador"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "acumulador"
+                  },
+                  "i1": {
+                    "label": "sobrecarga"
+                  }
+                }
+              },
+              "boss": {
+                "label": "la nave nodriza",
+                "group": "la nave nodriza",
+                "summary": "Una enorme nave nodriza llega con su propio requisito de palabra, dos ametralladoras, cazas y minas. Derríbala para superar el encuentro.",
+                "highlights": [
+                  "La nave nodriza solo acepta palabras que cumplan su requisito actual, que cambia cada pocos segundos",
+                  "Sus dos ametralladoras aceptan cualquier palabra: destruir una elimina la mitad de los proyectiles",
+                  "Una partida contrarreloj termina con la nodriza final: derrótala para ganar sin límite de tiempo",
+                  "Una partida élite no permite abatir la nodriza: sobrevive hasta el final y el daño será tu puntuación",
+                  "Una ametralladora destruida se reconstruye tras una pausa, avisando antes de volver a disparar"
+                ],
+                "details": [
+                  "En el modo sin fin, una nave nodriza aparece tras varias oleadas normales y el juego regresa a la normalidad al vencerla. Cada una es más resistente.",
+                  "En el modo contrarreloj, hay una sola nave nodriza al acabarse el tiempo. Vencerla otorga la victoria; ser destruido supone la derrota.",
+                  "La insignia sobre la nave indica su requisito actual. Al cambiar, el anterior sigue siendo válido un instante para no perder disparos en vuelo.",
+                  "Las balas de ametralladora no tienen letras y no se pueden derribar: esquívalas. Un escudo absorbe una ráfaga entera como un solo impacto.",
+                  "Los cazas zigzaguean por el campo y esquivan disparos, pero no explosiones. Nunca embisten y no tienen requisitos.",
+                  "La bomba de palabras daña poco a la nave nodriza y sus armas, pero limpia misiles y balas y destruye cazas. La carga del acumulador ignora requisitos.",
+                  "Mientras la nave nodriza esté presente, solo llegan asteroides por su cuenta. Las naves de rescate continúan llegando.",
+                  "Una partida élite empieza directamente con la nave nodriza y dura lo mismo en todas las dificultades. Aguantar hasta el final completa el desafío.",
+                  "El indicador junto a tu nave mide el daño infligido, no la vida restante, y nunca se llena del todo.",
+                  "Una ametralladora destruida permanece inactiva un tiempo y luego muestra una cuenta de 15 segundos antes de disparar. Dificultades mayores reparan antes."
+                ],
+                "mechanics": {
+                  "mothership": {
+                    "label": "nave nodriza",
+                    "summary": "Una nave colosal con salud finita, visible en un indicador junto a tu nave."
+                  },
+                  "requirements": {
+                    "label": "requisito cambiante",
+                    "summary": "La palabra solicitada cambia cada pocos segundos, más rápido en dificultades altas."
+                  },
+                  "gatlings": {
+                    "label": "ametralladoras",
+                    "summary": "Dos cañones que disparan ráfagas por todo el campo. Una vez destruidas, no disparan."
+                  },
+                  "dogfighters": {
+                    "label": "cazas de combate",
+                    "summary": "Pequeñas naves sin letras que maniobran, esquivan disparos y lanzan ráfagas cortas."
+                  },
+                  "milestones": {
+                    "label": "hitos",
+                    "summary": "Las partidas sin fin enfrentan una nave nodriza cada pocas oleadas; las contrarreloj concluyen con ella."
+                  },
+                  "elite": {
+                    "label": "partida élite",
+                    "summary": "La nave nodriza es indestructible. Sobrevive hasta el fin del tiempo; el daño infligido es tu puntuación."
+                  },
+                  "regeneration": {
+                    "label": "reconstrucción de ametralladora",
+                    "summary": "Una ametralladora destruida se repara tras una pausa con una cuenta visible."
+                  }
+                },
+                "visuals": {
+                  "mothership-hull": {
+                    "label": "nave nodriza e indicador de casco"
+                  },
+                  "boss-gatling": {
+                    "label": "ráfaga de ametralladora"
+                  },
+                  "elite-meter": {
+                    "label": "medidor de daño infligido"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "nave nodriza"
+                  },
+                  "i1": {
+                    "label": "ametralladoras"
+                  },
+                  "i2": {
+                    "label": "partida élite"
                   }
                 }
               }
@@ -4294,6 +5459,267 @@
                 }
               }
             }
+          },
+          "marathon": {
+            "help": [
+              "Un libro entero, página a página. Encuentra cada error colocado (haz clic en una palabra o usa las flechas, luego Intro) y corrígelo en su sitio.",
+              "Cada reparación suma tiempo y cada falsa alarma o fallo resta. Cuando el reloj llegue a cero, la partida termina.",
+              "Una página se completa cuando todos sus errores se corrigen o se muestran; supera la última página con tiempo restante para ganar."
+            ],
+            "contexts": {
+              "getting-started": {
+                "label": "primeros pasos",
+                "group": "primeros pasos",
+                "summary": "Corrige un libro entero de tu biblioteca, página a página, antes de que se agote el tiempo.",
+                "highlights": [
+                  "Elige un libro entre el mínimo de la dificultad y 5.000 palabras",
+                  "Cada página se supera cuando todos sus errores se corrigen o se muestran"
+                ],
+                "details": [
+                  "Los libros proceden de tus colecciones activadas; el texto completo se descarga una vez y se conserva.",
+                  "No se puede saltar: una página permanece hasta resolver todos sus errores.",
+                  "Terminar la partida antes de tiempo cuenta como derrota."
+                ],
+                "mechanics": {
+                  "pages": {
+                    "label": "páginas",
+                    "summary": "Unas 150 palabras por página, con un error cada 50, 40 o 30 palabras según la dificultad."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "moverse entre palabras"
+                  },
+                  "i1": {
+                    "action": "marcar la palabra seleccionada o confirmar corrección"
+                  }
+                },
+                "visuals": {
+                  "page-progress": {
+                    "label": "progreso de página"
+                  },
+                  "time-bank": {
+                    "label": "banco de tiempo"
+                  }
+                }
+              },
+              "time-bank": {
+                "label": "banco de tiempo",
+                "group": "supervivencia",
+                "summary": "El reloj solo corre durante el juego. Las reparaciones suman tiempo, los fallos restan, y llegar a cero termina la partida de inmediato.",
+                "highlights": [
+                  "Una reparación añade 48, 34 o 29 segundos según la dificultad",
+                  "Una falsa alarma o corrección incorrecta resta tiempo"
+                ],
+                "details": [
+                  "Fácil empieza con 4 minutos, normal con 3 y difícil con 2; el banco almacena como máximo 7, 5 o 4 minutos.",
+                  "Dos intentos fallidos muestran la solución: la página avanza, pero cuenta como fallo.",
+                  "Seleccionar palabras y mover el cursor nunca consume tiempo."
+                ],
+                "mechanics": {
+                  "reward": {
+                    "label": "reparaciones",
+                    "summary": "Cada arreglo añade tiempo, hasta el límite del banco."
+                  },
+                  "penalty": {
+                    "label": "errores",
+                    "summary": "Una falsa alarma cuesta 4, 9 o 12 segundos; una corrección errónea cuesta 5, 12 o 15."
+                  }
+                },
+                "visuals": {
+                  "time-gain": {
+                    "label": "tiempo ganado"
+                  },
+                  "time-loss": {
+                    "label": "tiempo perdido"
+                  }
+                }
+              },
+              "scoring": {
+                "label": "puntuación",
+                "group": "supervivencia",
+                "summary": "La puntuación es sobre 1000: depende de la limpieza de tus correcciones y del tiempo sobrante.",
+                "highlights": [
+                  "80% por reparaciones sobre el total de errores, falsas alarmas y correcciones fallidas",
+                  "20% por el tiempo restante al final"
+                ],
+                "details": [
+                  "Una partida perfecta que termina con el banco lleno obtiene 1000 puntos.",
+                  "Las soluciones mostradas cuentan como fallos, no como reparaciones.",
+                  "Si se agota el tiempo, solo puntúa la parte del libro completada."
+                ],
+                "mechanics": {
+                  "quality": {
+                    "label": "calidad",
+                    "summary": "Reparaciones divididas entre errores colocados, falsas alarmas y correcciones fallidas."
+                  },
+                  "time": {
+                    "label": "tiempo",
+                    "summary": "Tiempo sobrante sobre el límite del banco; cero si la partida fracasa."
+                  }
+                },
+                "visuals": {
+                  "final-score": {
+                    "label": "puntuación final"
+                  }
+                }
+              }
+            }
+          },
+          "scroller": {
+            "help": [
+              "Corrige un pasaje o un libro entero a medida que sube en pantalla. Encuentra cada error (haz clic en una palabra o usa las flechas, luego Intro) y corrígelo antes de que su línea cruce la línea superior.",
+              "Tienes cinco vidas. Una falsa alarma, una corrección errónea o dejar escapar un error cuesta una vida cada uno.",
+              "Las vidas se recuperan con rachas de aciertos, correcciones complejas y errores brillantes de recuperación, de una en una."
+            ],
+            "contexts": {
+              "getting-started": {
+                "label": "primeros pasos",
+                "group": "primeros pasos",
+                "summary": "Corrige un pasaje o un libro entero mientras asciende, y soluciona cada error antes de que su línea supere la parte superior.",
+                "highlights": [
+                  "Un error sin resolver al cruzar la línea superior cuesta una vida",
+                  "Tienes cinco vidas y la partida termina en cuanto se agotan"
+                ],
+                "details": [
+                  "No hay temporizador: el texto sube al ritmo fijado para la dificultad y se detiene en pausa.",
+                  "Selecciona una palabra y pulsa Intro para marcarla, luego corrígela en su lugar.",
+                  "Terminar la partida antes de tiempo cuenta como derrota."
+                ],
+                "mechanics": {
+                  "scrolling": {
+                    "label": "desplazamiento",
+                    "summary": "Cada línea permanece en pantalla el mismo tiempo, sin importar el tamaño de la ventana."
+                  },
+                  "boundary": {
+                    "label": "línea superior",
+                    "summary": "Un error que cruce la línea superior sin resolver se pierde definitivamente."
+                  }
+                },
+                "controls": {
+                  "i0": {
+                    "action": "moverse entre palabras"
+                  },
+                  "i1": {
+                    "action": "moverse entre líneas"
+                  },
+                  "i2": {
+                    "action": "marcar la palabra seleccionada o confirmar corrección"
+                  }
+                },
+                "visuals": {
+                  "boundary": {
+                    "label": "línea superior"
+                  },
+                  "lives": {
+                    "label": "vidas"
+                  }
+                }
+              },
+              "lives-and-recovery": {
+                "label": "vidas y recuperación",
+                "group": "supervivencia",
+                "summary": "Tienes cinco vidas. Todas pueden recuperarse, pero nunca más de una por reparación.",
+                "highlights": [
+                  "Falsa alarma, corrección errónea o error perdido cuestan una vida cada uno",
+                  "Diez reparaciones seguidas, una corrección compleja o un error de recuperación devuelven una vida"
+                ],
+                "details": [
+                  "Un error de recuperación brilla. Soluciónalo al primer intento para ganar una vida; fallar pierde la oportunidad.",
+                  "Cualquier vida perdida reinicia la racha de reparaciones.",
+                  "Dos intentos fallidos muestran la solución; ese error ya no restará vida al desplazarse fuera de pantalla."
+                ],
+                "mechanics": {
+                  "lives": {
+                    "label": "vidas",
+                    "summary": "Cinco como máximo. Cero termina la partida de inmediato."
+                  },
+                  "streak": {
+                    "label": "racha",
+                    "summary": "Diez reparaciones consecutivas devuelven una vida, si tienes menos de cinco."
+                  },
+                  "complex": {
+                    "label": "correcciones complejas",
+                    "summary": "Un error que requiera más de una edición para arreglarse devuelve una vida."
+                  },
+                  "recovery": {
+                    "label": "errores de recuperación",
+                    "summary": "Raros y brillantes: soluciona uno a la primera para ganar una vida."
+                  }
+                },
+                "visuals": {
+                  "life-pips": {
+                    "label": "indicadores de vida"
+                  },
+                  "recovery-aura": {
+                    "label": "brillo de recuperación"
+                  }
+                },
+                "subDemos": {
+                  "i0": {
+                    "label": "oportunidad de recuperación"
+                  }
+                }
+              },
+              "passages-and-books": {
+                "label": "pasajes y libros",
+                "group": "juego",
+                "summary": "El modo pasaje juega un extracto; el modo libro juega una obra entera de principio a fin.",
+                "highlights": [
+                  "Los pasajes van rotando por turnos en cada partida",
+                  "Los libros se eligen entre aquellos que encajan en la dificultad"
+                ],
+                "details": [
+                  "Un pasaje es texto real en su propio orden, elegido según la dificultad.",
+                  "Un libro se descarga una sola vez y se juega desde la primera palabra hasta la última.",
+                  "Un libro que deje de ser compatible no se sustituye por otro."
+                ],
+                "mechanics": {
+                  "passages": {
+                    "label": "pasajes",
+                    "summary": "Sin elección ni saltos: el siguiente por turno."
+                  },
+                  "books": {
+                    "label": "libros",
+                    "summary": "Una partida larga: un libro entero, una hora o más."
+                  }
+                },
+                "visuals": {
+                  "source": {
+                    "label": "fuente"
+                  }
+                }
+              },
+              "scoring": {
+                "label": "puntuación",
+                "group": "supervivencia",
+                "summary": "La puntuación es sobre 1000: depende de la precisión de tus correcciones y las vidas restantes.",
+                "highlights": [
+                  "80% por reparaciones sobre errores alcanzados, falsas alarmas y fallos, escalado por distancia",
+                  "20% por las vidas restantes al final"
+                ],
+                "details": [
+                  "Terminar la obra entera puntúa al máximo; fracasar puntúa solo lo recorrido sin vidas.",
+                  "Las respuestas mostradas y los errores perdidos nunca cuentan como reparaciones.",
+                  "No hay combos ni multiplicadores."
+                ],
+                "mechanics": {
+                  "quality": {
+                    "label": "calidad",
+                    "summary": "Reparaciones divididas entre errores alcanzados, falsas alarmas y fallos."
+                  },
+                  "lives": {
+                    "label": "vidas",
+                    "summary": "Vidas restantes sobre cinco; cero si la partida fracasa."
+                  }
+                },
+                "visuals": {
+                  "final-score": {
+                    "label": "puntuación final"
+                  }
+                }
+              }
+            }
           }
         },
         "minutes_choice": "{count} min"
@@ -4304,13 +5730,17 @@
           "gatling": "gatling",
           "shield": "escudo",
           "automaton": "autómata",
-          "homing": "perseguidor"
+          "homing": "perseguidor",
+          "accumulator": "acumulador"
         },
         "stored": "{name} guardado · mayús+{slot} para usar",
         "storage_full": "reserva llena: se ha perdido {name}",
         "nothing_stored": "no hay nada guardado ahí",
         "busy": "ya hay dos activos: {name} espera",
-        "cant_use": "no se puede usar {name}"
+        "cant_use": "no se puede usar {name}",
+        "on": "{name} activado",
+        "stacked": "{name} acumulado",
+        "running": "{name} ya está activo"
       },
       "constraints": {
         "min_length": "{value}+ letras",
@@ -4366,21 +5796,38 @@
           "bomb": "¡bomba!",
           "bomb_not_ready": "la bomba todavía no está cargada",
           "gatling": "fuego rápido · {word}",
-          "shield_absorb": "¡el escudo ha absorbido el impacto de {source}!"
+          "shield_absorb": "¡el escudo ha absorbido el impacto de {source}!",
+          "accumulated": "{word} · añadido a la carga, +{power}",
+          "held_typo": "{word} · errata retenida: corrígela o enter la dispara tal cual",
+          "pending": "{word} · corregido: pulsar espacio de nuevo lo envía al cargador",
+          "routed": "{word} · enviado al cargador",
+          "released": "carga liberada · {power} de daño",
+          "nothing_charged": "nada cargado aún: escribe una palabra primero",
+          "overload": "¡sobrecarga!",
+          "boss_incoming": "la nave nodriza se aproxima",
+          "boss_requirement": "la nave nodriza ahora exige {requirement}",
+          "boss_gatling_down": "gatling {side} destruida",
+          "boss_defeated": "la nave nodriza ha caído",
+          "dogfighter_down": "caza interceptor destruido",
+          "boss_gatling_rebuilding": "gatling {side} reconstruyéndose",
+          "boss_gatling_back": "gatling {side} ha vuelto",
+          "boss_survived": "tiempo agotado: resististe contra la nave nodriza"
         },
         "powerup_help": {
           "double": "cada disparo sale dos veces",
           "gatling": "cada letra dispara un proyectil",
           "shield": "recibe algunos impactos por ti",
           "automaton": "al disparar elige el mejor tiro para la peor amenaza",
-          "homing": "las palabras disparadas se dirigen hacia los enemigos"
+          "homing": "las palabras disparadas se dirigen hacia los enemigos",
+          "accumulator": "espacio añade una palabra a la carga · espacio sin nada escrito la libera"
         },
         "powerup_label": {
           "double": "doble",
           "gatling": "gatling",
           "shield": "escudo",
           "automaton": "autómata",
-          "homing": "perseguidor"
+          "homing": "perseguidor",
+          "accumulator": "acumulador"
         }
       },
       "castle_notes": {
@@ -4394,8 +5841,122 @@
         "already_solid": "ya es sólido",
         "wrong_kind_of_brick": "tipo de ladrillo incorrecto",
         "nobody_to_drop_it_on": "no hay nadie sobre quien lanzarlo",
+        "bash_no_target": "no hay enemigos lo bastante cerca para golpear",
         "two_are_running_already": "ya hay dos activos",
-        "nothing_stored_there": "no hay nada guardado ahí"
+        "nothing_stored_there": "no hay nada guardado ahí",
+        "crushed": {
+          "brute": "aplastó a un matón",
+          "sapper": "aplastó a un zapador",
+          "catapult": "destrozó una catapulta",
+          "operator": "derribó a un operador",
+          "anarchist": "aplastó a un anarquista",
+          "giant": "derribó a un gigante",
+          "rogue": "derribó a un pícaro"
+        },
+        "hit": {
+          "brute": "golpeó a un matón",
+          "sapper": "golpeó a un zapador",
+          "catapult": "golpeó una catapulta",
+          "operator": "golpeó a un operador",
+          "anarchist": "golpeó a un anarquista",
+          "giant": "golpeó a un gigante",
+          "rogue": "golpeó a un pícaro"
+        },
+        "hit_stunned": {
+          "brute": "golpeó a un matón · aturdido",
+          "sapper": "golpeó a un zapador · aturdido",
+          "catapult": "golpeó una catapulta · aturdida",
+          "operator": "golpeó a un operador · aturdido",
+          "anarchist": "golpeó a un anarquista · aturdido",
+          "giant": "golpeó a un gigante · aturdido",
+          "rogue": "golpeó a un pícaro · aturdido"
+        },
+        "dropped_stored": {
+          "brute": "el matón soltó {label} · mayús+{slot} para usar",
+          "sapper": "el zapador soltó {label} · mayús+{slot} para usar",
+          "catapult": "la catapulta soltó {label} · mayús+{slot} para usar",
+          "operator": "el operador soltó {label} · mayús+{slot} para usar",
+          "anarchist": "el anarquista soltó {label} · mayús+{slot} para usar",
+          "giant": "el gigante soltó {label} · mayús+{slot} para usar",
+          "rogue": "el pícaro soltó {label} · mayús+{slot} para usar"
+        },
+        "dropped_full": {
+          "brute": "el matón soltó {label}, pero el almacenamiento está lleno",
+          "sapper": "el zapador soltó {label}, pero el almacenamiento está lleno",
+          "catapult": "la catapulta soltó {label}, pero el almacenamiento está lleno",
+          "operator": "el operador soltó {label}, pero el almacenamiento está lleno",
+          "anarchist": "el anarquista soltó {label}, pero el almacenamiento está lleno",
+          "giant": "el gigante soltó {label}, pero el almacenamiento está lleno",
+          "rogue": "el pícaro soltó {label}, pero el almacenamiento está lleno"
+        },
+        "laid_many": "{count, plural, one {# ladrillo} many {# ladrillos} other {# ladrillos}}",
+        "powerup_on": "activo",
+        "powerup_stacked": "acumulado",
+        "attackers_stunned": "{count, plural, one {# atacante aturdido} many {# atacantes aturdidos} other {# atacantes aturdidos}}",
+        "section_mended": "{section} reparada",
+        "shot_interrupted": "disparo interrumpido",
+        "cannot_build": "no hay nada que construir aquí afuera",
+        "alert": {
+          "catapult_destroyed": "una catapulta ha sido destrozada",
+          "repair_crew": "un equipo se dirige a los escombros",
+          "repair_done": "una catapulta ha sido reconstruida",
+          "repair_failed": "el equipo de reparación cayó: los escombros permanecen",
+          "dynamite_placed": "dinamita colocada en: {section}",
+          "fire_started": "fuego en: {section}",
+          "critical_danger": "la {section} está en peligro",
+          "base_ready": "la {section} está lista para enviar soldados",
+          "breach": "hay un pícaro dentro",
+          "floor_lost": "ha caído un piso",
+          "king_in_danger": "el rey está en peligro",
+          "king_captured": "se han llevado al rey: detén al portador",
+          "king_dropped": "el rey está en el suelo: llega hasta él",
+          "king_escorting": "tienes al rey: escoltalo de vuelta al trono",
+          "king_safe": "el rey está a salvo",
+          "blaze": "incendio en la habitación {floor}"
+        },
+        "dynamite_disarmed": "dinamita desactivada",
+        "water_filled": "+{added} de agua · {water}/{capacity}",
+        "water_overflow": "+{added} de agua · {lost} derramada · {water}/{capacity}",
+        "not_enough_water": "el cubo necesita {cost} de agua para verter",
+        "nothing_burning": "no hay nada ardiendo ahí",
+        "water_poured": "fuego extinguido",
+        "bucket_armed": "cubo listo · espacio vierte sobre una sección en llamas",
+        "ladder_pushed": "escalera empujada fuera del muro",
+        "ladder_broken": "escalera destrozada",
+        "grapple_cut": "gancho cortado y suelto",
+        "knocked_down": "derribado",
+        "brick_missed": "falló",
+        "out_of_reach": "fuera de alcance",
+        "nothing_to_push": "no hay nada que empujar o cortar aquí",
+        "resisted": "resistido: la palabra o la fuerza no fueron suficientes",
+        "reloaded": "un ladrillo en la mano",
+        "already_holding": "ya sostienes un ladrillo",
+        "empty_handed": "nada en la mano: espacio o intro toma un ladrillo",
+        "cannot_throw_now": "ahora no",
+        "picked_up": "recogido",
+        "nothing_to_pick_up": "no hay ladrillos ahí",
+        "too_far": "demasiado lejos: acércate más",
+        "no_stairs_here": "no hay escaleras, puerta ni escalera de mano aquí",
+        "fell_from_line": "cayó de la cuerda",
+        "slipped": "resbaló en el suelo mojado",
+        "no_bucket": "busca primero el cubo en el pozo",
+        "bucket_taken": "cubo cogido: haz clic en el pozo de nuevo para llenarlo",
+        "bucket_empty": "el cubo está vacío: llénalo en el pozo",
+        "bucket_full": "el cubo está lleno",
+        "bucket_filled": "cubo lleno: llévalo al fuego",
+        "filling": "llenando: permanece en el pozo",
+        "filling_stopped": "llenado interrumpido: el agua se perdió",
+        "doused": "fuego extinguido",
+        "nothing_to_pour_on": "no hay nada ardiendo ahí",
+        "no_anchor_there": "no hay lugar para construir ahí",
+        "barricade_started": "construyendo: permanece a su lado",
+        "barricade_built": "barricada construida",
+        "barricade_broken": "se rompió una barricada",
+        "barricade_cleared": "barricada retirada",
+        "not_enough_bricks": "no hay suficientes ladrillos en el almacén",
+        "king_escorting": "escoltando al rey de vuelta al trono",
+        "king_secured": "el rey está a salvo",
+        "king_needs_no_help": "el rey no necesita ayuda"
       }
     },
     "learn": {
@@ -4524,11 +6085,35 @@
         "keys": {
           "title": "las teclas nuevas por sí solas"
         },
+        "pairs": {
+          "title": "pares de teclas y patrones"
+        },
+        "vowels": {
+          "title": "vocales y letras frecuentes"
+        },
+        "reaches": {
+          "title": "alcance desde la fila guía"
+        },
         "mix": {
           "title": "las teclas nuevas con el resto"
         }
       },
+      "tiers": {
+        "bronze": "bronce",
+        "silver": "plata",
+        "gold": "oro",
+        "diamond": "diamante"
+      },
       "ui": {
+        "step_count": "{count, plural, one {# paso} many {# pasos} other {# pasos}}",
+        "lesson_steps_badge": "{count, plural, one {# paso} many {# pasos} other {# pasos}}",
+        "result_tier_achieved": "{tier} conseguido: {id} {title}",
+        "tier_next_heading": "Para alcanzar {nextTier}, apunta a:",
+        "tier_diamond_achieved": "★ perfección diamante: ¡{id} {title}!",
+        "preview_step_1": "paso 1",
+        "preview_step_2": "paso 2",
+        "preview_all": "todo",
+        "preview_keys_label": "Vista previa de teclas de la lección",
         "the_steps_again": "los pasos otra vez",
         "steps_first": "primero, {count} pasos cortos: las teclas nuevas en patrones y después con las teclas que ya conoces. luego, la prueba.",
         "steps_title": "Los {count} pasos cortos sobre las teclas nuevas, después la prueba",
@@ -4805,7 +6390,10 @@
       "mascot": {
         "open_wardrobe": "{name}: abrir {companion, select, cal {su} libby {su} other {su}} armario",
         "open_s_wardrobe": "{name}: abrir el armario de {name2}",
-        "asleep_label": "{name}, dormido: despertar a {companion, select, cal {él} libby {ella} other {elle}}"
+        "asleep_label": "{name}, dormido: despertar a {companion, select, cal {él} libby {ella} other {elle}}",
+        "shutdown_label": "{name}, apagado: toca para reiniciar{companion, select, cal {lo} libby {la} other {lo}}",
+        "booting_label": "{name}, iniciando…",
+        "dismiss_message": "activar para descartar este mensaje"
       },
       "numpad_tape": {
         "entries": "entradas",
@@ -5005,6 +6593,12 @@
         "drill": "practicar",
         "drill_aria": "practicar {mistake}",
         "drill_all": "practicar mis errores de entrenamiento",
+        "train_selected": "practicar seleccionados",
+        "train_all": "practicar todos",
+        "select_mistake": "seleccionar {mistake}",
+        "select_all": "seleccionar todos",
+        "view_trend": "ver tendencia de {mistake}",
+        "view_trend_title": "Examinar tendencia de {mistake}",
         "stop": "detener",
         "stop_aria": "detener el entrenamiento de {mistake}",
         "export": "exportar ",
@@ -5033,7 +6627,8 @@
         "pager_aria": "páginas de la tabla de errores",
         "no_qualifiers_mistakes": "Todavía no hay errores de {qualifiers}{inSection, select, true { en {section}} other {}}.",
         "no_in_section": "Todavía no hay errores en {section}.",
-        "training_words_note": "{count, plural, one {# palabra} many {# palabras} other {# palabras}} con errores constantes en entrenamiento."
+        "training_words_note": "{count, plural, one {# palabra} many {# palabras} other {# palabras}} con errores constantes en entrenamiento.",
+        "selected_count": "{count, plural, one {# seleccionado} many {# seleccionados} other {# seleccionados}}"
       },
       "mistake_map": {
         "mistakes_click_to_isolate": "errores de {label} – haz clic para aislar",
@@ -5050,7 +6645,24 @@
         "rate_over_tests": "tasa de error {from} → {to} en {count, plural, one {# prueba} many {# pruebas} other {# pruebas}}",
         "mark_label": "{mistake}: {rate} de las veces",
         "started_at": "{summary} · empezó el entrenamiento con {rate}",
-        "keyboard_label": "Teclado con {count, plural, one {# error} many {# errores} other {# errores}} dibujados. La lista de abajo contiene los mismos errores."
+        "keyboard_label": "Teclado con {count, plural, one {# error} many {# errores} other {# errores}} dibujados. La lista de abajo contiene los mismos errores.",
+        "key_with_mistakes": "{key} ({count, plural, one {# error} many {# errores} other {# errores}}) – clic para aislar",
+        "key_no_mistakes": "{key} (sin errores registrados)",
+        "key_isolated": "tecla {key}",
+        "key_isolated_summary": "{count, plural, one {# error} many {# errores} other {# errores}} en o desviados hacia esta tecla",
+        "show_all_keys": "mostrar todas las teclas",
+        "show_all_keys_aria": "borrar aislamiento de tecla y mostrar todos los errores",
+        "no_key_mistakes": "No hay errores registrados para {key}.",
+        "no_words_for_key": "No hay palabras ni espacios registrados para {key}.",
+        "illustrates_mistake": "en {mistake}",
+        "rel_outgoing": "querías {expected} → pulsaste {typed}",
+        "rel_incoming": "desvío desde {expected}",
+        "rel_missed": "omitido",
+        "rel_extra": "adicional",
+        "rel_shift": "mayús",
+        "rel_swapped": "intercambiado con {other}",
+        "rel_persistent": "persistente",
+        "space_key_name": "espacio"
       },
       "mistakes": {
         "actions": "acciones",
@@ -5114,6 +6726,22 @@
         "hesitation_before": "pausa antes de {expected}",
         "hesitation": "vacilación",
         "tricky": "difícil: {expected}"
+      },
+      "trend_detail": {
+        "trend_title": "{mistake} · tendencia de tasa de error",
+        "table_caption": "Historial de pruebas y tasas de error para {mistake}",
+        "test_column_date": "fecha",
+        "test_column_source": "prueba",
+        "test_column_exposures": "escrito",
+        "test_column_errors": "errores",
+        "test_column_rate": "tasa de error",
+        "point_info": "{date} · {source} · {errors} de {exposures} errores ({rate})",
+        "started_baseline": "comenzó en {rate}",
+        "goal_improving": "mejorando ({rate})",
+        "goal_mastered": "dominado ({rate})",
+        "zoom": "zoom",
+        "no_data": "aún no hay suficiente historial de pruebas con este error",
+        "test_source_default": "prueba"
       }
     },
     "profiles": {
@@ -5267,7 +6895,16 @@
         "shrinking": "reduciendo…",
         "change_picture": "cambiar imagen",
         "add_a_picture": "añadir una imagen",
-        "optional_shrunk_to_a_small": "Opcional. Se reduce a un cuadrado pequeño y se conserva en este navegador."
+        "optional_shrunk_to_a_small": "Opcional. Se reduce a un cuadrado pequeño y se conserva en este navegador.",
+        "take_photo": "hacer una foto",
+        "capture_photo": "capturar",
+        "retake_photo": "repetir",
+        "use_photo": "usar foto",
+        "camera_preview": "vista previa de la cámara",
+        "camera_not_available": "La cámara no está disponible en este navegador.",
+        "camera_permission_denied": "Se ha denegado el permiso de la cámara.",
+        "camera_not_found": "No se ha encontrado ninguna cámara en este dispositivo.",
+        "camera_error": "No se ha podido acceder a la cámara."
       },
       "profile_import": {
         "import_a_profile_file": "importar un archivo de perfil",
@@ -5384,7 +7021,34 @@
         "language_detail": {
           "en-US": "ortografía adaptada",
           "fr-FR": "francés (Francia)",
-          "zh-CN": "chino simplificado"
+          "zh-CN": "chino simplificado",
+          "da-DK": "danés",
+          "de-DE": "alemán",
+          "es-ES": "español (España)",
+          "it-IT": "italiano",
+          "nb-NO": "noruego (Bokmål)",
+          "nl-NL": "neerlandés (Países Bajos)",
+          "pt-BR": "portugués (Brasil)",
+          "sv-SE": "sueco"
+        },
+        "back": "atrás",
+        "next": "siguiente",
+        "finish": "finalizar",
+        "downloads_note": "descargando los libros en segundo plano, {percent}%",
+        "intro": {
+          "loading": "cargando",
+          "begin": "haz clic en cualquier sitio o pulsa cualquier tecla para empezar",
+          "begin_touch": "toca en cualquier sitio para empezar",
+          "logo_alt": "midnight summer",
+          "skip": "omitir la introducción",
+          "continue": "continuar",
+          "saving_icon": "este icono aparece mientras kalibre guarda.",
+          "keep_open": "mantén esta pestaña abierta hasta que desaparezca."
+        },
+        "outro": {
+          "hope_you_enjoy": "Esperamos que disfrutes de kalibre.",
+          "fetching": "todavía descargando los libros y el diccionario",
+          "start_without_waiting": "empezar sin esperar"
         }
       },
       "passkey_utils": {
@@ -5650,6 +7314,9 @@
         "mode_sustained": "sostenido",
         "ghost_off": "sin fantasma",
         "ghost_wpm": "{wpm} p. p. m.",
+        "ghost_pace_survived": "{wpm} wpm · {time} aguantado",
+        "ghost_accuracy_survived": "{accuracy} · {time} aguantado",
+        "ghost_survived": "{time} aguantado",
         "ghost_when": " · {date}",
         "ghost_best": "tu mejor",
         "ghost_last": "tu última partida",
@@ -5966,6 +7633,8 @@
             "cream": "crema",
             "rose": "rosa",
             "harbour": "puerto",
+            "nordic": "nórdico",
+            "copper": "cobre",
             "contrast": "alto contraste"
           }
         },
@@ -5979,6 +7648,8 @@
             "forest": "bosque",
             "plum": "ciruela",
             "slate": "pizarra",
+            "cyber": "cyber",
+            "amber": "ámbar",
             "terminal": "terminal",
             "contrast-night": "noche de alto contraste"
           }
@@ -5999,6 +7670,10 @@
             "forest": "bosque",
             "plum": "ciruela",
             "slate": "pizarra",
+            "nordic": "nórdico",
+            "copper": "cobre",
+            "cyber": "cyber",
+            "amber": "ámbar",
             "terminal": "terminal",
             "contrast": "alto contraste",
             "contrast-night": "noche de alto contraste"
@@ -6006,6 +7681,9 @@
         },
         "customThemes": {
           "label": "tus temas"
+        },
+        "customVisionProfiles": {
+          "label": "perfiles de visión personalizados"
         },
         "typingFontSize": {
           "label": "tamaño del texto de escritura",
@@ -6018,11 +7696,15 @@
           "label": "peso de la fuente de escritura",
           "description": "qué grosor tiene el texto de escritura",
           "option": {
+            "100": "fina",
+            "200": "extraligera",
             "300": "300",
             "400": "400",
             "500": "500",
             "600": "600",
-            "700": "700"
+            "700": "700",
+            "800": "extranegrita",
+            "900": "negra"
           }
         },
         "typingLineHeight": {
@@ -6231,6 +7913,7 @@
         },
         "language": {
           "label": "idioma",
+          "picker_title": "selección de idioma",
           "description": "idioma de la interfaz; recarga después de cambiarlo",
           "option": {
             "en-GB": "inglés (Reino Unido)",
@@ -6267,6 +7950,9 @@
         },
         "libraries": {
           "label": "bibliotecas de conjuntos de datos"
+        },
+        "hideIncompatibleDatasets": {
+          "label": "ocultar conjuntos de datos en otros idiomas"
         },
         "wordFilter": {
           "label": "filtrar palabras ofensivas"
@@ -6309,6 +7995,21 @@
         },
         "calArmLifts": {
           "label": "veces que se ha levantado el brazo de {companion}"
+        },
+        "calPetsToSleep": {
+          "label": "veces que se durmió a {companion} con caricias"
+        },
+        "calEarlyWakes": {
+          "label": "veces que se despertó temprano a {companion}"
+        },
+        "calOvernightSleep": {
+          "label": "progreso del sueño nocturno de {companion}"
+        },
+        "calOvernightDone": {
+          "label": "logro de sueño nocturno del compañero conseguido"
+        },
+        "calShutdown": {
+          "label": "estado de apagado de {companion}"
         },
         "restartRun": {
           "label": "último inicio"
@@ -6388,6 +8089,53 @@
         },
         "numpadConfig": {
           "label": "configuración de prueba de diez teclas"
+        },
+        "autoDownloadUpdates": {
+          "label": "descargar actualizaciones automáticamente",
+          "description": "las versiones nuevas se descargan en segundo plano y esperan; kalibre nunca cambia hasta que lo apruebes. si está desactivado, solo se descargan cuando lo pides"
+        },
+        "passageCacheMb": {
+          "label": "memoria de pasajes",
+          "description": "cuánto texto leído recientemente permanece en memoria; un valor bajo ahorra memoria y uno alto lee la biblioteca con menos frecuencia",
+          "option": {
+            "8": "8 MB",
+            "16": "16 MB",
+            "32": "32 MB",
+            "64": "64 MB",
+            "128": "128 MB"
+          }
+        },
+        "quoteReadsAhead": {
+          "label": "obras leídas a la vez",
+          "description": "cuántas obras se leen a la vez mientras se buscan citas; un valor bajo es más suave con los ordenadores lentos",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4",
+            "8": "8"
+          }
+        },
+        "drillSuggestions": {
+          "label": "sugerencias de citas para practicar",
+          "description": "cuántas citas sugiere la página de práctica",
+          "option": {
+            "5": "5",
+            "10": "10",
+            "20": "20"
+          }
+        },
+        "drillIndexesKept": {
+          "label": "índices de frases de práctica guardados",
+          "description": "cada cambio de conjuntos de datos, ortografía o filtro de palabras crea un índice nuevo (unos 10–15 MB con la biblioteca principal); los antiguos se descartan",
+          "option": {
+            "1": "1",
+            "2": "2",
+            "4": "4"
+          }
+        },
+        "pauseHiddenWork": {
+          "label": "pausar el trabajo en segundo plano en las pestañas ocultas",
+          "description": "las comprobaciones de actualización, la comprobación de conexión, las comprobaciones periódicas de misiones y las animaciones de demostración esperan a que vuelvas a la pestaña"
         }
       },
       "actions": {
@@ -6459,7 +8207,10 @@
         "export_first": "exportar primero",
         "kalibre_is_using_of_the": "kalibre está usando {formatSize} de los {formatSize2} que permite este navegador.",
         "kalibre_is_using_about": "kalibre está usando aproximadamente {formatSize}.",
-        "couldn_t_measure": "no se ha podido medir: {message}"
+        "couldn_t_measure": "no se ha podido medir: {message}",
+        "profile_breakdown": "qué compone este perfil",
+        "downloaded_from_libraries": "descargado de bibliotecas",
+        "imported_by_you": "importado por ti"
       },
       "theme_editor": {
         "sample_of_this_theme": "muestra de este tema",
@@ -6487,6 +8238,7 @@
           "textDim": "texto atenuado",
           "accent": "acento",
           "correct": "texto escrito",
+          "corrected": "primera corrección",
           "incorrect": "errores",
           "extra": "letras adicionales",
           "caret": "cursor",
@@ -6527,11 +8279,124 @@
         "content": "contenido",
         "training": "entrenamiento",
         "accessibility": "accesibilidad",
-        "data": "datos"
+        "data": "datos",
+        "updates": "actualizaciones",
+        "manage-data": "gestionar datos",
+        "versions": "versiones",
+        "advanced": "avanzado"
       },
       "stepper": {
         "decrease": "disminuir {label}",
         "increase": "aumentar {label}"
+      },
+      "vision_tester": {
+        "open_tester": "superficie de prueba y perfiles personalizados",
+        "title": "superficie de prueba de visión cromática",
+        "modes_heading": "modos de visión y filtros",
+        "current_mode": "activo: {name}",
+        "previewing_mode": "vista previa: {name}",
+        "apply": "aplicar modo",
+        "cancel": "cancelar",
+        "close": "cerrar",
+        "custom_profiles": "perfiles personalizados",
+        "create_profile": "nuevo perfil personalizado",
+        "edit_profile": "editar perfil",
+        "delete_profile": "eliminar perfil",
+        "profile_name": "nombre del perfil",
+        "export": "exportar perfil",
+        "import": "importar perfil",
+        "import_error": "error de importación: {reason}",
+        "import_invalid_json": "Formato JSON no válido",
+        "import_invalid_envelope": "Estructura de formato no válida",
+        "import_unsupported_version": "Versión de perfil no compatible: {version}",
+        "imported": "perfil «{name}» importado",
+        "sample_heading": "muestra semántica en directo",
+        "sample_caption": "Las muestras reflejan texto de mecanografía real, errores, letras adicionales, líneas de gráfico, escalas de calor e indicadores de estado.",
+        "disclaimer": "Los ajustes son para la accesibilidad y distinción de la interfaz. No diagnostican ni tratan afecciones visuales.",
+        "validation_error": "no se puede guardar el perfil: {reason}",
+        "duplicate_name": "Ya existe un perfil llamado «{name}».",
+        "monotonic_hint": "La escala de calor debe preservar una luminancia estrictamente ordenada.",
+        "monochrome_hint": "Los elementos esenciales de la interfaz deben permanecer diferenciables.",
+        "status_ok": "correcto",
+        "status_warn": "revisar",
+        "status_fail": "problema",
+        "tap_to_preview": "vista previa",
+        "reset_to_preset": "restablecer"
+      },
+      "updates_panel": {
+        "available": "v{version} está disponible. no se ha descargado, así que no ha cambiado nada.",
+        "download": "descargar v{version}",
+        "downloading": "descargando…",
+        "download_failed": "la descarga no se completó. no ha cambiado nada; puedes volver a intentarlo.",
+        "downloaded": "v{version} está descargada y a la espera. no cambia nada hasta que actualices.",
+        "held": "v{version} está descargada en este dispositivo, pero kalibre sigue usando v{current} hasta que actualices.",
+        "update_refused": "esa versión no ha terminado de descargarse, así que todavía no se puede usar.",
+        "recovery_heading": "versión anterior",
+        "recovery_none": "no hay ninguna versión anterior guardada en este dispositivo, así que no hay nada a lo que volver.",
+        "recovery_reverted": "has vuelto a una versión anterior. la más reciente sigue guardada; actualiza a ella cuando quieras.",
+        "recovery_held": "kalibre usa la última versión que aprobaste. la más reciente espera tu aprobación más arriba.",
+        "recovery_unavailable": "kalibre no puede conectar ahora mismo con su servicio de actualizaciones, así que no sabe si hay una versión anterior guardada. recarga la página y vuelve a mirar."
+      },
+      "versions_panel": {
+        "explain": "son copias de kalibre en sí, guardadas para que puedas volver si una actualización da problemas. tus propios datos están aparte: restaurar o eliminar una versión nunca los cambia.",
+        "looking": "buscando…",
+        "not_available_here": "no está disponible aquí. kalibre solo guarda versiones anteriores cuando funciona a través de su service worker, y esta página no lo usa.",
+        "none": "todavía no hay ninguna versión anterior guardada en este dispositivo. se guarda una cada vez que kalibre se actualiza.",
+        "none_unavailable": "no hay nada guardado y no se puede restaurar nada.",
+        "limit": "kalibre guarda hasta {count} versiones anteriores.",
+        "status_quota": "no hay espacio suficiente en este dispositivo para guardarlas todas, así que puede que falten algunas versiones anteriores.",
+        "status_unavailable": "este navegador no deja que kalibre guarde versiones anteriores, así que no se puede restaurar ninguna.",
+        "status_unknown": "kalibre no puede saber si ha podido guardar versiones anteriores, así que la lista de abajo es lo que hay guardado ahora mismo.",
+        "storage_using": "kalibre y sus versiones guardadas están usando {used} de {quota}.",
+        "persisted": "el navegador ha aceptado no borrarlas automáticamente.",
+        "keep_safe": "proteger las versiones guardadas del borrado automático",
+        "persist_done": "listo. el navegador no las borrará por su cuenta; si borras tú los datos del sitio, sí desaparecerán.",
+        "persist_refused": "el navegador ha dicho que no por ahora. las versiones guardadas aún pueden borrarse si al dispositivo le falta espacio.",
+        "pinned_line": "estás usando la v{version}, una versión anterior. las versiones más nuevas esperan a que vuelvas a la última.",
+        "return_to_latest": "volver a la última",
+        "returning": "volviendo a la última versión…",
+        "return_failed": "ahora mismo no se ha podido volver a la última versión. no ha cambiado nada; inténtalo de nuevo.",
+        "version": "v{version}",
+        "build": "compilación {build}",
+        "state_verified": "verificada",
+        "state_unverified": "copia sin verificar",
+        "state_damaged": "dañada",
+        "state_incompatible": "incompatible con tus datos",
+        "kept_because": "no se puede eliminar: {reason}.",
+        "protected_in_use": "en uso",
+        "protected_way_back": "tu camino de vuelta",
+        "protected_held": "esperando tu aprobación",
+        "protected_known_good": "última versión que se sabe que funciona",
+        "restore": "restaurar",
+        "restore_title": "¿restaurar la v{version}?",
+        "restore_body": "kalibre se recargará con la v{version}. tus datos se quedan como están, y puedes volver aquí a la última versión cuando quieras.",
+        "restore_confirm": "restaurar y recargar",
+        "restoring": "restaurando…",
+        "reloading": "restaurada. recargando con la v{version}…",
+        "restore_disabled_here": "ya estás usando esta versión.",
+        "delete": "eliminar",
+        "delete_title": "¿eliminar la v{version}?",
+        "delete_body": "esto quita la v{version} de las versiones a las que puedes volver. tus datos no se tocan. borrar los datos del sitio de este navegador también eliminaría todas las versiones guardadas.",
+        "delete_confirm": "eliminarla",
+        "delete_disabled": "no se puede eliminar: {reason}.",
+        "deleted": "se ha eliminado la v{version}.",
+        "refused_not_found": "esa versión ya no está guardada.",
+        "refused_not_ready": "esa versión aún no ha terminado de guardarse.",
+        "refused_corrupt": "esa copia está dañada, así que no se puede usar.",
+        "refused_incompatible": "tus datos guardados son más recientes de lo que esa versión entiende, así que no se puede restaurar.",
+        "refused_unsupported": "esa versión es demasiado antigua para que kalibre pueda restaurarla.",
+        "refused_unknown_data_version": "kalibre no sabe cómo guarda los datos esa versión, así que no la restaurará.",
+        "refused_unknown_data": "kalibre no sabe ahora mismo cuán recientes son tus datos guardados, así que no restaurará nada.",
+        "refused_current": "esa es la versión que estás usando.",
+        "refused_protected": "esa versión está en uso o es tu camino de vuelta, así que no se puede eliminar.",
+        "refused_unavailable": "kalibre no puede conectar con su servicio de actualizaciones ahora mismo. recarga la página y vuelve a mirar.",
+        "refused_failed": "eso no ha funcionado. no ha cambiado nada."
+      },
+      "advanced_warning": {
+        "text": "estos ajustes son para quienes saben lo que hacen. los valores predeterminados van bien en la mayoría de ordenadores; cambiarlos puede hacer que kalibre vaya más lento o use más memoria.",
+        "dismiss": "entendido",
+        "hide_session": "no mostrar de nuevo en esta sesión",
+        "label": "acerca de los ajustes avanzados"
       }
     },
     "stats": {
@@ -6814,7 +8679,12 @@
         "deleted": "cita eliminada",
         "unknown": "— desconocido",
         "too_short": " · demasiado corta para las pruebas ({min}+ caracteres)",
-        "empty": "Añade citas que te gusten; aparecerán en las pruebas de citas y mixtas. Las colecciones, como un archivo quotes.json, se pueden instalar en conjuntos de datos."
+        "empty": "Añade citas que te gusten; aparecerán en las pruebas de citas y mixtas. Las colecciones, como un archivo quotes.json, se pueden instalar en conjuntos de datos.",
+        "options_aria": "opciones de cita",
+        "previous_page": "anterior",
+        "next_page": "siguiente",
+        "page_status": "página {page} de {pages}",
+        "pagination_aria": "páginas de mis citas"
       },
       "github_import": {
         "github_s_limit_for_downloads": "se ha alcanzado el límite de GitHub para descargas sin iniciar sesión. vuelve a intentarlo dentro de una hora.",
@@ -6825,6 +8695,21 @@
         "the_files_couldn_t_be": "no se han podido descargar los archivos.",
         "listing_files": "enumerando archivos…",
         "downloading_progress": "descargando {current} de {total}…"
+      },
+      "wikipedia_import": {
+        "checking_wikipedia": "comprobando wikipedia…",
+        "downloading_progress": "obteniendo {title} ({current} de {total})…",
+        "rate_limited": "Wikipedia está limitando las solicitudes. En pausa…",
+        "server_lagged": "Los servidores de Wikipedia están ocupados. En pausa…",
+        "request_failed": "Wikipedia respondió con {status}.",
+        "network_error": "No se pudo conectar con Wikipedia. Comprueba tu conexión.",
+        "no_articles_found": "No se han encontrado artículos de Wikipedia coincidentes.",
+        "no_prose_in_article": "«{title}» no contiene párrafos de texto utilizables.",
+        "disambiguation_detected": "«{title}» es una página de desambiguación.",
+        "cancelled": "Importación cancelada.",
+        "unsupported_edition": "La edición de Wikipedia «{wiki}» no es compatible.",
+        "mixed_editions_declined": "Un conjunto de datos no puede mezclar diferentes ediciones de Wikipedia. «{current}» no se puede combinar con «{incoming}».",
+        "export_blocked_licence": "Exportación bloqueada: Este conjunto de datos contiene material de Wikipedia con términos de licencia no resueltos o incompletos. Comprueba los detalles de licencia en cada artículo antes de redistribuir."
       },
       "importers": {
         "doesn_t_look_like_a": "{name} no parece un archivo de texto.",
@@ -6852,6 +8737,7 @@
         "dim_text": "texto atenuado",
         "accent": "acento",
         "typed_text": "texto escrito",
+        "corrected": "primera corrección",
         "mistakes": "errores",
         "extra_letters": "letras adicionales",
         "caret": "cursor"
@@ -7010,6 +8896,18 @@
         },
         "contrast-night": {
           "name": "noche de alto contraste"
+        },
+        "nordic": {
+          "name": "nórdico"
+        },
+        "copper": {
+          "name": "cobre"
+        },
+        "cyber": {
+          "name": "cyber"
+        },
+        "amber": {
+          "name": "ámbar"
         }
       },
       "checks": {
@@ -7018,6 +8916,7 @@
         "textDim_bg": "texto atenuado sobre la página",
         "textDim_surface": "texto atenuado sobre paneles",
         "correct_bg": "texto escrito",
+        "corrected_bg": "primera corrección",
         "incorrect_bg": "errores",
         "correct_textDim": "el texto escrito destaca del texto aún pendiente",
         "accent_bg": "acento",
@@ -7450,7 +9349,7 @@
         "name": "nota"
       },
       "heart-key": {
-        "name": "tecla"
+        "name": "llave"
       },
       "heart-paw": {
         "name": "huella"

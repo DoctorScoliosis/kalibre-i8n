@@ -31,7 +31,7 @@
   },
   "focus": {
     "label": "Schwerpunkt:{mode}",
-    "aria_label": "Fokusansicht:{mode}Drücken Sie auf Veränderung.",
+    "aria_label": "Fokusansicht: {mode}. Zum Ändern drücken.",
     "off": "Ausgeschaltet",
     "line": "Linie",
     "sentence": "Satz"
@@ -42,10 +42,10 @@
     "accuracy": "Halten Sie Ihre Genauigkeit auf oder über dem Ziel, während Sie in einem stetigen Tempo tippen. Fünf Sekunden darunter endet der Test. Space bewegt sich zum nächsten Wort und Backspace korrigiert. Tab dann Enter startet neu. Escape öffnet die Kommandozeile."
   },
   "mode_bar": {
-    "custom": "Custom{unit}",
+    "custom": "eigene {unit}",
     "enable_a_book_dataset": "Ermöglichen eines Buchdatensatzes",
     "add_a_text_to_read": "Hinzufügen eines Textes zum Lesen",
-    "from": "Von{percent}%",
+    "from": "ab {percent} %",
     "start_over": "Start vorbei",
     "read_this_one_from_the": "Lesen Sie diese von Anfang an",
     "add_a_text_to_practise": "Fügen Sie einen Text zur Praxis hinzu",
@@ -124,7 +124,7 @@
       }
     },
     "custom_title": "Custom",
-    "accuracy_title": "Behalten Sie Ihre letzte Genauigkeit auf oder über einem Ziel, geben Sie mindestens{floor}Wpm (5 Sekunden zur Wiederherstellung)",
+    "accuracy_title": "Halten Sie Ihre aktuelle Genauigkeit auf oder über einem Ziel und tippen Sie mindestens {floor} WPM (5 Sekunden zur Erholung)",
     "keep_up": "Keep up",
     "text_source": "Textquelle",
     "text_to_read": "Text zu lesen",
@@ -141,34 +141,34 @@
     "ready": "{count, plural, one {# Bereit zum Bohren} other {# Bereit zum Bohren}}"
   },
   "type_view_goal": {
-    "today": "✓ {formatGoalAmount}Heute",
-    "today_2": "{floor} / {formatGoalAmount}Heute",
-    "aria": "Tagesziel:{done}Von{target}Heute{met}",
+    "today": "✓ heute {formatGoalAmount}",
+    "today_2": "heute {floor} / {formatGoalAmount}",
+    "aria": "Tagesziel: heute {done} von {target}{met}",
     "aria_met": ", Erfüllt"
   },
   "type_view_pace": {
-    "target": "Ziel{target}%",
-    "target_wpm": "Ziel{target}Wpm",
-    "wpm": "{round} / {target}Wpm",
-    "below_target_words_per_minute": "Untere Zielvorgabe:{target}Wörter pro Minute.{seconds}Sekunden zu erholen.",
-    "too_slow_keep_at_least": "Zu langsam: zumindest halten{floorWpm}Wörter pro Minute.{seconds}Sekunden zu erholen.",
-    "accuracy_below_percent_seconds_to": "Genauigkeit unten{target}Prozent.{seconds}Sekunden zu erholen.",
+    "target": "Ziel {target} %",
+    "target_wpm": "Ziel {target} WPM",
+    "wpm": "{round} / {target} WPM",
+    "below_target_words_per_minute": "Unter dem Ziel: {target} Wörter pro Minute. {seconds} Sekunden zur Erholung.",
+    "too_slow_keep_at_least": "Zu langsam: Halten Sie mindestens {floorWpm} Wörter pro Minute. {seconds} Sekunden zur Erholung.",
+    "accuracy_below_percent_seconds_to": "Genauigkeit unter {target} Prozent. {seconds} Sekunden zur Erholung.",
     "back_on_target": "Zurück am Ziel.",
     "back_on_pace": "Zurück im Tempo."
   },
   "type_view": {
-    "wpm": "{round}Wpm ·{round2}%",
-    "test_complete_words_per_minute": "Prüfung vollständig:{round}Wörter pro Minute,{toFixed}Prozentuale Genauigkeit,{errors}Fehler."
+    "wpm": "{round} WPM · {round2} %",
+    "test_complete_words_per_minute": "Test abgeschlossen: {round} Wörter pro Minute, {toFixed} Prozent Genauigkeit, {errors} Fehler."
   },
   "typing_input": {
     "typing_input": "Typisierungseingang"
   },
   "type_view_book": {
-    "now_reading": "Jetzt lesen{title}{by}.",
-    "by_author": "Durch{author}",
+    "now_reading": "Sie lesen jetzt {title}{by}.",
+    "by_author": " von {author}",
     "now": "Jetzt:{title}{by}"
   },
   "text_providers": {
-    "unknown_practice_source": "Unbekannte Praxisquelle{source}\""
+    "unknown_practice_source": "Unbekannte Übungsquelle „{source}“"
   }
 }

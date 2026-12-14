@@ -147,6 +147,22 @@
       "Oh, ehi! Cal qui. Occhi vispi e copritasti pronti.",
       "Sveglio! Sveglio. Completamente sveglio. Ciao, sono Cal."
     ],
+    "yawn": [
+      "*sbaaaaviglio*… mi sta venendo un gran sonno…",
+      "*sbadiglio* Che calduccio… gli occhi si fanno pesanti…",
+      "*sbaaaaviglio*… fai i grattini migliori sulla testa…"
+    ],
+    "earlyWake": [
+      "Già sveglio? Ma mi ero appena acciambellato…",
+      "Mmh… di nuovo sveglio così presto?",
+      "Cosa—? Ma mi avevi appena rimboccato le coperte!",
+      "Già? Non ho fatto nemmeno in tempo a sognare…"
+    ],
+    "overnightSleep": [
+      "*rutto/respiro profondo*… mmh… ancora addormentato… che notte tranquilla…",
+      "*respiro leggero*… sette ore di dolci sogni… zzz…",
+      "Zzz… che notte riposante… sonno profondo…"
+    ],
     "pet": [
       "Prrrr…",
       "Mmm, proprio lì.",
@@ -189,6 +205,18 @@
       "Snrk… ehehe… zzz",
       "Zzz… non il… hehe… copritasto… zzz"
     ],
+    "laughingFit": [
+      "Bwahaha! Sovraccarico! Buffer… pieno… spegnimento in corso…",
+      "Ahahaha! Rimbalzo tasti critico! Riavvio in tre, due… *tonfo*",
+      "Hahaha! Troppo solletico! Crash di sistema! *bzzzt*",
+      "Hehehe! Non ce la faccio— hahaha— i miei circuiti friggono! Mi spengo!"
+    ],
+    "reboot": [
+      "*rintocco* Sistema ripristinato. Fingiamo che quel solletico non sia mai accaduto.",
+      "Beep boop! Riavvio completato. Per favore, dimmi che hai finito col solletico.",
+      "Di nuovo online! I miei tasti sono ricalibrati e rigorosamente zone vietate al solletico.",
+      "Accidenti. Che viaggio. Pronto a digitare di nuovo quando vuoi!"
+    ],
     "updateReady": [
       "Psst: v{version} è pronta. Il ricaricamento è nel piè di pagina, quando vuoi.",
       "Ooh, è arrivata v{version}! Ricarica dal piè di pagina quando sei pronto. Nessuna fretta.",
@@ -209,6 +237,30 @@
       "Nuovo nel mio guardaroba: {item}. Fai clic destro su di me, presto!",
       "È {item}? Posso? Fai clic destro su di me!"
     ],
+    "newItem_hat": [
+      "Un cappello nuovo: il {item}! Cliccami col tasto destro per provarlo.",
+      "Ooh, il {item}! I cappelli sono fantastici. Cliccami col destro!"
+    ],
+    "newItem_face": [
+      "Un nuovo stile per il viso: {item}! Cliccami col tasto destro per provarlo.",
+      "Guarda che occhi! {item}! Cliccami col destro, presto!"
+    ],
+    "newItem_necklace": [
+      "Una collana nuova: la {item}! Cliccami col tasto destro per provarla.",
+      "Ooh, la {item}! Che eleganza. Cliccami col destro!"
+    ],
+    "newItem_bracelet": [
+      "Un bracciale nuovo: il {item}! Cliccami col tasto destro per provarlo.",
+      "Ooh, il {item} per il mio polso! Cliccami col destro!"
+    ],
+    "newItem_pants": [
+      "Pantaloni nuovi: {item}! Cliccami col tasto destro per provarli.",
+      "Ooh, {item}! Pantaloni fiammanti. Cliccami col destro!"
+    ],
+    "newItem_background": [
+      "Un nuovo sfondo: {item}! Cliccami col tasto destro per provarlo.",
+      "Ooh, lo sfondo {item}! Cliccami col destro, presto!"
+    ],
     "newItems": [
       "Ooh, {count} cose nuove da provare! Fai clic destro su di me.",
       "{count} cose nuove nel mio guardaroba! Fai clic destro per vederle."
@@ -224,6 +276,26 @@
     "newCardItem": [
       "Novità per la tua scheda: {name}! Profilo → la tua scheda.",
       "Ooh, {name}, per la tua scheda profilo. Dai, provalo!"
+    ],
+    "newCardItem_border": [
+      "Un bordo nuovo per la tua scheda: il {name}! Incornicia il tuo stile!",
+      "Ooh, il bordo {name}! Dai, provalo sulla tua scheda!"
+    ],
+    "newCardItem_frame": [
+      "Una nuova cornice per la tua scheda: la {name}! Mostrala in giro!",
+      "Ooh, la cornice {name}! Dai, provala sulla tua scheda!"
+    ],
+    "newCardItem_aura": [
+      "Un’aura nuova per la tua scheda profilo: la {name}! Risplendi!",
+      "Ooh, l’aura {name}! Dai, provala sulla tua scheda!"
+    ],
+    "newCardItem_backdrop": [
+      "Un nuovo scenario per la tua scheda: il {name}! Controlla il tuo profilo.",
+      "Ooh, lo scenario {name}! Prepara la scena sulla tua scheda!"
+    ],
+    "newCardItem_sticker": [
+      "Un nuovo adesivo per la tua scheda: il {name}! Incollalo!",
+      "Ooh, un adesivo {name}! Dai, decora la tua scheda!"
     ],
     "newCardItems": [
       "{count} cose nuove per la tua scheda! Profilo → la tua scheda.",
@@ -244,6 +316,26 @@
     "newCarPart": [
       "Una novità per la tua auto da gara: {name}! Profilo → la tua scheda → garage.",
       "Ooh, {name} per la tua auto. Dai, provalo in garage!"
+    ],
+    "newCarPart_body": [
+      "Una carrozzeria nuova per la tua auto da gara: la {name}! Portala in garage!",
+      "Ooh, un’auto nuova: la {name}! Fai un giro in garage!"
+    ],
+    "newCarPart_paint": [
+      "Un nuovo colore di vernice per la tua auto: {name}! Controlla in garage.",
+      "Ooh, vernice {name} per la tua auto! Provala in garage!"
+    ],
+    "newCarPart_livery": [
+      "Una nuova livrea per la tua auto da corsa: {name}! Controlla in garage.",
+      "Ooh, una livrea {name}! Dai, personalizzala in garage!"
+    ],
+    "newCarPart_wheels": [
+      "Nuove ruote per la tua auto da gara: {name}! Provale in garage.",
+      "Ooh, ruote {name}! Dai, entra sgasando in garage!"
+    ],
+    "newCarPart_trail": [
+      "Una nuova scia per la tua auto: {name}! Dai, provala in garage!",
+      "Ooh, scia {name} per la tua auto! Fai fumare le gomme!"
     ],
     "newCarParts": [
       "{count} nuovi componenti per la tua auto! Profilo → la tua scheda → garage.",

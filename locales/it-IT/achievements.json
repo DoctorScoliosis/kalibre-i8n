@@ -80,6 +80,9 @@
     "tickled": "fai il solletico al tuo compagno {count, plural, one {# volta} many {# volte} other {# volte}}",
     "pokedTooMuch": "dai otto colpetti al tuo compagno in rapida successione",
     "armLifted": "solleva il braccio sospeso nella pagina informazioni",
+    "petsToSleep": "accarezza il tuo compagno per farlo riaddormentare {count, plural, one {# volta} many {# volte} other {# volte}}",
+    "earlyWakes": "sveglia il tuo compagno poco dopo essersi addormentato {count, plural, one {# volta} many {# volte} other {# volte}}",
+    "overnightSleep": "lascia dormire il tuo compagno per {hours, plural, one {# ora} many {# ore} other {# ore}} durante la notte nella pagina Info",
     "quickRestarts": "riavvia Kalibre {count, plural, one {# volta} many {# volte} other {# volte}} in rapida successione, dando un colpetto o facendo il solletico al compagno nel frattempo",
     "racesDone": "completa {count, plural, one {# gara} many {# gare} other {# gare}}",
     "raceWins": "vinci una gara {difficulty, select, easy {facile } normal {normale } hard {difficile } other {}}{mode, select, sprint {sprint } endurance {resistenza } grand_prix {gran premio } other {}}{solo, select, true {da solo} false {sulla tua rete} other {}}",
@@ -121,6 +124,9 @@
   "wpm-80": {
     "name": "rapido"
   },
+  "wpm-90": {
+    "name": "novanta parole"
+  },
   "wpm-100": {
     "name": "tre cifre"
   },
@@ -154,6 +160,9 @@
   "words-10k": {
     "name": "diecimila parole"
   },
+  "words-50k": {
+    "name": "cinquantamila"
+  },
   "words-100k": {
     "name": "centomila parole"
   },
@@ -181,6 +190,9 @@
   "sustained-10": {
     "name": "resistenza"
   },
+  "sustained-15": {
+    "name": "quindici minuti"
+  },
   "sustained-20": {
     "name": "lunga distanza"
   },
@@ -196,6 +208,9 @@
   "book-finished": {
     "name": "fino all'ultima pagina"
   },
+  "books-3": {
+    "name": "trilogia"
+  },
   "books-5": {
     "name": "non posarlo mai"
   },
@@ -208,6 +223,9 @@
   "mastered-25": {
     "name": "aggiustato"
   },
+  "mastered-50": {
+    "name": "cinquanta corretti"
+  },
   "mastered-100": {
     "name": "come nuovo"
   },
@@ -219,6 +237,9 @@
   },
   "drills-10": {
     "name": "allenato"
+  },
+  "drills-25": {
+    "name": "sergente istruttore"
   },
   "drills-100": {
     "name": "la pratica aiuta"
@@ -344,34 +365,44 @@
     "name": "caporedattore"
   },
   "buffet-host": {
-    "name": "maestro del buffet"
+    "name": "maestro del buffet",
+    "says": "tieni aperto un buffet di Feed per 5 minuti"
   },
   "full-house": {
-    "name": "tutto pieno"
+    "name": "tutto pieno",
+    "says": "soddisfa 50 ordini del buffet in Feed in totale"
   },
   "no-hints": {
-    "name": "nessun suggerimento"
+    "name": "nessun suggerimento",
+    "says": "resisti 3 minuti come mangiatore difficile in Feed senza dargli una parola con suggerimento"
   },
   "station-down": {
-    "name": "stazione abbattuta"
+    "name": "stazione abbattuta",
+    "says": "distruggi una stazione spaziale in Space"
   },
   "shrapnel-storm": {
-    "name": "tempesta di schegge"
+    "name": "tempesta di schegge",
+    "says": "distruggi 3 nemici con le schegge di una mina in Space"
   },
   "stacked": {
-    "name": "accumulatore"
+    "name": "accumulatore",
+    "says": "attiva due potenziamenti contemporaneamente in Space"
   },
   "autopilot-ace": {
-    "name": "asso del pilota automatico"
+    "name": "asso del pilota automatico",
+    "says": "distruggi 10 nemici con l’automa in Space in totale"
   },
   "dazed": {
-    "name": "frastornato e confuso"
+    "name": "frastornato e confuso",
+    "says": "stordisci 25 assalitori in Castle in totale"
   },
   "spoils-of-war": {
-    "name": "bottino di guerra"
+    "name": "bottino di guerra",
+    "says": "usa 10 potenziamenti in Castle in totale"
   },
   "clean-sweep": {
-    "name": "nessuna sbavatura"
+    "name": "nessuna sbavatura",
+    "says": "correggi tutti gli errori in un brano di Spot senza segnalare parole corrette"
   },
   "race-first": {
     "name": "ai posti"
@@ -616,6 +647,15 @@
   "word-bomb": {
     "name": "si va al nucleare"
   },
+  "sweet-dreams": {
+    "name": "sogni d’oro"
+  },
+  "early-wake": {
+    "name": "già sveglio?"
+  },
+  "overnight-sleep": {
+    "name": "sonno profondo"
+  },
   "achievement_badges": {
     "secret": "segreto",
     "kind": "{kind}",
@@ -639,5 +679,37 @@
     "badges": "badge",
     "extras": "extra",
     "sections_label": "sezioni dei traguardi"
+  },
+  "siege-breaker": {
+    "name": "spezza-assedio",
+    "says": "distruggi 10 catapulte in Castle in totale"
+  },
+  "bomb-disposal": {
+    "name": "artificiere",
+    "says": "disinnesca 25 candelotti di dinamite in Castle in totale"
+  },
+  "bucket-brigade": {
+    "name": "catena dei secchi",
+    "says": "spegni 25 incendi in Castle in totale"
+  },
+  "giant-killer": {
+    "name": "cacciatore di giganti",
+    "says": "abbatti un gigante in Castle"
+  },
+  "reinforcements": {
+    "name": "rinforzi",
+    "says": "invia 100 soldati in Castle in totale"
+  },
+  "king-safe": {
+    "name": "re al sicuro",
+    "says": "vinci una scalata in Castle"
+  },
+  "off-the-wall": {
+    "name": "giù dalle mura",
+    "says": "spingi 20 scale giù dalla torre in Castle in totale"
+  },
+  "cut-loose": {
+    "name": "taglia le corde",
+    "says": "taglia 20 rampini in Castle in totale"
   }
 }

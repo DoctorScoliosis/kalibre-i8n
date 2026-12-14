@@ -75,7 +75,236 @@
     "section_critical": ", critique",
     "section_needs": ", nécessite des briques {requirement}",
     "news_line": "{label} : {note}",
-    "powerup": "bonus"
+    "powerup": "bonus",
+    "units": {
+      "brute": "brute",
+      "sapper": "sapeur",
+      "catapult": "catapulte",
+      "operator": "servant",
+      "anarchist": "anarchiste",
+      "giant": "géant",
+      "soldier": "soldat",
+      "rogue": "brigand"
+    },
+    "sections": {
+      "west-tower": "tour ouest",
+      "west-wall": "mur ouest",
+      "inner-west-wall": "mur ouest intérieur",
+      "gate": "porte",
+      "inner-east-wall": "mur est intérieur",
+      "east-wall": "mur est",
+      "east-tower": "tour est",
+      "west-foundation": "fondation ouest",
+      "keep": "donjon",
+      "east-foundation": "fondation est"
+    },
+    "kinds": {
+      "wall": "mur",
+      "tower": "tour",
+      "gate": "porte",
+      "foundation": "base",
+      "keep": "donjon"
+    },
+    "marks": {
+      "critical": "critique",
+      "breach": "brèche",
+      "requirement": "!"
+    },
+    "summary": {
+      "held": "tenu",
+      "overrun": "submergé",
+      "waves": "vagues",
+      "bricks_laid": "briques posées",
+      "crushed": "écrasés",
+      "strongest": "le plus fort",
+      "damage_taken": "dégâts subis",
+      "sections_lost": "sections perdues",
+      "catapults_destroyed": "catapultes détruites",
+      "fires_out": "feux éteints",
+      "soldiers_sent": "soldats envoyés",
+      "floors_held": "étages tenus",
+      "climbers_downed": "grimpeurs repoussés",
+      "breaches": "brèches",
+      "ladders_pushed": "échelles repoussées",
+      "ropes_cut": "cordes coupées",
+      "defeated": "vaincu par",
+      "defeat_guard": "le garde est tombé",
+      "defeat_king": "le roi s'est enfui"
+    },
+    "titles": {
+      "foe": {
+        "brute": "brute : cliquer ou lâcher une brique pour l'écraser ({hp} PV)",
+        "sapper": "sapeur : cliquer ou lâcher une brique pour l'écraser ({hp} PV)",
+        "anarchist": "anarchiste : cliquer ou lâcher une brique pour l'écraser ({hp} PV)",
+        "giant": "géant : seul un mot fort l'étourdit ; les briques faibles ricochent ({hp} PV)"
+      },
+      "catapult": "catapulte : {state} · {ammo} · châssis {percent}%",
+      "catapult_aiming": ", vise : {section}",
+      "operator": "servant : cliquer ou lancer une brique pour l'abattre ({hp}% restant)",
+      "rubble": "décombres : une catapulte a été détruite ici",
+      "repair_crew": "équipe de réparation : cliquer ou lancer une brique pour arrêter le travail ({hp}% restant · {percent}% terminé)",
+      "dynamite": "dynamite : plus que {seconds, plural, one {# seconde} many {# secondes} other {# secondes}} · cliquer pour désamorcer",
+      "fire": "feu : {percent}% de combustion restante · éteindre avec le seau",
+      "strong_word": "un mot fort est nécessaire : les briques faibles blessent à peine et n'étourdissent pas"
+    },
+    "siege": {
+      "state": {
+        "arriving": "les servants arrivent",
+        "setup": "en cours d'installation",
+        "carrying": "transporte un rocher",
+        "loading": "chargement",
+        "aiming": "visée",
+        "releasing": "tir",
+        "unmanned": "sans équipage",
+        "empty": "plus de rochers",
+        "destroyed": "détruite",
+        "repairing": "en réparation"
+      },
+      "ammo": "{count, plural, =0 {plus aucun rocher} one {# rocher restant} many {# rochers restants} other {# rochers restants}}"
+    },
+    "cursor": {
+      "site_catapult": "visée : catapulte · {state} · {ammo}",
+      "site_rubble": "visée : décombres d'une catapulte",
+      "site_empty": "visée : ligne de siège · rien ici"
+    },
+    "sabotage": {
+      "fuse": "{seconds} s"
+    },
+    "bucket": {
+      "label": "seau",
+      "title": "seau : {water}/{capacity} d'eau · cliquer dessus puis sur un feu (ou appuyer sur 0, puis espace)",
+      "title_armed": "seau prêt : cliquer sur un feu ou appuyer sur espace dessus (échap pour le poser)",
+      "level": "{water}/{capacity}"
+    },
+    "garrison": {
+      "cooldown": "{seconds} s avant d'être prêt",
+      "ready": "prêt à envoyer des soldats",
+      "next_size": "suivant : {count, plural, one {# soldat} many {# soldats} other {# soldats}}",
+      "deployed": "{count, plural, one {# soldat déployé} many {# soldats déployés} other {# soldats déployés}}",
+      "spawning": "envoi de soldats : {count, plural, =0 {le dernier est sorti} one {encore # à venir} many {encore # à venir} other {encore # à venir}}",
+      "cancelled": "la vague qu'il préparait a été perdue avec lui",
+      "destroyed": "perdu : aucun soldat avant sa reconstruction",
+      "friendly_fire_on": "tir ami activé"
+    },
+    "climb": {
+      "the_tower": "la tour",
+      "hint": "Cliquer pour jeter une brique depuis la fenêtre · Espace en lâche une · Retour arrière repousse une échelle ou coupe une corde · ou cliquer sur l'échelle ou la corde",
+      "king": "le roi",
+      "side": {
+        "left": "gauche",
+        "right": "droite"
+      },
+      "window_title": "fenêtre {side}, étage {floor}",
+      "window_needs": " · requiert {requirement}",
+      "cursor_window": "la fenêtre {side}, étage {floor}",
+      "rogue_title": "brigand ({kit}) · {hp} points de vie",
+      "kit": {
+        "ladder": "échelle",
+        "grapple": "grappin"
+      },
+      "limping": " · boite",
+      "ladder_title": "échelle · cliquer pour la repousser du mur",
+      "rope_title": "corde · cliquer pour la couper",
+      "floors_held": "étages tenus : {held}/{total}",
+      "breaches": "brèches : {count}/{limit}",
+      "resolve_title": "Résolution des brigands : s'épuise tant que personne n'est à l'intérieur",
+      "interior": {
+        "label": "vue en coupe de la tour et des abords : pièces, escaliers, hall, puits, roi, garde et intrus",
+        "hint": "← → marcher · ↑/↓ escaliers · Maj sprinte · première brique équipée automatiquement · cliquer sur un ennemi pour lancer · stock ou 1–9 pour changer · coup pour le corps à corps",
+        "windows_need": "les fenêtres réclament : {needs}",
+        "inside": "{count, plural, =0 {personne à l'intérieur} one {# brigand à l'intérieur} many {# brigands à l'intérieur} other {# brigands à l'intérieur}}",
+        "king_title": {
+          "calm": "le roi est calme",
+          "alarmed": "le roi est inquiet : un brigand est à l'intérieur",
+          "danger": "le roi est en danger",
+          "captured": "le roi a été capturé : arrêtez le porteur",
+          "dropped": "le roi est au sol : rejoignez-le et escortez-le vers le trône",
+          "escorting": "le roi est escorté vers le trône",
+          "safe": "le roi est en sécurité"
+        },
+        "guard_title": "vous · santé {health} · souffle {breath}",
+        "intruder_title": "{name} à l'intérieur · pièce {floor} · {hp} points de vie · à {left} de l'objectif",
+        "carrying_note": " · transporte le roi",
+        "variant": {
+          "rogue": "brigand",
+          "scribe": "scribe",
+          "bruiser": "batailleur",
+          "knight": "chevalier",
+          "arsonist": "incendiaire",
+          "soaker": "aspergeur",
+          "runner": "coureur"
+        },
+        "needs_strength": "impact {value}+",
+        "well_title": {
+          "well": "le puits : avec l'outil d'eau, cliquer pour prendre le seau",
+          "empty": "le puits : cliquer avec l'outil d'eau pour remplir le seau",
+          "filling": "remplissage : rester près du puits",
+          "full": "le puits : votre seau est plein"
+        },
+        "exit_title": "ligne de fuite : si un porteur la franchit, le roi est perdu",
+        "fire_title": "feu · {seconds} s restantes",
+        "wet_title": "sol mouillé · {seconds} s restantes",
+        "barricade_title": {
+          "building": "barricade en construction · restez à côté",
+          "intact": "une barricade · {hp} PV restants",
+          "damaged": "une barricade endommagée · {hp} PV restants",
+          "burning": "une barricade en flammes · {hp} PV restants"
+        },
+        "anchor_title": {
+          "stairs": "emplacement de construction devant l'escalier · {cost} briques",
+          "landing": "emplacement de construction en haut de l'escalier · {cost} briques",
+          "door": "emplacement de construction devant la porte · {cost} briques"
+        },
+        "loose_title": "{word} · {left} sur {of} lancers restants · cliquer pour ramasser en étant à côté",
+        "tool": {
+          "combat": "lancer",
+          "bash": "frapper",
+          "water": "eau",
+          "barricade": "barricade"
+        },
+        "tool_help": {
+          "combat": "cliquer sur un ennemi pour viser, ou sur un point pour viser manuellement ; pas de visée automatique",
+          "bash": "cliquer sur un ennemi proche pour le frapper avec la brique ; un impact fort l'épuise",
+          "water": "un clic au puits prend le seau et le remplit ; un clic sur un feu l'éteint",
+          "barricade": "cliquer sur un emplacement puis confirmer"
+        },
+        "tools_label": "action de chaque clic",
+        "reload": "prendre une brique",
+        "reload_help": "la première brique disponible s'équipe automatiquement ; espace ou entrée en équipe une si la main est vide",
+        "rescue": "escorter le roi",
+        "build": "construire",
+        "build_cost": "construire · {cost} briques",
+        "clear": "démonter",
+        "health": "santé {value}",
+        "breath": "souffle {value}",
+        "hand": "en main : {word} · {strength} · {left} sur {of} lancers restants",
+        "uses_left": "{left}/{of} lancers restants",
+        "hand_empty": "rien en main",
+        "bucket": {
+          "well": "seau : au puits",
+          "empty": "seau : vide",
+          "filling": "seau : remplissage ({percent}%)",
+          "full": "seau : plein"
+        },
+        "where": {
+          "room": "vous êtes dans la pièce {floor}",
+          "lobby": "vous êtes dans le hall",
+          "outside": "vous êtes à l'extérieur",
+          "behind": "vous êtes derrière la tour"
+        },
+        "prompt": {
+          "up": "↑ monter l'escalier",
+          "down": "↓ descendre l'escalier",
+          "door_in": "↑ entrer par la porte",
+          "line_up": "↑ monter à la corde",
+          "line_down": "↓ descendre à la corde",
+          "well": "au puits",
+          "pickup": "cliquer sur une brique pour la ramasser",
+          "rescue": "escorter le roi",
+          "push": "retour arrière repousse ou coupe"
+        }
+      }
+    }
   },
   "space": {
     "title": "espace",
@@ -95,7 +324,30 @@
     "score": "score {round}",
     "destroyed": "détruit {value}",
     "s_left": "{ceil}s restant",
-    "trigger_jammed_type_or_backspace": "canon bloqué · tapez « {word} », ou retour arrière deux fois pour annuler"
+    "trigger_jammed_type_or_backspace": "canon bloqué · tapez « {word} », ou retour arrière deux fois pour annuler",
+    "accumulator": "charge utile {charge}/{capacity}",
+    "accumulator_meter": "charge de l’accumulateur",
+    "accumulator_warning": {
+      "near": "capacité presque atteinte",
+      "over": "dépassement de capacité : attention",
+      "critical": "le mot suivant provoque la surcharge"
+    },
+    "accumulator_pending": "{word} · espace pour envoyer dans le chargeur",
+    "boss": {
+      "meter": "blindage du vaisseau-mère",
+      "hull": "vaisseau-mère {percent} %",
+      "no_time_limit": "aucune limite de temps",
+      "side": {
+        "left": "gauche",
+        "right": "droite"
+      },
+      "damage": "dégâts infligés {damage}",
+      "elite_meter": "dégâts infligés au vaisseau-mère"
+    },
+    "summary": {
+      "bosses": "boss vaincus",
+      "boss_damage": "dégâts au vaisseau-mère"
+    }
   },
   "spot": {
     "title": "repérage",
@@ -111,8 +363,111 @@
     "repairing": "{title} · corrigez-le sur place (← → déplacer) et appuyez sur entrée",
     "repairing_retry": " · un autre essai",
     "repairing_cancel": " · échap pour annuler",
+    "editing_word": "modification du mot · appuyez sur Entrée pour valider · Échap pour annuler",
     "find_mistake": "trouvez une erreur : cliquez sur un mot ou utilisez les flèches, puis appuyez sur entrée",
     "paused_fix": "{title} · appuyez sur entrée pour reprendre la correction, ou cliquez là où vous voulez commencer"
+  },
+  "marathon": {
+    "title": "marathon",
+    "blurb": "Relisez un livre entier contre la montre : chaque correction fait gagner du temps, les erreurs en coûtent.",
+    "modes": {
+      "prompted": "relire un livre"
+    },
+    "setup": {
+      "source_label": "livre",
+      "loading": "recherche de livres adaptés…",
+      "none": "aucun livre dans vos jeux de données ne compte {min}–{max} mots pour la difficulté {difficulty}. la bibliothèque sous textes → jeux de données propose des œuvres plus courtes.",
+      "unavailable": "impossible de charger ce livre. choisissez-en un autre ou réessayez.",
+      "words": "{count, plural, one {# mot} many {# mots} other {# mots}}",
+      "pages": "{count, plural, one {# page} many {# pages} other {# pages}}",
+      "estimate": "environ {minutes} min",
+      "by": "de {author}",
+      "list_aria": "livres assez longs pour un marathon",
+      "details_aria": "le livre sélectionné"
+    },
+    "hud": {
+      "time_aria": "temps restant",
+      "page": "page {page} sur {pages}",
+      "page_found": "{found} sur {total} trouvées sur cette page",
+      "progress_aria": "proportion du livre terminée",
+      "gained": "+{seconds}s",
+      "lost": "−{seconds}s"
+    },
+    "summary": {
+      "score": "score",
+      "cleared": "pages",
+      "time_left": "temps restant",
+      "repaired": "corrigées",
+      "missed": "révélées",
+      "penalties": "pénalités",
+      "book": "livre",
+      "difficulty": "difficulté",
+      "pages": "{cleared}/{pages}"
+    }
+  },
+  "scroller": {
+    "title": "scroller",
+    "blurb": "Relisez un passage ou un livre entier pendant qu’il défile : corrigez chaque erreur avant que sa ligne ne quitte l’écran par le haut.",
+    "modes": {
+      "passage": "relire un passage",
+      "book": "relire un livre"
+    },
+    "setup": {
+      "label_passage": "passage suivant",
+      "label_book": "livre",
+      "loading_passage": "recherche du passage suivant…",
+      "loading_book": "recherche de livres adaptés…",
+      "none_passage": "aucun passage dans vos jeux de données ne compte {min}–{max} mots pour la difficulté {difficulty}. la bibliothèque sous textes → jeux de données en compte davantage.",
+      "none_book": "aucun livre dans vos jeux de données ne compte {min}–{max} mots. la bibliothèque sous textes → jeux de données propose des œuvres plus longues.",
+      "unavailable": "impossible de charger cette source. réessayez ou choisissez-en une autre.",
+      "words": "{count, plural, one {# mot} many {# mots} other {# mots}}",
+      "estimate": "environ {minutes} min",
+      "by": "de {author}",
+      "rotation": "les passages défilent à tour de rôle : chaque partie joue le suivant.",
+      "passage_aria": "le passage suivant",
+      "list_aria": "livres adaptés",
+      "details_aria": "le livre sélectionné"
+    },
+    "hud": {
+      "lives_aria": "vies : {lives} sur {max}",
+      "lost": "−1 vie · {cause}",
+      "restored": "+1 vie · {cause}",
+      "streak": "série {streak}/{goal}",
+      "progress_aria": "partie du texte déjà défilée",
+      "boundary_aria": "limite de perte : une erreur dont la ligne franchit le haut coûte une vie"
+    },
+    "causes": {
+      "falseFlag": "fausse alerte",
+      "wrongRepair": "mauvaise correction",
+      "missed": "disparue de l’écran",
+      "streak": "corrections d’affilée",
+      "complex": "correction complexe",
+      "recovery": "erreur de rattrapage"
+    },
+    "status": {
+      "find": "repérez chaque erreur avant que sa ligne n’atteigne le haut : cliquez sur un mot ou utilisez les flèches, puis appuyez sur Entrée",
+      "missed": "{count, plural, one {une erreur a défilé hors écran} many {# erreurs ont défilé hors écran} other {# erreurs ont défilé hors écran}}",
+      "out_of_lives": "plus de vies",
+      "finished": "terminé"
+    },
+    "recovery": {
+      "aria": "chance de rattrapage : corrigez du premier coup pour récupérer une vie"
+    },
+    "summary": {
+      "score": "score",
+      "progress": "progression",
+      "progress_passage": "{percent} % du passage",
+      "progress_book": "{percent} % du livre",
+      "finished": "terminé",
+      "lives": "vies restantes",
+      "lives_value": "{lives}/{max}",
+      "repaired": "corrigées",
+      "missed": "manquées",
+      "penalties": "pénalités",
+      "restored": "vies récupérées",
+      "source": "source",
+      "difficulty": "difficulté"
+    }
   },
   "ui": {
     "pause": "pause",
@@ -134,6 +489,8 @@
     "main": "principal",
     "demo_caption": "démo · survolez pour jouer",
     "play_game": "jouer à {title}",
+    "needs_keyboard": "l’ascension se joue avec un clavier physique : la garde se déplace avec les flèches et les briques se tapent. appuyez sur une touche pour déverrouiller",
+    "needs_keyboard_note": "l’ascension nécessite un clavier physique. appuyez sur une touche quelconque pour déverrouiller",
     "all_games": "tous les jeux",
     "demo_aria": "{title} : démo {label}",
     "no_passages": "Aucun passage à relire. Activez un jeu de données dans textes → jeux de données.",
@@ -150,6 +507,7 @@
     "heading": "résultats {title}",
     "status_failed": "partie terminée",
     "status_aborted": "terminé prématurément",
+    "abandoned_completion_note": "abandonné avant la fin · ne compte pas pour les succès d’achèvement",
     "status_done": "terminé",
     "play_again": "rejouer",
     "change_setup": "changer la configuration",
@@ -194,35 +552,18 @@
     "capitalisation": "lettre majuscule",
     "whitespace": "espacement"
   },
-  "word_quality": {
-    "close_to": " · proche de « {variantOf} » {percent}",
-    "repeat": " · répétition {percent}"
-  },
-  "constraints": {
-    "min_length": "{value}+ lettres",
-    "min_length_need": "un mot long, {value} lettres ou plus",
-    "max_length": "{value} lettres maximum",
-    "max_length_need": "un mot court, {value} lettres maximum",
-    "starts_with": "commence par {letter}",
-    "starts_with_need": "quelque chose commençant par {letter}",
-    "ends_with": "se termine par {letter}",
-    "ends_with_need": "quelque chose se terminant par {letter}",
-    "contains": "contient {letter}",
-    "contains_need": "quelque chose avec {letter}",
-    "min_strength": "force {value}+",
-    "min_strength_need": "un mot fort, force {value} ou plus",
-    "passage_length": "{min}–{max} mots",
-    "passage_length_need": "un passage de {min} mots ou plus",
-    "any_word": "n'importe quel mot",
-    "want": "Je veux {needs}.",
-    "want_any": "Je veux n'importe quel mot."
-  },
-  "moods": {
-    "satisfied": "satisfait",
-    "hungry": "affamé",
-    "very_hungry": "très affamé",
-    "urgent": "urgent",
-    "critical": "critique"
+  "feed_buffet": {
+    "patience": "patience",
+    "the_floor_fall_to_it": "le sol : tombez dessus et le buffet ferme",
+    "burnt_a_typo_counts_half": "brûlé (une faute) : compte moitié",
+    "served": "servi {text}",
+    "an_order_filled_happy_guest": "une commande remplie · client satisfait",
+    "a_guest_gave_up_waiting": "un client a abandonné",
+    "went_stale": "{text} est devenu rassis",
+    "the_table_is_full_let": "la table est pleine : laissez-les manger d'abord",
+    "that_s_not_food": "{text} ? ce n'est pas de la nourriture",
+    "orders_wasted_upset": "commandes {value} · gaspillées {value2} · mécontents {value3}",
+    "served_burnt": " (brûlé : compte moitié)"
   },
   "games_results": {
     "daily_goal_met_today": "✓ objectif quotidien atteint · {formatGoalAmount} aujourd'hui",
@@ -237,24 +578,55 @@
     "mechanic_visuals": "visuels des mécanismes",
     "mechanics_contexts": "contexte des mécanismes",
     "more": "plus ▾",
-    "demonstration_variants": "variantes de démonstration"
+    "demonstration_variants": "variantes de démonstration",
+    "game_information": "informations sur le jeu",
+    "game_configuration": "configuration du jeu"
   },
-  "space_time": {
-    "powerups": {
-      "double": "double tir",
-      "gatling": "mitrailleuse",
-      "shield": "bouclier",
-      "automaton": "automate",
-      "homing": "recherche"
+  "ghost_shelf": {
+    "kalibre_can_t_reach_your": "Kalibre ne peut pas accéder à votre dossier : autorisez-le dans paramètres → données",
+    "no_ghost_files_in_the": "aucun fichier fantôme dans le dossier ghosts/ pour l'instant",
+    "import": "importer",
+    "no_saved_ghosts_yet_save": "aucun fantôme enregistré pour l'instant. enregistrez-en un depuis les résultats d'un test, un replay, ou votre historique.",
+    "race_anyway": "courir quand même",
+    "delete_s_ghost": "supprimer le fantôme de {name}",
+    "name_on_the_file": "nom sur le fichier",
+    "saved_to": "enregistré dans {savedTo}",
+    "is_ready": "{fileName} est prêt",
+    "include_my_card": "inclure ma carte",
+    "your_text_goes_in_the": "votre texte va dans le fichier.",
+    "share": "partager",
+    "save": "{count, plural, one {enregistrer le fantôme} many {enregistrer # fantômes} other {enregistrer # fantômes}}"
+  },
+  "powerup_tray": {
+    "shift": "{label} : {help} (maj+{value})",
+    "powerups_two_at_once": "bonus {length}/{storage} · deux à la fois",
+    "running": "en cours"
+  },
+  "race_card": {
+    "ghost": "fantôme",
+    "race_people_on_your_network": "affronter des personnes sur votre réseau",
+    "your_car_dress_it_in": "votre voiture. habillez-la dans votre profil → votre carte → garage ; gagnez des pièces en courant et en jouant.",
+    "race_a_demo_playing_while": "course : une démo, qui joue quand survolé ou mis au point",
+    "rivals": "{rulesLine} · rivaux {difficulty}",
+    "RACE_CARD": {
+      "race": {
+        "title": "course",
+        "blurb": "Affrontez l'ordinateur seul, ou des personnes sur votre réseau, dans une citation, des mots, contre la montre ou aussi longtemps que vous tenez le rythme.",
+        "help": [
+          "Choisissez ce que vous courez : une citation, un nombre de mots, une durée, ou soutenu, où le dernier qui maintient le rythme ou la précision gagne.",
+          "Les rivaux roulent à environ votre vitesse récente : facile un peu plus lent, difficile un peu plus rapide. Celui qui laisse des lettres erronées paie une seconde pour chacune.",
+          "Seul, vous affrontez deux rivaux ordinateurs et, une fois que vous avez une course dans ce mode, un fantôme de celle-ci que vous pouvez choisir. Sur votre réseau, tout le monde tape le même texte en même temps.",
+          "Une course contre un fantôme affronte les fantômes que vous avez enregistrés, jusqu'à trois à la fois, sur leur propre texte. Leurs chronomètres et le vôtre commencent à votre première frappe."
+        ]
+      }
     },
-    "stored": "{name} stocké · maj+{slot} pour utiliser",
-    "storage_full": "stockage plein : {name} perdu",
-    "nothing_stored": "rien stocké ici",
-    "busy": "deux sont déjà actifs : {name} attend",
-    "cant_use": "{name} ne peut pas être utilisé"
+    "rivals_2": "rivaux"
+  },
+  "word_quality": {
+    "close_to": " · proche de « {variantOf} » {percent}",
+    "repeat": " · répétition {percent}"
   },
   "games_registry": {
-    "minutes_choice": "{count} min",
     "STRENGTH_MECHANIC": {
       "strength": {
         "label": "force",
@@ -263,6 +635,19 @@
     },
     "GAMES": {
       "feed": {
+        "options": {
+          "serving": {
+            "label": "plateau de service",
+            "choices": {
+              "off": {
+                "label": "désactivé"
+              },
+              "on": {
+                "label": "activé"
+              }
+            }
+          }
+        },
         "contexts": {
           "getting-started": {
             "label": "pour commencer",
@@ -321,13 +706,13 @@
               }
             },
             "mechanics": {
-              "hint": {
-                "label": "indice du ventre",
-                "summary": "après une inactivité ou deux erreurs, un mot valide apparaît faiblement sur la créature."
-              },
               "prompts": {
                 "label": "demandes",
                 "summary": "la créature montre quel type de mot elle veut."
+              },
+              "hint": {
+                "label": "indice du ventre",
+                "summary": "après une inactivité ou deux erreurs, un mot valide apparaît faiblement sur la créature."
               }
             },
             "controls": {
@@ -341,11 +726,11 @@
               }
             },
             "visuals": {
-              "belly-hint": {
-                "label": "indice du ventre (moitié du temps)"
-              },
               "prompt-need": {
                 "label": "demande de mot"
+              },
+              "belly-hint": {
+                "label": "indice du ventre (moitié du temps)"
               }
             }
           },
@@ -367,11 +752,11 @@
               }
             },
             "visuals": {
-              "fast-patience": {
-                "label": "faim accélérée"
-              },
               "free-eating": {
                 "label": "n'importe quel mot valide"
+              },
+              "fast-patience": {
+                "label": "faim accélérée"
               }
             }
           },
@@ -390,21 +775,21 @@
               "si un mot ne correspond à aucune demande, il est gaspillé."
             ],
             "mechanics": {
-              "orders": {
-                "label": "commandes",
-                "summary": "chaque invité a des types de mots qu'il veut."
+              "table": {
+                "label": "table",
+                "summary": "les mots servis vont sur une table partagée. les invités mangent ce qui correspond."
               },
               "satisfaction": {
                 "label": "satisfaction",
                 "summary": "un compteur de 0 à 100. s'il tombe à la ligne du sol, le buffet ferme."
               },
+              "orders": {
+                "label": "commandes",
+                "summary": "chaque invité a des types de mots qu'il veut."
+              },
               "stale": {
                 "label": "plats froids",
                 "summary": "les plats non ramassés deviennent froids et réduisent la satisfaction."
-              },
-              "table": {
-                "label": "table",
-                "summary": "les mots servis vont sur une table partagée. les invités mangent ce qui correspond."
               }
             },
             "controls": {
@@ -413,11 +798,11 @@
               }
             },
             "visuals": {
-              "buffet-table": {
-                "label": "table de service"
-              },
               "guest-ticket": {
                 "label": "ticket de commande"
+              },
+              "buffet-table": {
+                "label": "table de service"
               },
               "satisfaction-floor": {
                 "label": "seuil de satisfaction"
@@ -426,16 +811,25 @@
           },
           "serving": {
             "label": "service physique",
-            "group": "pour commencer",
-            "summary": "chargez des mots sur la cuillère et apportez-les physiquement à la créature pour les servir.",
+            "group": "premiers pas",
+            "summary": "Chargez des mots sur la cuillère et portez-les physiquement à la créature pour la nourrir.",
+            "highlights": [
+              "Tapez un mot pour le charger sur la cuillère",
+              "Cliquez sur la cuillère, glissez-la vers la créature et relâchez pour servir"
+            ],
+            "details": [
+              "Les mots corrects nourrissent la créature et redonnent du temps ; les mots erronés en coûtent.",
+              "Relâchez en dehors de la créature pour garder la nourriture et réessayer.",
+              "Appuyez sur Échap pour annuler la nourriture sur la cuillère."
+            ],
             "mechanics": {
               "spoon": {
                 "label": "cuillère",
-                "summary": "un mot valide saisi charge la cuillère. cliquez et faites-la glisser pour servir."
+                "summary": "Un mot valide tapé charge la cuillère. Cliquez et glissez pour servir."
               },
               "targeting": {
-                "label": "ciblage",
-                "summary": "survolez la créature pour la mettre en évidence, puis relâchez pour livrer la nourriture."
+                "label": "visée",
+                "summary": "Survolez la créature pour la mettre en surbrillance, puis relâchez pour livrer la nourriture."
               }
             },
             "controls": {
@@ -454,20 +848,7 @@
                 "label": "cuillère chargée"
               },
               "creature-highlight": {
-                "label": "cible mise en évidence"
-              }
-            }
-          }
-        },
-        "options": {
-          "serving": {
-            "label": "plateau de service",
-            "choices": {
-              "off": {
-                "label": "désactivé"
-              },
-              "on": {
-                "label": "activé"
+                "label": "cible mise en surbrillance"
               }
             }
           }
@@ -480,6 +861,17 @@
             "choices": {
               "endless": {
                 "label": "sans fin"
+              }
+            }
+          },
+          "variant": {
+            "label": "version",
+            "choices": {
+              "siege": {
+                "label": "le siège"
+              },
+              "climb": {
+                "label": "l'escalade"
               }
             }
           }
@@ -504,17 +896,17 @@
               }
             },
             "mechanics": {
-              "cursor": {
-                "label": "visée",
-                "summary": "le curseur montre où la prochaine brique ira. déplacez-le avec les flèches ou cliquez sur une section."
+              "stockpile": {
+                "label": "stock",
+                "summary": "les mots tapés deviennent des briques en attente dans la cour. choisissez-en une avec une touche numérique ou utilisez la plus récente."
               },
               "quality": {
                 "label": "qualité de brique",
                 "summary": "solide, réparé, fissuré ou décombres — dépend de la longueur du mot et de la précision de frappe."
               },
-              "stockpile": {
-                "label": "stock",
-                "summary": "les mots tapés deviennent des briques en attente dans la cour. choisissez-en une avec une touche numérique ou utilisez la plus récente."
+              "cursor": {
+                "label": "visée",
+                "summary": "le curseur montre où la prochaine brique ira. déplacez-le avec les flèches ou cliquez sur une section."
               }
             },
             "controls": {
@@ -529,14 +921,14 @@
               }
             },
             "visuals": {
-              "brick-cracked": {
-                "label": "brique fissurée"
+              "stockpile-yard": {
+                "label": "cour de stock"
               },
               "brick-solid": {
                 "label": "brique solide"
               },
-              "stockpile-yard": {
-                "label": "cour de stock"
+              "brick-cracked": {
+                "label": "brique fissurée"
               }
             }
           },
@@ -559,21 +951,21 @@
               }
             },
             "mechanics": {
+              "sections": {
+                "label": "sections du château",
+                "summary": "mur, tour, porte, donjon et fondations. chacune a sa propre intégrité."
+              },
               "integrity": {
                 "label": "intégrité",
                 "summary": "la santé de chaque section. à 0, la section est détruite."
-              },
-              "waves": {
-                "label": "vagues",
-                "summary": "des groupes d'attaquants qui arrivent par vagues."
               },
               "resolve": {
                 "label": "détermination des vagues",
                 "summary": "un compteur montrant à quel point la vague est proche de battre en retraite."
               },
-              "sections": {
-                "label": "sections du château",
-                "summary": "mur, tour, porte, donjon et fondations. chacune a sa propre intégrité."
+              "waves": {
+                "label": "vagues",
+                "summary": "des groupes d'attaquants qui arrivent par vagues."
               }
             },
             "visuals": {
@@ -596,32 +988,39 @@
             "group": "combattre",
             "highlights": [
               "cliquez sur un attaquant puis lâchez une brique dessus",
-              "les briques plus fortes infligent plus de dégâts"
+              "les briques plus fortes infligent plus de dégâts",
+              "un géant requiert un mot puissant"
             ],
             "details": [
               "chaque type d'attaquant a une santé différente.",
               "les catapultes sont hors de portée directe.",
-              "utilisez le mortier pour infliger des dégâts de zone."
+              "utilisez le mortier pour infliger des dégâts de zone.",
+              "un géant a bien plus de santé. Les briques faibles le blessent à peine et ne peuvent l'étourdir : seul un mot fort y parviendra."
             ],
             "mechanics": {
-              "stun": {
-                "label": "étourdissement",
-                "summary": "certaines briques peuvent étourdir les ennemis."
-              },
               "brute": {
                 "label": "brute",
                 "summary": "frappent les sections de près. se fatiguent après un nombre défini de coups."
               },
+              "sapper": {
+                "label": "sapeur",
+                "summary": "rognent les sections. se déplacent entre les cibles."
+              },
               "catapult": {
-                "label": "catapulte"
+                "label": "catapulte",
+                "about": "Postée au fond avec servants et rochers, elle projette des blocs en cloche. Jetez une brique dessus ou sur son servant pour la stopper."
+              },
+              "stun": {
+                "label": "étourdissement",
+                "summary": "certaines briques peuvent étourdir les ennemis."
               },
               "drops": {
                 "label": "lâchers de brique",
                 "summary": "lâchez une brique sur un ennemi pour l'endommager ou l'écraser."
               },
-              "sapper": {
-                "label": "sapeur",
-                "summary": "rognent les sections. se déplacent entre les cibles."
+              "giant": {
+                "label": "géant",
+                "summary": "Un bélier colossal infatigable. Il requiert un mot puissant : les briques faibles l'égratignent à peine et ne l'étourdissent pas."
               }
             },
             "controls": {
@@ -635,22 +1034,29 @@
             "subDemos": {
               "i0": {
                 "label": "brique écrasante"
+              },
+              "i1": {
+                "label": "un géant"
               }
             },
             "visuals": {
-              "boulder-arc": {
-                "label": "arc de rocher"
-              },
               "brute-ram": {
                 "label": "brute (bélier)"
+              },
+              "sapper-pick": {
+                "label": "sapeur (pioche)"
               },
               "catapult-siege": {
                 "label": "catapulte (siège)"
               },
-              "sapper-pick": {
-                "label": "sapeur (pioche)"
+              "boulder-arc": {
+                "label": "arc de rocher"
+              },
+              "giant-stomp": {
+                "label": "géant (piétinement)"
               }
-            }
+            },
+            "intro": "Lâchez des briques sur les assaillants pour les écraser, et projetez des briques sur les catapultes dans la plaine."
           },
           "powering-up": {
             "label": "bonus",
@@ -707,6 +1113,239 @@
                 "label": "réparation de terrain"
               }
             }
+          },
+          "siege": {
+            "label": "siège",
+            "group": "siège",
+            "summary": "Les catapultes et leurs servants opèrent au fond du champ de bataille. Abattez les servants, brisez l'affût ou attendez l'épuisement des rochers.",
+            "highlights": [
+              "Les servants chargent les rochers dans la catapulte : surveillez la trajectoire",
+              "Lancez une brique sur le servant ou l'affût : cliquez ou levez le curseur et pressez Maj+Entrée"
+            ],
+            "details": [
+              "Chaque catapulte dispose d'un servant et d'un tas de rochers. Le servant porte un rocher, charge, vise et tire.",
+              "Abattez le servant et la catapulte s'immobilise. Un rocher déjà en place le reste, mais personne ne peut le lancer.",
+              "Un coup franc porté à l'affût pendant la visée fait chuter le rocher. Brisez l'affût pour le réduire en décombres.",
+              "Des vagues ultérieures peuvent dépêcher une équipe pour réparer les décombres. Stoppez-la pour laisser le tas en ruines."
+            ],
+            "mechanics": {
+              "crew": {
+                "label": "servants",
+                "summary": "Transportent les blocs du tas à la cuillère. Neutralisez-les pour neutraliser l'engin."
+              },
+              "rocks": {
+                "label": "rochers",
+                "summary": "Chaque catapulte démarre avec un stock limité. Un rocher est consommé à chaque chargement."
+              },
+              "interrupt": {
+                "label": "interruption",
+                "summary": "Un choc puissant sur l'affût pendant la visée fait choir le rocher."
+              },
+              "rubble": {
+                "label": "décombres",
+                "summary": "Une catapulte brisée laisse des ruines. Une équipe de réparation peut tenter de la rebâtir."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "monter vers la ligne de siège"
+              },
+              "i1": {
+                "action": "lancer une brique sur le servant, puis sur l'affût"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "cycle de catapulte"
+              },
+              "i1": {
+                "label": "interrompre un tir"
+              }
+            },
+            "visuals": {
+              "catapult-crew": {
+                "label": "catapulte et servants"
+              },
+              "rock-pile": {
+                "label": "tas de rochers"
+              },
+              "rubble-heap": {
+                "label": "amas de décombres"
+              },
+              "repair-crew": {
+                "label": "équipe de réparation"
+              }
+            }
+          },
+          "sabotage": {
+            "label": "sabotage",
+            "group": "sabotage",
+            "summary": "Les anarchistes posent de la dynamite et jettent des torches. Désamorcez la dynamite, éteignez les incendies ou abattez l'anarchiste.",
+            "highlights": [
+              "La dynamite a une mèche allumée : cliquez ou pressez Retour arrière sur sa section",
+              "Tout mot remplit le seau : préparez-le et versez sur un incendie"
+            ],
+            "details": [
+              "La dynamite brûle par sa mèche sur le mur. Désamorcez-la en cliquant ou par Retour arrière sur sa section avant l'explosion.",
+              "Le feu se propage et dégrade continuellement les murs. Une section qui s'effondre emporte ses flammes avec elle.",
+              "Tout mot tapé remplit le seau selon sa force de brique. Pressez 0 avec une brique choisie, ou cliquez la brique puis le seau. Pressez 0 à vide pour verser.",
+              "tout mot tapé remplit le seau selon sa force de brique. Pressez 0 avec des briques sélectionnées, ou cliquez sur une brique puis sur le seau. Pressez 0 à vide ou cliquez sur le seau puis sur une section en flammes pour verser. Échap le pose."
+            ],
+            "mechanics": {
+              "anarchist": {
+                "label": "anarchiste",
+                "summary": "Pose de la dynamite ou lance des torches coup sur coup. Abattez-le pour couper court à ses méfaits."
+              },
+              "dynamite": {
+                "label": "dynamite",
+                "summary": "Mèche allumée sur un mur ou une tour. Dévaste la section, ses voisines et ce qui se trouve au pied."
+              },
+              "fire": {
+                "label": "feu",
+                "summary": "Brûle une base ou le donjon, et peut se propager aux sections voisines en difficulté supérieure."
+              },
+              "bucket": {
+                "label": "seau",
+                "summary": "Tout mot le remplit selon sa force. Un déversement éteint un incendie."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "désamorcer la dynamite sur la section"
+              },
+              "i1": {
+                "action": "remplir le seau ou le préparer à verser"
+              },
+              "i2": {
+                "action": "verser sur la section en flammes"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "dynamite"
+              },
+              "i1": {
+                "label": "lutte contre l'incendie"
+              }
+            },
+            "visuals": {
+              "dynamite-fuse": {
+                "label": "dynamite et mèche"
+              },
+              "fire-flame": {
+                "label": "feu"
+              },
+              "water-bucket": {
+                "label": "seau d'eau"
+              }
+            }
+          },
+          "defence": {
+            "label": "défense",
+            "group": "défense",
+            "summary": "Les deux bases dépêchent des vagues de soldats pour défendre les murs. Préservez-les et prenez garde au tir ami.",
+            "highlights": [
+              "Les soldats sortent des fondations et occupent les assaillants au corps à corps",
+              "Préservez les fondations pour envoyer des renforts de plus en plus nombreux"
+            ],
+            "details": [
+              "Les deux bases sont les fondations situées derrière la porte. Chacune effectue un décompte, se tient prête et déploie des soldats à l'arrivée d'ennemis.",
+              "Les soldats s'avancent vers la brute, le sapeur ou l'anarchiste le plus proche et l'attaquent. Les ennemis occupés frappent les soldats au lieu des remparts.",
+              "Une base perdue pendant son décompte annule sa vague. Une base détruite en plein déploiement achève les troupes déjà envoyées.",
+              "En mode difficile, les briques lâchées blessent aussi les soldats alliés au pied du mur. Les soldats rentrent quand l'ennemi reflue."
+            ],
+            "mechanics": {
+              "bases": {
+                "label": "bases des fondations",
+                "summary": "Rassemble des troupes et déploie des vagues de soutien face à l'ennemi."
+              },
+              "soldiers": {
+                "label": "soldats",
+                "summary": "Combattent brutes et sapeurs pour soulager la pression sur les murailles."
+              },
+              "friendly_fire": {
+                "label": "tir ami",
+                "summary": "En difficile seulement : les briques tombées blessent les soldats alliés proches de la cible."
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "déploiement de soldats"
+              },
+              "i1": {
+                "label": "dévier les ennemis"
+              }
+            },
+            "visuals": {
+              "base-ring": {
+                "label": "base et son anneau"
+              },
+              "soldier-helmet": {
+                "label": "soldat"
+              }
+            }
+          },
+          "climb": {
+            "label": "l'escalade",
+            "group": "l'escalade",
+            "summary": "Des brigands dressent des échelles et lancent des grappins pour grimper vers le roi. Parcourez les pièces, visez avec chaque brique et protégez la couronne.",
+            "highlights": [
+              "La tour en coupe : observez les brigands entrer par les fenêtres et poursuivez le ravisseur",
+              "Déplacez-vous vous-même : montez l'escalier, sortez puiser de l'eau. Chaque brique est visée à la main"
+            ],
+            "details": [
+              "La tour compte plusieurs pièces étagées, un hall d'entrée avec porte vers l'extérieur et le roi sur son trône au sommet. Un brigand entré par une fenêtre gagne l'escalier.",
+              "Si un brigand atteint le roi, il l'empoigne et redescend vers la porte. Arrêtez-le à coups de briques : en tombant, il lâche le roi et vous devez le rejoindre pour le sécuriser.",
+              "Les briques se jettent à la main : espace en prend une, un clic la lance vers le curseur. Les scribes réclament des mots longs, les batailleurs des coups puissants, les chevaliers les deux ; les incendiaires mettent le feu et les aspergeurs trempent le sol."
+            ],
+            "mechanics": {
+              "floors": {
+                "label": "étages",
+                "summary": "Les brigands escaladent la pièce inférieure encore debout. Si l'un gagne le haut de son escalier, il s'empare de la pièce pour de bon."
+              },
+              "ladders": {
+                "label": "échelles",
+                "summary": "Bâties au pied de la tour puis hissées. Repoussez-les pour faire chuter le grimpeur."
+              },
+              "grapples": {
+                "label": "grappins",
+                "summary": "Un crochet lancé au rebord. Coupez la corde pour faire choir l'assaillant."
+              },
+              "impacts": {
+                "label": "impacts",
+                "summary": "Une brique frappe selon la longueur de son mot et sa vitesse ; toucher la tête fait bien plus de dégâts."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "marcher (Maj sprinte) ; haut et bas prennent escaliers, portes et échelles"
+              },
+              "i1": {
+                "action": "espace ou Entrée prend une brique ; clic lance vers le pointeur"
+              },
+              "i2": {
+                "action": "retour arrière repousse l'échelle ou coupe la corde à la fenêtre proche"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "repousser les échelles"
+              },
+              "i1": {
+                "label": "couper les cordes"
+              },
+              "i2": {
+                "label": "chute d'un étage"
+              }
+            },
+            "visuals": {
+              "climb-tower": {
+                "label": "la tour"
+              },
+              "climb-rogue": {
+                "label": "brigand"
+              }
+            }
           }
         }
       },
@@ -723,6 +1362,17 @@
               },
               "i2": {
                 "label": "2 min"
+              }
+            }
+          },
+          "variant": {
+            "label": "variante",
+            "choices": {
+              "standard": {
+                "label": "standard"
+              },
+              "elite": {
+                "label": "élite"
               }
             }
           }
@@ -924,7 +1574,8 @@
             "summary": "les ennemis détruits lâchent des bonus. attrapez-les, stockez-les, et activez-les.",
             "highlights": [
               "attrapez un bonus flottant pour le stocker",
-              "activez avec maj+1-3 ou cliquez sur un emplacement"
+              "activez avec maj+1-3 ou cliquez sur un emplacement",
+              "l'accumulateur est un bonus qui concentre les mots en un seul tir : espace ajoute un mot, espace à vide le libère"
             ],
             "details": [
               "jusqu'à trois bonus peuvent être stockés. deux kinds peuvent être actifs à la fois.",
@@ -932,7 +1583,8 @@
               "gatling : chaque lettre tapée tire un projectile instantané.",
               "bouclier : une barrière absorbe les impacts pour le vaisseau.",
               "automate : sélectionne automatiquement le meilleur tir pour la plus grande menace.",
-              "recherche : les mots tirés se dirigent vers les cibles."
+              "recherche : les mots tirés se dirigent vers les cibles.",
+              "l'accumulateur ne se cumule pas et n'a pas de compte à rebours. Il ne tire jamais de lui-même : au-delà de sa limite, le vaisseau surcharge, détruit les ennemis proches et la partie prend fin. Une faute terminée par espace est retenue jusqu'à correction ; Entrée la tire telle quelle."
             ],
             "mechanics": {
               "double": {
@@ -954,6 +1606,10 @@
               "homing": {
                 "label": "recherche",
                 "summary": "les mots tirés se dirigent dynamiquement vers les cibles."
+              },
+              "accumulator": {
+                "label": "accumulateur",
+                "summary": "Les mots terminés par espace chargent un projectile ; appuyer sur espace sans mot libère un tir unique dévastateur."
               }
             },
             "controls": {
@@ -965,6 +1621,9 @@
               },
               "i2": {
                 "action": "activer l'emplacement de bonus 3"
+              },
+              "i3": {
+                "action": "ajouter un mot à la charge, ou la libérer sans rien taper"
               }
             },
             "visuals": {
@@ -982,6 +1641,93 @@
               },
               "powerup-homing": {
                 "label": "recherche de cible"
+              },
+              "powerup-accumulator": {
+                "label": "jauge d'accumulateur"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "accumulateur"
+              },
+              "i1": {
+                "label": "surcharge"
+              }
+            }
+          },
+          "boss": {
+            "label": "le vaisseau mère",
+            "group": "le vaisseau mère",
+            "summary": "Un immense vaisseau mère fait son apparition avec sa propre exigence de mots, deux mitrailleuses, des chasseurs et des mines. Abattez-le pour triompher.",
+            "highlights": [
+              "Le vaisseau mère n'accepte que les mots conformes à son exigence courante, qui change toutes les quelques secondes",
+              "Ses deux mitrailleuses prennent n'importe quel mot : détruisez-en une pour supprimer la moitié des tirs",
+              "Une partie chronométrée s'achève sur le vaisseau mère final : battez-le pour gagner sans limite de temps",
+              "Une partie élite ne permet pas d'abattre le vaisseau mère : survivez et vos dégâts constitueront votre score",
+              "Une mitrailleuse détruite est reconstruite après un répit, signalée par un décompte visible"
+            ],
+            "details": [
+              "En mode sans fin, un vaisseau mère surgit après plusieurs vagues ordinaires et la partie reprend son cours quand il tombe. Chacun est plus résistant que le précédent.",
+              "En mode chronométré, il n'y a qu'un vaisseau mère lorsque le temps expire. Vous gagnez en le terrassant ; être détruit entraîne la défaite.",
+              "L'insigne au-dessus du vaisseau indique son exigence actuelle. Lors d'un changement, l'ancienne exigence reste valable un court instant pour valider les tirs en vol.",
+              "Les balles de mitrailleuse n'ont pas de lettres et ne peuvent être détruites : esquivez-les. Un bouclier absorbe une rafale entière en un seul impact.",
+              "Les chasseurs sillonnent la zone et esquivent vos tirs, mais pas les explosions. Ils n'éperonnent jamais et n'ont pas d'exigence.",
+              "La bombe de mots blesse peu le vaisseau mère et ses tourelles, mais élimine missiles, balles et chasseurs. La charge de l'accumulateur ignore les exigences.",
+              "Tant que le vaisseau mère est là, seuls les astéroïdes apparaissent d'eux-mêmes. Les capsules de secours continuent d'arriver.",
+              "Une partie élite débute avec le vaisseau mère déjà sur place et dure le même temps à chaque difficulté. Tenir jusqu'au bout valide le défi.",
+              "La jauge près de votre vaisseau compte les dégâts infligés, non la santé restante, et ne se remplit jamais totalement.",
+              "Une mitrailleuse détruite reste inactive un temps puis montre un compte à rebours de 15 secondes avant de rouvrir le feu. Les niveaux élevés réparent plus vite."
+            ],
+            "mechanics": {
+              "mothership": {
+                "label": "vaisseau mère",
+                "summary": "Un vaisseau titanesque à la santé limitée, représentée par une jauge près de la vôtre."
+              },
+              "requirements": {
+                "label": "exigence changeante",
+                "summary": "Le mot recherché change toutes les quelques secondes, encore plus vite en difficulté élevée."
+              },
+              "gatlings": {
+                "label": "mitrailleuses",
+                "summary": "Deux canons qui balayent l'espace de rafales. Une fois détruites, elles cessent de tirer."
+              },
+              "dogfighters": {
+                "label": "chasseurs d'escarmouche",
+                "summary": "Petits vaisseaux sans lettres qui virent, esquivent les tirs et tirent de courtes salves."
+              },
+              "milestones": {
+                "label": "jalons",
+                "summary": "Les parties sans fin croisent un vaisseau mère toutes les quelques vagues ; les contre-la-montre s'achèvent dessus."
+              },
+              "elite": {
+                "label": "partie élite",
+                "summary": "Le vaisseau mère est indestructible. Survivez jusqu'à la fin du temps ; les dégâts sont votre score."
+              },
+              "regeneration": {
+                "label": "reconstruction de mitrailleuse",
+                "summary": "Une mitrailleuse détruite réapparaît après une pause et un décompte visible."
+              }
+            },
+            "visuals": {
+              "mothership-hull": {
+                "label": "vaisseau mère et jauge de coque"
+              },
+              "boss-gatling": {
+                "label": "rafale de mitrailleuse"
+              },
+              "elite-meter": {
+                "label": "jauge de dégâts infligés"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "vaisseau mère"
+              },
+              "i1": {
+                "label": "mitrailleuses"
+              },
+              "i2": {
+                "label": "partie élite"
               }
             }
           }
@@ -1210,74 +1956,314 @@
             }
           }
         }
-      }
-    }
-  },
-  "feed_buffet": {
-    "patience": "patience",
-    "the_floor_fall_to_it": "le sol : tombez dessus et le buffet ferme",
-    "burnt_a_typo_counts_half": "brûlé (une faute) : compte moitié",
-    "served": "servi {text}",
-    "an_order_filled_happy_guest": "une commande remplie · client satisfait",
-    "a_guest_gave_up_waiting": "un client a abandonné",
-    "went_stale": "{text} est devenu rassis",
-    "the_table_is_full_let": "la table est pleine : laissez-les manger d'abord",
-    "that_s_not_food": "{text} ? ce n'est pas de la nourriture",
-    "orders_wasted_upset": "commandes {value} · gaspillées {value2} · mécontents {value3}",
-    "served_burnt": " (brûlé : compte moitié)"
-  },
-  "powerup_tray": {
-    "shift": "{label} : {help} (maj+{value})",
-    "powerups_two_at_once": "bonus {length}/{storage} · deux à la fois"
-  },
-  "race_card": {
-    "ghost": "fantôme",
-    "race_people_on_your_network": "affronter des personnes sur votre réseau",
-    "your_car_dress_it_in": "votre voiture. habillez-la dans votre profil → votre carte → garage ; gagnez des pièces en courant et en jouant.",
-    "race_a_demo_playing_while": "course : une démo, qui joue quand survolé ou mis au point",
-    "RACE_CARD": {
-      "race": {
-        "title": "course",
-        "blurb": "Affrontez l'ordinateur seul, ou des personnes sur votre réseau, dans une citation, des mots, contre la montre ou aussi longtemps que vous tenez le rythme.",
+      },
+      "marathon": {
         "help": [
-          "Choisissez ce que vous courez : une citation, un nombre de mots, une durée, ou soutenu, où le dernier qui maintient le rythme ou la précision gagne.",
-          "Les rivaux roulent à environ votre vitesse récente : facile un peu plus lent, difficile un peu plus rapide. Celui qui laisse des lettres erronées paie une seconde pour chacune.",
-          "Seul, vous affrontez deux rivaux ordinateurs et, une fois que vous avez une course dans ce mode, un fantôme de celle-ci que vous pouvez choisir. Sur votre réseau, tout le monde tape le même texte en même temps.",
-          "Une course contre un fantôme affronte les fantômes que vous avez enregistrés, jusqu'à trois à la fois, sur leur propre texte. Leurs chronomètres et le vôtre commencent à votre première frappe."
-        ]
+          "Un livre entier, page par page. Trouvez chaque faute insérée (cliquez sur un mot ou utilisez les flèches, puis Entrée) et corrigez-la sur place.",
+          "Chaque correction rapporte du temps et chaque fausse alerte ou erreur en coûte. Quand l'horloge atteint zéro, la partie s'achève.",
+          "Une page est validée lorsque toutes ses fautes sont corrigées ou révélées ; franchissez la dernière page avec du temps restant pour l'emporter."
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "premiers pas",
+            "group": "premiers pas",
+            "summary": "Relisez un livre entier de votre bibliothèque, page par page, avant la fin du temps imparti.",
+            "highlights": [
+              "Choisissez un livre entre le minimum de la difficulté et 5 000 mots",
+              "Chaque page se termine lorsque toutes ses fautes sont corrigées ou révélées"
+            ],
+            "details": [
+              "Les livres proviennent de vos corpus activés ; le texte intégral est téléchargé une seule fois et conservé.",
+              "Aucun saut n'est permis : une page reste affichée jusqu'à la résolution de toutes ses fautes.",
+              "Quitter prématurément compte comme une défaite."
+            ],
+            "mechanics": {
+              "pages": {
+                "label": "pages",
+                "summary": "Environ 150 mots par page, avec une faute tous les 50, 40 ou 30 mots selon la difficulté."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "passer d'un mot à l'autre"
+              },
+              "i1": {
+                "action": "signaler le mot sélectionné ou valider la correction"
+              }
+            },
+            "visuals": {
+              "page-progress": {
+                "label": "progression de page"
+              },
+              "time-bank": {
+                "label": "banque de temps"
+              }
+            }
+          },
+          "time-bank": {
+            "label": "banque de temps",
+            "group": "survie",
+            "summary": "L'horloge ne tourne que pendant le jeu. Les corrections ajoutent du temps, les fautes en retirent, et zéro met immédiatement fin à la partie.",
+            "highlights": [
+              "Une correction rapporte 48, 34 ou 29 secondes selon la difficulté",
+              "Une fausse alerte ou une mauvaise correction retire du temps"
+            ],
+            "details": [
+              "Facile commence à 4 minutes, normal à 3 et difficile à 2 ; la réserve peut contenir au maximum 7, 5 ou 4 minutes.",
+              "Deux essais manqués révèlent la solution : la page peut avancer, mais cela compte comme un échec.",
+              "Sélectionner des mots et déplacer le curseur ne coûte jamais de temps."
+            ],
+            "mechanics": {
+              "reward": {
+                "label": "corrections",
+                "summary": "Chaque réparation ajoute du temps, dans la limite de la réserve."
+              },
+              "penalty": {
+                "label": "fautes",
+                "summary": "Une fausse alerte coûte 4, 9 ou 12 secondes ; une mauvaise correction 5, 12 ou 15."
+              }
+            },
+            "visuals": {
+              "time-gain": {
+                "label": "temps gagné"
+              },
+              "time-loss": {
+                "label": "temps perdu"
+              }
+            }
+          },
+          "scoring": {
+            "label": "score",
+            "group": "survie",
+            "summary": "Le score est sur 1000 : il mesure la propreté de vos corrections et le temps restant.",
+            "highlights": [
+              "80 % pour les corrections sur le total des fautes, fausses alertes et mauvaises tentatives",
+              "20 % pour le temps restant à la fin"
+            ],
+            "details": [
+              "Une partie parfaite terminée avec une réserve pleine rapporte 1000 points.",
+              "Les solutions révélées comptent comme des échecs, pas comme des corrections.",
+              "Si le temps s'épuise, le score ne comptabilise que la portion du livre terminée."
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "qualité",
+                "summary": "Corrections divisées par les fautes insérées, fausses alertes et mauvaises tentatives."
+              },
+              "time": {
+                "label": "temps",
+                "summary": "Temps restant au-delà de la réserve ; nul si la partie échoue."
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "score final"
+              }
+            }
+          }
+        }
+      },
+      "scroller": {
+        "help": [
+          "Relisez un passage ou un livre entier pendant qu'il défile vers le haut. Trouvez chaque faute (cliquez sur un mot ou utilisez les flèches, puis Entrée) et corrigez-la avant que sa ligne ne franchisse la ligne supérieure.",
+          "Vous avez cinq vies. Une fausse alerte, une mauvaise correction ou une faute qui s'échappe coûte une vie chacune.",
+          "Les vies se regagnent grâce à des séries de réussites, des corrections complexes ou des fautes de récupération lumineuses, une à une."
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "premiers pas",
+            "group": "premiers pas",
+            "summary": "Relisez un passage ou un livre entier pendant son ascension et corrigez chaque faute avant que sa ligne ne sorte en haut.",
+            "highlights": [
+              "Une faute non résolue qui franchit la ligne supérieure coûte une vie",
+              "Vous avez cinq vies et la partie s'achève dès qu'elles sont épuisées"
+            ],
+            "details": [
+              "Il n'y a pas de chronomètre : le texte défile à vitesse constante selon la difficulté et s'arrête en pause.",
+              "Sélectionnez un mot et appuyez sur Entrée pour le signaler, puis corrigez-le sur place.",
+              "Quitter la partie prématurément compte comme une défaite."
+            ],
+            "mechanics": {
+              "scrolling": {
+                "label": "défilement",
+                "summary": "Chaque ligne reste affichée la même durée, quelle que soit la taille de la fenêtre."
+              },
+              "boundary": {
+                "label": "ligne supérieure",
+                "summary": "Une faute non résolue qui franchit la ligne est définitivement perdue."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "passer d'un mot à l'autre"
+              },
+              "i1": {
+                "action": "passer d'une ligne à l'autre"
+              },
+              "i2": {
+                "action": "signaler le mot sélectionné ou valider la correction"
+              }
+            },
+            "visuals": {
+              "boundary": {
+                "label": "ligne supérieure"
+              },
+              "lives": {
+                "label": "vies"
+              }
+            }
+          },
+          "lives-and-recovery": {
+            "label": "vies et récupération",
+            "group": "survie",
+            "summary": "Vous disposez de cinq vies. Chacune peut être récupérée, mais jamais plus d'une par correction.",
+            "highlights": [
+              "Fausse alerte, mauvaise correction ou faute envolée coûtent chacune une vie",
+              "Dix corrections consécutives, une correction complexe ou une faute de récupération rendent une vie"
+            ],
+            "details": [
+              "Une faute de récupération brille. Corrigez-la du premier coup pour gagner une vie ; un premier essai manqué annule l'opportunité.",
+              "Toute vie perdue réinitialise la série de corrections.",
+              "Deux essais manqués révèlent la réponse ; cette faute ne retirera plus de vie en quittant l'écran."
+            ],
+            "mechanics": {
+              "lives": {
+                "label": "vies",
+                "summary": "Cinq au maximum. Zéro met immédiatement fin à la partie."
+              },
+              "streak": {
+                "label": "série",
+                "summary": "Dix corrections d'affilée rendent une vie si vous en avez moins de cinq."
+              },
+              "complex": {
+                "label": "corrections complexes",
+                "summary": "Une faute nécessitant plusieurs modifications pour être résolue rapporte une vie."
+              },
+              "recovery": {
+                "label": "fautes de récupération",
+                "summary": "Rares et lumineuses : corrigez-en une du premier coup pour gagner une vie."
+              }
+            },
+            "visuals": {
+              "life-pips": {
+                "label": "points de vie"
+              },
+              "recovery-aura": {
+                "label": "lueur de récupération"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "opportunité de récupération"
+              }
+            }
+          },
+          "passages-and-books": {
+            "label": "passages et livres",
+            "group": "jeu",
+            "summary": "Le mode passage joue un extrait ; le mode livre parcourt un ouvrage entier du début à la fin.",
+            "highlights": [
+              "Les passages se succèdent à tour de rôle à chaque partie",
+              "Les livres sont choisis parmi ceux adaptés à la difficulté"
+            ],
+            "details": [
+              "Un passage est un texte authentique dans son ordre d'origine, choisi selon la difficulté.",
+              "Un livre est téléchargé une seule fois et joué du premier jusqu'au dernier mot.",
+              "Un livre devenu incompatible n'est pas remplacé en cours de route."
+            ],
+            "mechanics": {
+              "passages": {
+                "label": "passages",
+                "summary": "Ni choix ni saut : le suivant à son tour."
+              },
+              "books": {
+                "label": "livres",
+                "summary": "Une longue session : un livre entier, pendant une heure ou plus."
+              }
+            },
+            "visuals": {
+              "source": {
+                "label": "source"
+              }
+            }
+          },
+          "scoring": {
+            "label": "score",
+            "group": "survie",
+            "summary": "Le score est sur 1000 : il dépend de la justesse de vos corrections et des vies conservées.",
+            "highlights": [
+              "80 % pour les corrections sur les fautes rencontrées, fausses alertes et échecs, pondéré par la distance",
+              "20 % pour les vies restantes à la fin"
+            ],
+            "details": [
+              "Terminer l'intégralité du texte donne la valeur maximale ; échouer ne compte que le trajet parcouru sans bonus de vies.",
+              "Les réponses révélées et les fautes perdues ne comptent jamais comme des réparations.",
+              "Il n'y a aucun multiplicateur."
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "qualité",
+                "summary": "Corrections divisées par les fautes rencontrées, fausses alertes et tentatives manquées."
+              },
+              "lives": {
+                "label": "vies",
+                "summary": "Vies restantes par rapport à cinq ; zéro en cas d'échec."
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "score final"
+              }
+            }
+          }
+        }
       }
     },
-    "rivals": "{rulesLine} · rivaux {difficulty}",
-    "rivals_2": "rivaux"
+    "minutes_choice": "{count} min"
   },
-  "ghost_shelf": {
-    "kalibre_can_t_reach_your": "Kalibre ne peut pas accéder à votre dossier : autorisez-le dans paramètres → données",
-    "no_ghost_files_in_the": "aucun fichier fantôme dans le dossier ghosts/ pour l'instant",
-    "is_ready": "{fileName} est prêt",
-    "import": "importer",
-    "delete_s_ghost": "supprimer le fantôme de {name}",
-    "include_my_card": "inclure ma carte",
-    "name_on_the_file": "nom sur le fichier",
-    "no_saved_ghosts_yet_save": "aucun fantôme enregistré pour l'instant. enregistrez-en un depuis les résultats d'un test, un replay, ou votre historique.",
-    "race_anyway": "courir quand même",
-    "save": "{count, plural, one {enregistrer le fantôme} many {enregistrer # fantômes} other {enregistrer # fantômes}}",
-    "saved_to": "enregistré dans {savedTo}",
-    "share": "partager",
-    "your_text_goes_in_the": "votre texte va dans le fichier."
+  "space_time": {
+    "powerups": {
+      "double": "double tir",
+      "gatling": "mitrailleuse",
+      "shield": "bouclier",
+      "automaton": "automate",
+      "homing": "recherche",
+      "accumulator": "accumulateur"
+    },
+    "stored": "{name} stocké · maj+{slot} pour utiliser",
+    "storage_full": "stockage plein : {name} perdu",
+    "nothing_stored": "rien stocké ici",
+    "busy": "deux sont déjà actifs : {name} attend",
+    "cant_use": "{name} ne peut pas être utilisé",
+    "on": "{name} actif",
+    "stacked": "{name} cumulé",
+    "running": "{name} est déjà actif"
   },
-  "castle_notes": {
-    "solid": "solide",
-    "patched": "réparé",
-    "cracked": "fissuré",
-    "mortar": "mortier",
-    "rubble": "décombres",
-    "stockpile_full": "stock plein",
-    "no_bricks_yet": "aucune brique pour l'instant",
-    "already_solid": "déjà solide",
-    "wrong_kind_of_brick": "mauvais type de brique",
-    "nobody_to_drop_it_on": "personne sur qui la lâcher",
-    "two_are_running_already": "deux sont déjà en cours",
-    "nothing_stored_there": "rien stocké ici"
+  "constraints": {
+    "min_length": "{value}+ lettres",
+    "min_length_need": "un mot long, {value} lettres ou plus",
+    "max_length": "{value} lettres maximum",
+    "max_length_need": "un mot court, {value} lettres maximum",
+    "starts_with": "commence par {letter}",
+    "starts_with_need": "quelque chose commençant par {letter}",
+    "ends_with": "se termine par {letter}",
+    "ends_with_need": "quelque chose se terminant par {letter}",
+    "contains": "contient {letter}",
+    "contains_need": "quelque chose avec {letter}",
+    "min_strength": "force {value}+",
+    "min_strength_need": "un mot fort, force {value} ou plus",
+    "passage_length": "{min}–{max} mots",
+    "passage_length_need": "un passage de {min} mots ou plus",
+    "any_word": "n'importe quel mot",
+    "want": "Je veux {needs}.",
+    "want_any": "Je veux n'importe quel mot."
+  },
+  "moods": {
+    "satisfied": "satisfait",
+    "hungry": "affamé",
+    "very_hungry": "très affamé",
+    "urgent": "urgent",
+    "critical": "critique"
   },
   "space_ui": {
     "shot": {
@@ -1307,21 +2293,166 @@
       "bomb": "bombe !",
       "bomb_not_ready": "la bombe n'est pas encore chargée",
       "gatling": "tir rapide · {word}",
-      "shield_absorb": "le bouclier a absorbé le coup de {source} !"
+      "shield_absorb": "le bouclier a absorbé le coup de {source} !",
+      "accumulated": "{word} · ajouté à la charge, +{power}",
+      "held_typo": "{word} · faute en attente : corrigez-la, ou Entrée la tire telle quelle",
+      "pending": "{word} · corrigé : un nouvel appui sur espace l’envoie au chargeur",
+      "routed": "{word} · envoyé au chargeur",
+      "released": "charge libérée · {power} dégâts",
+      "nothing_charged": "rien de chargé pour l’instant : tapez d’abord un mot",
+      "overload": "surcharge !",
+      "boss_incoming": "le vaisseau-mère approche",
+      "boss_requirement": "le vaisseau-mère exige désormais {requirement}",
+      "boss_gatling_down": "gatling {side} détruite",
+      "boss_defeated": "le vaisseau-mère est abattu",
+      "dogfighter_down": "chasseur abattu",
+      "boss_gatling_rebuilding": "la gatling {side} se reconstruit",
+      "boss_gatling_back": "la gatling {side} est de retour",
+      "boss_survived": "temps écoulé : vous avez tenu tête au vaisseau-mère"
     },
     "powerup_help": {
       "double": "chaque tir tire deux fois",
       "gatling": "chaque lettre tire un projectile",
       "shield": "absorbe quelques coups pour vous",
       "automaton": "le tir choisit la meilleure cible pour la plus grande menace",
-      "homing": "les mots tirés se dirigent vers les ennemis"
+      "homing": "les mots tirés se dirigent vers les ennemis",
+      "accumulator": "espace ajoute un mot à la charge · espace sans mot tapé la libère"
     },
     "powerup_label": {
       "double": "double",
       "gatling": "gatling",
       "shield": "bouclier",
       "automaton": "automaton",
-      "homing": "recherche"
+      "homing": "recherche",
+      "accumulator": "accumulateur"
     }
+  },
+  "castle_notes": {
+    "solid": "solide",
+    "patched": "réparé",
+    "cracked": "fissuré",
+    "mortar": "mortier",
+    "rubble": "décombres",
+    "stockpile_full": "stock plein",
+    "no_bricks_yet": "aucune brique pour l'instant",
+    "already_solid": "déjà solide",
+    "wrong_kind_of_brick": "mauvais type de brique",
+    "nobody_to_drop_it_on": "personne sur qui la lâcher",
+    "bash_no_target": "aucun ennemi assez proche pour frapper",
+    "two_are_running_already": "deux sont déjà en cours",
+    "nothing_stored_there": "rien stocké ici",
+    "crushed": {
+      "brute": "a écrasé une brute",
+      "sapper": "a écrasé un sapeur",
+      "catapult": "a brisé une catapulte",
+      "operator": "a abattu un servant",
+      "anarchist": "a écrasé un anarchiste",
+      "giant": "a abattu un géant",
+      "rogue": "a abattu un brigand"
+    },
+    "hit": {
+      "brute": "a touché une brute",
+      "sapper": "a touché un sapeur",
+      "catapult": "a touché une catapulte",
+      "operator": "a touché un servant",
+      "anarchist": "a touché un anarchiste",
+      "giant": "a touché un géant",
+      "rogue": "a touché un brigand"
+    },
+    "hit_stunned": {
+      "brute": "a touché une brute · étourdie",
+      "sapper": "a touché un sapeur · étourdi",
+      "catapult": "a touché une catapulte · étourdie",
+      "operator": "a touché un servant · étourdi",
+      "anarchist": "a touché un anarchiste · étourdi",
+      "giant": "a touché un géant · étourdi",
+      "rogue": "a touché un brigand · étourdi"
+    },
+    "dropped_stored": {
+      "brute": "la brute a lâché {label} · maj+{slot} pour utiliser",
+      "sapper": "le sapeur a lâché {label} · maj+{slot} pour utiliser",
+      "catapult": "la catapulte a lâché {label} · maj+{slot} pour utiliser",
+      "operator": "le servant a lâché {label} · maj+{slot} pour utiliser",
+      "anarchist": "l'anarchiste a lâché {label} · maj+{slot} pour utiliser",
+      "giant": "le géant a lâché {label} · maj+{slot} pour utiliser",
+      "rogue": "le brigand a lâché {label} · maj+{slot} pour utiliser"
+    },
+    "dropped_full": {
+      "brute": "la brute a lâché {label}, mais le stockage est plein",
+      "sapper": "le sapeur a lâché {label}, mais le stockage est plein",
+      "catapult": "la catapulte a lâché {label}, mais le stockage est plein",
+      "operator": "le servant a lâché {label}, mais le stockage est plein",
+      "anarchist": "l'anarchiste a lâché {label}, mais le stockage est plein",
+      "giant": "le géant a lâché {label}, mais le stockage est plein",
+      "rogue": "le brigand a lâché {label}, mais le stockage est plein"
+    },
+    "laid_many": "{count, plural, one {# brique} many {# briques} other {# briques}}",
+    "powerup_on": "actif",
+    "powerup_stacked": "cumulé",
+    "attackers_stunned": "{count, plural, one {# assaillant étourdi} many {# assaillants étourdis} other {# assaillants étourdis}}",
+    "section_mended": "{section} réparée",
+    "shot_interrupted": "tir interrompu",
+    "cannot_build": "rien à construire ici dehors",
+    "alert": {
+      "catapult_destroyed": "une catapulte a été détruite",
+      "repair_crew": "une équipe se dirige vers les décombres",
+      "repair_done": "une catapulte a été reconstruite",
+      "repair_failed": "l'équipe de réparation a été vaincue : les décombres restent",
+      "dynamite_placed": "dynamite posée à : {section}",
+      "fire_started": "feu à : {section}",
+      "critical_danger": "la {section} est en danger",
+      "base_ready": "la {section} est prête à envoyer des soldats",
+      "breach": "un brigand est à l'intérieur",
+      "floor_lost": "un étage est tombé",
+      "king_in_danger": "le roi est en danger",
+      "king_captured": "le roi a été capturé : arrêtez le porteur",
+      "king_dropped": "le roi est au sol : rejoignez-le",
+      "king_escorting": "vous avez le roi : escortez-le vers le trône",
+      "king_safe": "le roi est en sécurité",
+      "blaze": "incendie dans la pièce {floor}"
+    },
+    "dynamite_disarmed": "dynamite désamorcée",
+    "water_filled": "+{added} d'eau · {water}/{capacity}",
+    "water_overflow": "+{added} d'eau · {lost} renversée · {water}/{capacity}",
+    "not_enough_water": "le seau nécessite {cost} d'eau pour verser",
+    "nothing_burning": "rien ne brûle ici",
+    "water_poured": "feu éteint",
+    "bucket_armed": "seau prêt · espace verse sur une section en feu",
+    "ladder_pushed": "échelle repoussée du mur",
+    "ladder_broken": "échelle brisée",
+    "grapple_cut": "grappin coupé",
+    "knocked_down": "renversé",
+    "brick_missed": "manqué",
+    "out_of_reach": "hors de portée",
+    "nothing_to_push": "rien à repousser ou à couper ici",
+    "resisted": "a résisté : mot ou force insuffisant",
+    "reloaded": "une brique en main",
+    "already_holding": "vous tenez déjà une brique",
+    "empty_handed": "rien en main : espace ou entrée prend une brique",
+    "cannot_throw_now": "pas maintenant",
+    "picked_up": "ramassé",
+    "nothing_to_pick_up": "aucune brique ici",
+    "too_far": "trop loin : approchez-vous",
+    "no_stairs_here": "pas d'escalier, de porte ni d'échelle ici",
+    "fell_from_line": "tombé de la corde",
+    "slipped": "a glissé sur le sol mouillé",
+    "no_bucket": "prenez d'abord le seau au puits",
+    "bucket_taken": "seau pris : cliquer à nouveau sur le puits pour le remplir",
+    "bucket_empty": "le seau est vide : remplissez-le au puits",
+    "bucket_full": "le seau est plein",
+    "bucket_filled": "seau plein : apportez-le au feu",
+    "filling": "remplissage : rester près du puits",
+    "filling_stopped": "remplissage interrompu : l'eau est perdue",
+    "doused": "feu éteint",
+    "nothing_to_pour_on": "rien ne brûle ici",
+    "no_anchor_there": "aucun emplacement de construction ici",
+    "barricade_started": "construction en cours : restez à côté",
+    "barricade_built": "barricade construite",
+    "barricade_broken": "une barricade s'est brisée",
+    "barricade_cleared": "barricade démontée",
+    "not_enough_bricks": "pas assez de briques dans la réserve",
+    "king_escorting": "escorte du roi vers le trône",
+    "king_secured": "le roi est en sécurité",
+    "king_needs_no_help": "le roi n'a pas besoin d'aide"
   }
 }

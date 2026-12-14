@@ -13,6 +13,7 @@
     "dim_text": "dämpad text",
     "accent": "accent",
     "typed_text": "skriven text",
+    "corrected": "första rättelsen",
     "mistakes": "misstag",
     "extra_letters": "extra bokstäver",
     "caret": "markör"
@@ -43,50 +44,147 @@
     "close": "stäng"
   },
   "decorationSlots": {
-    "caret": {"title": "markör", "hint": "runt markören (formen ställs in för skrivning)"},
-    "backdrop": {"title": "bakgrund", "hint": "ett svagt mönster bakom sidan"},
-    "frame": {"title": "ram", "hint": "runt texten du skriver"},
-    "keystroke": {"title": "tangenttryckning", "hint": "hur varje skriven bokstav landar"},
-    "flourish": {"title": "ornament", "hint": "ett litet märke bredvid ordmärket"}
+    "caret": {
+      "title": "markör",
+      "hint": "runt markören (formen ställs in för skrivning)"
+    },
+    "backdrop": {
+      "title": "bakgrund",
+      "hint": "ett svagt mönster bakom sidan"
+    },
+    "frame": {
+      "title": "ram",
+      "hint": "runt texten du skriver"
+    },
+    "keystroke": {
+      "title": "tangenttryckning",
+      "hint": "hur varje skriven bokstav landar"
+    },
+    "flourish": {
+      "title": "ornament",
+      "hint": "ett litet märke bredvid ordmärket"
+    }
   },
   "decorations": {
-    "caret-glow": {"name": "mjukt sken"},
-    "caret-halo": {"name": "halo"},
-    "caret-drop": {"name": "bläckdroppe"},
-    "caret-trail": {"name": "kometsvans"},
-    "backdrop-dots": {"name": "pricknät"},
-    "backdrop-ruled": {"name": "linjerat papper"},
-    "backdrop-graph": {"name": "rutpapper"},
-    "backdrop-grain": {"name": "kornighet"},
-    "backdrop-checks": {"name": "mjuka rutor"},
-    "frame-corners": {"name": "hörnmarkeringar"},
-    "frame-bookplate": {"name": "boketikett"},
-    "frame-tab": {"name": "flik"},
-    "frame-brackets": {"name": "klamrar"},
-    "keystroke-ink": {"name": "bläcktoning"},
-    "keystroke-rise": {"name": "mjuk höjning"},
-    "keystroke-bloom": {"name": "blomning"},
-    "flourish-leaf": {"name": "blad"},
-    "flourish-star": {"name": "stjärna"},
-    "flourish-key": {"name": "tangent"},
-    "flourish-letter": {"name": "din följeslagares bokstav"},
-    "flourish-moon": {"name": "måne"}
+    "caret-glow": {
+      "name": "mjukt sken"
+    },
+    "caret-halo": {
+      "name": "halo"
+    },
+    "caret-drop": {
+      "name": "bläckdroppe"
+    },
+    "caret-trail": {
+      "name": "kometsvans"
+    },
+    "backdrop-dots": {
+      "name": "pricknät"
+    },
+    "backdrop-ruled": {
+      "name": "linjerat papper"
+    },
+    "backdrop-graph": {
+      "name": "rutpapper"
+    },
+    "backdrop-grain": {
+      "name": "kornighet"
+    },
+    "backdrop-checks": {
+      "name": "mjuka rutor"
+    },
+    "frame-corners": {
+      "name": "hörnmarkeringar"
+    },
+    "frame-bookplate": {
+      "name": "boketikett"
+    },
+    "frame-tab": {
+      "name": "flik"
+    },
+    "frame-brackets": {
+      "name": "klamrar"
+    },
+    "keystroke-ink": {
+      "name": "bläcktoning"
+    },
+    "keystroke-rise": {
+      "name": "mjuk höjning"
+    },
+    "keystroke-bloom": {
+      "name": "blomning"
+    },
+    "flourish-leaf": {
+      "name": "blad"
+    },
+    "flourish-star": {
+      "name": "stjärna"
+    },
+    "flourish-key": {
+      "name": "tangent"
+    },
+    "flourish-letter": {
+      "name": "din följeslagares bokstav"
+    },
+    "flourish-moon": {
+      "name": "måne"
+    }
   },
   "presets": {
-    "paper": {"name": "paper"},
-    "ink": {"name": "ink"},
-    "dusk": {"name": "dusk"},
-    "eink": {"name": "e-ink"},
-    "eink-night": {"name": "e-ink night"},
-    "cream": {"name": "cream"},
-    "rose": {"name": "rose"},
-    "harbour": {"name": "harbour"},
-    "forest": {"name": "forest"},
-    "plum": {"name": "plum"},
-    "slate": {"name": "slate"},
-    "terminal": {"name": "terminal"},
-    "contrast": {"name": "high contrast"},
-    "contrast-night": {"name": "high contrast night"}
+    "paper": {
+      "name": "paper"
+    },
+    "ink": {
+      "name": "ink"
+    },
+    "dusk": {
+      "name": "dusk"
+    },
+    "eink": {
+      "name": "e-ink"
+    },
+    "eink-night": {
+      "name": "e-ink night"
+    },
+    "cream": {
+      "name": "cream"
+    },
+    "rose": {
+      "name": "rose"
+    },
+    "harbour": {
+      "name": "harbour"
+    },
+    "forest": {
+      "name": "forest"
+    },
+    "plum": {
+      "name": "plum"
+    },
+    "slate": {
+      "name": "slate"
+    },
+    "terminal": {
+      "name": "terminal"
+    },
+    "contrast": {
+      "name": "högkontrast"
+    },
+    "contrast-night": {
+      "name": "högkontrast natt"
+    },
+    "nordic": {
+      "name": "nordisk"
+    },
+    "copper": {
+      "name": "koppar"
+    },
+    "cyber": {
+      "name": "cyber"
+    },
+    "amber": {
+      "name": "bärnsten"
+    }
   },
   "checks": {
     "text_bg": "text på sidan",
@@ -94,6 +192,7 @@
     "textDim_bg": "dämpad text på sidan",
     "textDim_surface": "dämpad text på paneler",
     "correct_bg": "skriven text",
+    "corrected_bg": "första rättelsen",
     "incorrect_bg": "misstag",
     "correct_textDim": "skriven text framträder mot text som fortfarande ska skrivas",
     "accent_bg": "accent",

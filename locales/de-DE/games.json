@@ -7,24 +7,24 @@
       "unprompted": "Snack-Modus",
       "buffet": "Buffet"
     },
-    "s_not_what_i_asked": "−{seconds}S ·{text}Nicht das, wonach ich gefragt habe",
-    "fed": "+{seconds}S ·{text}",
+    "s_not_what_i_asked": "−{seconds} s · {text}: nicht das, wonach gefragt wurde",
+    "fed": "+{seconds} s · {text}",
     "fed_patched": "(Geflickt)",
     "fed_hinted": "(Hinweis: Halbzeit)",
     "fed_yum": "· Yum",
-    "typo": "−{seconds}S · a typo",
+    "typo": "−{seconds} s · ein Tippfehler",
     "typo_meant": " ({meant}?)",
     "serving_tray_label": "Servierschale",
     "serving_tray_help": "Klicken Sie auf den Löffel, um es zu tragen, ziehen Sie zu Kreatur",
     "serving_tray_empty": "Geben Sie ein Wort ein, um den Löffel zu laden",
-    "serving_tray_count": "Schale{count}/{capacity}",
+    "serving_tray_count": "Tablett {count}/{capacity}",
     "serving_tray_full_state": "Tablett voll · zuerst dienen",
-    "serving_queued": "{text}Schlange · Tray{count}/{capacity}",
+    "serving_queued": "{text} in Warteschlange · Tablett {count}/{capacity}",
     "serving_tray_full": "Tablett ist voll - zuerst dienen",
-    "serving_wasted": " · −{seconds}S ·{count, plural, one {1 Wort verschwendet} other {# Wörter verschwendet}}",
-    "serving_served": "Bedient ·{matched}/{total}Übereinstimmend",
+    "serving_wasted": " · −{seconds} s · {count, plural, one {1 Wort verschwendet} other {# Wörter verschwendet}}",
+    "serving_served": "Serviert · {matched}/{total} passend",
     "serving_nothing_matched": "Nicht übereinstimmend — Zeitverlust",
-    "prepared": "{text}Zubereitet",
+    "prepared": "{text} zubereitet",
     "cancelled": "Stornierung von Lebensmitteln",
     "carrying": "Die Nahrung zum Geschöpf tragen",
     "spoon_pickup": "Klicken und Drag to Servieren",
@@ -41,16 +41,16 @@
     "the_attackers_resolve_hold_the": "Die Entschlossenheit der Angreifer: Halten Sie das Tor und tragen Sie es weiter ab",
     "stockpile": "Lagerbestände",
     "click_a_brick_to_carry": "Klicken Sie auf einen Ziegelstein, um ihn zu tragen · Platz legt · Shift + Enter Drops · 1-9 Pick",
-    "bricks": "{length}Steine ·{toFixed}",
-    "brick_stacked": "{word} · {note}Ziegel{toFixed}· Gestapelt{repeatNote}",
-    "damage": "{note} · {toFixed}Schäden",
-    "yard_brick_pick": "{word}: {note}Ziegelstein, Festigkeit{strength}(Presse){key}Zu wählen",
-    "yard_brick": "{word}: {note}Ziegelstein, Festigkeit{strength}",
+    "bricks": "{length} Steine · {toFixed}",
+    "brick_stacked": "{word} · {note} Ziegel {toFixed} · gestapelt{repeatNote}",
+    "damage": "{note} · {toFixed} Schaden",
+    "yard_brick_pick": "{word}: {note} Ziegel, Stärke {strength} (drücke {key} zur Auswahl)",
+    "yard_brick": "{word}: {note} Ziegel, Stärke {strength}",
     "aiming_at": "Ziel ist es,{section} {integrity}/{max}",
     "aiming_critical": "· Kritisch",
-    "aiming_needs": "· Braucht Steine, die{requirement}",
+    "aiming_needs": "· benötigt Steine, die {requirement}",
     "brick_added": "{what} · +{added} {section}",
-    "brick_named": "{word} · {note}Ziegel",
+    "brick_named": "{word} · {note} Ziegel",
     "the_castle": "Die Burg",
     "powerups": {
       "mortar": {
@@ -73,9 +73,238 @@
     "foe_stunned": ", Betäubt",
     "section_title": "{section}: {integrity}/{max}",
     "section_critical": ", Kritisch",
-    "section_needs": "Braucht Ziegelsteine, die{requirement}",
+    "section_needs": "Benötigt Ziegel, die {requirement}",
     "news_line": "{label}: {note}",
-    "powerup": "Powerup"
+    "powerup": "Powerup",
+    "units": {
+      "brute": "Schläger",
+      "sapper": "Pionier",
+      "catapult": "Katapult",
+      "operator": "Bedienung",
+      "anarchist": "Anarchist",
+      "giant": "Riese",
+      "soldier": "Soldat",
+      "rogue": "Schurke"
+    },
+    "sections": {
+      "west-tower": "Westturm",
+      "west-wall": "Westmauer",
+      "inner-west-wall": "innere Westmauer",
+      "gate": "Tor",
+      "inner-east-wall": "innere Ostmauer",
+      "east-wall": "Ostmauer",
+      "east-tower": "Ostturm",
+      "west-foundation": "Westfundament",
+      "keep": "Bergfried",
+      "east-foundation": "Ostfundament"
+    },
+    "kinds": {
+      "wall": "Mauer",
+      "tower": "Turm",
+      "gate": "Tor",
+      "foundation": "Fundament",
+      "keep": "Bergfried"
+    },
+    "marks": {
+      "critical": "kritisch",
+      "breach": "Bresche",
+      "requirement": "!"
+    },
+    "summary": {
+      "held": "gehalten",
+      "overrun": "überrannt",
+      "waves": "Wellen",
+      "bricks_laid": "Steine verbaut",
+      "crushed": "zerschmettert",
+      "strongest": "stärkste",
+      "damage_taken": "erlittener Schaden",
+      "sections_lost": "Abschnitte verloren",
+      "catapults_destroyed": "Katapulte zerstört",
+      "fires_out": "Brände gelöscht",
+      "soldiers_sent": "Soldaten entsandt",
+      "floors_held": "Etagen gehalten",
+      "climbers_downed": "Kletterer abgewehrt",
+      "breaches": "Durchbrüche",
+      "ladders_pushed": "Leitern umgestoßen",
+      "ropes_cut": "Seile gekappt",
+      "defeated": "unterlegen gegen",
+      "defeat_guard": "die Wache ist gefallen",
+      "defeat_king": "der König ist entkommen"
+    },
+    "titles": {
+      "foe": {
+        "brute": "Schläger: klicken oder Stein abwerfen ({hp} KP)",
+        "sapper": "Pionier: klicken oder Stein abwerfen ({hp} KP)",
+        "anarchist": "Anarchist: klicken oder Stein abwerfen ({hp} KP)",
+        "giant": "Riese: nur ein starkes Wort betäubt ihn, schwache Steine prallen ab ({hp} KP)"
+      },
+      "catapult": "Katapult: {state} · {ammo} · Rahmen {percent}%",
+      "catapult_aiming": ", zielt auf: {section}",
+      "operator": "Bedienung: klicken oder Stein werfen zum Ausschalten (noch {hp}%)",
+      "rubble": "Trümmer: hier wurde ein Katapult zerstört",
+      "repair_crew": "Reparaturgruppe: klicken oder Stein werfen, um Arbeit zu stoppen (noch {hp}% · {percent}% fertig)",
+      "dynamite": "Dynamit: noch {seconds, plural, one {# Sekunde} other {# Sekunden}} · zum Entschärfen klicken",
+      "fire": "Feuer: noch {percent}% Branddauer · mit dem Eimer löschen",
+      "strong_word": "ein starkes Wort wird benötigt: schwache Steine richten kaum Schaden an und betäuben nicht"
+    },
+    "siege": {
+      "state": {
+        "arriving": "Bedienung rückt an",
+        "setup": "im Aufbau",
+        "carrying": "trägt einen Felsbrocken",
+        "loading": "wird geladen",
+        "aiming": "zielt",
+        "releasing": "feuert",
+        "unmanned": "unbesetzt",
+        "empty": "keine Felsen mehr",
+        "destroyed": "zerstört",
+        "repairing": "wird repariert"
+      },
+      "ammo": "{count, plural, =0 {keine Steine übrig} one {# Stein übrig} other {# Steine übrig}}"
+    },
+    "cursor": {
+      "site_catapult": "Ziel: Katapult · {state} · {ammo}",
+      "site_rubble": "Ziel: Trümmer eines Katapults",
+      "site_empty": "Ziel: Belagerungslinie · hier ist nichts"
+    },
+    "sabotage": {
+      "fuse": "{seconds} s"
+    },
+    "bucket": {
+      "label": "Eimer",
+      "title": "Eimer: {water}/{capacity} Wasser · anklicken, dann ein Feuer wählen (oder 0, dann Leertaste)",
+      "title_armed": "Eimer bereit: Feuer anklicken oder Leertaste darauf drücken (Esc zum Absetzen)",
+      "level": "{water}/{capacity}"
+    },
+    "garrison": {
+      "cooldown": "noch {seconds} s bis einsatzbereit",
+      "ready": "bereit zum Aussenden von Soldaten",
+      "next_size": "als Nächstes: {count, plural, one {# Soldat} other {# Soldaten}}",
+      "deployed": "{count, plural, one {# Soldat im Einsatz} other {# Soldaten im Einsatz}}",
+      "spawning": "Soldaten ausrücken: {count, plural, =0 {der letzte ist draußen} one {noch # folgt} other {noch # folgen}}",
+      "cancelled": "die vorbereitete Welle ging mit ihm verloren",
+      "destroyed": "zerstört: keine Soldaten, bis es wieder aufgebaut ist",
+      "friendly_fire_on": "Eigenbeschuss aktiv"
+    },
+    "climb": {
+      "the_tower": "der Turm",
+      "hint": "Klicken, um einen Stein aus dem Fenster zu werfen · Leertaste lässt einen fallen · Rückschritt stößt Leiter um oder trennt Seil · oder Leiter bzw. Seil anklicken",
+      "king": "der König",
+      "side": {
+        "left": "links",
+        "right": "rechts"
+      },
+      "window_title": "Fenster {side}, Etage {floor}",
+      "window_needs": " · benötigt {requirement}",
+      "cursor_window": "das Fenster {side}, Etage {floor}",
+      "rogue_title": "Schurke ({kit}) · {hp} Trefferpunkte",
+      "kit": {
+        "ladder": "Leiter",
+        "grapple": "Enterhaken"
+      },
+      "limping": " · hinkt",
+      "ladder_title": "Leiter · klicken, um sie von der Mauer zu stoßen",
+      "rope_title": "Seil · klicken, um es zu kappen",
+      "floors_held": "Etagen gehalten: {held}/{total}",
+      "breaches": "Durchbrüche: {count}/{limit}",
+      "resolve_title": "Entschlossenheit der Schurken: sinkt, solange niemand im Turm ist",
+      "interior": {
+        "label": "Turmquerschnitt mit Umgebung: Räume, Treppen, Eingangshalle, Brunnen, König, Wache und Eindringlinge",
+        "hint": "← → gehen · ↑/↓ Treppen · Umschalt sprintet · erster Stein rüstet automatisch aus · Gegner zum Werfen anklicken · Vorrat oder 1–9 zum Wechseln · Hieb-Werkzeug für Nahkampf",
+        "windows_need": "die Fenster verlangen: {needs}",
+        "inside": "{count, plural, =0 {niemand im Turm} one {# Schurke im Turm} other {# Schurken im Turm}}",
+        "king_title": {
+          "calm": "der König ist sicher",
+          "alarmed": "der König ist beunruhigt: ein Schurke ist im Turm",
+          "danger": "der König ist in Gefahr",
+          "captured": "der König wurde entführt: halte den Träger auf",
+          "dropped": "der König liegt am Boden: erreiche ihn und geleite ihn zum Thron",
+          "escorting": "der König wird zum Thron zurückbegleitet",
+          "safe": "der König ist gesichert"
+        },
+        "guard_title": "du · Gesundheit {health} · Atem {breath}",
+        "intruder_title": "{name} im Turm · Raum {floor} · {hp} Trefferpunkte · noch {left} bis zum Ziel",
+        "carrying_note": " · trägt den König",
+        "variant": {
+          "rogue": "Schurke",
+          "scribe": "Schreiber",
+          "bruiser": "Raufbold",
+          "knight": "Ritter",
+          "arsonist": "Brandstifter",
+          "soaker": "Platscher",
+          "runner": "Läufer"
+        },
+        "needs_strength": "Schlagkraft {value}+",
+        "well_title": {
+          "well": "der Brunnen: mit dem Wasser-Werkzeug anklicken, um den Eimer zu nehmen",
+          "empty": "der Brunnen: mit dem Wasser-Werkzeug anklicken, um den Eimer zu füllen",
+          "filling": "wird gefüllt: bleibe am Brunnen stehen",
+          "full": "der Brunnen: dein Eimer ist voll"
+        },
+        "exit_title": "Fluchtlinie: passiert ein Träger diese Linie, ist der König verloren",
+        "fire_title": "Feuer · noch {seconds} s",
+        "wet_title": "nasser Boden · noch {seconds} s",
+        "barricade_title": {
+          "building": "Barrikade im Bau · bleibe daneben stehen",
+          "intact": "eine Barrikade · noch {hp} KP",
+          "damaged": "eine beschädigte Barrikade · noch {hp} KP",
+          "burning": "eine brennende Barrikade · noch {hp} KP"
+        },
+        "anchor_title": {
+          "stairs": "Bauplatz vor der Treppe · {cost} Steine",
+          "landing": "Bauplatz am Treppenabsatz · {cost} Steine",
+          "door": "Bauplatz vor der Tür · {cost} Steine"
+        },
+        "loose_title": "{word} · noch {left} von {of} Würfen · klicken, um aufzuheben, wenn du daneben stehst",
+        "tool": {
+          "combat": "werfen",
+          "bash": "schlagen",
+          "water": "Wasser",
+          "barricade": "Barrikade"
+        },
+        "tool_help": {
+          "combat": "einen bestimmten Gegner anklicken zum Werfen, oder manuell zielen; kein automatisches Zielen auf Nächsten",
+          "bash": "nahen Gegner anklicken für Steinhieb; starke Treffer zermürben ihn",
+          "water": "Klick am Brunnen nimmt Eimer und füllt ihn; Klick auf Feuer löscht es",
+          "barricade": "Bauplatz anklicken und bestätigen"
+        },
+        "tools_label": "Wirkung eines Klicks",
+        "reload": "Stein nehmen",
+        "reload_help": "der erste verfügbare Stein wird automatisch ausgerüstet; Leertaste oder Eingabetaste rüstet einen aus, wenn die Hand leer ist",
+        "rescue": "König begleiten",
+        "build": "bauen",
+        "build_cost": "bauen · {cost} Steine",
+        "clear": "abbauen",
+        "health": "Gesundheit {value}",
+        "breath": "Atem {value}",
+        "hand": "in der Hand: {word} · {strength} · noch {left} von {of} Würfen",
+        "uses_left": "noch {left}/{of} Würfen",
+        "hand_empty": "nichts in der Hand",
+        "bucket": {
+          "well": "Eimer: am Brunnen",
+          "empty": "Eimer: leer",
+          "filling": "Eimer: füllt sich ({percent}%)",
+          "full": "Eimer: voll"
+        },
+        "where": {
+          "room": "du bist in Raum {floor}",
+          "lobby": "du bist in der Eingangshalle",
+          "outside": "du bist draußen",
+          "behind": "du bist hinter dem Turm"
+        },
+        "prompt": {
+          "up": "↑ Treppe hinauf",
+          "down": "↓ Treppe hinab",
+          "door_in": "↑ durch die Tür hinein",
+          "line_up": "↑ hinaufklettern",
+          "line_down": "↓ hinabklettern",
+          "well": "am Brunnen",
+          "pickup": "Stein zum Aufheben anklicken",
+          "rescue": "König begleiten",
+          "push": "Rücktaste stößt um oder trennt"
+        }
+      }
+    }
   },
   "space": {
     "title": "Raum",
@@ -90,12 +319,35 @@
     "click_enter_fires_scroll_choose": "Click / enter fires · ↑ ↓ / scroll select · backspace ×2 scraps",
     "finish_a_word_to_load": "Beende ein Wort, um es zu laden",
     "bomb_ready_shift_enter": "Bombe bereit · shift+enter",
-    "bomb": "Bombe{floor}%",
-    "ship": "Schiff{round}",
-    "score": "Punktzahl{round}",
-    "destroyed": "Zerstört{value}",
-    "s_left": "{ceil}S links",
-    "trigger_jammed_type_or_backspace": "Auslöser gestaut · Typ{word}, Oder Backspace zweimal, um einen Schuss zu verschrotten"
+    "bomb": "Bombe {floor}%",
+    "ship": "Schiff {round}",
+    "score": "Punktzahl {round}",
+    "destroyed": "Zerstört: {value}",
+    "s_left": "{ceil} s verbleibend",
+    "trigger_jammed_type_or_backspace": "Abzug blockiert · tippe {word} oder drücke zweimal Backspace, um den Schuss zu verwerfen",
+    "accumulator": "Nutzlast {charge}/{capacity}",
+    "accumulator_meter": "Akkumulator-Nutzlast",
+    "accumulator_warning": {
+      "near": "nahe der Kapazität",
+      "over": "über Kapazität: Vorsicht",
+      "critical": "nächstes Wort überlastet"
+    },
+    "accumulator_pending": "{word} · Leertaste zum Senden an das Magazin",
+    "boss": {
+      "meter": "Mutterschiff-Rumpf",
+      "hull": "Mutterschiff {percent} %",
+      "no_time_limit": "kein Zeitlimit",
+      "side": {
+        "left": "links",
+        "right": "rechts"
+      },
+      "damage": "zugefügter Schaden: {damage}",
+      "elite_meter": "dem Mutterschiff zugefügter Schaden"
+    },
+    "summary": {
+      "bosses": "Bosse besiegt",
+      "boss_damage": "Mutterschiff-Schaden"
+    }
   },
   "spot": {
     "title": "Spott",
@@ -103,16 +355,119 @@
     "modes": {
       "prompted": "Korrektor"
     },
-    "was": "{errorTitle}: War{corrupted}”",
-    "should_be": "{errorTitle}: Sollte sein{original}”",
-    "was_fine": "{word}War fein",
+    "was": "{errorTitle}: war „{corrupted}“",
+    "should_be": "{errorTitle}: sollte sein „{original}“",
+    "was_fine": "{word} war in Ordnung",
     "fixed": "Fest:{original} · {errorTitle}",
     "it_should_be": "Es sollte „{original}” · {errorTitle}",
     "repairing": "{title}· Fix it in place (← → move) und Enter drücken",
     "repairing_retry": "· Ein weiterer Versuch",
     "repairing_cancel": "· Esc to cancel",
+    "editing_word": "Wort wird bearbeitet · Enter zum Bestätigen · Esc zum Abbrechen",
     "find_mistake": "Einen Fehler finden: Klicken Sie auf ein Wort oder verwenden Sie die Pfeile, dann drücken Sie Enter",
     "paused_fix": "{title} · Drücken Sie Enter, um die Korrektur fortzusetzen, oder klicken Sie auf die Stelle, an der Sie weitermachen möchten"
+  },
+  "marathon": {
+    "title": "Marathon",
+    "blurb": "Korrekturlesen eines ganzen Buches gegen die Uhr: Fehlerbehebungen bringen Zeit, Fehler kosten Zeit.",
+    "modes": {
+      "prompted": "ein Buch Korrektur lesen"
+    },
+    "setup": {
+      "source_label": "Buch",
+      "loading": "passende Bücher werden gesucht…",
+      "none": "Kein Buch in Ihren Datensätzen hat {min}–{max} Wörter für {difficulty}. Die Bibliothek unter Texte → Datensätze enthält kürzere Werke.",
+      "unavailable": "Dieses Buch konnte nicht geladen werden. Wählen Sie ein anderes oder versuchen Sie es erneut.",
+      "words": "{count, plural, one {# Wort} other {# Wörter}}",
+      "pages": "{count, plural, one {# Seite} other {# Seiten}}",
+      "estimate": "etwa {minutes} Min.",
+      "by": "von {author}",
+      "list_aria": "Bücher, die lang genug für einen Marathon sind",
+      "details_aria": "das ausgewählte Buch"
+    },
+    "hud": {
+      "time_aria": "verbleibende Zeit",
+      "page": "Seite {page} von {pages}",
+      "page_found": "{found} von {total} auf dieser Seite gefunden",
+      "progress_aria": "wie viel des Buches bereinigt ist",
+      "gained": "+{seconds} s",
+      "lost": "−{seconds} s"
+    },
+    "summary": {
+      "score": "Punktzahl",
+      "cleared": "Seiten",
+      "time_left": "verbleibende Zeit",
+      "repaired": "korrigiert",
+      "missed": "angezeigt",
+      "penalties": "Strafen",
+      "book": "Buch",
+      "difficulty": "Schwierigkeit",
+      "pages": "{cleared}/{pages}"
+    }
+  },
+  "scroller": {
+    "title": "Scroller",
+    "blurb": "Lesen Sie eine Passage oder ein ganzes Buch Korrektur, während der Text nach oben läuft: Beheben Sie jeden Fehler, bevor die Zeile oben verschwindet.",
+    "modes": {
+      "passage": "eine Passage Korrektur lesen",
+      "book": "ein Buch Korrektur lesen"
+    },
+    "setup": {
+      "label_passage": "nächste Passage",
+      "label_book": "Buch",
+      "loading_passage": "nächste Passage wird gesucht…",
+      "loading_book": "passende Bücher werden gesucht…",
+      "none_passage": "Keine Passage in Ihren Datensätzen hat {min}–{max} Wörter für {difficulty}. Die Bibliothek unter Texte → Datensätze enthält weitere.",
+      "none_book": "Kein Buch in Ihren Datensätzen hat {min}–{max} Wörter. Die Bibliothek unter Texte → Datensätze enthält längere Werke.",
+      "unavailable": "Diese Quelle konnte nicht geladen werden. Versuchen Sie es erneut oder wählen Sie eine andere.",
+      "words": "{count, plural, one {# Wort} other {# Wörter}}",
+      "estimate": "etwa {minutes} Min.",
+      "by": "von {author}",
+      "rotation": "Passagen wechseln der Reihe nach: Jeder Durchlauf spielt die nächste.",
+      "passage_aria": "die nächste Passage",
+      "list_aria": "passende Bücher",
+      "details_aria": "das ausgewählte Buch"
+    },
+    "hud": {
+      "lives_aria": "Leben: {lives} von {max}",
+      "lost": "−1 Leben · {cause}",
+      "restored": "+1 Leben · {cause}",
+      "streak": "Serie {streak}/{goal}",
+      "progress_aria": "wie viel der Quelle bereits durchgelaufen ist",
+      "boundary_aria": "Fehlergrenze: Ein Fehler, dessen Zeile sie überschreitet, kostet ein Leben"
+    },
+    "causes": {
+      "falseFlag": "Fehlalarm",
+      "wrongRepair": "falsche Korrektur",
+      "missed": "weggescrollt",
+      "streak": "Korrekturen in Folge",
+      "complex": "komplexe Korrektur",
+      "recovery": "Rettungsfehler"
+    },
+    "status": {
+      "find": "Erkennen Sie jeden Fehler, bevor seine Zeile den oberen Rand erreicht: Klicken Sie auf ein Wort oder nutzen Sie die Pfeiltasten, dann drücken Sie Enter",
+      "missed": "{count, plural, one {ein Fehler weggescrollt} other {# Fehler weggescrollt}}",
+      "out_of_lives": "keine Leben mehr",
+      "finished": "beendet"
+    },
+    "recovery": {
+      "aria": "Rettungschance: Beim ersten Versuch beheben, um ein Leben zurückzugewinnen"
+    },
+    "summary": {
+      "score": "Punktzahl",
+      "progress": "Fortschritt",
+      "progress_passage": "{percent} % der Passage",
+      "progress_book": "{percent} % des Buches",
+      "finished": "beendet",
+      "lives": "verbleibende Leben",
+      "lives_value": "{lives}/{max}",
+      "repaired": "korrigiert",
+      "missed": "verpasst",
+      "penalties": "Strafen",
+      "restored": "Leben wiederhergestellt",
+      "source": "Quelle",
+      "difficulty": "Schwierigkeit"
+    }
   },
   "ui": {
     "pause": "Pause",
@@ -125,7 +480,7 @@
     "menu_intro": "Tippen als Spiel: Ihre Worte werden zu Essen, Ziegeln, Schüssen und Reparaturen. Spiele zählen auf XP, Ihre Fehler und Ihr tägliches Ziel (wenn Sie tippen, nicht lesen oder zielen).",
     "games_aria": "Spiele",
     "not_played": "Noch nicht gespielt",
-    "best_summary": "Am besten{score}· Zuletzt gespielt{date}",
+    "best_summary": "Bester: {score} · zuletzt gespielt: {date}",
     "race_record": "Allein oder in Ihrem Netzwerk",
     "mode": "Modus",
     "difficulty": "Schwierigkeit",
@@ -133,33 +488,36 @@
     "replay": "Wiederholung",
     "main": "Hauptbestandteil",
     "demo_caption": "Demo · Hover to Play",
-    "play_game": "Spiel{title}",
+    "play_game": "{title} spielen",
+    "needs_keyboard": "Der Aufstieg wird mit einer physischen Tastatur gespielt: Die Wache wird mit den Pfeiltasten bewegt und Ziegelsteine werden getippt. Drücken Sie eine Taste auf der Tastatur, um ihn freizuschalten",
+    "needs_keyboard_note": "Der Aufstieg erfordert eine physische Tastatur. Drücken Sie eine beliebige Taste darauf, um ihn freizuschalten",
     "all_games": "Alle Spiele",
-    "demo_aria": "{title}: {label}Demontage",
+    "demo_aria": "{title}: {label}-Demo",
     "no_passages": "Keine Passagen zum Korrekturlesen. Aktivieren Sie einen Dataset in Texten → Datasets.",
     "time_so_far": "Bisherige Zeit",
     "end_game": "Endspiel",
     "exit": "Ausgang",
     "commands": "Befehle",
-    "hints": "Esc Pause ·{restartKey}Neustart",
+    "hints": "Esc Pause · {restartKey} Neustart",
     "strength_chip_title": "Stärke: 1 pro Buchstabe, +1 für k v w y, +2 für j q x z",
-    "strength_current": "Festigkeit{strength}",
-    "strength_goal": "Festigkeit{strength} / {goal}",
+    "strength_current": "Stärke {strength}",
+    "strength_goal": "Stärke {strength} / {goal}",
     "pause_lost_focus": "Das Fenster verliert den Fokus",
     "pause_typing_lost": "Tipping Focus ging verloren",
-    "heading": "{title}Ergebnisse",
+    "heading": "{title}-Ergebnisse",
     "status_failed": "Spiel über",
     "status_aborted": "Ende früh",
+    "abandoned_completion_note": "vorzeitig beendet · zählt nicht für Abschluss-Erfolge",
     "status_done": "Fertig",
     "play_again": "Wieder spielen",
     "change_setup": "Änderungsaufbau",
     "added_training": "Ergänzung der Ausbildung",
     "mistakes_noted": "{count, plural, one {· 1 Fehler notiert} other {· # Fehler notiert}}",
-    "results_summary": "{time} · {words}Wörter ·{wpm}Wpm ·{accuracy}· Falsch getippt{mistypes}· Korrigiert{corrections}",
+    "results_summary": "{time} · {words} Wörter · {wpm} WPM · {accuracy} · Vertipper: {mistypes} · korrigiert: {corrections}",
     "daily_goal_title": "Spiele zählen ihre tippzeit auf das ziel, nicht die zeit, die sie mit lesen, zielen oder denken verbringen.",
     "key_mashing_note": "Dieser Lauf sah aus wie Key Mashing (){reason}), So dass seine Fehler und XP nicht gezählt wurden.",
     "ghost_title": "Race a Ghost",
-    "ghost_blurb": "Deine geretteten Geister natürlich. Aufnehmen bis{max}Auf einem kurs und rennen sie nach ihrem eigenen text, nach ihren regeln; ihre uhren und deine beginnen bei deiner ersten schlüsseltaste.",
+    "ghost_blurb": "Ihre gespeicherten Geister, nach Strecke sortiert. Wählen Sie bis zu {max} auf einer Strecke und fahren Sie gegen sie auf deren eigenem Text und nach deren Regeln; ihre Uhren und Ihre starten bei Ihrer ersten Taste.",
     "import_file": "Importieren einer Ghost-Datei",
     "from_folder": "Aus Ihrem Kalibre Ordner",
     "drop_hint": "Oder einen auf die Seite legen",
@@ -167,20 +525,20 @@
     "time_left": "Verbleibende Zeit",
     "any_word_blurb": "Ich werde alles essen. Stärkere Worte füllen mich mehr.",
     "any_word": "Beliebige Wörter",
-    "counts": "Gefüttert{fed}· Falsch{wrong}· Falsch getippt{mistyped}{streak, select, true {· Streifen{count}} other {}}",
+    "counts": "Gefüttert: {fed} · falsch: {wrong} · vertippt: {mistyped}{streak, select, true { · Serie: {count}} other {}}",
     "satisfaction": "Zufriedenheit",
     "creatures_orders": "Kreaturen und ihre Ordnungen",
     "waiting_guest": "Warten auf den ersten Gast...",
     "served_words": "Zugestellte Wörter",
-    "table_status": "Schale{count}/{cap}",
+    "table_status": "Tablett {count}/{cap}",
     "yard_empty": "Geben Sie ein Wort ein, um einen Stein zu machen",
-    "calm_wave": "Ruhig: Vorrat an Ziegeln · Welle{wave}Von{of}In{seconds}S",
-    "active_wave": "Welle{wave}Von{of} · {count, plural, one {1 Angreifer} other {#Angreifer}}{holding, select, true {· Betrieb} other {· Nicht halten}}",
-    "castle_integrity": "Burg{percent}%",
+    "calm_wave": "Ruhephase: Ziegel horten · Welle {wave} von {of} in {seconds} s",
+    "active_wave": "Welle {wave} von {of} · {count, plural, one {1 Angreifer} other {# Angreifer}}{holding, select, true { · hält stand} other { · hält nicht stand}}",
+    "castle_integrity": "Burg {percent}%",
     "time_bank": "Zeitbank",
     "next_passage": "Nächster Durchgang",
-    "hud_found": "Durchgang{round}· Gefunden{found}Von{total}",
-    "hud_score": "Punktzahl{score}",
+    "hud_found": "Durchgang {round} · {found} von {total} gefunden",
+    "hud_score": "Punktzahl: {score}",
     "skip_title": "Gehen Sie weiter; was übrig bleibt, zählt als verpasst"
   },
   "errors": {
@@ -198,21 +556,21 @@
     "patience": "Geduld",
     "the_floor_fall_to_it": "Den Boden: fallen und das Buffet schließt",
     "burnt_a_typo_counts_half": "Verbrannt (ein Tippfehler): die Hälfte zählt",
-    "served": "Dienst{text}",
+    "served": "Serviert: {text}",
     "an_order_filled_happy_guest": "Bestellung gefüllt · glücklicher Gast",
     "a_guest_gave_up_waiting": "Ein Gast gab das Warten auf",
-    "went_stale": "{text}Ging abgestanden",
+    "went_stale": "{text} wurde alt",
     "the_table_is_full_let": "Das Tablett ist voll: Tragen Sie es zuerst zu den Gästen",
-    "that_s_not_food": "{text}Das ist kein Essen",
-    "orders_wasted_upset": "Aufträge{value}· Verschwendet{value2}· Verstimmung{value3}",
+    "that_s_not_food": "{text} ist kein Essen",
+    "orders_wasted_upset": "Bestellungen: {value} · verschwendet: {value2} · unzufrieden: {value3}",
     "served_burnt": "(Verbrannt: zählt die Hälfte)"
   },
   "games_results": {
-    "daily_goal_met_today": "✓ Tagesziel erreicht ·{formatGoalAmount}Heute",
-    "daily_goal_progress": "Tagesziel ·{done}Von{target}Heute · Dieser Lauf{run}",
-    "run_minutes": "{clock}Typisierung",
-    "run_xp": "{xp}Xp",
-    "run_words": "{words}Wörter"
+    "daily_goal_met_today": "✓ Tagesziel erreicht · {formatGoalAmount} heute",
+    "daily_goal_progress": "Tagesziel · {done} von {target} heute · dieser Lauf: {run}",
+    "run_minutes": "{clock} getippt",
+    "run_xp": "{xp} XP",
+    "run_words": "{words} Wörter"
   },
   "games_setup": {
     "controls": "Kontrollen",
@@ -220,7 +578,9 @@
     "mechanic_visuals": "Mechanische Sicht",
     "mechanics_contexts": "Mechanik-Kontexte",
     "more": "Mehr ▾",
-    "demonstration_variants": "Demonstrationsvarianten"
+    "demonstration_variants": "Demonstrationsvarianten",
+    "game_information": "Spielinformationen",
+    "game_configuration": "Spielkonfiguration"
   },
   "ghost_shelf": {
     "kalibre_can_t_reach_your": "Kalibre kann Ihren Ordner nicht erreichen: Lassen Sie es in den Einstellungen → Daten",
@@ -228,10 +588,10 @@
     "import": "Einfuhr",
     "no_saved_ghosts_yet_save": "Noch keine geretteten Geister. Speichern Sie eine von den Ergebnissen eines Tests, einer Wiederholung oder Ihrer Geschichte.",
     "race_anyway": "Rennen sowieso",
-    "delete_s_ghost": "Löschung{name}Gespenst",
+    "delete_s_ghost": "Geist von {name} löschen",
     "name_on_the_file": "Name in der Datei",
-    "saved_to": "Gerettet{savedTo}",
-    "is_ready": "{fileName}Ist bereit",
+    "saved_to": "Gespeichert unter {savedTo}",
+    "is_ready": "{fileName} ist bereit",
     "include_my_card": "Schließe meine Karte ein",
     "your_text_goes_in_the": "Ihr Text geht in die Datei.",
     "share": "Anteil",
@@ -239,14 +599,15 @@
   },
   "powerup_tray": {
     "shift": "{label}: {help}(Schicht +){value})",
-    "powerups_two_at_once": "Powerups{length}/{storage}· Zwei auf einmal"
+    "powerups_two_at_once": "Power-ups {length}/{storage} · zwei gleichzeitig",
+    "running": "aktiv"
   },
   "race_card": {
     "ghost": "Geister",
     "race_people_on_your_network": "Rennen Menschen in Ihrem Netzwerk",
     "your_car_dress_it_in": "Ihr Auto. kleiden Sie es in Ihr Profil → Ihre Karte → Garage; verdienen Sie Teile durch Rennen und Spielen.",
     "race_a_demo_playing_while": "Rasse: eine Demo, spielen, während sie schwebte oder konzentrierte",
-    "rivals": "{rulesLine}· Rivalen{difficulty}",
+    "rivals": "{rulesLine} · Rivalen: {difficulty}",
     "RACE_CARD": {
       "race": {
         "title": "Rennen",
@@ -263,7 +624,7 @@
   },
   "word_quality": {
     "close_to": "· In der Nähe von „{variantOf}” {percent}",
-    "repeat": "· Wiederholung{percent}"
+    "repeat": "· Wiederholung {percent}"
   },
   "games_registry": {
     "STRENGTH_MECHANIC": {
@@ -276,13 +637,13 @@
       "feed": {
         "options": {
           "serving": {
-            "label": "Servierschale",
+            "label": "Serviertablett",
             "choices": {
               "off": {
-                "label": "Ausgeschaltet"
+                "label": "Aus"
               },
               "on": {
-                "label": "Am"
+                "label": "Ein"
               }
             }
           }
@@ -449,37 +810,37 @@
             }
           },
           "serving": {
-            "label": "Körperliche Versorgung",
-            "group": "Beginnen",
-            "summary": "Laden Sie Wörter auf den Löffel und tragen Sie sie physisch zur Kreatur, um zu dienen.",
+            "label": "Physisches Servieren",
+            "group": "Erste Schritte",
+            "summary": "Lade Wörter auf den Löffel und trage sie physisch zur Kreatur, um sie zu füttern.",
             "highlights": [
-              "Geben Sie ein Wort ein, um es auf den Löffel zu laden",
-              "Klicken Sie auf den Löffel, ziehen Sie ihn zur Kreatur und lassen Sie ihn los, um zu dienen"
+              "Tippe ein Wort, um es auf den Löffel zu laden",
+              "Klicke auf den Löffel, ziehe ihn zur Kreatur und lasse zum Servieren los"
             ],
             "details": [
-              "Passende Wörter füttern die Kreatur und stellen die Zeit wieder her; falsche Worte kosten Zeit.",
-              "Fallen außerhalb der Kreatur, um das Essen zu halten und versuchen Sie es erneut.",
-              "Presse entkommen, um das Essen auf dem Löffel zu stornieren."
+              "Passende Wörter füttern die Kreatur und bringen Zeit zurück; falsche Wörter kosten Zeit.",
+              "Lasse außerhalb der Kreatur los, um die Speise zu behalten und es erneut zu versuchen.",
+              "Drücke Escape, um die Speise auf dem Löffel zu verwerfen."
             ],
             "mechanics": {
               "spoon": {
                 "label": "Löffel",
-                "summary": "Ein gültiges getipptes Wort lädt den Löffel. Klicken und ziehen, um zu dienen."
+                "summary": "Ein gültig getipptes Wort belädt den Löffel. Klicke und ziehe zum Servieren."
               },
               "targeting": {
-                "label": "Ausrichtung",
-                "summary": "Schwebe über die Kreatur, um sie hervorzuheben, dann loszulassen, um das Essen zu liefern."
+                "label": "Zielen",
+                "summary": "Bewege den Zeiger über die Kreatur zum Hervorheben und lasse los, um zu füttern."
               }
             },
             "controls": {
               "i0": {
-                "action": "Ladelöffel"
+                "action": "Löffel beladen"
               },
               "i1": {
-                "action": "Tragen und Servieren"
+                "action": "tragen und servieren"
               },
               "i2": {
-                "action": "Stornierung von Lebensmitteln"
+                "action": "Speise verwerfen"
               }
             },
             "visuals": {
@@ -487,7 +848,7 @@
                 "label": "Beladener Löffel"
               },
               "creature-highlight": {
-                "label": "Zielmarkierung"
+                "label": "Zielhervorhebung"
               }
             }
           }
@@ -500,6 +861,17 @@
             "choices": {
               "endless": {
                 "label": "Endlos"
+              }
+            }
+          },
+          "variant": {
+            "label": "Version",
+            "choices": {
+              "siege": {
+                "label": "Die Belagerung"
+              },
+              "climb": {
+                "label": "Der Turmsturm"
               }
             }
           }
@@ -616,12 +988,14 @@
             "group": "Kämpfen",
             "highlights": [
               "Shift+enter lässt einen Stein auf den gezielten Angreifer fallen",
-              "Brutes Ram, Sappers Chip, Katapulte lob Felsbrocken aus der Ferne"
+              "Brutes Ram, Sappers Chip, Katapulte lob Felsbrocken aus der Ferne",
+              "ein Riese erfordert ein starkes Wort"
             ],
             "details": [
               "Ein Steintropfen verursacht Schaden, der der Stärke des Steins entspricht.",
               "Ein Feind, der nicht zerquetscht wird, kann für einen Moment betäubt werden.",
-              "Katapultstation in einiger Entfernung: Ein gestrichelter Bogen zeigt, wohin man zielt."
+              "Katapultstation in einiger Entfernung: Ein gestrichelter Bogen zeigt, wohin man zielt.",
+              "ein Riese hat weit mehr Gesundheit. Schwache Steine richten kaum Schaden an und können ihn nicht betäuben: Nur ein starkes Wort wirkt."
             ],
             "mechanics": {
               "brute": {
@@ -633,7 +1007,8 @@
                 "summary": "Chips an Abschnitten. Wandert zwischen Zielen."
               },
               "catapult": {
-                "label": "Katapult"
+                "label": "Katapult",
+                "about": "Steht hinten im Feld mit Bedienung und Felsstapel und schleudert Felsbrocken in hoher Parabelbahn. Wirf einen Stein auf das Katapult oder seine Bedienung, um es aufzuhalten."
               },
               "stun": {
                 "label": "Betäubung",
@@ -642,6 +1017,10 @@
               "drops": {
                 "label": "Ziegelsteintropfen",
                 "summary": "Lassen Sie einen Stein auf einen Feind fallen, um ihn zu beschädigen oder zu zerquetschen."
+              },
+              "giant": {
+                "label": "Riese",
+                "summary": "Ein riesiger Rammbock, der niemals ermüdet. Er erfordert ein starkes Wort: Schwache Steine verletzen ihn kaum und können ihn nicht betäuben."
               }
             },
             "controls": {
@@ -655,6 +1034,9 @@
             "subDemos": {
               "i0": {
                 "label": "Ziegelsteintropfen"
+              },
+              "i1": {
+                "label": "ein Riese"
               }
             },
             "visuals": {
@@ -669,8 +1051,12 @@
               },
               "boulder-arc": {
                 "label": "Felsbogen"
+              },
+              "giant-stomp": {
+                "label": "Riese (Stampfen)"
               }
-            }
+            },
+            "intro": "Lasse Steine auf Angreifer fallen, um sie zu zerschmettern, und schleudere Steine auf die Katapulte im Feld."
           },
           "powering-up": {
             "label": "Hochfahren",
@@ -727,6 +1113,239 @@
                 "label": "Ausbesserung (Reparatur)"
               }
             }
+          },
+          "siege": {
+            "label": "Belagerung",
+            "group": "Belagerung",
+            "summary": "Katapulte und ihre Bedienungen agieren im hinteren Feld. Schalte die Bedienung aus, zerstöre das Gestell oder lass ihnen die Felsen ausgehen.",
+            "highlights": [
+              "Bedienungen tragen Felsen und laden das Katapult: Achte auf die Wurfbahn",
+              "Wirf einen Stein auf Bedienung oder Gestell: anklicken oder Zeiger nach oben bewegen und Umschalt+Eingabe drücken"
+            ],
+            "details": [
+              "Jedes Katapult hat eine Bedienung und einen Felsstapel. Die Bedienung trägt einen Felsen, lädt, zielt und feuert.",
+              "Schalte die Bedienung aus, um das Katapult zu stoppen. Ein geladener Fels bleibt liegen, kann aber nicht abgefeuert werden.",
+              "Ein starker Treffer auf das Gestell während des Zielens lässt den Felsen fallen. Zerstöre das Gestell, um es in Trümmer zu verwandeln.",
+              "Spätere Wellen können Reparaturgruppen zu den Trümmern senden. Halte sie auf, damit die Trümmer bleiben."
+            ],
+            "mechanics": {
+              "crew": {
+                "label": "Bedienung",
+                "summary": "Trägt Felsen vom Stapel zur Ladeschale. Schalte sie aus, um das Katapult anzuhalten."
+              },
+              "rocks": {
+                "label": "Felsen",
+                "summary": "Jedes Katapult startet mit wenigen Felsen. Bei jedem Laden wird einer verbraucht."
+              },
+              "interrupt": {
+                "label": "Unterbrechen",
+                "summary": "Ein harter Treffer auf das Gestell während des Zielens lässt den Felsen fallen."
+              },
+              "rubble": {
+                "label": "Trümmer",
+                "summary": "Ein zerstörtes Katapult hinterlässt Trümmer. Reparaturgruppen können versuchen, es wieder aufzubauen."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "nach oben zur Belagerungslinie bewegen"
+              },
+              "i1": {
+                "action": "Stein auf Bedienung schleudern, dann auf das Gestell"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "Katapult-Ablauf"
+              },
+              "i1": {
+                "label": "Schuss abwehren"
+              }
+            },
+            "visuals": {
+              "catapult-crew": {
+                "label": "Katapult und Bedienung"
+              },
+              "rock-pile": {
+                "label": "Felsstapel"
+              },
+              "rubble-heap": {
+                "label": "Trümmerhaufen"
+              },
+              "repair-crew": {
+                "label": "Reparaturgruppe"
+              }
+            }
+          },
+          "sabotage": {
+            "label": "Sabotage",
+            "group": "Sabotage",
+            "summary": "Anarchisten platzieren Dynamit und werfen Brandfackeln. Entschärfe Dynamit, lösche Brände oder schalte den Anarchisten aus.",
+            "highlights": [
+              "Dynamit hat eine brennende Lunte: Anklicken oder Rücktaste im betroffenen Abschnitt",
+              "Jedes Wort füllt den Eimer: Bereithalten und auf ein Feuer gießen"
+            ],
+            "details": [
+              "Dynamit tickt an der Mauer herab. Entschärfe es per Klick oder Rücktaste im Abschnitt, bevor es explodiert.",
+              "Feuer breitet sich aus und schwächt Mauern stetig. Ein Abschnitt, der einstürzt, reißt sein Feuer mit in die Tiefe.",
+              "Jedes getippte Wort kann den Eimer füllen, entsprechend seiner Steinstärke. Drücke 0 mit gewählten Steinen oder klicke den Stein und dann den Eimer. Drücke 0 ohne Auswahl zum Löschen.",
+              "jedes getippte Wort kann den Eimer füllen, entsprechend seiner Steinstärke. Drücke 0 mit ausgewählten Steinen oder klicke einen Stein und dann den Eimer. Drücke 0 ohne Auswahl oder klicke den Eimer und dann auf einen brennenden Abschnitt zum Löschen. Esc setzt ihn ab."
+            ],
+            "mechanics": {
+              "anarchist": {
+                "label": "Anarchist",
+                "summary": "Platziert Dynamit oder wirft Brandfackeln hintereinander. Schalte ihn aus, um weiteres Unheil zu verhindern."
+              },
+              "dynamite": {
+                "label": "Dynamit",
+                "summary": "Brennende Lunte an Mauer oder Turm. Zerstört den Abschnitt, Nachbarn und was am Fuß steht."
+              },
+              "fire": {
+                "label": "Feuer",
+                "summary": "Verbrennt Fundament oder Bergfried und kann auf höheren Stufen überspringen."
+              },
+              "bucket": {
+                "label": "Eimer",
+                "summary": "Jedes Wort füllt ihn gemäß Steinstärke. Ein Guss löscht einen Brand."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "Dynamit am Abschnitt entschärfen"
+              },
+              "i1": {
+                "action": "Eimer füllen oder zum Ausgießen bereithalten"
+              },
+              "i2": {
+                "action": "auf den brennenden Abschnitt gießen"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "Dynamit"
+              },
+              "i1": {
+                "label": "Brandbekämpfung"
+              }
+            },
+            "visuals": {
+              "dynamite-fuse": {
+                "label": "Dynamit und Lunte"
+              },
+              "fire-flame": {
+                "label": "Feuer"
+              },
+              "water-bucket": {
+                "label": "Wassereimer"
+              }
+            }
+          },
+          "defence": {
+            "label": "Verteidigung",
+            "group": "Verteidigung",
+            "summary": "Die beiden Basen entsenden Wellen von Soldaten, um die Mauern zu verteidigen. Halte die Basen instand und schütze deine Truppen vor Eigenbeschuss.",
+            "highlights": [
+              "Soldaten rücken aus den Fundamenten vor und binden Angreifer im Nahkampf",
+              "Halte die Fundamente intakt, um größere Verstärkungswellen zu sichern"
+            ],
+            "details": [
+              "Die zwei Basen sind die Fundamente hinter dem Tor. Jede zählt herunter, ist bereit und entsendet eine Welle Soldaten bei Feindangriff. Jede Welle wird größer.",
+              "Soldaten marschieren zum nächsten Schläger, Pionier oder Anarchisten und kämpfen gegen ihn. Kämpfende Angreifer schlagen Soldaten statt Mauern.",
+              "Geht eine Basis beim Herunterzählen verloren, entfällt die Welle. Geht sie während des Entsendens verloren, schließt sie die Welle ab.",
+              "Auf Schwer verletzen abgeworfene Steine auch eigene Soldaten neben dem Angreifer. Soldaten kehren heim, wenn Feinde weichen."
+            ],
+            "mechanics": {
+              "bases": {
+                "label": "Fundament-Basen",
+                "summary": "Bauen Truppen auf und entsenden Wellen bei Feindkontakt."
+              },
+              "soldiers": {
+                "label": "Soldaten",
+                "summary": "Kämpfen gegen Schläger und Pioniere, um Mauern zu entlasten."
+              },
+              "friendly_fire": {
+                "label": "Eigenbeschuss",
+                "summary": "Nur auf Schwer: Herabfallende Steine verletzen auch Soldaten, die neben dem Ziel stehen."
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "Soldaten rücken aus"
+              },
+              "i1": {
+                "label": "Feinde ablenken"
+              }
+            },
+            "visuals": {
+              "base-ring": {
+                "label": "Basis und Ring"
+              },
+              "soldier-helmet": {
+                "label": "Soldat"
+              }
+            }
+          },
+          "climb": {
+            "label": "Der Turmsturm",
+            "group": "Der Turmsturm",
+            "summary": "Schurken stellen Leitern auf und werfen Enterhaken an den Turm, um die Treppen zum König zu erstürmen. Gehe selbst durch die Räume, ziele mit Steinen und beschütze den König.",
+            "highlights": [
+              "Der Turm im Querschnitt: Sieh Schurken durch Fenster einsteigen und jage dem Entführer nach",
+              "Gehe selbst umher: Treppen rauf, durch die Tür zum Brunnen für Wasser. Jeder Stein wird von Hand gezielt"
+            ],
+            "details": [
+              "Der Turm hat mehrere Etagen übereinander, eine Eingangshalle unten mit Außentür und den König auf seinem Thron ganz oben. Ein eindringender Schurke läuft zur Treppe und steigt hinauf.",
+              "Erreicht ein Schurke den König, trägt er ihn die Treppe hinab und durch die Tür nach draußen. Halte ihn mit Steinen auf: Fällt er, lässt er den König fallen. Erreicht er die Außenlinie, ist der Lauf verloren.",
+              "Steine werden von Hand geworfen: Leertaste rüstet einen aus, Klick wirft zum Zeiger. Schreiber verlangen bestimmte Wortlängen, Raufbolde harte Treffer, Ritter beides; Brandstifter legen Feuer, Platscher machen den Boden nass."
+            ],
+            "mechanics": {
+              "floors": {
+                "label": "Etagen",
+                "summary": "Schurken erklimmen die unterste stehende Etage. Erreicht einer das Treppenende, fällt die Etage dauerhaft."
+              },
+              "ladders": {
+                "label": "Leitern",
+                "summary": "Am Turmfuß gebaut und aufgerichtet. Stoße sie von der Mauer, damit der Kletterer stürzt."
+              },
+              "grapples": {
+                "label": "Enterhaken",
+                "summary": "Ein Seilhaken am Fenstersims. Kappe das Seil, damit der Kletterer abstürzt."
+              },
+              "impacts": {
+                "label": "Trefferwirkung",
+                "summary": "Ein Stein trifft gemäß Wortlänge und Wurfgeschwindigkeit; Kopftreffer richten mehr an."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "gehen (Umschalt sprintet); Auf/Ab nimmt Treppen, Türen und Leitern"
+              },
+              "i1": {
+                "action": "Leertaste oder Eingabe nimmt Stein; Klick wirft zum Zeiger"
+              },
+              "i2": {
+                "action": "Rücktaste stößt Leiter um oder trennt Seil am nahen Fenster"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "Leitern umstoßen"
+              },
+              "i1": {
+                "label": "Seile kappen"
+              },
+              "i2": {
+                "label": "Etage fällt"
+              }
+            },
+            "visuals": {
+              "climb-tower": {
+                "label": "Der Turm"
+              },
+              "climb-rogue": {
+                "label": "Schurke"
+              }
+            }
           }
         }
       },
@@ -743,6 +1362,17 @@
               },
               "i2": {
                 "label": "2 Min"
+              }
+            }
+          },
+          "variant": {
+            "label": "Modus",
+            "choices": {
+              "standard": {
+                "label": "Standard"
+              },
+              "elite": {
+                "label": "Elite"
               }
             }
           }
@@ -799,7 +1429,7 @@
           "surviving": {
             "label": "Überleben",
             "group": "Überleben",
-            "summary": "Vermeiden Sie Schäden, löschen Sie Staus, weichen Sie Asteroiden aus und verwenden Sie Rettungsschiffe zur Reparatur.",
+            "summary": "Vermeide Schaden, behebe Ladehemmungen, weiche Asteroiden aus und nutze Rettungsschiffe zur Reparatur.",
             "highlights": [
               "Das Schiff hat Gesundheit - Hits reduzieren es, und Null beendet das Spiel",
               "Geben Sie das Wort auf einem grünen Rettungsschiff ein, um es zu reparieren"
@@ -823,8 +1453,8 @@
                 "summary": "Die Trefferpunkte des Schiffes. Null bedeutet Game Over."
               },
               "jams": {
-                "label": "Konfitüren",
-                "summary": "Eine eingeklemmte Waffe kann nicht feuern, bis sie gelöscht ist. Tippfehler und Unsinn erhöhen das Marmeladerisiko."
+                "label": "Ladehemmungen",
+                "summary": "Eine blockierte Waffe kann erst wieder feuern, wenn die Ladehemmung behoben ist. Tippfehler und sinnloses Tippen erhöhen das Risiko einer Ladehemmung."
               },
               "asteroids": {
                 "label": "Asteroiden",
@@ -840,12 +1470,12 @@
               },
               "jammer": {
                 "label": "Störsender",
-                "summary": "Erhöht die Wahrscheinlichkeit von Marmeladen während des Lebens."
+                "summary": "Erhöht die Wahrscheinlichkeit von Ladehemmungen, solange es aktiv ist."
               }
             },
             "controls": {
               "i0": {
-                "action": "Verschrottung des gewählten Schusses (Clears a Marmelade)"
+                "action": "Ausgewählten Schuss verwerfen (behebt eine Ladehemmung)"
               }
             },
             "subDemos": {
@@ -864,7 +1494,7 @@
                 "label": "Asteroidenhindernis"
               },
               "weapon-jam": {
-                "label": "Waffenstaus"
+                "label": "Ladehemmung"
               }
             }
           },
@@ -944,7 +1574,8 @@
             "summary": "Zerstörte Feinde lassen Powerups fallen. Fangen Sie sie, speichern Sie sie und schalten Sie sie ein.",
             "highlights": [
               "Fangen Sie ein schwimmendes Powerup, um es zu speichern",
-              "Aktivieren Sie mit Shift+1-3 oder klicken Sie auf einen Slot"
+              "Aktivieren Sie mit Shift+1-3 oder klicken Sie auf einen Slot",
+              "der Akkumulator ist ein Powerup, das Wörter zu einer Ladung bündelt: Leertaste fügt ein Wort hinzu, Leertaste ohne Eingabe feuert es ab"
             ],
             "details": [
               "Bis zu drei Powerups können gespeichert werden. Zwei Arten können gleichzeitig aktiv sein; die gleiche Art stapelt wieder ihren Timer.",
@@ -952,7 +1583,8 @@
               "Gatling: Jeder eingegebene Buchstabe feuert einen Sofortbolzen ab.",
               "Schild: eine Barriere absorbiert Treffer für das Schiff.",
               "Automat: wählt automatisch den besten Schuss für die größte Bedrohung.",
-              "Homing: Gefeuerte Worte steuern auf Ziele zu."
+              "Homing: Gefeuerte Worte steuern auf Ziele zu.",
+              "der Akkumulator stapelt nicht und hat keinen Timer. Er feuert nie von selbst: Über dem Limit überlädt das Schiff, zerstört nahe Feinde und der Lauf endet. Ein mit Leertaste beendeter Tippfehler wird gehalten, bis du ihn korrigierst; Eingabetaste feuert ihn direkt ab."
             ],
             "mechanics": {
               "double": {
@@ -974,6 +1606,10 @@
               "homing": {
                 "label": "Hominging",
                 "summary": "Gefeuerte Wörter steuern dynamisch auf Ziele zu."
+              },
+              "accumulator": {
+                "label": "Akkumulator",
+                "summary": "Mit Leertaste beendete Wörter bauen eine Ladung auf; Leertaste ohne Eingabe feuert einen schweren Schuss ab."
               }
             },
             "controls": {
@@ -985,6 +1621,9 @@
               },
               "i2": {
                 "action": "Powerup-Slot 3 aktivieren"
+              },
+              "i3": {
+                "action": "Wort zur Ladung hinzufügen oder abfeuern, wenn nichts getippt ist"
               }
             },
             "visuals": {
@@ -1002,6 +1641,93 @@
               },
               "powerup-homing": {
                 "label": "Suchende Suchende"
+              },
+              "powerup-accumulator": {
+                "label": "Akkumulator-Anzeige"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "Akkumulator"
+              },
+              "i1": {
+                "label": "Überladung"
+              }
+            }
+          },
+          "boss": {
+            "label": "Das Mutterschiff",
+            "group": "Das Mutterschiff",
+            "summary": "Ein riesiges Mutterschiff rückt mit Wortanforderung, zwei Gatlings, Abfangjägern und Minen an. Schalte es aus, um den Kampf zu gewinnen.",
+            "highlights": [
+              "Das Mutterschiff nimmt nur Wörter an, die seiner Anforderung entsprechen, und diese wechselt alle paar Sekunden",
+              "Seine zwei Gatlings nehmen jedes Wort: Zerstöre eine, um die Hälfte der Geschosse dauerhaft zu stoppen",
+              "Ein Zeitlauf endet im finalen Mutterschiff: Besiege es zum Sieg ohne weiteres Zeitlimit",
+              "Im Elite-Lauf kann das Mutterschiff nicht zerstört werden: Überlebe und maximiere den Schaden für deine Wertung",
+              "Eine zerstörte Gatling wird nach kurzer Pause repariert, was vorher angezeigt wird"
+            ],
+            "details": [
+              "Im Endlosmodus erscheint das Mutterschiff nach einer Reihe normaler Wellen und setzt den Lauf nach seinem Fall fort. Jedes ist etwas zäher als das vorherige.",
+              "Im Zeitmodus gibt es ein Mutterschiff nach Ablauf der Zeit. Du gewinnst durch seinen Sieg. Ein eigener Schiffbruch ist eine Niederlage.",
+              "Die Anzeige über dem Schiff zeigt die aktuelle Anforderung. Beim Wechsel gilt die vorherige noch kurz weiter, sodass fliegende Schüsse zählen.",
+              "Gatling-Kugeln tragen keine Buchstaben und können nicht abgeschossen werden: Weiche aus. Schilde absorbieren eine ganze Salve als einen Treffer.",
+              "Abfangjäger kreuzen das Feld und weichen Schüssen aus, aber keinen Explosionen. Sie rammen nicht und haben keine Wortanforderung.",
+              "Die Wortbombe schadet Mutterschiff und Gatlings nur wenig, räumt aber Raketen und Kugeln ab und zerstört Abfangjäger. Akkumulatorgeschosse ignorieren Anforderungen. Überladungen berühren das Mutterschiff nicht.",
+              "Während das Mutterschiff da ist, erscheinen nur Asteroiden von selbst. Rettungsschiffe treffen weiter ein.",
+              "Ein Elite-Lauf startet direkt beim Mutterschiff und dauert auf jeder Stufe gleich lang. Bis zum Zeitablauf durchzuhalten schließt ihn ab.",
+              "Die Anzeige neben dem Schiff zählt verursachten Schaden, keine Restgesundheit, und wird nie ganz voll.",
+              "Eine zerstörte Gatling pausiert kurz, zeigt dann Umriss und Füllring für 15 Sekunden, bevor sie wieder feuert. Höhere Stufen reparieren schneller."
+            ],
+            "mechanics": {
+              "mothership": {
+                "label": "Mutterschiff",
+                "summary": "Ein großes Schiff mit begrenzten Trefferpunkten, dargestellt als Balken neben deinem eigenen."
+              },
+              "requirements": {
+                "label": "Wechselnde Anforderung",
+                "summary": "Das gewünschte Wort wechselt alle paar Sekunden, auf höheren Stufen noch schneller."
+              },
+              "gatlings": {
+                "label": "Gatlings",
+                "summary": "Zwei Geschütze feuern Kugelsalven über das Feld. Zerstörte bleiben zerstört."
+              },
+              "dogfighters": {
+                "label": "Abfangjäger",
+                "summary": "Kleine Schiffe ohne Buchstaben, die ausweichen und kurze Salven abgeben."
+              },
+              "milestones": {
+                "label": "Meilensteine",
+                "summary": "Endlosläufe treffen alle paar Wellen auf ein Mutterschiff; Zeitläufe enden damit."
+              },
+              "elite": {
+                "label": "Elite-Lauf",
+                "summary": "Das Mutterschiff kann nicht zerstört werden. Überlebe bis Zeitablauf; erzielter Schaden ist deine Wertung."
+              },
+              "regeneration": {
+                "label": "Gatling-Reparatur",
+                "summary": "Eine zerstörte Gatling wird nach kurzer Pause mit sichtbarem Countdown wieder aufgebaut."
+              }
+            },
+            "visuals": {
+              "mothership-hull": {
+                "label": "Mutterschiff und Rumpfanzeige"
+              },
+              "boss-gatling": {
+                "label": "Gatling-Salve"
+              },
+              "elite-meter": {
+                "label": "Schadensanzeige"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "Mutterschiff"
+              },
+              "i1": {
+                "label": "Gatlings"
+              },
+              "i2": {
+                "label": "Elite-Lauf"
               }
             }
           }
@@ -1230,9 +1956,270 @@
             }
           }
         }
+      },
+      "marathon": {
+        "help": [
+          "Ein ganzes Buch, Seite für Seite. Finde jeden eingebauten Fehler (Wort anklicken oder Pfeiltasten, dann Eingabe) und korrigiere ihn an Ort und Stelle.",
+          "Jede Reparatur bringt Zeit und jeder Fehlalarm oder Fehlversuch kostet Zeit. Erreicht die Uhr null, ist der Durchlauf vorbei.",
+          "Eine Seite ist geschafft, sobald alle Fehler behoben oder aufgedeckt sind; schließe die letzte Seite vor Ablauf der Zeit ab, um zu gewinnen."
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "Erste Schritte",
+            "group": "Erste Schritte",
+            "summary": "Lies Korrektur an einem ganzen Buch aus deiner Bibliothek, Seite für Seite, bevor die Zeit abläuft.",
+            "highlights": [
+              "Wähle ein Buch zwischen dem Mindestumfang der Schwierigkeit und 5.000 Wörtern",
+              "Jede Seite schließt ab, sobald alle Fehler behoben oder aufgedeckt wurden"
+            ],
+            "details": [
+              "Bücher stammen aus deinen aktivierten Sammlungen; der Volltext wird einmal geladen und behalten.",
+              "Es gibt kein Überspringen: Eine Seite bleibt, bis ihre Fehler behoben sind.",
+              "Ein vorzeitiges Beenden zählt als Niederlage."
+            ],
+            "mechanics": {
+              "pages": {
+                "label": "Seiten",
+                "summary": "Etwa 150 Wörter pro Seite, mit einem Fehler alle 50, 40 oder 30 Wörter je nach Schwierigkeit."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "zwischen Wörtern wechseln"
+              },
+              "i1": {
+                "action": "ausgewähltes Wort markieren oder Korrektur bestätigen"
+              }
+            },
+            "visuals": {
+              "page-progress": {
+                "label": "Seitenfortschritt"
+              },
+              "time-bank": {
+                "label": "Zeitkonto"
+              }
+            }
+          },
+          "time-bank": {
+            "label": "Zeitkonto",
+            "group": "Überleben",
+            "summary": "Die Uhr läuft nur während des Spiels. Reparaturen bringen Zeit, Fehler kosten Zeit, und Null beendet den Durchlauf sofort.",
+            "highlights": [
+              "Eine Reparatur bringt 48, 34 oder 29 Sekunden je nach Schwierigkeit",
+              "Ein Fehlalarm oder falscher Reparaturversuch kostet Zeit"
+            ],
+            "details": [
+              "Leicht startet mit 4 Minuten, Normal mit 3 und Schwer mit 2; das Konto fasst maximal 7, 5 oder 4 Minuten.",
+              "Zwei Fehlversuche decken die Antwort auf: Die Seite geht weiter, zählt aber als Fehlschlag.",
+              "Wortauswahl und Cursorbewegung kosten niemals Zeit."
+            ],
+            "mechanics": {
+              "reward": {
+                "label": "Reparaturen",
+                "summary": "Jede Korrektur bringt Zeit ein, bis zum Limit des Zeitkontos."
+              },
+              "penalty": {
+                "label": "Fehler",
+                "summary": "Ein Fehlalarm kostet 4, 9 oder 12 Sekunden; eine falsche Korrektur 5, 12 oder 15 Sekunden."
+              }
+            },
+            "visuals": {
+              "time-gain": {
+                "label": "Zeitgewinn"
+              },
+              "time-loss": {
+                "label": "Zeitverlust"
+              }
+            }
+          },
+          "scoring": {
+            "label": "Wertung",
+            "group": "Überleben",
+            "summary": "Die Punktzahl geht bis 1000: hauptsächlich wie sauber du das Buch korrigiert hast, plus verbleibende Zeit.",
+            "highlights": [
+              "80% für Reparaturen gemessen an Fehlern, Fehlalarmen und Fehlversuchen",
+              "20% für die am Ende verbleibende Restzeit"
+            ],
+            "details": [
+              "Ein perfekter Durchlauf mit vollem Zeitkonto erzielt 1000 Punkte.",
+              "Aufgedeckte Antworten zählen als Fehlschläge, nicht als Reparaturen.",
+              "Läuft die Zeit ab, zählt die Wertung nur für den geschafften Teil des Buches."
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "Qualität",
+                "summary": "Reparaturen geteilt durch eingebaute Fehler, Fehlalarme und Fehlversuche."
+              },
+              "time": {
+                "label": "Zeit",
+                "summary": "Restzeit im Verhältnis zum Limit des Kontos; null bei Scheitern."
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "Endwertung"
+              }
+            }
+          }
+        }
+      },
+      "scroller": {
+        "help": [
+          "Lies Korrektur an einer Passage oder einem ganzen Buch während des Bildlaufs. Finde jeden eingebauten Fehler (Wort anklicken oder Pfeiltasten, dann Eingabe) und korrigiere ihn, bevor die Zeile die obere Begrenzung passiert.",
+          "Du hast fünf Leben. Ein Fehlalarm, eine falsche Korrektur oder ein vorbeiscrollender Fehler kostet jeweils ein Leben.",
+          "Leben kehren durch Serien korrekter Treffer, komplexe Korrekturen und leuchtende Erholungsfehler einzeln zurück."
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "Erste Schritte",
+            "group": "Erste Schritte",
+            "summary": "Lies Korrektur an einer Passage oder einem ganzen Buch im Aufwärtslauf und behebe jeden Fehler, bevor die Zeile oben verschwindet.",
+            "highlights": [
+              "Ein noch ungelöster Fehler beim Passieren der oberen Linie kostet ein Leben",
+              "Du hast fünf Leben; der Durchlauf endet sofort, wenn sie aufgebraucht sind"
+            ],
+            "details": [
+              "Es gibt keinen Timer: Der Text läuft im festen Tempo der Schwierigkeit und stoppt bei Pause.",
+              "Wähle ein Wort und drücke Eingabe zum Markieren, dann verbessere es direkt im Text.",
+              "Vorzeitiges Beenden zählt als Niederlage."
+            ],
+            "mechanics": {
+              "scrolling": {
+                "label": "Bildlauf",
+                "summary": "Jede Zeile bleibt unabhängig von der Fenstergröße gleich lange auf dem Bildschirm."
+              },
+              "boundary": {
+                "label": "Obere Linie",
+                "summary": "Ein noch ungelöster Fehler geht verloren, sobald seine Zeile die Linie überschreitet."
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "zwischen Wörtern wechseln"
+              },
+              "i1": {
+                "action": "zwischen Zeilen wechseln"
+              },
+              "i2": {
+                "action": "ausgewähltes Wort markieren oder Korrektur bestätigen"
+              }
+            },
+            "visuals": {
+              "boundary": {
+                "label": "Obere Linie"
+              },
+              "lives": {
+                "label": "Leben"
+              }
+            }
+          },
+          "lives-and-recovery": {
+            "label": "Leben und Erholung",
+            "group": "Überleben",
+            "summary": "Du hast fünf Leben. Jedes kann zurückgewonnen werden, aber nie mehr als eines pro Reparatur.",
+            "highlights": [
+              "Fehlalarm, Fehlversuch oder vorbeilaufender Fehler kosten je ein Leben",
+              "Zehn Reparaturen in Folge, eine komplexe Korrektur oder ein Erholungsfehler bringen ein Leben zurück"
+            ],
+            "details": [
+              "Ein Erholungsfehler leuchtet. Behebe ihn beim ersten Versuch für ein Leben; ein Fehlversuch verwirkt die Chance.",
+              "Jedes verlorene Leben setzt die Serie zurück.",
+              "Zwei Fehlversuche decken die Antwort auf; dieser Fehler geht dann beim Vorbeilaufen nicht mehr als Leben verloren."
+            ],
+            "mechanics": {
+              "lives": {
+                "label": "Leben",
+                "summary": "Maximal fünf. Null beendet den Durchlauf sofort."
+              },
+              "streak": {
+                "label": "Serie",
+                "summary": "Zehn Reparaturen in Folge bringen ein Leben zurück, wenn du unter fünf bist."
+              },
+              "complex": {
+                "label": "Komplexe Korrekturen",
+                "summary": "Ein Fehler, der mehrere Bearbeitungsschritte erfordert, bringt ein Leben zurück."
+              },
+              "recovery": {
+                "label": "Erholungsfehler",
+                "summary": "Selten und leuchtend: Behebe einen im ersten Anlauf für ein Leben."
+              }
+            },
+            "visuals": {
+              "life-pips": {
+                "label": "Lebenspunkte"
+              },
+              "recovery-aura": {
+                "label": "Erholungsleuchten"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "Erholungschance"
+              }
+            }
+          },
+          "passages-and-books": {
+            "label": "Passagen und Bücher",
+            "group": "Spielen",
+            "summary": "Der Passagen-Modus spielt einen Textabschnitt; der Buch-Modus spielt ein ganzes Buch von Anfang bis Ende.",
+            "highlights": [
+              "Passagen wechseln sich der Reihe nach ab",
+              "Bücher werden aus den passenden Werken gewählt"
+            ],
+            "details": [
+              "Eine Passage ist ein echter Text in Originalreihenfolge, passend zur Schwierigkeit.",
+              "Ein Buch wird einmal geladen und behalten und vom ersten bis zum letzten Wort gespielt.",
+              "Ein Buch, das nicht mehr passt, wird nicht getauscht."
+            ],
+            "mechanics": {
+              "passages": {
+                "label": "Passagen",
+                "summary": "Keine Auswahl und kein Überspringen: die nächste der Reihe nach."
+              },
+              "books": {
+                "label": "Bücher",
+                "summary": "Ein langer Durchlauf: ein ganzes Buch, eine Stunde oder mehr."
+              }
+            },
+            "visuals": {
+              "source": {
+                "label": "Quelle"
+              }
+            }
+          },
+          "scoring": {
+            "label": "Wertung",
+            "group": "Überleben",
+            "summary": "Die Punktzahl geht bis 1000: hauptsächlich wie sauber du den Text korrigiert hast, plus verbleibende Leben.",
+            "highlights": [
+              "80% für Reparaturen bezogen auf erreichte Fehler, Fehlalarme und Fehlversuche, skaliert nach Fortschritt",
+              "20% für verbleibende Leben am Ende"
+            ],
+            "details": [
+              "Ein vollendeter Durchlauf zählt vollständig; bei Scheitern zählt der passierte Teil ohne Lebensbonus.",
+              "Aufgedeckte und vorbeigelaufene Fehler zählen nicht als Reparaturen.",
+              "Es gibt keine Multiplikatoren."
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "Qualität",
+                "summary": "Reparaturen geteilt durch erreichte Fehler, Fehlalarme und Fehlversuche."
+              },
+              "lives": {
+                "label": "Leben",
+                "summary": "Restliche Leben im Verhältnis zu fünf; null bei Scheitern."
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "Endwertung"
+              }
+            }
+          }
+        }
       }
     },
-    "minutes_choice": "{count}Min"
+    "minutes_choice": "{count} Min."
   },
   "space_time": {
     "powerups": {
@@ -1240,31 +2227,35 @@
       "gatling": "Gatling",
       "shield": "Schutzschild",
       "automaton": "Automat",
-      "homing": "Hominging"
+      "homing": "Hominging",
+      "accumulator": "Akkumulator"
     },
-    "stored": "{name}Gespeichert · shift+{slot}Zu verwenden",
-    "storage_full": "Vollständige Lagerung:{name}Verloren",
+    "stored": "{name} gespeichert · Shift+{slot} zum Aktivieren",
+    "storage_full": "Speicher voll: {name} verloren",
     "nothing_stored": "Nichts dort gespeichert",
-    "busy": "Zwei laufen bereits:{name}Wartezeiten",
-    "cant_use": "{name}Kann nicht verwendet werden"
+    "busy": "Bereits zwei aktiv: {name} wartet",
+    "cant_use": "{name} kann nicht genutzt werden",
+    "on": "{name} aktiv",
+    "stacked": "{name} gestapelt",
+    "running": "{name} ist bereits aktiv"
   },
   "constraints": {
     "min_length": "{value}+ Buchstaben",
-    "min_length_need": "Ein langes Wort,{value}Buchstaben oder mehr",
-    "max_length": "{value}Höchstens Buchstaben",
-    "max_length_need": "Ein kurzes Wort,{value}Höchstens Buchstaben",
-    "starts_with": "Beginnt mit{letter}",
-    "starts_with_need": "Etwas, das mit{letter}",
-    "ends_with": "Enden mit{letter}",
-    "ends_with_need": "Etwas endet in{letter}",
-    "contains": "Hat{letter}",
-    "contains_need": "Etwas mit{letter}In ihm",
-    "min_strength": "Festigkeit{value}+",
-    "min_strength_need": "Ein starkes Wort, Stärke{value}Oder mehr",
-    "passage_length": "{min}–{max}Wörter",
-    "passage_length_need": "Einen Durchgang von{min}Wörter oder mehr",
+    "min_length_need": "Ein langes Wort, {value} Buchstaben oder mehr",
+    "max_length": "{value} Buchstaben höchstens",
+    "max_length_need": "Ein kurzes Wort, {value} Buchstaben höchstens",
+    "starts_with": "Beginnt mit {letter}",
+    "starts_with_need": "Etwas, das mit {letter} beginnt",
+    "ends_with": "Endet auf {letter}",
+    "ends_with_need": "Etwas, das auf {letter} endet",
+    "contains": "Enthält {letter}",
+    "contains_need": "Etwas, das {letter} enthält",
+    "min_strength": "Stärke {value}+",
+    "min_strength_need": "Ein starkes Wort, Stärke {value} oder mehr",
+    "passage_length": "{min}–{max} Wörter",
+    "passage_length_need": "Eine Passage von {min} Wörtern oder mehr",
     "any_word": "Beliebige Wörter",
-    "want": "Ich will{needs}.",
+    "want": "Gewünscht: {needs}.",
     "want_any": "Ich will ein Wort."
   },
   "moods": {
@@ -1276,47 +2267,64 @@
   },
   "space_ui": {
     "shot": {
-      "fired": "{word} · {power}Schäden",
+      "fired": "{word} · {power} Schaden",
       "fired_typo": "(Ein Tippfehler: halbe Stärke)",
       "fired_one_left": "(1 Links)",
-      "fired_automaton": "· Automaten{target}",
-      "fighter_down": "Kämpfer{word}Abgeschossen",
-      "loaded": "{word}· Beladen,{power}",
-      "fizzle": "{word}· Kein Wort, es verpuffte",
-      "fizzle_jam": "{word}· Kein Wort: es verpuffte und klemmte den Abzug",
-      "scrap_armed": "Backspace wieder zu verschrotten{word}",
-      "scrap_clear_jam": "Und räumen Sie den Jam",
-      "scrap_armed_jam": "Backspace wieder, um den Jam zu löschen",
-      "scrapped_word": "{word}Schrott",
-      "scrapped": "Schrott",
-      "jam_cleared_suffix": "· Marmelade beseitigt",
-      "rescue_hit": "Vorsicht: Sie treffen das Rettungsschiff (){word})",
+      "fired_automaton": "· Automat → {target}",
+      "fighter_down": "Jäger {word} abgeschossen",
+      "loaded": "{word} · geladen, {power}",
+      "fizzle": "{word} · kein Wort, verpufft",
+      "fizzle_jam": "{word} · kein Wort: verpufft und blockiert den Abzug",
+      "scrap_armed": "Erneut Backspace drücken, um {word} zu verwerfen",
+      "scrap_clear_jam": " und die Ladehemmung beheben",
+      "scrap_armed_jam": "Erneut Backspace drücken, um die Ladehemmung zu beheben",
+      "scrapped_word": "{word} · verworfen",
+      "scrapped": "verworfen",
+      "jam_cleared_suffix": " · Ladehemmung behoben",
+      "rescue_hit": "Vorsicht: Rettungsschiff getroffen ({word})",
       "rescue_lost": "Das Rettungsschiff ging verloren",
-      "jammed": "{word}Den Auslöser blockiert · er bleibt geladen",
-      "locked": "Der Auslöser ist blockiert",
-      "full": "{word}· Das Magazin ist voll: Feuer zuerst",
-      "empty": "Nichts geladen: Beende ein Wort zuerst",
-      "cleared": "Marmelade beseitigt",
-      "intercepted": "Flugkörper{word}Abgeschossen",
-      "repaired": "{word}· Repariert{healed}",
+      "jammed": "{word} blockiert den Abzug · bleibt geladen",
+      "locked": "Der Abzug ist blockiert",
+      "full": "{word} · Magazin voll: erst abfeuern",
+      "empty": "Nichts geladen: erst ein Wort abtippen",
+      "cleared": "Ladehemmung behoben",
+      "intercepted": "Rakete {word} abgeschossen",
+      "repaired": "{word} · {healed} repariert",
       "bomb": "Bombe!",
       "bomb_not_ready": "Die Bombe ist noch nicht geladen",
-      "gatling": "Schnellfeuer{word}",
-      "shield_absorb": "Abschirmung absorbiert{source}Getroffen!"
+      "gatling": "Schnellfeuer · {word}",
+      "shield_absorb": "Schild absorbiert Treffer von {source}!",
+      "accumulated": "{word} · zur Nutzlast hinzugefügt, +{power}",
+      "held_typo": "{word} · ein Tippfehler wird gehalten: Korrigieren oder Enter drücken, um so zu feuern",
+      "pending": "{word} · korrigiert: erneute Leertaste sendet es an das Magazin",
+      "routed": "{word} · an das Magazin gesendet",
+      "released": "Nutzlast entladen · {power} Schaden",
+      "nothing_charged": "noch nichts geladen: erst ein Wort eingeben",
+      "overload": "Überlastung!",
+      "boss_incoming": "das Mutterschiff nähert sich",
+      "boss_requirement": "das Mutterschiff verlangt nun {requirement}",
+      "boss_gatling_down": "{side} Gatling zerstört",
+      "boss_defeated": "das Mutterschiff ist zerstört",
+      "dogfighter_down": "Abfangjäger zerstört",
+      "boss_gatling_rebuilding": "{side} Gatling baut sich wieder auf",
+      "boss_gatling_back": "{side} Gatling ist zurück",
+      "boss_survived": "Zeit abgelaufen: Sie haben gegen das Mutterschiff durchgehalten"
     },
     "powerup_help": {
       "double": "Jeder Schuss feuert zweimal",
       "gatling": "Jeder Brief feuert einen Bolzen",
       "shield": "Nimm ein paar Hits für dich",
       "automaton": "Schießen wählt den besten Schuss für die schlimmste Bedrohung",
-      "homing": "Gefeuerte Worte steuern auf Feinde zu"
+      "homing": "Gefeuerte Worte steuern auf Feinde zu",
+      "accumulator": "Leertaste fügt ein Wort zur Nutzlast hinzu · Leertaste ohne Eingabe entlädt sie"
     },
     "powerup_label": {
       "double": "Doppelt",
       "gatling": "Gatling",
       "shield": "Schutzschild",
       "automaton": "Automat",
-      "homing": "Hominging"
+      "homing": "Hominging",
+      "accumulator": "Akkumulator"
     }
   },
   "castle_notes": {
@@ -1330,7 +2338,121 @@
     "already_solid": "Bereits fest",
     "wrong_kind_of_brick": "Falsche Art von Stein",
     "nobody_to_drop_it_on": "Niemand, um es auf",
+    "bash_no_target": "kein Gegner nah genug für einen Hieb",
     "two_are_running_already": "Zwei laufen bereits",
-    "nothing_stored_there": "Nichts dort gespeichert"
+    "nothing_stored_there": "Nichts dort gespeichert",
+    "crushed": {
+      "brute": "einen Schläger zerschmettert",
+      "sapper": "einen Pionier zerschmettert",
+      "catapult": "ein Katapult zerschmettert",
+      "operator": "eine Bedienung ausgeschaltet",
+      "anarchist": "einen Anarchisten zerschmettert",
+      "giant": "einen Riesen zu Fall gebracht",
+      "rogue": "einen Schurken zu Fall gebracht"
+    },
+    "hit": {
+      "brute": "einen Schläger getroffen",
+      "sapper": "einen Pionier getroffen",
+      "catapult": "ein Katapult getroffen",
+      "operator": "eine Bedienung getroffen",
+      "anarchist": "einen Anarchisten getroffen",
+      "giant": "einen Riesen getroffen",
+      "rogue": "einen Schurken getroffen"
+    },
+    "hit_stunned": {
+      "brute": "Schläger getroffen · betäubt",
+      "sapper": "Pionier getroffen · betäubt",
+      "catapult": "Katapult getroffen · betäubt",
+      "operator": "Bedienung getroffen · betäubt",
+      "anarchist": "Anarchist getroffen · betäubt",
+      "giant": "Riese getroffen · betäubt",
+      "rogue": "Schurke getroffen · betäubt"
+    },
+    "dropped_stored": {
+      "brute": "der Schläger ließ {label} fallen · Umschalt+{slot} zum Nutzen",
+      "sapper": "der Pionier ließ {label} fallen · Umschalt+{slot} zum Nutzen",
+      "catapult": "das Katapult ließ {label} fallen · Umschalt+{slot} zum Nutzen",
+      "operator": "die Bedienung ließ {label} fallen · Umschalt+{slot} zum Nutzen",
+      "anarchist": "der Anarchist ließ {label} fallen · Umschalt+{slot} zum Nutzen",
+      "giant": "der Riese ließ {label} fallen · Umschalt+{slot} zum Nutzen",
+      "rogue": "der Schurke ließ {label} fallen · Umschalt+{slot} zum Nutzen"
+    },
+    "dropped_full": {
+      "brute": "der Schläger ließ {label} fallen, aber Lager ist voll",
+      "sapper": "der Pionier ließ {label} fallen, aber Lager ist voll",
+      "catapult": "das Katapult ließ {label} fallen, aber Lager ist voll",
+      "operator": "die Bedienung ließ {label} fallen, aber Lager ist voll",
+      "anarchist": "der Anarchist ließ {label} fallen, aber Lager ist voll",
+      "giant": "der Riese ließ {label} fallen, aber Lager ist voll",
+      "rogue": "der Schurke ließ {label} fallen, aber Lager ist voll"
+    },
+    "laid_many": "{count, plural, one {# Stein} other {# Steine}}",
+    "powerup_on": "aktiv",
+    "powerup_stacked": "gestapelt",
+    "attackers_stunned": "{count, plural, one {# Angreifer betäubt} other {# Angreifer betäubt}}",
+    "section_mended": "{section} ausgebessert",
+    "shot_interrupted": "Schuss unterbrochen",
+    "cannot_build": "hier draußen kann nichts gebaut werden",
+    "alert": {
+      "catapult_destroyed": "ein Katapult wurde zerstört",
+      "repair_crew": "Reparaturgruppe eilt zu den Trümmern",
+      "repair_done": "ein Katapult wurde wieder aufgebaut",
+      "repair_failed": "Reparaturgruppe ausgeschaltet: Trümmer verbleiben",
+      "dynamite_placed": "Dynamit an der {section} platziert",
+      "fire_started": "Feuer an der {section}",
+      "critical_danger": "die {section} ist in Gefahr",
+      "base_ready": "die {section} ist bereit zum Aussenden von Soldaten",
+      "breach": "ein Schurke ist im Turm",
+      "floor_lost": "eine Etage ist gefallen",
+      "king_in_danger": "der König ist in Gefahr",
+      "king_captured": "der König wurde entführt: halte den Träger auf",
+      "king_dropped": "der König liegt am Boden: erreiche ihn",
+      "king_escorting": "du begleitest den König: führe ihn zum Thron zurück",
+      "king_safe": "der König ist in Sicherheit",
+      "blaze": "Brand in Raum {floor}"
+    },
+    "dynamite_disarmed": "Dynamit entschärft",
+    "water_filled": "+{added} Wasser · {water}/{capacity}",
+    "water_overflow": "+{added} Wasser · {lost} verschüttet · {water}/{capacity}",
+    "not_enough_water": "der Eimer benötigt {cost} Wasser zum Ausgießen",
+    "nothing_burning": "dort brennt nichts",
+    "water_poured": "Feuer gelöscht",
+    "bucket_armed": "Eimer bereit · Leertaste gießt auf brennenden Abschnitt",
+    "ladder_pushed": "Leiter von der Mauer gestoßen",
+    "ladder_broken": "Leiter zerschmettert",
+    "grapple_cut": "Enterhaken gekappt",
+    "knocked_down": "heruntergeworfen",
+    "brick_missed": "verfehlt",
+    "out_of_reach": "außer Reichweite",
+    "nothing_to_push": "hier gibt es nichts zum Umstoßen oder Kappen",
+    "resisted": "widerstanden: Wort oder Wurfkraft reichten nicht aus",
+    "reloaded": "Stein in der Hand",
+    "already_holding": "du hältst bereits einen Stein",
+    "empty_handed": "nichts in der Hand: Leertaste oder Eingabe nimmt einen Stein",
+    "cannot_throw_now": "jetzt nicht",
+    "picked_up": "aufgehoben",
+    "nothing_to_pick_up": "kein Stein dort",
+    "too_far": "zu weit weg: gehe näher heran",
+    "no_stairs_here": "keine Treppe, Tür oder Leiter hier",
+    "fell_from_line": "vom Seil gestürzt",
+    "slipped": "auf dem nassen Boden ausgerutscht",
+    "no_bucket": "hole zuerst den Eimer vom Brunnen",
+    "bucket_taken": "Eimer genommen: Brunnen erneut anklicken zum Füllen",
+    "bucket_empty": "der Eimer ist leer: am Brunnen füllen",
+    "bucket_full": "der Eimer ist voll",
+    "bucket_filled": "Eimer voll: zum Feuer tragen",
+    "filling": "wird gefüllt: bleibe am Brunnen stehen",
+    "filling_stopped": "Füllen abgebrochen: Wasser ist verloren",
+    "doused": "Feuer gelöscht",
+    "nothing_to_pour_on": "dort brennt nichts",
+    "no_anchor_there": "hier kann kein Bauplatz angelegt werden",
+    "barricade_started": "Bau begonnen: bleibe daneben stehen",
+    "barricade_built": "Barrikade errichtet",
+    "barricade_broken": "eine Barrikade ist gebrochen",
+    "barricade_cleared": "Barrikade abgebaut",
+    "not_enough_bricks": "nicht genug Steine im Vorrat",
+    "king_escorting": "der König wird zum Thron zurückbegleitet",
+    "king_secured": "der König ist in Sicherheit",
+    "king_needs_no_help": "der König benötigt keine Hilfe"
   }
 }

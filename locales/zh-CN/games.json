@@ -13,7 +13,23 @@
     "fed_hinted": " （提示：时间减半）",
     "fed_yum": " · 好吃",
     "typo": "−{seconds}秒 · 拼写错误",
-    "typo_meant": " （你是说 {meant}？）"
+    "typo_meant": " （你是说 {meant}？）",
+    "serving_tray_label": "托盘",
+    "serving_tray_help": "点击勺子拿起，拖拽至生物以喂食",
+    "serving_tray_empty": "输入单词装满勺子",
+    "serving_tray_count": "托盘 {count}/{capacity}",
+    "serving_tray_full_state": "托盘已满 · 请先上餐",
+    "serving_queued": "{text} 已加入队列 · 托盘 {count}/{capacity}",
+    "serving_tray_full": "托盘已满 — 请先上餐",
+    "serving_wasted": " · −{seconds}秒 · {count, plural, other {# 个单词废弃}}",
+    "serving_served": "已供应 · 匹配 {matched}/{total}",
+    "serving_nothing_matched": "没有匹配的项目 — 损失时间",
+    "prepared": "{text} 已备好",
+    "cancelled": "食物已取消",
+    "carrying": "正在将食物送至生物",
+    "spoon_pickup": "点击并拖动以供应",
+    "no_match": "没有适合此顾客的菜品",
+    "returned": "托盘已返回工作台"
   },
   "castle": {
     "title": "城堡",
@@ -59,7 +75,236 @@
     "section_critical": "，危险",
     "section_needs": "，需要满足 {requirement} 的砖块",
     "news_line": "{label}：{note}",
-    "powerup": "道具"
+    "powerup": "道具",
+    "units": {
+      "brute": "蛮勇者",
+      "sapper": "工兵",
+      "catapult": "投石机",
+      "operator": "操作员",
+      "anarchist": "破坏者",
+      "giant": "巨人",
+      "soldier": "卫兵",
+      "rogue": "潜入者"
+    },
+    "sections": {
+      "west-tower": "西塔",
+      "west-wall": "西墙",
+      "inner-west-wall": "内西墙",
+      "gate": "城门",
+      "inner-east-wall": "内东墙",
+      "east-wall": "东墙",
+      "east-tower": "东塔",
+      "west-foundation": "西地基",
+      "keep": "主堡",
+      "east-foundation": "东地基"
+    },
+    "kinds": {
+      "wall": "城墙",
+      "tower": "箭塔",
+      "gate": "大门",
+      "foundation": "基地",
+      "keep": "要塞"
+    },
+    "marks": {
+      "critical": "告急",
+      "breach": "突破",
+      "requirement": "!"
+    },
+    "summary": {
+      "held": "坚守",
+      "overrun": "沦陷",
+      "waves": "进攻波次",
+      "bricks_laid": "砌筑砖块",
+      "crushed": "击溃敌人",
+      "strongest": "最强击",
+      "damage_taken": "承受伤害",
+      "sections_lost": "失守区域",
+      "catapults_destroyed": "摧毁投石机",
+      "fires_out": "扑灭火焰",
+      "soldiers_sent": "派出卫兵",
+      "floors_held": "守住楼层",
+      "climbers_downed": "击落攀爬者",
+      "breaches": "突破次数",
+      "ladders_pushed": "推翻云梯",
+      "ropes_cut": "割断绳索",
+      "defeated": "败于",
+      "defeat_guard": "守卫倒下了",
+      "defeat_king": "国王被掳走了"
+    },
+    "titles": {
+      "foe": {
+        "brute": "蛮勇者：点击或投掷砖块砸碎（{hp} 点生命）",
+        "sapper": "工兵：点击或投掷砖块砸碎（{hp} 点生命）",
+        "anarchist": "破坏者：点击或投掷砖块砸碎（{hp} 点生命）",
+        "giant": "巨人：只有强词才能击晕，弱砖会被弹开（{hp} 点生命）"
+      },
+      "catapult": "投石机：{state} · {ammo} · 结构 {percent}%",
+      "catapult_aiming": "，瞄准：{section}",
+      "operator": "操作员：点击或投掷砖块击倒（剩余 {hp}%）",
+      "rubble": "瓦砾：此处曾有一台投石机被摧毁",
+      "repair_crew": "维修小队：点击或投掷砖块阻止维修（剩余 {hp}% · 进度 {percent}%）",
+      "dynamite": "炸药：还剩 {seconds, plural, other {# 秒}} · 点击拆除",
+      "fire": "火情：燃烧剩余 {percent}% · 用水桶扑灭",
+      "strong_word": "需要强力词汇：脆弱的砖块难以伤及且无法击晕它"
+    },
+    "siege": {
+      "state": {
+        "arriving": "操作员步入阵地",
+        "setup": "架设中",
+        "carrying": "搬运滚石",
+        "loading": "装填中",
+        "aiming": "瞄准中",
+        "releasing": "投射中",
+        "unmanned": "无人操控",
+        "empty": "弹药耗尽",
+        "destroyed": "已损毁",
+        "repairing": "抢修中"
+      },
+      "ammo": "{count, plural, =0 {没有滚石了} other {还剩 # 块滚石}}"
+    },
+    "cursor": {
+      "site_catapult": "瞄准：投石机 · {state} · {ammo}",
+      "site_rubble": "瞄准：投石机残骸瓦砾",
+      "site_empty": "瞄准：攻城防线 · 此处空无一物"
+    },
+    "sabotage": {
+      "fuse": "{seconds} 秒"
+    },
+    "bucket": {
+      "label": "水桶",
+      "title": "水桶：储水 {water}/{capacity} · 点击水桶再点击火焰（或按 0 后按空格）",
+      "title_armed": "水桶就绪：点击火情或在其上方按空格（按 Esc 放下）",
+      "level": "{water}/{capacity}"
+    },
+    "garrison": {
+      "cooldown": "距就绪还剩 {seconds} 秒",
+      "ready": "随时可派遣卫兵",
+      "next_size": "下一批：{count, plural, other {# 名卫兵}}",
+      "deployed": "{count, plural, other {# 名卫兵在阵前}}",
+      "spawning": "派遣卫兵：{count, plural, =0 {最后一名已出动} other {还有 # 名卫兵就位}}",
+      "cancelled": "准备中的增援波次已随其一同损失",
+      "destroyed": "已沦陷：重建前无法派遣卫兵",
+      "friendly_fire_on": "友军伤害已开启"
+    },
+    "climb": {
+      "the_tower": "塔楼",
+      "hint": "点击从窗口投掷砖块 · 空格键下投 · 退格键推翻云梯或割断绳索 · 或直接点击云梯与绳索",
+      "king": "国王",
+      "side": {
+        "left": "左侧",
+        "right": "右侧"
+      },
+      "window_title": "{side}窗口，{floor} 楼",
+      "window_needs": " · 需要 {requirement}",
+      "cursor_window": "{side}窗口，{floor} 楼",
+      "rogue_title": "潜入者（{kit}） · {hp} 点生命",
+      "kit": {
+        "ladder": "云梯",
+        "grapple": "抓钩"
+      },
+      "limping": " · 步履蹒跚",
+      "ladder_title": "云梯 · 点击推离城墙",
+      "rope_title": "绳索 · 点击割断",
+      "floors_held": "守住楼层：{held}/{total}",
+      "breaches": "突破次数：{count}/{limit}",
+      "resolve_title": "潜入者的意志：只要塔内无人，其意志便会瓦解",
+      "interior": {
+        "label": "塔楼剖面与周围场地：房间、楼梯、门厅、水井、国王、守卫与入侵者",
+        "hint": "← → 移动 · ↑/↓ 楼梯 · Shift 冲刺 · 自动装备首块可用砖块 · 点击敌人投掷 · 点击物资库或按 1–9 切换 · 猛击工具用于近战",
+        "windows_need": "窗口需求：{needs}",
+        "inside": "{count, plural, =0 {塔内空无一人} other {塔内有 # 名潜入者}}",
+        "king_title": {
+          "calm": "国王沉着镇定",
+          "alarmed": "国王警觉：塔内有潜入者",
+          "danger": "国王身陷险境",
+          "captured": "国王被掳走：快阻止搬运者",
+          "dropped": "国王倒在地上：快去护送国王返回王座",
+          "escorting": "正在护送国王返回王座",
+          "safe": "国王安然无恙"
+        },
+        "guard_title": "你 · 生命 {health} · 气息 {breath}",
+        "intruder_title": "{name} 在内部 · {floor} 楼房间 · {hp} 点生命 · 距目标还剩 {left}",
+        "carrying_note": " · 正在掳走国王",
+        "variant": {
+          "rogue": "潜入者",
+          "scribe": "文书",
+          "bruiser": "壮汉",
+          "knight": "骑士",
+          "arsonist": "纵火者",
+          "soaker": "水枪手",
+          "runner": "快腿"
+        },
+        "needs_strength": "击打力度 {value}+",
+        "well_title": {
+          "well": "水井：切换至水工具后点击以取水桶",
+          "empty": "水井：切换至水工具后点击以给水桶注水",
+          "filling": "注水中：请留在水井旁",
+          "full": "水井：水桶已装满"
+        },
+        "exit_title": "逃生警戒线：入侵者一旦越过此线，国王将被彻底掳走",
+        "fire_title": "火情 · 还剩 {seconds} 秒",
+        "wet_title": "湿滑地面 · 还剩 {seconds} 秒",
+        "barricade_title": {
+          "building": "建造中的路障 · 请留在其旁边",
+          "intact": "完整的路障 · 剩余 {hp} 生命",
+          "damaged": "受损的路障 · 剩余 {hp} 生命",
+          "burning": "起火的路障 · 剩余 {hp} 生命"
+        },
+        "anchor_title": {
+          "stairs": "楼梯前的建造位置 · 需要 {cost} 块砖",
+          "landing": "楼梯顶端的建造位置 · 需要 {cost} 块砖",
+          "door": "门前的建造位置 · 需要 {cost} 块砖"
+        },
+        "loose_title": "{word} · 剩余 {left}/{of} 次投掷 · 靠近后点击即可拾起",
+        "tool": {
+          "combat": "投掷",
+          "bash": "猛击",
+          "water": "洒水",
+          "barricade": "路障"
+        },
+        "tool_help": {
+          "combat": "点击特定敌人投掷，或点击任意位置手动瞄准；无自动吸附功能",
+          "bash": "点击近处敌人用砖块猛击；强击可削弱其力量",
+          "water": "在水井旁点击即可取桶并装水；点击起火点即可洒水扑灭",
+          "barricade": "点击建造点后确认搭建"
+        },
+        "tools_label": "点击动作效果",
+        "reload": "取砖",
+        "reload_help": "首块可用砖块会自动装备；手空时按空格键或回车键也可装备",
+        "rescue": "护送国王",
+        "build": "建造",
+        "build_cost": "建造 · 需要 {cost} 块砖",
+        "clear": "拆除",
+        "health": "生命 {value}",
+        "breath": "气息 {value}",
+        "hand": "手持：{word} · {strength} · 剩余 {left}/{of} 次投掷",
+        "uses_left": "还剩 {left}/{of} 次投掷",
+        "hand_empty": "手中无物",
+        "bucket": {
+          "well": "水桶：在水井旁",
+          "empty": "水桶：空",
+          "filling": "水桶：注水中（{percent}%）",
+          "full": "水桶：已满"
+        },
+        "where": {
+          "room": "你身处第 {floor} 间房",
+          "lobby": "你身处前厅",
+          "outside": "你身处室外",
+          "behind": "你身处塔楼后方"
+        },
+        "prompt": {
+          "up": "↑ 上楼",
+          "down": "↓ 下楼",
+          "door_in": "↑ 进门入内",
+          "line_up": "↑ 沿绳爬上",
+          "line_down": "↓ 沿绳滑下",
+          "well": "在水井旁",
+          "pickup": "点击砖块将其拾起",
+          "rescue": "护送国王",
+          "push": "退格键推翻或割断"
+        }
+      }
+    }
   },
   "space": {
     "title": "太空",
@@ -79,7 +324,30 @@
     "score": "得分 {round}",
     "destroyed": "摧毁 {value}",
     "s_left": "剩余 {ceil}秒",
-    "trigger_jammed_type_or_backspace": "扳机卡壳 · 输入“{word}”，或按两次退格废弃子弹"
+    "trigger_jammed_type_or_backspace": "扳机卡壳 · 输入“{word}”，或按两次退格废弃子弹",
+    "accumulator": "充能弹头 {charge}/{capacity}",
+    "accumulator_meter": "蓄力器弹头",
+    "accumulator_warning": {
+      "near": "接近容量极限",
+      "over": "超出容量：小心",
+      "critical": "下一个词将导致过载"
+    },
+    "accumulator_pending": "{word} · 按空格键装入弹匣",
+    "boss": {
+      "meter": "母舰装甲",
+      "hull": "母舰 {percent}%",
+      "no_time_limit": "无时间限制",
+      "side": {
+        "left": "左翼",
+        "right": "右翼"
+      },
+      "damage": "已造成伤害 {damage}",
+      "elite_meter": "对母舰造成的伤害"
+    },
+    "summary": {
+      "bosses": "击败首领数",
+      "boss_damage": "母舰伤害"
+    }
   },
   "spot": {
     "title": "找错",
@@ -95,8 +363,111 @@
     "repairing": "{title} · 在原处修改（← → 移动）并按回车",
     "repairing_retry": " · 再试一次",
     "repairing_cancel": " · Esc 取消",
+    "editing_word": "正在编辑单词 · 按回车确认 · 按 Esc 取消",
     "find_mistake": "找出错误：点击单词或使用方向键选择，然后按回车",
     "paused_fix": "{title} · 按回车继续修改，或点击要开始编辑的位置"
+  },
+  "marathon": {
+    "title": "马拉松",
+    "blurb": "与时间赛跑校对一整本书：修复错误换取时间，出现差错消耗时间。",
+    "modes": {
+      "prompted": "校对一本书"
+    },
+    "setup": {
+      "source_label": "图书",
+      "loading": "正在寻找适合的图书……",
+      "none": "在 {difficulty} 难度下，您当前的数据集中没有符合 {min}–{max} 词的图书。“文本 → 数据集”的库中有更短的篇目。",
+      "unavailable": "无法加载该图书。请另选一本或重试。",
+      "words": "{count, plural, other {# 个单词}}",
+      "pages": "{count, plural, other {# 页}}",
+      "estimate": "约 {minutes} 分钟",
+      "by": "作者：{author}",
+      "list_aria": "篇幅足够马拉松练习的图书",
+      "details_aria": "所选图书"
+    },
+    "hud": {
+      "time_aria": "剩余时间",
+      "page": "第 {page} 页 / 共 {pages} 页",
+      "page_found": "本页已发现 {found} / 共 {total} 处",
+      "progress_aria": "全书已完成的比例",
+      "gained": "+{seconds}秒",
+      "lost": "−{seconds}秒"
+    },
+    "summary": {
+      "score": "得分",
+      "cleared": "已完成页数",
+      "time_left": "剩余时间",
+      "repaired": "已修复",
+      "missed": "已展示",
+      "penalties": "罚时",
+      "book": "图书",
+      "difficulty": "难度",
+      "pages": "{cleared}/{pages}"
+    }
+  },
+  "scroller": {
+    "title": "滚动挑战",
+    "blurb": "在文本向上滚动的过程中校对段落或整本书：在每一行离开顶部之前修复所有错误。",
+    "modes": {
+      "passage": "校对段落",
+      "book": "校对整本书"
+    },
+    "setup": {
+      "label_passage": "下一段落",
+      "label_book": "图书",
+      "loading_passage": "正在寻找下一段落……",
+      "loading_book": "正在寻找适合的图书……",
+      "none_passage": "在 {difficulty} 难度下，您的数据集中没有符合 {min}–{max} 词的段落。“文本 → 数据集”的库中有更多内容。",
+      "none_book": "您的数据集中没有符合 {min}–{max} 词的图书。“文本 → 数据集”的库中有更长的作品。",
+      "unavailable": "无法加载该文本来源。请重试或另选一本。",
+      "words": "{count, plural, other {# 个单词}}",
+      "estimate": "约 {minutes} 分钟",
+      "by": "作者：{author}",
+      "rotation": "段落轮流循环出现：每次运行进行下一篇。",
+      "passage_aria": "下一段落",
+      "list_aria": "适合的图书",
+      "details_aria": "所选图书"
+    },
+    "hud": {
+      "lives_aria": "生命值：{lives} / {max}",
+      "lost": "−1 生命 · {cause}",
+      "restored": "+1 生命 · {cause}",
+      "streak": "连击 {streak}/{goal}",
+      "progress_aria": "文本已滚动的比例",
+      "boundary_aria": "失败边界：错误所在的行一旦越过此线将扣除一条生命"
+    },
+    "causes": {
+      "falseFlag": "误报标记",
+      "wrongRepair": "错误修复",
+      "missed": "滚出屏幕",
+      "streak": "连续正确修复",
+      "complex": "复杂修复",
+      "recovery": "复活机会错误"
+    },
+    "status": {
+      "find": "在每一行到达顶部之前捕捉每个错误：点击单词或使用方向键，然后按回车",
+      "missed": "{count, plural, other {# 处错误滚出屏幕}}",
+      "out_of_lives": "生命耗尽",
+      "finished": "已完成"
+    },
+    "recovery": {
+      "aria": "复活机会：一次修复成功即可挽回一条生命"
+    },
+    "summary": {
+      "score": "得分",
+      "progress": "进度",
+      "progress_passage": "段落的 {percent}%",
+      "progress_book": "全书的 {percent}%",
+      "finished": "已完成",
+      "lives": "剩余生命",
+      "lives_value": "{lives}/{max}",
+      "repaired": "已修复",
+      "missed": "漏打",
+      "penalties": "扣分",
+      "restored": "生命恢复",
+      "source": "文本来源",
+      "difficulty": "难度"
+    }
   },
   "ui": {
     "pause": "暂停",
@@ -118,6 +489,8 @@
     "main": "主页",
     "demo_caption": "演示 · 悬停以游玩",
     "play_game": "游玩 {title}",
+    "needs_keyboard": "城堡攀升需要使用实体键盘操作：用方向键控制守卫走动，通过键入砖块文本攀爬。按下键盘按键以解锁",
+    "needs_keyboard_note": "攀升挑战需要实体键盘。按下任意按键以解锁",
     "all_games": "所有游戏",
     "demo_aria": "{title}：{label} 演示",
     "no_passages": "没有可供校对的段落。请在“文本”→“数据集”中启用数据集。",
@@ -134,6 +507,7 @@
     "heading": "{title} 结果",
     "status_failed": "游戏结束",
     "status_aborted": "提前结束",
+    "abandoned_completion_note": "提前结束 · 不计入通关成就",
     "status_done": "完成",
     "play_again": "再玩一次",
     "change_setup": "更改设置",
@@ -204,7 +578,9 @@
     "mechanic_visuals": "机制视觉效果",
     "mechanics_contexts": "机制情境",
     "more": "更多 ▾",
-    "demonstration_variants": "演示变体"
+    "demonstration_variants": "演示变体",
+    "game_information": "游戏信息",
+    "game_configuration": "游戏设置"
   },
   "ghost_shelf": {
     "kalibre_can_t_reach_your": "kalibre 无法访问你的文件夹：请在“设置”→“数据”中允许它",
@@ -223,7 +599,8 @@
   },
   "powerup_tray": {
     "shift": "{label}：{help}（Shift+{value}）",
-    "powerups_two_at_once": "道具 {length}/{storage} · 同时使用两个"
+    "powerups_two_at_once": "道具 {length}/{storage} · 同时使用两个",
+    "running": "运行中"
   },
   "race_card": {
     "ghost": "幽灵",
@@ -258,6 +635,19 @@
     },
     "GAMES": {
       "feed": {
+        "options": {
+          "serving": {
+            "label": "上菜托盘",
+            "choices": {
+              "off": {
+                "label": "关闭"
+              },
+              "on": {
+                "label": "开启"
+              }
+            }
+          }
+        },
         "contexts": {
           "getting-started": {
             "label": "入门",
@@ -418,6 +808,49 @@
                 "label": "满意度底线"
               }
             }
+          },
+          "serving": {
+            "label": "实体投喂",
+            "group": "新手入门",
+            "summary": "将词汇装入勺中，亲自端送给异兽进行喂食。",
+            "highlights": [
+              "输入词汇以将其装入勺中",
+              "点击勺子，将其拖动至异兽处，松开即可完成投喂"
+            ],
+            "details": [
+              "匹配的词汇能喂饱异兽并恢复时间；错误的词汇会扣除时间。",
+              "在异兽范围外释放可保留食物并重新尝试。",
+              "按 Esc 键可取消勺中的食物。"
+            ],
+            "mechanics": {
+              "spoon": {
+                "label": "勺子",
+                "summary": "正确输入的词汇会装入勺中。点击并拖动以完成投喂。"
+              },
+              "targeting": {
+                "label": "瞄准",
+                "summary": "悬停于异兽上方使其高亮，松开即可送入食物。"
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "装填勺子"
+              },
+              "i1": {
+                "action": "端送投喂"
+              },
+              "i2": {
+                "action": "取消食物"
+              }
+            },
+            "visuals": {
+              "loaded-spoon": {
+                "label": "已装填的勺子"
+              },
+              "creature-highlight": {
+                "label": "目标高亮"
+              }
+            }
           }
         }
       },
@@ -428,6 +861,17 @@
             "choices": {
               "endless": {
                 "label": "无尽"
+              }
+            }
+          },
+          "variant": {
+            "label": "玩法版本",
+            "choices": {
+              "siege": {
+                "label": "城墙防守战"
+              },
+              "climb": {
+                "label": "塔楼保卫战"
               }
             }
           }
@@ -544,12 +988,14 @@
             "group": "战斗",
             "highlights": [
               "Shift+回车 将砖块丢在目标攻击者身上",
-              "暴徒撞击，工兵凿击，投石机从远处投掷巨石"
+              "暴徒撞击，工兵凿击，投石机从远处投掷巨石",
+              "巨人必须使用强词方能击破"
             ],
             "details": [
               "丢砖块造成等于砖块强度的伤害。",
               "未被砸碎的敌人可能会被短暂眩晕。",
-              "投石机驻扎在远处：虚线弧线显示其瞄准位置。"
+              "投石机驻扎在远处：虚线弧线显示其瞄准位置。",
+              "巨人拥有高得多的生命值。脆弱的砖块击中几乎毫无伤害且无法将其击晕：唯有强力词汇方能奏效。"
             ],
             "mechanics": {
               "brute": {
@@ -561,7 +1007,8 @@
                 "summary": "凿击部分。在目标之间游荡。"
               },
               "catapult": {
-                "label": "投石机"
+                "label": "投石机",
+                "about": "与操作员及弹药堆驻扎在阵地后方，沿抛物线轰砸巨石。向其投射飞砖以遏制其猛攻。"
               },
               "stun": {
                 "label": "眩晕",
@@ -570,6 +1017,10 @@
               "drops": {
                 "label": "丢砖块",
                 "summary": "将砖块丢在敌人身上以伤害或砸碎它。"
+              },
+              "giant": {
+                "label": "巨人",
+                "summary": "永不知疲倦的庞大攻城锤。只有强词砖块方可奏效：软弱词块击中几乎毫无伤害，更无法将其击晕。"
               }
             },
             "controls": {
@@ -583,6 +1034,9 @@
             "subDemos": {
               "i0": {
                 "label": "丢砖块"
+              },
+              "i1": {
+                "label": "狂暴巨人"
               }
             },
             "visuals": {
@@ -597,8 +1051,12 @@
               },
               "boulder-arc": {
                 "label": "巨石弧线"
+              },
+              "giant-stomp": {
+                "label": "巨人（重踏）"
               }
-            }
+            },
+            "intro": "向入侵者当头掷砖予以粉碎，并向原野深处的投石机猛投飞砖。"
           },
           "powering-up": {
             "label": "强化",
@@ -655,6 +1113,239 @@
                 "label": "战场修补（修复）"
               }
             }
+          },
+          "siege": {
+            "label": "攻城防线",
+            "group": "攻城要塞",
+            "summary": "投石机与操纵人员在战场后方运转。消灭操纵人员、砸烂机械支架，或耗尽其滚石库存。",
+            "highlights": [
+              "操纵人员搬运巨石并装填投石机：留意其抛物弹道",
+              "向操纵人员或机械框架投掷飞砖：点击目标，或向上移标并按 Shift+回车"
+            ],
+            "details": [
+              "每台投石机配备一名操作员与一处滚石堆。操作员搬运巨石、装填、瞄准并发射。",
+              "击倒操作员，投石机即刻瘫痪。已装填完毕的滚石会留在兜中，但无人能够发射。",
+              "在瞄准阶段狠狠击中机械框架，可震落已装填的巨石。彻底破坏框架可将其砸成瓦砾废墟。",
+              "后续波次可能会派遣维修工赶往瓦砾堆修复。阻止维修工，残骸废墟便无法重现。"
+            ],
+            "mechanics": {
+              "crew": {
+                "label": "操纵人员",
+                "summary": "将巨石从碎石堆搬运至发射兜。击倒操纵人员以令投石机停摆。"
+              },
+              "rocks": {
+                "label": "攻城滚石",
+                "summary": "每台投石机起始携带少量滚石。每次装填发射均会消耗一颗。"
+              },
+              "interrupt": {
+                "label": "打断装填",
+                "summary": "在瞄准阶段对框架施以重击，可将待发巨石震落。"
+              },
+              "rubble": {
+                "label": "机械残骸",
+                "summary": "彻底摧毁的投石机会沦为残垣瓦砾。敌方工程维修队可能会赶来抢修。"
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "向上推进至攻城防线"
+              },
+              "i1": {
+                "action": "向操作员投掷飞砖，随后猛击机械框架"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "投石机循环"
+              },
+              "i1": {
+                "label": "拦截射击"
+              }
+            },
+            "visuals": {
+              "catapult-crew": {
+                "label": "投石机与操纵人员"
+              },
+              "rock-pile": {
+                "label": "滚石堆"
+              },
+              "rubble-heap": {
+                "label": "残骸瓦砾堆"
+              },
+              "repair-crew": {
+                "label": "工程维修队"
+              }
+            }
+          },
+          "sabotage": {
+            "label": "破坏活动",
+            "group": "敌后破坏",
+            "summary": "破坏者安放烈性炸药并投掷燃烧火把。拆除炸药、扑灭火灾，或直接击毙破坏者。",
+            "highlights": [
+              "炸药带有燃烧引信：点击引信，或在对应防区按退格键",
+              "任何词汇均能注水：备好水桶并浇向火情区域"
+            ],
+            "details": [
+              "城墙上的炸药引信正咝咝燃烧。在引爆前点击或在所在防区按退格键将其拆除。",
+              "大火蔓延会不断消磨城墙耐久。某处城墙一旦崩塌，也会连带扑灭其上的火势。",
+              "输入的任何词汇均可按其词力水准填充水桶。选中砖块后按 0 键，或先点砖块再点水桶。手空时按 0 即可洒水。",
+              "输入的任何词汇均可按其成砖力度注入水桶。选中砖块后按 0 键，或先点砖块再点水桶。手空时按 0 键或点击水桶后再点击起火区域即可泼水灭火。按 Esc 键可将水桶放下。"
+            ],
+            "mechanics": {
+              "anarchist": {
+                "label": "破坏者",
+                "summary": "接二连三地安放炸药或投掷火种。尽快将其击倒以绝后患。"
+              },
+              "dynamite": {
+                "label": "烈性炸药",
+                "summary": "城墙或塔楼上点燃的引信。爆炸会摧毁所在防区、相邻墙体及墙脚目标。"
+              },
+              "fire": {
+                "label": "火灾",
+                "summary": "灼烧要塞基地或主堡核心，并在较高难度下蔓延至相邻区域。"
+              },
+              "bucket": {
+                "label": "水桶",
+                "summary": "任何词汇均可按其成砖力度注入水桶。一次泼洒扑灭一处明火。"
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "拆除防区上的烈性炸药"
+              },
+              "i1": {
+                "action": "给水桶注水，或备水准备泼洒"
+              },
+              "i2": {
+                "action": "泼向起火的城墙防区"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "炸药拆除"
+              },
+              "i1": {
+                "label": "消防灭火"
+              }
+            },
+            "visuals": {
+              "dynamite-fuse": {
+                "label": "炸药与引信"
+              },
+              "fire-flame": {
+                "label": "火焰"
+              },
+              "water-bucket": {
+                "label": "消防水桶"
+              }
+            }
+          },
+          "defence": {
+            "label": "驻防防守",
+            "group": "要塞驻防",
+            "summary": "两座基地派出成批卫兵誓死防卫城垣。维护基地的完好，并警惕投掷时的友军误伤。",
+            "highlights": [
+              "卫兵从地基中出动，在白刃战中缠住攻城先锋",
+              "保持地基地基完好，以召唤规模更加庞大的援军波次"
+            ],
+            "details": [
+              "两座基地即大门后方的坚固地基。各自倒计时蓄力，一旦敌军来犯便派出一波卫兵迎敌。后续波次规模逐次壮大。",
+              "卫兵会奔向最近的蛮勇者、工兵或破坏者展开肉搏。缠斗中的敌人会专心攻击卫兵而非破坏城墙。",
+              "在倒计时蓄力期间沦陷的基地将丧失该批卫兵。若在派遣中途被毁，则已出动的卫兵会战斗到底。",
+              "在困难模式下，当头砸下的飞砖会波及敌人身边的己方卫兵。击退敌人后，残存卫兵将凯旋归营。"
+            ],
+            "mechanics": {
+              "bases": {
+                "label": "地基驻防基地",
+                "summary": "集结兵力，并在遭遇敌军威胁时派出一波波增援。"
+              },
+              "soldiers": {
+                "label": "卫兵部队",
+                "summary": "近身肉搏迎击蛮勇者与工兵，减轻城墙所受的正面冲击。"
+              },
+              "friendly_fire": {
+                "label": "友军误伤",
+                "summary": "仅在困难模式生效：投下的飞砖会伤及目标身旁的己方卫兵。"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "卫兵出动"
+              },
+              "i1": {
+                "label": "牵制敌军"
+              }
+            },
+            "visuals": {
+              "base-ring": {
+                "label": "基地与战术环"
+              },
+              "soldier-helmet": {
+                "label": "卫兵"
+              }
+            }
+          },
+          "climb": {
+            "label": "塔楼保卫战",
+            "group": "塔楼保卫战",
+            "summary": "潜入者架设云梯、抛掷抓钩，企图沿阶而上掳走国王。穿行于各楼层间，亲手瞄准掷砖，力保国王无虞。",
+            "highlights": [
+              "剖面俯瞰塔楼：紧盯破窗而入的潜入者，全力阻击企图掳走国王的贼寇",
+              "亲力亲为穿行各处：攀登阶梯，出前门到水井取水。每一块飞砖皆需手动瞄准"
+            ],
+            "details": [
+              "塔楼由层层房间纵向叠成，底部为通往地面的前厅，国王端坐于塔顶王座。潜入者破窗而入后会穿过房间奔向楼梯。",
+              "潜入者若触及国王，便会将其扛起，沿阶而下奔向外门。用飞砖将其击倒：倒地时国王会掉落原地，你须赶去护送回位。若被其越过逃生线则宣告失败。",
+              "飞砖徒手投掷：空格键取砖，点击朝指针方向投出。文书需要长词，壮汉需要重击，骑士兼而有之；纵火者四处点火，水枪手泼洒湿地滑倒快腿。"
+            ],
+            "mechanics": {
+              "floors": {
+                "label": "楼层防御",
+                "summary": "潜入者会攻打当前最低尚存的楼层。一旦有人登顶其阶梯，该楼层便彻底失守。"
+              },
+              "ladders": {
+                "label": "攻城云梯",
+                "summary": "在塔脚组装并竖起。将其推离城墙即可使攀爬者坠地。"
+              },
+              "grapples": {
+                "label": "飞檐抓钩",
+                "summary": "抛向窗台的绳索抓钩。割断绳索即可叫攀登贼匪跌落摔伤。"
+              },
+              "impacts": {
+                "label": "投掷威力",
+                "summary": "飞砖命中威力取决于词长与出手速度；爆头打击造成的杀伤尤为显著。"
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "走动（按住 Shift 冲刺）；上下键穿行楼梯、外门及梯子"
+              },
+              "i1": {
+                "action": "空格键或回车键取砖；点击朝指针方向投掷"
+              },
+              "i2": {
+                "action": "在近旁窗口按退格键推翻云梯或割断抓钩绳索"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "推翻云梯"
+              },
+              "i1": {
+                "label": "割断绳索"
+              },
+              "i2": {
+                "label": "楼层沦陷"
+              }
+            },
+            "visuals": {
+              "climb-tower": {
+                "label": "塔楼"
+              },
+              "climb-rogue": {
+                "label": "潜入者"
+              }
+            }
           }
         }
       },
@@ -671,6 +1362,17 @@
               },
               "i2": {
                 "label": "2 分钟"
+              }
+            }
+          },
+          "variant": {
+            "label": "战斗模式",
+            "choices": {
+              "standard": {
+                "label": "标准战役"
+              },
+              "elite": {
+                "label": "精英攻防"
               }
             }
           }
@@ -872,7 +1574,8 @@
             "summary": "被摧毁的敌人掉落道具。接住它们，储存它们，并开启它们。",
             "highlights": [
               "接住漂浮的道具以储存它",
-              "用 Shift+1-3 激活或点击槽位"
+              "用 Shift+1-3 激活或点击槽位",
+              "蓄力器是一种将词汇凝聚为单发弹头的强化道具：空格键加入词汇，无输入时按空格即可释放"
             ],
             "details": [
               "最多可储存三个道具。一次可激活两种类型；再次激活相同类型会叠加其计时器。",
@@ -880,7 +1583,8 @@
               "加特林：输入的每个字母都会发射瞬时能量束。",
               "护盾：屏障为飞船吸收击中。",
               "自动机：自动为最大威胁选择最佳子弹。",
-              "追踪：发射的单词向目标转向。"
+              "追踪：发射的单词向目标转向。",
+              "蓄力器无法叠加且没有倒计时限制。它绝不会自行开火：一旦超出承载上限战机就会过载并引发近身自爆，导致挑战终局。以空格收尾的错词会被暂扣直至你将其修正；按回车键则会直接原样发射。"
             ],
             "mechanics": {
               "double": {
@@ -902,6 +1606,10 @@
               "homing": {
                 "label": "追踪",
                 "summary": "发射的单词动态地向目标转向。"
+              },
+              "accumulator": {
+                "label": "蓄力器",
+                "summary": "以空格键完结的词汇将凝聚成蓄力负载；在无文字输入时按空格即可射出单发强袭重炮。"
               }
             },
             "controls": {
@@ -913,6 +1621,9 @@
               },
               "i2": {
                 "action": "激活道具槽 3"
+              },
+              "i3": {
+                "action": "将词汇装入弹头负载，或在无输入时直接释放"
               }
             },
             "visuals": {
@@ -930,6 +1641,93 @@
               },
               "powerup-homing": {
                 "label": "追踪寻的者"
+              },
+              "powerup-accumulator": {
+                "label": "蓄力器能量槽"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "蓄力器"
+              },
+              "i1": {
+                "label": "过载超频"
+              }
+            }
+          },
+          "boss": {
+            "label": "母舰降临",
+            "group": "母舰降临",
+            "summary": "庞大的母舰携专属词汇要求、双联格林炮、缠斗战机与太空地雷轰然降临。将其击溃以打破僵局。",
+            "highlights": [
+              "母舰仅接受符合当前要求的词汇，且该要求每隔几秒即会改变",
+              "两座格林机枪接受任意词汇：击毁其一即可永久解除半数弹幕威胁",
+              "限时模式终局将迎战母舰：将其击毁即可赢得彻底胜利，此后不再受时间限制",
+              "精英模式无法彻底击毁母舰：坚守至最后，你造成的全部伤害即为最终战报积分",
+              "被摧毁的机枪在静默后会重新修复，重生前会有明显的倒计时预警"
+            ],
+            "details": [
+              "在无尽模式中，母舰在经过若干常规波次后登场，击坠后战场恢复平静。随后的每一艘母舰都更为坚固。",
+              "在限时战役中，时间归零时将迎来终极母舰。击坠母舰方可获胜；在此之前或同归于尽均算失败。",
+              "母舰上方的徽标指示其当前词汇要求。切换之时，前一要求仍有短暂缓冲，确保飞在空中的弹道依然生效。",
+              "格林机枪弹幕不带字母且无法拦截：请机动规避。护盾可将整道弹幕抵御为单次命中伤害。",
+              "缠斗战机在场上蛇形穿梭并闪避射击，但无法躲避范围爆炸。它们绝不撞击，且不带词汇限制。",
+              "文字炸弹对母舰及其机枪伤害有限，但能清理飞弹与子弹，并歼灭缠斗战机。蓄力炮无视一切词汇要求。",
+              "母舰在场期间，只有陨石会自行产生。救援飞船依然会如期巡弋。",
+              "精英攻防模式开局即与母舰交锋，在各难度下时长一致。坚持至时间耗尽即算胜利。",
+              "战机侧面的能量槽显示的是累计造成的伤害总量，而非剩余血量，且永远不会真正填满。",
+              "被摧毁的机枪会沉寂片刻，随后出现轮廓与 15 秒充能环，充能完毕后恢复开火。更高难度下修复更快。"
+            ],
+            "mechanics": {
+              "mothership": {
+                "label": "母舰主体",
+                "summary": "拥有有限血量的庞然巨舰，其耐久度显示在你的战机侧边槽位上。"
+              },
+              "requirements": {
+                "label": "轮换词汇要求",
+                "summary": "所需词汇每隔数秒更换一次，难度越高轮转越快。"
+              },
+              "gatlings": {
+                "label": "格林机枪",
+                "summary": "横扫整个星域的两门转管速射机枪。被摧毁后便暂时哑火。"
+              },
+              "dogfighters": {
+                "label": "缠斗战机",
+                "summary": "不带字母的小型敏捷战机，灵活走位并射出短促点射。"
+              },
+              "milestones": {
+                "label": "攻防节点",
+                "summary": "无尽对决每隔若干波次迎战母舰；限时战役则以母舰作为压轴终局。"
+              },
+              "elite": {
+                "label": "精英对决",
+                "summary": "母舰无法被彻底摧毁。在限时内奋勇生存；你造成的伤害总量即为战绩得分。"
+              },
+              "regeneration": {
+                "label": "机枪修复再生",
+                "summary": "被毁机枪在短暂沉寂后开始重建，并带有直观的倒计时读秒。"
+              }
+            },
+            "visuals": {
+              "mothership-hull": {
+                "label": "母舰与装甲槽"
+              },
+              "boss-gatling": {
+                "label": "机枪连射弹幕"
+              },
+              "elite-meter": {
+                "label": "伤害累计槽"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "母舰主体"
+              },
+              "i1": {
+                "label": "格林机枪"
+              },
+              "i2": {
+                "label": "精英对决"
               }
             }
           }
@@ -1158,6 +1956,267 @@
             }
           }
         }
+      },
+      "marathon": {
+        "help": [
+          "一整本书，逐页校对。找出每个植入的错误（点击词汇或使用方向键，随后按回车键）并在原地修正。",
+          "每次成功纠错都会增加时间，每一次误报或错改都会扣除时间。当计时归零，挑战立即结束。",
+          "当一页上的所有错误都被修正或揭晓后，该页即告通过；在剩余时间内通过最后一页即可获胜。"
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "新手入门",
+            "group": "新手入门",
+            "summary": "在时间耗尽前，逐页校对你书库中的整本著作。",
+            "highlights": [
+              "挑选一本篇幅在难度下限与 5,000 词之间的书籍",
+              "页面上的所有错误均被修正或揭示后即可翻页"
+            ],
+            "details": [
+              "书籍来自你已启用的数据集合；完整文本仅获取一次并本地保存。",
+              "无法跳过：某一页上的错误全部处理完毕前，该页将持续显示。",
+              "中途退出算作挑战失败。"
+            ],
+            "mechanics": {
+              "pages": {
+                "label": "页面",
+                "summary": "每页约 150 个词汇，按难度每 50、40 或 30 个词植入一个错误。"
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "在词汇之间移动"
+              },
+              "i1": {
+                "action": "标记所选词汇，或提交修改"
+              }
+            },
+            "visuals": {
+              "page-progress": {
+                "label": "翻页进度"
+              },
+              "time-bank": {
+                "label": "时间银行"
+              }
+            }
+          },
+          "time-bank": {
+            "label": "时间银行",
+            "group": "生存防线",
+            "summary": "时钟仅在操作期间计时。纠错增加时间，失误扣除时间，归零则立即终局。",
+            "highlights": [
+              "依难度不同，每次纠错增加 48、34 或 29 秒",
+              "误报或错改均会扣除时间"
+            ],
+            "details": [
+              "简单模式起始 4 分钟，普通模式 3 分钟，困难模式 2 分钟；银行最多储存 7、5 或 4 分钟。",
+              "两次尝试错误会揭晓正确答案：页面可以继续推进，但该题计为失误。",
+              "选中词汇与移动光标绝不消耗时间。"
+            ],
+            "mechanics": {
+              "reward": {
+                "label": "纠错奖励",
+                "summary": "每次成功修正均会补充时间，直至达到银行上限。"
+              },
+              "penalty": {
+                "label": "失误惩罚",
+                "summary": "误报扣除 4、9 或 12 秒；错改扣除 5、12 或 15 秒。"
+              }
+            },
+            "visuals": {
+              "time-gain": {
+                "label": "增加时间"
+              },
+              "time-loss": {
+                "label": "扣除时间"
+              }
+            }
+          },
+          "scoring": {
+            "label": "评分规则",
+            "group": "生存防线",
+            "summary": "满分为 1000 分：主要取决于校对书籍的准确度，辅以终局所剩的时间。",
+            "highlights": [
+              "80% 分数取决于纠错数相对于全部错误、误报与错改的比率",
+              "20% 分数取决于通关时剩余的时间"
+            ],
+            "details": [
+              "以饱满的时间银行完成完美通关，将斩获 1000 满分。",
+              "系统揭晓的答案视作失误，不计为纠错。",
+              "若中途超时，则仅按已校对完成的书籍部分结算得分。"
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "校对质量",
+                "summary": "修正次数除以植入错误、误报及错改的总和。"
+              },
+              "time": {
+                "label": "剩余时间",
+                "summary": "剩余时间占银行上限的比例；挑战失败则计为零。"
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "最终得分"
+              }
+            }
+          }
+        }
+      },
+      "scroller": {
+        "help": [
+          "在文本向上滚动的同时，校对文段或整本书籍。找出每个植入的错误（点击词汇或按方向键，随后按回车键），并在其所在行越过顶端分界线前就地修正。",
+          "你拥有五次生命机会。误报、错改或任由错误随行滚出视野，均会扣除一次生命。",
+          "连续正确纠错、完成复杂修正以及捕获泛光的恢复型错误，均可逐次赢回生命。"
+        ],
+        "contexts": {
+          "getting-started": {
+            "label": "新手入门",
+            "group": "新手入门",
+            "summary": "在文段或整本书籍向上滚动时进行校对，在所在行离开视野前修正每个错误。",
+            "highlights": [
+              "未解决的错误越过顶端分界线将损失一次生命",
+              "你拥有五次生命，生命耗尽的瞬间挑战即告结束"
+            ],
+            "details": [
+              "没有倒计时限制：文本根据难度以匀速滚动，暂停时静止。",
+              "选定词汇并按回车键进行标记，随后在原地完成修正。",
+              "中途退出算作挑战失败。"
+            ],
+            "mechanics": {
+              "scrolling": {
+                "label": "文本滚动",
+                "summary": "无论窗口尺寸如何，每一行文字在屏幕上的停留时间均保持一致。"
+              },
+              "boundary": {
+                "label": "顶端标线",
+                "summary": "凡是越过顶端标线时仍未解决的错误，均视为彻底丢失。"
+              }
+            },
+            "controls": {
+              "i0": {
+                "action": "在词汇之间移动"
+              },
+              "i1": {
+                "action": "在行距之间移动"
+              },
+              "i2": {
+                "action": "标记所选词汇，或提交修改"
+              }
+            },
+            "visuals": {
+              "boundary": {
+                "label": "顶端标线"
+              },
+              "lives": {
+                "label": "生命数"
+              }
+            }
+          },
+          "lives-and-recovery": {
+            "label": "生命与恢复",
+            "group": "生存防线",
+            "summary": "你拥有五次生命。每条生命均可赢回，但单次修正绝不会恢复超过一次生命。",
+            "highlights": [
+              "误报、错改或漏看错失，均各扣除一次生命",
+              "连续十次成功修正、一次多步复杂修正或命中恢复型错误，均可赢回一次生命"
+            ],
+            "details": [
+              "恢复型错误会泛起微光。初次尝试即命中即可赢得生命；首次尝试错误将错失良机。",
+              "任何生命损失都会重置连击修正计数。",
+              "两次尝试错误将显示正确答案；该错误此后滚出屏幕将不再扣除生命。"
+            ],
+            "mechanics": {
+              "lives": {
+                "label": "生命数",
+                "summary": "上限为五次。归零时挑战立即告负。"
+              },
+              "streak": {
+                "label": "连击连胜",
+                "summary": "生命不满五次时，连续十次成功纠错可赢回一次生命。"
+              },
+              "complex": {
+                "label": "多步复杂修正",
+                "summary": "需要多步编辑方能恢复原貌的复杂错误，修正后可直接赢回一次生命。"
+              },
+              "recovery": {
+                "label": "恢复型错误",
+                "summary": "罕见且带有光晕：初次尝试即正确修正可奖赏一次生命。"
+              }
+            },
+            "visuals": {
+              "life-pips": {
+                "label": "生命指示标"
+              },
+              "recovery-aura": {
+                "label": "恢复光晕"
+              }
+            },
+            "subDemos": {
+              "i0": {
+                "label": "恢复契机"
+              }
+            }
+          },
+          "passages-and-books": {
+            "label": "段落与全书",
+            "group": "玩法模式",
+            "summary": "段落模式校对单篇节选；全书模式则自始至终完整校对整部著作。",
+            "highlights": [
+              "文段在每轮对局中依序轮换",
+              "书籍在符合难度要求的作品中精心挑选"
+            ],
+            "details": [
+              "文段属于依难度选取的真实文本，保留原书语序。",
+              "书籍只需拉取一次即可保存在本地，从首字贯穿至末尾。",
+              "不再适用的书籍在运行中绝不会被随意替换。"
+            ],
+            "mechanics": {
+              "passages": {
+                "label": "文段",
+                "summary": "无法挑拣也无法跳过：下一篇如期而至。"
+              },
+              "books": {
+                "label": "书籍",
+                "summary": "漫长的持久战：整本书籍，历时一小时甚至更久。"
+              }
+            },
+            "visuals": {
+              "source": {
+                "label": "文本源"
+              }
+            }
+          },
+          "scoring": {
+            "label": "评分规则",
+            "group": "生存防线",
+            "summary": "满分为 1000 分：主要考量校对已过文本的准确度，外加终局存留的生命。",
+            "highlights": [
+              "80% 分数取决于触及错误的修正率，并随行进距离等比折算",
+              "20% 分数取决于通关时保留的剩余生命"
+            ],
+            "details": [
+              "通读全本可获得完整行程结算；途中溃败则仅按已滚过字数折算，且无存活加分。",
+              "揭示答案与遗漏流失的错误绝不计入纠错数。",
+              "本模式不设连击倍率乘数。"
+            ],
+            "mechanics": {
+              "quality": {
+                "label": "校对质量",
+                "summary": "修正次数除以所触及错误、误报与错改之和。"
+              },
+              "lives": {
+                "label": "剩余生命",
+                "summary": "在五次生命中的留存比例；若挑战告负则计为零。"
+              }
+            },
+            "visuals": {
+              "final-score": {
+                "label": "最终得分"
+              }
+            }
+          }
+        }
       }
     },
     "minutes_choice": "{count} 分钟"
@@ -1168,13 +2227,17 @@
       "gatling": "加特林",
       "shield": "护盾",
       "automaton": "自动机",
-      "homing": "追踪"
+      "homing": "追踪",
+      "accumulator": "蓄力器"
     },
     "stored": "已储存 {name} · Shift+{slot} 使用",
     "storage_full": "储备已满：{name} 丢失",
     "nothing_stored": "那里没有储存任何东西",
     "busy": "已经有两个在运行：{name} 等待中",
-    "cant_use": "无法使用 {name}"
+    "cant_use": "无法使用 {name}",
+    "on": "{name} 开启",
+    "stacked": "{name} 叠加",
+    "running": "{name} 已在运行中"
   },
   "constraints": {
     "min_length": "{value}+ 个字母",
@@ -1230,21 +2293,38 @@
       "bomb": "炸弹！",
       "bomb_not_ready": "炸弹尚未充能",
       "gatling": "快速开火 · {word}",
-      "shield_absorb": "护盾吸收了 {source} 击中！"
+      "shield_absorb": "护盾吸收了 {source} 击中！",
+      "accumulated": "{word} · 已装入弹头，+{power}",
+      "held_typo": "{word} · 存在未修正的错字：修正它，或直接按回车发射",
+      "pending": "{word} · 已修正：再次按空格键装入弹匣",
+      "routed": "{word} · 已送至弹匣",
+      "released": "弹头已释放 · 造成 {power} 点伤害",
+      "nothing_charged": "尚未蓄力：请先输入一个单词",
+      "overload": "过载！",
+      "boss_incoming": "母舰逼近中",
+      "boss_requirement": "母舰当前防御弱点为 {requirement}",
+      "boss_gatling_down": "{side}格林机炮已被摧毁",
+      "boss_defeated": "母舰已被击沉",
+      "dogfighter_down": "缠斗机已被击落",
+      "boss_gatling_rebuilding": "{side}格林机炮正在重构",
+      "boss_gatling_back": "{side}格林机炮已恢复运转",
+      "boss_survived": "时间到：您成功抵御住了母舰的猛攻"
     },
     "powerup_help": {
       "double": "每发子弹开火两次",
       "gatling": "每个字母发射能量束",
       "shield": "为你承受几次击中",
       "automaton": "开火为最严重的威胁选择最佳子弹",
-      "homing": "发射的单词向敌人转向"
+      "homing": "发射的单词向敌人转向",
+      "accumulator": "空格键将单词蓄入弹头 · 未输入字符时按空格释放弹头"
     },
     "powerup_label": {
       "double": "双重",
       "gatling": "加特林",
       "shield": "护盾",
       "automaton": "自动机",
-      "homing": "追踪"
+      "homing": "追踪",
+      "accumulator": "蓄力器"
     }
   },
   "castle_notes": {
@@ -1258,7 +2338,121 @@
     "already_solid": "已经坚固",
     "wrong_kind_of_brick": "砖块类型错误",
     "nobody_to_drop_it_on": "无人可丢",
+    "bash_no_target": "周围没有可以近身猛击的敌人",
     "two_are_running_already": "已经有两个在运行",
-    "nothing_stored_there": "那里没有储存任何东西"
+    "nothing_stored_there": "那里没有储存任何东西",
+    "crushed": {
+      "brute": "砸碎了一名蛮勇者",
+      "sapper": "砸碎了一名工兵",
+      "catapult": "砸毁了一台投石机",
+      "operator": "击倒了一名操作员",
+      "anarchist": "砸碎了一名破坏者",
+      "giant": "击倒了一名巨人",
+      "rogue": "击倒了一名潜入者"
+    },
+    "hit": {
+      "brute": "命中了蛮勇者",
+      "sapper": "命中了工兵",
+      "catapult": "命中了投石机",
+      "operator": "命中了操作员",
+      "anarchist": "命中了破坏者",
+      "giant": "命中了巨人",
+      "rogue": "命中了潜入者"
+    },
+    "hit_stunned": {
+      "brute": "命中蛮勇者 · 击晕",
+      "sapper": "命中工兵 · 击晕",
+      "catapult": "命中投石机 · 击晕",
+      "operator": "命中操作员 · 击晕",
+      "anarchist": "命中破坏者 · 击晕",
+      "giant": "命中巨人 · 击晕",
+      "rogue": "命中潜入者 · 击晕"
+    },
+    "dropped_stored": {
+      "brute": "蛮勇者掉落了 {label} · 按 Shift+{slot} 使用",
+      "sapper": "工兵掉落了 {label} · 按 Shift+{slot} 使用",
+      "catapult": "投石机掉落了 {label} · 按 Shift+{slot} 使用",
+      "operator": "操作员掉落了 {label} · 按 Shift+{slot} 使用",
+      "anarchist": "破坏者掉落了 {label} · 按 Shift+{slot} 使用",
+      "giant": "巨人掉落了 {label} · 按 Shift+{slot} 使用",
+      "rogue": "潜入者掉落了 {label} · 按 Shift+{slot} 使用"
+    },
+    "dropped_full": {
+      "brute": "蛮勇者掉落了 {label}，但物资储量已满",
+      "sapper": "工兵掉落了 {label}，但物资储量已满",
+      "catapult": "投石机掉落了 {label}，但物资储量已满",
+      "operator": "操作员掉落了 {label}，但物资储量已满",
+      "anarchist": "破坏者掉落了 {label}，但物资储量已满",
+      "giant": "巨人掉落了 {label}，但物资储量已满",
+      "rogue": "潜入者掉落了 {label}，但物资储量已满"
+    },
+    "laid_many": "{count, plural, other {# 块砖}}",
+    "powerup_on": "生效中",
+    "powerup_stacked": "已叠加",
+    "attackers_stunned": "{count, plural, other {# 名袭击者被击晕}}",
+    "section_mended": "{section} 已修复",
+    "shot_interrupted": "射击被中断",
+    "cannot_build": "室外空地无法建造",
+    "alert": {
+      "catapult_destroyed": "一台投石机被摧毁",
+      "repair_crew": "一支维修小队正赶往残骸",
+      "repair_done": "一台投石机已完成重建",
+      "repair_failed": "维修小队被歼灭：残骸瓦砾仍留存",
+      "dynamite_placed": "{section} 被安放了炸药",
+      "fire_started": "{section} 发生火情",
+      "critical_danger": "{section} 告急",
+      "base_ready": "{section} 已就绪，可派遣卫兵",
+      "breach": "一名潜入者破入了塔内",
+      "floor_lost": "一层楼已失守",
+      "king_in_danger": "国王身陷险境",
+      "king_captured": "国王被掳走：快阻止搬运者",
+      "king_dropped": "国王倒在地上：快去救援",
+      "king_escorting": "你已接应到国王：快护送其返回王座",
+      "king_safe": "国王已安全",
+      "blaze": "{floor} 楼房间发生大火"
+    },
+    "dynamite_disarmed": "炸药已拆除",
+    "water_filled": "储水 +{added} · {water}/{capacity}",
+    "water_overflow": "储水 +{added} · 溢出洒出 {lost} · {water}/{capacity}",
+    "not_enough_water": "水桶需储水达到 {cost} 方可泼洒",
+    "nothing_burning": "此处没有起火",
+    "water_poured": "火焰已扑灭",
+    "bucket_armed": "水桶就绪 · 按空格键浇向起火区域",
+    "ladder_pushed": "云梯已被推离城墙",
+    "ladder_broken": "云梯已被砸烂",
+    "grapple_cut": "抓钩已被割断",
+    "knocked_down": "已击落",
+    "brick_missed": "未命中",
+    "out_of_reach": "超出攻击距离",
+    "nothing_to_push": "此处没有可推翻或割断之物",
+    "resisted": "被招架抵挡：词汇或力度不足",
+    "reloaded": "手持一块砖",
+    "already_holding": "手中已有砖块",
+    "empty_handed": "两手空空：按空格键或回车键拾取砖块",
+    "cannot_throw_now": "此时无法投掷",
+    "picked_up": "已拾起",
+    "nothing_to_pick_up": "此处无砖块可拾",
+    "too_far": "距离太远：请走近些",
+    "no_stairs_here": "此处没有楼梯、门或爬梯",
+    "fell_from_line": "从绳索上坠落",
+    "slipped": "在湿滑的地面上滑倒了",
+    "no_bucket": "请先前往水井取水桶",
+    "bucket_taken": "已取水桶：再次点击水井即可注水",
+    "bucket_empty": "水桶已空：请到水井注水",
+    "bucket_full": "水桶已装满",
+    "bucket_filled": "水桶装满：快运往起火点",
+    "filling": "注水中：请留在水井旁",
+    "filling_stopped": "注水中断：水已流失",
+    "doused": "火焰已扑灭",
+    "nothing_to_pour_on": "此处没有起火",
+    "no_anchor_there": "此处无法进行搭建",
+    "barricade_started": "搭建中：请留在路障旁",
+    "barricade_built": "路障已建成",
+    "barricade_broken": "一道路障已被破坏",
+    "barricade_cleared": "路障已拆除",
+    "not_enough_bricks": "物资库中砖块不足",
+    "king_escorting": "正在护送国王返回王座",
+    "king_secured": "国王安然无恙",
+    "king_needs_no_help": "国王平安无事，无需协助"
   }
 }

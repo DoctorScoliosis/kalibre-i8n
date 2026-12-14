@@ -30,44 +30,160 @@
     "aria_label": "bedankt dat je kalibre hebt gespeeld",
     "thanks": "bedankt dat je kalibre hebt gespeeld.",
     "cal_script": [
-      {"say":"proposer","mood":"wobbly","text":"Hè? Er zit iets op mijn poot."},
-      {"reply":"het is een ring."},
-      {"say":"proposer","mood":"wobbly","text":"Een ring? Hij glimt zo. Maar… waar is hij voor?"},
-      {"reply":"hij is voor iemand van wie je houdt."},
-      {"say":"proposer","mood":"watching","text":"Iemand van wie ik… oh. OH. Ik weet precies wie."},
-      {"reply":"roep {partner}."},
-      {"say":"proposer","mood":"happy","text":"{partner}! Kun je hier even komen?"},
-      {"cue":"partnerEnters"},
-      {"say":"partner","mood":"idle","text":"Je riep? Je bent zo wiebelig. Wat is er?"},
-      {"say":"proposer","mood":"wobbly","text":"Het is een ring. Voor jou. Tenminste, als je hem wilt. Wil je?"},
-      {"say":"partner","mood":"happy","text":"O, {proposer}. Natuurlijk wil ik dat."},
-      {"cue":"partnerRing"},
-      {"say":"proposer","mood":"happy","text":"Hij past! HIJ PAST!"},
-      {"say":"partner","mood":"happy","text":"Twee toetsen, zij aan zij. Net als altijd."},
-      {"cue":"heart"},
-      {"say":"proposer","mood":"happy","text":"Zullen we gaan?"},
-      {"say":"partner","mood":"happy","text":"Ja."},
-      {"cue":"walkOut"}
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "Hè? Er zit iets op mijn poot."
+      },
+      {
+        "reply": "het is een ring."
+      },
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "Een ring? Hij glimt zo. Maar… waar is hij voor?"
+      },
+      {
+        "reply": "hij is voor iemand van wie je houdt."
+      },
+      {
+        "say": "proposer",
+        "mood": "watching",
+        "text": "Iemand van wie ik… oh. OH. Ik weet precies wie."
+      },
+      {
+        "reply": "roep {partner}."
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "{partner}! Kun je hier even komen?"
+      },
+      {
+        "cue": "partnerEnters"
+      },
+      {
+        "say": "partner",
+        "mood": "idle",
+        "text": "Je riep? Je bent zo wiebelig. Wat is er?"
+      },
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "Het is een ring. Voor jou. Tenminste, als je hem wilt. Wil je?"
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "O, {proposer}. Natuurlijk wil ik dat."
+      },
+      {
+        "cue": "partnerRing"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Hij past! HIJ PAST!"
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Twee toetsen, zij aan zij. Net als altijd."
+      },
+      {
+        "cue": "heart"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Zullen we gaan?"
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Ja."
+      },
+      {
+        "cue": "walkOut"
+      }
     ],
     "libby_script": [
-      {"say":"proposer","mood":"wobbly","text":"O. Er zit iets op mijn poot."},
-      {"reply":"het is een ring."},
-      {"say":"proposer","mood":"wobbly","text":"Een ring. Hij is mooi… maar hij is niet echt van mij, hè?"},
-      {"reply":"hij is voor iemand bijzonders."},
-      {"say":"proposer","mood":"watching","text":"Iemand bijzonders. Hm. Ik denk dat ik weet wie."},
-      {"reply":"roep {partner}."},
-      {"say":"proposer","mood":"happy","text":"{partner}? Wil je even komen?"},
-      {"cue":"partnerEnters"},
-      {"say":"partner","mood":"idle","text":"Ik ben er! Wat is er? Ooh, wat is dat? Hij glimt!"},
-      {"say":"proposer","mood":"happy","text":"Het is een ring, {partner}. Hij is voor jou."},
-      {"say":"partner","mood":"happy","text":"Voor MIJ? Ja! Ja ja ja!"},
-      {"cue":"partnerRing"},
-      {"say":"proposer","mood":"happy","text":"Blijf dan even stil staan."},
-      {"say":"partner","mood":"happy","text":"Ik sta stil! Meestal."},
-      {"cue":"heart"},
-      {"say":"partner","mood":"happy","text":"Waar gaan we nu heen?"},
-      {"say":"proposer","mood":"happy","text":"Ergens moois."},
-      {"cue":"walkOut"}
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "O. Er zit iets op mijn poot."
+      },
+      {
+        "reply": "het is een ring."
+      },
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "Een ring. Hij is mooi… maar hij is niet echt van mij, hè?"
+      },
+      {
+        "reply": "hij is voor iemand bijzonders."
+      },
+      {
+        "say": "proposer",
+        "mood": "watching",
+        "text": "Iemand bijzonders. Hm. Ik denk dat ik weet wie."
+      },
+      {
+        "reply": "roep {partner}."
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "{partner}? Wil je even komen?"
+      },
+      {
+        "cue": "partnerEnters"
+      },
+      {
+        "say": "partner",
+        "mood": "idle",
+        "text": "Ik ben er! Wat is er? Ooh, wat is dat? Hij glimt!"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Het is een ring, {partner}. Hij is voor jou."
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Voor MIJ? Ja! Ja ja ja!"
+      },
+      {
+        "cue": "partnerRing"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Blijf dan even stil staan."
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Ik sta stil! Meestal."
+      },
+      {
+        "cue": "heart"
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Waar gaan we nu heen?"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Ergens moois."
+      },
+      {
+        "cue": "walkOut"
+      }
     ],
     "cal_letter": [
       "lieve jij,",

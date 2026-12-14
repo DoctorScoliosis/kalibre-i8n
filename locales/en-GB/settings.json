@@ -635,6 +635,49 @@
     "autoDownloadUpdates": {
       "label": "automatically download updates",
       "description": "new versions download in the background and wait; kalibre never switches until you approve. off, they only download when you ask"
+    },
+    "passageCacheMb": {
+      "label": "passage memory",
+      "description": "how much recently read text stays in memory; less saves memory, more reads the library less often",
+      "option": {
+        "8": "8 MB",
+        "16": "16 MB",
+        "32": "32 MB",
+        "64": "64 MB",
+        "128": "128 MB"
+      }
+    },
+    "quoteReadsAhead": {
+      "label": "works read at once",
+      "description": "how many works are read together while finding quotes; fewer is gentler on slower computers",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4",
+        "8": "8"
+      }
+    },
+    "drillSuggestions": {
+      "label": "drill quote suggestions",
+      "description": "how many quotes the drill page suggests",
+      "option": {
+        "5": "5",
+        "10": "10",
+        "20": "20"
+      }
+    },
+    "drillIndexesKept": {
+      "label": "drill sentence indexes kept",
+      "description": "each change of datasets, spelling or word filter builds a new index (roughly 10–15 MB with the main library); older ones are let go",
+      "option": {
+        "1": "1",
+        "2": "2",
+        "4": "4"
+      }
+    },
+    "pauseHiddenWork": {
+      "label": "pause background work in hidden tabs",
+      "description": "update checks, the connection check, quest rechecks and demo animations wait until you come back to the tab"
     }
   },
   "actions": {
@@ -780,6 +823,8 @@
     "accessibility": "accessibility",
     "data": "data",
     "updates": "updates",
+    "versions": "versions",
+    "advanced": "advanced",
     "manage-data": "manage data"
   },
   "stepper": {
@@ -833,5 +878,66 @@
     "recovery_reverted": "you went back to an earlier version. the newer one is still stored; update to it when you’re ready.",
     "recovery_held": "kalibre is running the version you last approved. the newer one waits for your approval above.",
     "recovery_unavailable": "kalibre can’t reach its update worker right now, so it can’t tell whether an earlier version is stored. reload the page and look again."
+  },
+  "versions_panel": {
+    "explain": "these are copies of kalibre itself, kept so you can go back if an update misbehaves. your own data is separate: restoring or deleting a version never changes it.",
+    "looking": "looking…",
+    "not_available_here": "not available here. kalibre keeps earlier versions only when it runs through its service worker, which this page isn’t using.",
+    "none": "no earlier versions are stored on this device yet. one is kept each time kalibre updates.",
+    "none_unavailable": "nothing is stored, and nothing can be restored.",
+    "limit": "kalibre keeps up to {count} earlier versions.",
+    "status_quota": "there isn’t enough room on this device to keep them all, so some earlier versions may be missing.",
+    "status_unavailable": "this browser isn’t letting kalibre store earlier versions, so none can be restored.",
+    "status_unknown": "kalibre can’t tell whether it has been able to keep earlier versions, so the list below is what is stored right now.",
+    "storage_using": "kalibre and its stored versions are using {used} of {quota}.",
+    "persisted": "the browser has agreed not to clear them automatically.",
+    "keep_safe": "keep stored versions safe from automatic clearing",
+    "persist_done": "done. the browser won’t clear them on its own; clearing site data yourself still would.",
+    "persist_refused": "the browser said no for now. stored versions can still be cleared when the device is short of space.",
+    "pinned_line": "you’re running v{version}, an earlier version. newer versions wait until you return to the latest.",
+    "return_to_latest": "return to latest",
+    "returning": "returning to the latest version…",
+    "return_failed": "couldn’t return to the latest version just now. nothing has changed; try again.",
+    "version": "v{version}",
+    "build": "build {build}",
+    "state_verified": "verified",
+    "state_unverified": "unverified copy",
+    "state_damaged": "damaged",
+    "state_incompatible": "incompatible with your data",
+    "kept_because": "can’t be deleted: {reason}.",
+    "protected_in_use": "in use",
+    "protected_way_back": "your way back",
+    "protected_held": "waiting for your approval",
+    "protected_known_good": "last version known to work",
+    "restore": "restore",
+    "restore_title": "restore v{version}?",
+    "restore_body": "kalibre will reload into v{version}. your data stays as it is, and you can return to the latest version here whenever you like.",
+    "restore_confirm": "restore and reload",
+    "restoring": "restoring…",
+    "reloading": "restored. reloading into v{version}…",
+    "restore_disabled_here": "you’re already running this version.",
+    "delete": "delete",
+    "delete_title": "delete v{version}?",
+    "delete_body": "this removes v{version} as a version you can go back to. your data isn’t touched. clearing this browser’s site data would remove every stored version too.",
+    "delete_confirm": "delete it",
+    "delete_disabled": "can’t be deleted: {reason}.",
+    "deleted": "deleted v{version}.",
+    "refused_not_found": "that version is no longer stored.",
+    "refused_not_ready": "that version hasn’t finished being stored.",
+    "refused_corrupt": "that copy is damaged, so it can’t be used.",
+    "refused_incompatible": "your saved data is newer than that version understands, so it can’t be restored.",
+    "refused_unsupported": "that version is too old for kalibre to restore.",
+    "refused_unknown_data_version": "kalibre can’t tell how that version stores data, so it won’t restore it.",
+    "refused_unknown_data": "kalibre can’t tell how new your saved data is just now, so it won’t restore anything.",
+    "refused_current": "that is the version you’re running.",
+    "refused_protected": "that version is in use or is your way back, so it can’t be deleted.",
+    "refused_unavailable": "kalibre can’t reach its update worker right now. reload the page and look again.",
+    "refused_failed": "that didn’t work. nothing has changed."
+  },
+  "advanced_warning": {
+    "text": "these settings are for people who know what they’re doing. the defaults suit most computers; changing them can make kalibre slower or use more memory.",
+    "dismiss": "got it",
+    "hide_session": "don’t show again this session",
+    "label": "about advanced settings"
   }
 }

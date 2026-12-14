@@ -3,7 +3,7 @@
     "typing": "skrivning",
     "sustained": "uthållighet",
     "mistakes": "misstag",
-    "learn": "touch typing",
+    "learn": "touchskrivning",
     "numpad": "numeriskt tangentbord",
     "games": "spel",
     "habits": "vanor",
@@ -80,6 +80,9 @@
     "tickled": "kittla din följeslagare {count, plural, one {# gång} other {# gånger}}",
     "pokedTooMuch": "peta på din följeslagare åtta gånger i snabb följd",
     "armLifted": "lyft den hängande armen på Om-sidan",
+    "petsToSleep": "klappa din följeslagare till sömns {count, plural, one {# gång} other {# gånger}}",
+    "earlyWakes": "väck din följeslagare strax efter att den somnat {count, plural, one {# gång} other {# gånger}}",
+    "overnightSleep": "låt din följeslagare sova i {hours, plural, one {# timme} other {# timmar}} under natten på Om-sidan",
     "quickRestarts": "starta om Kalibre {count, plural, one {# gång} other {# gånger}} i snabb följd och peta eller kittla din följeslagare däremellan",
     "racesDone": "slutför {count, plural, one {# lopp} other {# lopp}}",
     "raceWins": "vinn ett {difficulty, select, easy {lätt } normal {normalt } hard {svårt } other {}}{mode, select, sprint {sprint-} endurance {uthållighets-} grand_prix {grand prix-} other {}}lopp {solo, select, true {på egen hand} false {på ditt nätverk} other {}}",
@@ -121,6 +124,9 @@
   "wpm-80": {
     "name": "snabb"
   },
+  "wpm-90": {
+    "name": "nittio ord"
+  },
   "wpm-100": {
     "name": "tresiffrigt"
   },
@@ -154,6 +160,9 @@
   "words-10k": {
     "name": "tiotusen ord"
   },
+  "words-50k": {
+    "name": "femtiotusen"
+  },
   "words-100k": {
     "name": "hundratusen ord"
   },
@@ -181,6 +190,9 @@
   "sustained-10": {
     "name": "uthållighet"
   },
+  "sustained-15": {
+    "name": "femton minuter"
+  },
   "sustained-20": {
     "name": "långa loppet"
   },
@@ -196,6 +208,9 @@
   "book-finished": {
     "name": "till sista sidan"
   },
+  "books-3": {
+    "name": "trilogi"
+  },
   "books-5": {
     "name": "släppte den aldrig"
   },
@@ -208,6 +223,9 @@
   "mastered-25": {
     "name": "lagat"
   },
+  "mastered-50": {
+    "name": "femtio bemästrade"
+  },
   "mastered-100": {
     "name": "som nytt"
   },
@@ -219,6 +237,9 @@
   },
   "drills-10": {
     "name": "välövad"
+  },
+  "drills-25": {
+    "name": "drillsergeant"
   },
   "drills-100": {
     "name": "övning ger färdighet"
@@ -248,7 +269,7 @@
     "name": "flytande"
   },
   "all-lessons": {
-    "name": "touch typist"
+    "name": "touchskrivare"
   },
   "stage-1-started": {
     "name": "börjar med hemmaraden"
@@ -344,34 +365,44 @@
     "name": "chefredaktör"
   },
   "buffet-host": {
-    "name": "buffévärd"
+    "name": "buffévärd",
+    "says": "håll en Feed-buffé öppen i 5 minuter"
   },
   "full-house": {
-    "name": "fullt hus"
+    "name": "fullt hus",
+    "says": "leverera 50 buffébeställningar i Feed totalt"
   },
   "no-hints": {
-    "name": "inga ledtrådar behövs"
+    "name": "inga ledtrådar behövs",
+    "says": "härda ut 3 minuter som kräsen ätare i Feed utan att mata den med ett antytt ord"
   },
   "station-down": {
-    "name": "station nere"
+    "name": "station nere",
+    "says": "förstör en rymdstation i Space"
   },
   "shrapnel-storm": {
-    "name": "splitterstorm"
+    "name": "splitterstorm",
+    "says": "förstör 3 fiender med splittret från en landmina i Space"
   },
   "stacked": {
-    "name": "staplat"
+    "name": "staplat",
+    "says": "aktivera två powerups samtidigt i Space"
   },
   "autopilot-ace": {
-    "name": "autopilotproffs"
+    "name": "autopilotproffs",
+    "says": "förstör 10 fiender med automaten i Space totalt"
   },
   "dazed": {
-    "name": "yr och förvirrad"
+    "name": "yr och förvirrad",
+    "says": "bedöva 25 anfallare i Castle totalt"
   },
   "spoils-of-war": {
-    "name": "krigsbyte"
+    "name": "krigsbyte",
+    "says": "använd 10 powerups i Castle totalt"
   },
   "clean-sweep": {
-    "name": "rent bord"
+    "name": "rent bord",
+    "says": "rätta varje fel i ett Spot-avsnitt utan att markera ett korrekt ord"
   },
   "race-first": {
     "name": "på era platser"
@@ -616,6 +647,15 @@
   "word-bomb": {
     "name": "gå nukleärt"
   },
+  "sweet-dreams": {
+    "name": "söta drömmar"
+  },
+  "early-wake": {
+    "name": "redan?"
+  },
+  "overnight-sleep": {
+    "name": "sover gott"
+  },
   "achievement_badges": {
     "secret": "hemlig",
     "kind": "{kind}",
@@ -639,5 +679,37 @@
     "badges": "märken",
     "extras": "extra",
     "sections_label": "prestationssektioner"
+  },
+  "siege-breaker": {
+    "name": "belägringsbrytare",
+    "says": "förstör 10 katapulter i Castle totalt"
+  },
+  "bomb-disposal": {
+    "name": "bombdesarmering",
+    "says": "desarmera 25 dynamitgubbar i Castle totalt"
+  },
+  "bucket-brigade": {
+    "name": "hinkkedja",
+    "says": "släck 25 bränder i Castle totalt"
+  },
+  "giant-killer": {
+    "name": "jättedödare",
+    "says": "fäll en jätte i Castle"
+  },
+  "reinforcements": {
+    "name": "förstärkningar",
+    "says": "skicka ut 100 soldater i Castle totalt"
+  },
+  "king-safe": {
+    "name": "kungen i säkerhet",
+    "says": "vinn en Castle-klättring"
+  },
+  "off-the-wall": {
+    "name": "ner från muren",
+    "says": "knuffa ner 20 stegar från tornet i Castle totalt"
+  },
+  "cut-loose": {
+    "name": "kapa repen",
+    "says": "kapa 20 änterhakar i Castle totalt"
   }
 }

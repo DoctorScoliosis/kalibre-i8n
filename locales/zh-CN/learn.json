@@ -124,11 +124,35 @@
     "keys": {
       "title": "独立练习新键"
     },
+    "pairs": {
+      "title": "键对与按键组合"
+    },
+    "vowels": {
+      "title": "元音与常用字母"
+    },
+    "reaches": {
+      "title": "从基准行延伸按键"
+    },
     "mix": {
       "title": "结合其他键练习新键"
     }
   },
+  "tiers": {
+    "bronze": "青铜",
+    "silver": "白银",
+    "gold": "黄金",
+    "diamond": "钻石"
+  },
   "ui": {
+    "step_count": "{count, plural, other {# 个步骤}}",
+    "lesson_steps_badge": "{count, plural, other {# 个步骤}}",
+    "result_tier_achieved": "达成 {tier} 等级：{id} {title}",
+    "tier_next_heading": "要达到 {nextTier}，目标为：",
+    "tier_diamond_achieved": "★ 钻石级完美：{id} {title}！",
+    "preview_step_1": "步骤 1",
+    "preview_step_2": "步骤 2",
+    "preview_all": "全部",
+    "preview_keys_label": "课程按键预览",
     "the_steps_again": "再次练习这些步骤",
     "steps_first": "先进行 {count} 个简短步骤：先在模式中学习新键，然后结合已知的键练习。最后是测试。",
     "steps_title": "针对新键的 {count} 个简短步骤，然后是测试",
@@ -405,7 +429,10 @@
   "mascot": {
     "open_wardrobe": "{name}：打开{companion, select, cal {他} libby {她} other {它}}的衣橱",
     "open_s_wardrobe": "{name}：打开 {name2} 的衣橱",
-    "asleep_label": "{name}，睡着了：唤醒{companion, select, cal {他} libby {她} other {它}}"
+    "asleep_label": "{name}，睡着了：唤醒{companion, select, cal {他} libby {她} other {它}}",
+    "shutdown_label": "{name}已关机：点击以重新启动{companion, select, cal {他} libby {她} other {它}}",
+    "booting_label": "{name}正在启动…",
+    "dismiss_message": "激活以关闭此消息"
   },
   "numpad_tape": {
     "entries": "条目",

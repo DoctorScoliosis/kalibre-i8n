@@ -124,11 +124,35 @@
     "keys": {
       "title": "as novas teclas sozinhas"
     },
+    "pairs": {
+      "title": "pares de teclas e padrões"
+    },
+    "vowels": {
+      "title": "vogais e letras comuns"
+    },
+    "reaches": {
+      "title": "alcance a partir da linha base"
+    },
     "mix": {
       "title": "as novas teclas com o restante"
     }
   },
+  "tiers": {
+    "bronze": "bronze",
+    "silver": "prata",
+    "gold": "ouro",
+    "diamond": "diamante"
+  },
   "ui": {
+    "step_count": "{count, plural, one {# etapa} many {# etapas} other {# etapas}}",
+    "lesson_steps_badge": "{count, plural, one {# etapa} many {# etapas} other {# etapas}}",
+    "result_tier_achieved": "{tier} alcançado: {id} {title}",
+    "tier_next_heading": "Para alcançar {nextTier}, mire em:",
+    "tier_diamond_achieved": "★ perfeição diamante: {id} {title}!",
+    "preview_step_1": "etapa 1",
+    "preview_step_2": "etapa 2",
+    "preview_all": "tudo",
+    "preview_keys_label": "Prévia das teclas da lição",
     "the_steps_again": "as etapas novamente",
     "steps_first": "{count} etapas curtas primeiro: as novas teclas em padrões, depois com as teclas que você já conhece. Depois, o teste.",
     "steps_title": "As {count} etapas curtas nas novas teclas, depois o teste",
@@ -405,7 +429,10 @@
   "mascot": {
     "open_wardrobe": "{name}: abrir o guarda-roupa {companion, select, cal {dele} libby {dela} other {deles}}",
     "open_s_wardrobe": "{name}: abrir o guarda-roupa de {name2}",
-    "asleep_label": "{name}, dormindo: acordar {companion, select, cal {ele} libby {ela} other {ele}}"
+    "asleep_label": "{name}, dormindo: acordar {companion, select, cal {ele} libby {ela} other {ele}}",
+    "shutdown_label": "{name}, desligado: toque para reiniciar {companion, select, cal {ele} libby {ela} other {eles}}",
+    "booting_label": "{name}, inicializando…",
+    "dismiss_message": "ativar para dispensar esta mensagem"
   },
   "numpad_tape": {
     "entries": "entradas",

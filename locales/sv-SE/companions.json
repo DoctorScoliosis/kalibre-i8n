@@ -30,44 +30,160 @@
     "aria_label": "tack för att du spelar kalibre",
     "thanks": "tack för att du spelar kalibre.",
     "cal_script": [
-      {"say":"proposer","mood":"wobbly","text":"Va? Det är något på min tass."},
-      {"reply":"det är en ring."},
-      {"say":"proposer","mood":"wobbly","text":"En ring? Den är så glänsande. Men… vad är den till för?"},
-      {"reply":"den är till för någon du älskar."},
-      {"say":"proposer","mood":"watching","text":"Någon jag… åh. ÅH. Jag vet precis vem."},
-      {"reply":"ring {partner}"},
-      {"say":"proposer","mood":"happy","text":"{partner}! Kan du komma hit en stund?"},
-      {"cue":"partnerEnters"},
-      {"say":"partner","mood":"idle","text":"Du ringde? Du är så rastlös. Vad är det?"},
-      {"say":"proposer","mood":"wobbly","text":"Det är en ring. Till dig. Jag menar, om du vill ha den. Vill du?"},
-      {"say":"partner","mood":"happy","text":"Åh, {proposer}. Självklart vill jag det."},
-      {"cue":"partnerRing"},
-      {"say":"proposer","mood":"happy","text":"Den passar! Den PASSAR!"},
-      {"say":"partner","mood":"happy","text":"Två tangenter, sida vid sida. Precis som alltid."},
-      {"cue":"heart"},
-      {"say":"proposer","mood":"happy","text":"Ska vi gå?"},
-      {"say":"partner","mood":"happy","text":"Det gör vi."},
-      {"cue":"walkOut"}
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "Va? Det är något på min tass."
+      },
+      {
+        "reply": "det är en ring."
+      },
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "En ring? Den är så glänsande. Men… vad är den till för?"
+      },
+      {
+        "reply": "den är till för någon du älskar."
+      },
+      {
+        "say": "proposer",
+        "mood": "watching",
+        "text": "Någon jag… åh. ÅH. Jag vet precis vem."
+      },
+      {
+        "reply": "ring {partner}"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "{partner}! Kan du komma hit en stund?"
+      },
+      {
+        "cue": "partnerEnters"
+      },
+      {
+        "say": "partner",
+        "mood": "idle",
+        "text": "Du ringde? Du är så rastlös. Vad är det?"
+      },
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "Det är en ring. Till dig. Jag menar, om du vill ha den. Vill du?"
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Åh, {proposer}. Självklart vill jag det."
+      },
+      {
+        "cue": "partnerRing"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Den passar! Den PASSAR!"
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Två tangenter, sida vid sida. Precis som alltid."
+      },
+      {
+        "cue": "heart"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Ska vi gå?"
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Det gör vi."
+      },
+      {
+        "cue": "walkOut"
+      }
     ],
     "libby_script": [
-      {"say":"proposer","mood":"wobbly","text":"Åh. Det är något på min tass."},
-      {"reply":"det är en ring."},
-      {"say":"proposer","mood":"wobbly","text":"En ring. Den är fin… men den är egentligen inte min, eller hur?"},
-      {"reply":"den är till för någon särskild."},
-      {"say":"proposer","mood":"watching","text":"Någon särskild. Mm. Jag tror att jag vet vem."},
-      {"reply":"ring {partner}"},
-      {"say":"proposer","mood":"happy","text":"{partner}? Kan du komma hit en stund?"},
-      {"cue":"partnerEnters"},
-      {"say":"partner","mood":"idle","text":"Jag är här! Vad händer? Ooh, vad är det där? Den glänser!"},
-      {"say":"proposer","mood":"happy","text":"Det är en ring, {partner}. Den är till dig."},
-      {"say":"partner","mood":"happy","text":"Till MIG? Ja! Ja ja ja!"},
-      {"cue":"partnerRing"},
-      {"say":"proposer","mood":"happy","text":"Stå stilla då."},
-      {"say":"partner","mood":"happy","text":"Jag står still! För det mesta."},
-      {"cue":"heart"},
-      {"say":"partner","mood":"happy","text":"Vart går vi nu?"},
-      {"say":"proposer","mood":"happy","text":"Någon härlig stans."},
-      {"cue":"walkOut"}
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "Åh. Det är något på min tass."
+      },
+      {
+        "reply": "det är en ring."
+      },
+      {
+        "say": "proposer",
+        "mood": "wobbly",
+        "text": "En ring. Den är fin… men den är egentligen inte min, eller hur?"
+      },
+      {
+        "reply": "den är till för någon särskild."
+      },
+      {
+        "say": "proposer",
+        "mood": "watching",
+        "text": "Någon särskild. Mm. Jag tror att jag vet vem."
+      },
+      {
+        "reply": "ring {partner}"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "{partner}? Kan du komma hit en stund?"
+      },
+      {
+        "cue": "partnerEnters"
+      },
+      {
+        "say": "partner",
+        "mood": "idle",
+        "text": "Jag är här! Vad händer? Ooh, vad är det där? Den glänser!"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Det är en ring, {partner}. Den är till dig."
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Till MIG? Ja! Ja ja ja!"
+      },
+      {
+        "cue": "partnerRing"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Stå stilla då."
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Jag står still! För det mesta."
+      },
+      {
+        "cue": "heart"
+      },
+      {
+        "say": "partner",
+        "mood": "happy",
+        "text": "Vart går vi nu?"
+      },
+      {
+        "say": "proposer",
+        "mood": "happy",
+        "text": "Någon härlig stans."
+      },
+      {
+        "cue": "walkOut"
+      }
     ],
     "cal_letter": [
       "kära du,",
